@@ -6,7 +6,7 @@ PX.lectures['l04'] = {
   s:{
     en:[
       { h:'A fraction is a division and a part', p:'3/4 means three of four equal parts, and it also means 3 \u00f7 4 = 0.75. The bottom number (denominator) says how many equal parts the whole is cut into; the top number (numerator) says how many you have.' },
-      { h:'Proper, improper, mixed', p:'In a proper fraction the numerator is smaller than the denominator, so the value is less than 1: 3/4. In an improper fraction the numerator is larger: 7/4, which is more than one whole. A mixed number writes that as a whole plus a fraction: 1\u00be.' },
+      { h:'Proper, improper, mixed', p:'In a proper fraction the numerator is smaller than the denominator, so the value is less than 1: 3/4. In an improper fraction the numerator is larger than or equal to the denominator: 7/4 or 4/4, so the value is one whole or more. A mixed number writes that as a whole plus a fraction: 1\u00be.' },
       { h:'Converting between them', p:'To turn 2\u2157 into a fraction, multiply the whole by the denominator and add the numerator: (2 \u00d7 5 + 3)/5 = 13/5. To go back, divide: 13 \u00f7 5 = 2 remainder 3, so 2\u2157.' },
       { h:'Equivalent fractions', p:'Multiplying or dividing top and bottom by the same number does not change the value: 3/4 = 6/8 = 9/12. That is why you can simplify 6/8 to 3/4 and why fractions with different denominators can be compared once they share one.' }
     ],
@@ -32,7 +32,7 @@ PX.lectures['l04'] = {
     { f:'3/4 = 3 \u00f7 4 = 0.75', note:{ en:'Every fraction is a division.', ar:'\u0643\u0644 \u0643\u0633\u0631 \u0647\u0648 \u0642\u0633\u0645\u0629.' } }
   ],
   pr:[
-    { q:'Which fraction is improper?', o:['2/7','5/8','9/4','3/3'], a:2, x:'9/4 has a numerator larger than its denominator, so it is greater than 1.' },
+    { q:'Which fraction is improper?', o:['2/7','5/8','9/4','4/9'], a:2, x:'9/4 is the only one whose numerator is larger than its denominator, so its value is more than one whole.' },
     { q:'Write 3\u2156 as an improper fraction.', o:['17/5','11/5','15/5','32/5'], a:0, x:'(3 \u00d7 5 + 2)/5 = 17/5.' },
     { q:'Write 23/6 as a mixed number.', o:['3\u215a','4\u2159','3\u2159','6\u00be'], a:0, x:'23 \u00f7 6 = 3 remainder 5, so 3\u215a.' },
     { q:'Which fraction equals 2/3?', o:['3/4','4/6','6/8','5/7'], a:1, x:'Multiply top and bottom of 2/3 by 2: 4/6.' },
