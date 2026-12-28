@@ -395,3 +395,8 @@ html[data-theme="light"] .opt.correct{background:rgba(30,130,80,.12)}
 html[data-theme="light"] .opt.wrong{background:rgba(180,60,50,.10)}
 html[data-theme="light"] .photostrip figcaption{background:#efece2;color:#2a2a2a}
 html[data-theme="light"] .kicker{color:#8a6d16}
+/* hero (always dark surface): keep light text regardless of theme */
+.card.hero .btn.ghost{color:#f4efe2;border-color:rgba(244,239,226,.38);background:rgba(255,255,255,.06)}
+.card.hero .btn.ghost:hover{background:rgba(255,255,255,.12)}
+.card.hero .kicker,.card.hero .meta .tag{color:var(--gold2)}
+.card.hero h1,.card.hero .title,.card.hero .ar,.card.hero .small{color:#f4efe2}
