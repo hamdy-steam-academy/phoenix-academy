@@ -98,6 +98,7 @@
     var names={goals:'\u0648\u062c\u0647\u062a\u064a',home:'\u0627\u0644\u0645\u0648\u0627\u062f',map:'\u062e\u0631\u064a\u0637\u0629 \u0627\u0644\u0645\u062d\u062a\u0648\u0649',sets:'\u0645\u062c\u0645\u0648\u0639\u0627\u062a \u0627\u0644\u0645\u0633\u0627\u0626\u0644',exams:'\u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a',portfolio:'\u0645\u0644\u0641 \u0627\u0644\u0625\u0646\u062c\u0627\u0632',certificate:'\u0627\u0644\u0634\u0647\u0627\u062f\u0629',project:'\u0627\u0644\u0645\u0634\u0631\u0648\u0639',vault:'\u062e\u0632\u0627\u0646\u0629 \u0627\u0644\u0645\u0639\u0631\u0641\u0629',podcasts:'\u0628\u0648\u062f\u0643\u0627\u0633\u062a',pod:'\u0628\u0648\u062f\u0643\u0627\u0633\u062a',analytics:'\u0627\u0644\u062a\u062d\u0644\u064a\u0644\u0627\u062a'};
     var k=parts[0]||'home', t=names[k];
     if(k==='lecture'){ var L=lec(parts[1]); if(L) t=L.t.en; else if(byId(parts[1])) t=title(byId(parts[1])).en; }
+    if(k==='bank'){ var bu=byId(parts[1]); t=bu? ('\u0628\u0646\u0643 \u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u00b7 '+title(bu).en) : 'Question bank'; }
     if(k==='subject'){ var sj=subj(parts[1]); if(sj) t=sj.name.en; }
     if(k==='set'||k==='exam') t='Assessment';
     if(k==='result'){ var rr=(S.exams||{})[parts[1]]||null, en=(P.examNames||{})[parts[1]]||'';
@@ -277,6 +278,7 @@
         case 'map': h=viewMap(); break;
         case 'course': h=viewSubject('math'); break;
         case 'lecture': h=P.viewLecture(parts[1]); break;
+        case 'bank': h=P.viewBank? P.viewBank(parts[1]) : ''; break;
         case 'sets': h=P.viewSets(); break;
         case 'set': h=P.viewSet(parts[1]); break;
         case 'exams': h=P.viewExams(); break;
