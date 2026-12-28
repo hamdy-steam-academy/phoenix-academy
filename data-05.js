@@ -1,4 +1,28 @@
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['ch17'] = {
+  id:'ch17', n:'C17', mins:11,
+  t:{ en:"Energy & Chemistry", ar:"\u0627\u0644\u0637\u0627\u0642\u0629 \u0648\u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0621" },
+  yt:'https://www.youtube.com/watch?v=GqtUWyDR1fg',
+  s:{
+    en:[{ h:"Energy is conserved", p:"Every chemical reaction either releases energy to the surroundings or takes energy from them. The total energy is conserved; what changes is the form, and how much is stored in the bonds." },
+      { h:"Breaking and making bonds", p:"Breaking bonds needs energy and making bonds releases it. A reaction is exothermic when the energy released in forming products exceeds the energy needed to break the reactants, and endothermic when the reverse is true." },
+      { h:"Measuring the change", p:"The energy change can be measured by heating or cooling a known mass of water in a calorimeter: q = m c dT. Insulation matters, because lost heat becomes a systematic error in every result." }],
+    ar:[{ h:"\u0627\u0644\u0637\u0627\u0642\u0629 \u0645\u062d\u0641\u0648\u0638\u0629", p:"\u0643\u0644 \u062a\u0641\u0627\u0639\u0644 \u0643\u064a\u0645\u064a\u0627\u0626\u064a \u0625\u0645\u0627 \u0628\u064a\u0637\u0644\u0642 \u0637\u0627\u0642\u0629 \u0644\u0644\u0648\u0633\u0637 \u0623\u0648 \u0628\u064a\u0627\u062e\u062f \u0637\u0627\u0642\u0629 \u0645\u0646\u0647. \u0645\u062c\u0645\u0648\u0639 \u0627\u0644\u0637\u0627\u0642\u0629 \u0645\u062d\u0641\u0648\u0638\u060c \u0627\u0644\u0644\u064a \u0628\u064a\u062a\u063a\u064a\u0651\u0631 \u0647\u0648 \u0627\u0644\u0634\u0643\u0644 \u0648\u0645\u0642\u062f\u0627\u0631 \u0627\u0644\u0645\u062e\u0632\u0648\u0646 \u0641\u064a \u0627\u0644\u0631\u0648\u0627\u0628\u0637." },
+      { h:"\u0643\u0633\u0631 \u0627\u0644\u0631\u0648\u0627\u0628\u0637 \u0648\u062a\u0643\u0648\u064a\u0646\u0647\u0627", p:"\u0643\u0633\u0631 \u0627\u0644\u0631\u0648\u0627\u0628\u0637 \u0645\u062d\u062a\u0627\u062c \u0637\u0627\u0642\u0629 \u0648\u062a\u0643\u0648\u064a\u0646\u0647\u0627 \u0628\u064a\u0637\u0644\u0642\u0647\u0627. \u0627\u0644\u062a\u0641\u0627\u0639\u0644 \u0637\u0627\u0631\u062f \u0644\u0644\u062d\u0631\u0627\u0631\u0629 \u0644\u0645\u0627 \u0627\u0644\u0637\u0627\u0642\u0629 \u0627\u0644\u0645\u062a\u062d\u0631\u0631\u0629 \u0645\u0646 \u062a\u0643\u0648\u064a\u0646 \u0627\u0644\u0646\u0648\u0627\u062a\u062c \u062a\u0632\u064a\u062f \u0639\u0644\u0649 \u0627\u0644\u0645\u0637\u0644\u0648\u0628\u0629 \u0644\u0643\u0633\u0631 \u0627\u0644\u0645\u062a\u0641\u0627\u0639\u0644\u0627\u062a\u060c \u0648\u0645\u0627\u0635 \u0644\u0644\u062d\u0631\u0627\u0631\u0629 \u0641\u064a \u0627\u0644\u0639\u0643\u0633." },
+      { h:"\u0642\u064a\u0627\u0633 \u0627\u0644\u062a\u063a\u064a\u0651\u0631", p:"\u0627\u0644\u062a\u063a\u064a\u0651\u0631 \u0641\u064a \u0627\u0644\u0637\u0627\u0642\u0629 \u0628\u064a\u062a\u0642\u0627\u0633 \u0628\u062a\u0633\u062e\u064a\u0646 \u0623\u0648 \u062a\u0628\u0631\u064a\u062f \u0643\u062a\u0644\u0629 \u0645\u0639\u0631\u0648\u0641\u0629 \u0645\u0646 \u0627\u0644\u0645\u0627\u0621 \u0641\u064a \u0645\u0633\u0639\u0631: q = m c dT. \u0648\u0627\u0644\u0639\u0632\u0644 \u0645\u0647\u0645 \u0644\u0623\u0646 \u0627\u0644\u062d\u0631\u0627\u0631\u0629 \u0627\u0644\u0645\u0641\u0642\u0648\u062f\u0629 \u0628\u062a\u0628\u0642\u0649 \u062e\u0637\u0623 \u0645\u0646\u0638\u0645 \u0641\u064a \u0643\u0644 \u0646\u062a\u064a\u062c\u0629." }]
+  },
+  defs:[{ t:"Exothermic", ar:"\u0637\u0627\u0631\u062f \u0644\u0644\u062d\u0631\u0627\u0631\u0629", en:"A reaction that releases energy to the surroundings." },
+    { t:"Endothermic", ar:"\u0645\u0627\u0635 \u0644\u0644\u062d\u0631\u0627\u0631\u0629", en:"A reaction that takes in energy from the surroundings." },
+    { t:"Bond energy", ar:"\u0637\u0627\u0642\u0629 \u0627\u0644\u0631\u0627\u0628\u0637\u0629", en:"The energy needed to break one mole of a given bond." },
+    { t:"Calorimetry", ar:"\u0642\u064a\u0627\u0633 \u0627\u0644\u0633\u0639\u0631\u0627\u062a", en:"Measuring energy change by the temperature change of a known mass." }],
+  eqs:[{ f:"q = m x c x dT", note:{ ar:"\u0627\u0644\u062d\u0631\u0627\u0631\u0629 = \u0627\u0644\u0643\u062a\u0644\u0629 \u00d7 \u0627\u0644\u062d\u0631\u0627\u0631\u0629 \u0627\u0644\u0646\u0648\u0639\u064a\u0629 \u00d7 \u0641\u0631\u0642 \u0627\u0644\u062d\u0631\u0627\u0631\u0629." } },
+    { f:"dH = energy to break bonds - energy released forming bonds", note:{ ar:"\u0635\u0627\u0641\u064a \u0627\u0644\u062a\u063a\u064a\u0651\u0631 \u0641\u064a \u0627\u0644\u0625\u0646\u062b\u0627\u0644\u0628\u064a\u0629." } }],
+  pr:[{ q:"A reaction that feels cold to the touch is:", o:["neutral", "catalytic", "endothermic", "exothermic"], a:2, x:"It takes energy from the surroundings, so it is endothermic." },
+    { q:"Breaking bonds:", o:["releases heat only", "does nothing", "releases energy", "requires energy"], a:3, x:"Energy must be supplied to break a bond." },
+    { q:"Water of mass 100 g rises by 5 C. Using c = 4.18, q is about:", o:["418 J", "20,900 J", "2,090 J", "209 J"], a:2, x:"q = 100 x 4.18 x 5 = 2,090 J." }]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
 PX.lectures['ch18'] = {
   id:'ch18', n:'C18', mins:11,
   t:{ en:"Enthalpy", ar:"\u0627\u0644\u0625\u0646\u062b\u0627\u0644\u0628\u064a\u0629" },
@@ -500,28 +524,4 @@ PX.lectures['ch38'] = {
   pr:[{ q:"Alpha decay changes the atomic number by:", o:["-2", "+1", "-4", "0"], a:0, x:"Emitting a helium nucleus removes two protons." },
     { q:"Beta decay changes the atomic number by:", o:["-2", "-1", "0", "+1"], a:3, x:"A neutron becomes a proton, so Z rises by one." },
     { q:"After 3 half-lives the fraction remaining is:", o:["1/2", "1/3", "1/6", "1/8"], a:3, x:"(1/2)^3 = 1/8." }]
-};
-
-window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
-PX.lectures['ch39'] = {
-  id:'ch39', n:'C39', mins:11,
-  t:{ en:"Nuclear Chemistry Part 2 - Fusion and Fission", ar:"\u0627\u0644\u0627\u0646\u062f\u0645\u0627\u062c \u0648\u0627\u0644\u0627\u0646\u0634\u0637\u0627\u0631" },
-  yt:'https://www.youtube.com/watch?v=FU6y1XIADdg',
-  s:{
-    en:[{ h:"Splitting and joining", p:"Fission splits a heavy nucleus into lighter ones and releases energy. Fusion joins light nuclei into a heavier one and releases more energy per kilogram, which is why stars run on it." },
-      { h:"Why both release energy", p:"Both move nuclei towards the middle of the binding energy curve, where nucleons are held most tightly. The mass difference appears as energy, following E = mc2." },
-      { h:"Practical differences", p:"Fission works at room temperature with a critical mass of fuel and leaves radioactive waste. Fusion needs extremely high temperature to overcome repulsion, and its fuel is abundant, but it is far harder to contain." }],
-    ar:[{ h:"\u0627\u0646\u0634\u0637\u0627\u0631 \u0648\u0627\u0646\u062f\u0645\u0627\u062c", p:"\u0627\u0644\u0627\u0646\u0634\u0637\u0627\u0631 \u0628\u064a\u0642\u0633\u0651\u0645 \u0646\u0648\u0627\u0629 \u062b\u0642\u064a\u0644\u0629 \u0644\u0623\u0646\u0648\u064a\u0629 \u0623\u062e\u0641 \u0648\u064a\u0637\u0644\u0642 \u0637\u0627\u0642\u0629. \u0648\u0627\u0644\u0627\u0646\u062f\u0645\u0627\u062c \u0628\u064a\u062c\u0645\u0639 \u0623\u0646\u0648\u064a\u0629 \u062e\u0641\u064a\u0641\u0629 \u0641\u064a \u0646\u0648\u0627\u0629 \u0623\u062b\u0642\u0644 \u0648\u064a\u0637\u0644\u0642 \u0637\u0627\u0642\u0629 \u0623\u0643\u0628\u0631 \u0644\u0643\u0644 \u0643\u064a\u0644\u0648\u062c\u0631\u0627\u0645\u060c \u0648\u0639\u0634\u0627\u0646 \u0643\u062f\u0647 \u0627\u0644\u0646\u062c\u0648\u0645 \u0628\u062a\u0634\u062a\u063a\u0644 \u0628\u0627\u0644\u0627\u0646\u062f\u0645\u0627\u062c." },
-      { h:"\u0644\u064a\u0647 \u0627\u0644\u0627\u062a\u0646\u064a\u0646 \u0628\u064a\u0637\u0644\u0642\u0648\u0627 \u0637\u0627\u0642\u0629", p:"\u0627\u0644\u0627\u062a\u0646\u064a\u0646 \u0628\u064a\u062d\u0631\u0643\u0648\u0627 \u0627\u0644\u0623\u0646\u0648\u064a\u0629 \u0646\u0627\u062d\u064a\u0629 \u0648\u0633\u0637 \u0645\u0646\u062d\u0646\u0649 \u0637\u0627\u0642\u0629 \u0627\u0644\u062a\u0631\u0627\u0628\u0637 \u062d\u064a\u062b \u0627\u0644\u0646\u064a\u0648\u0643\u0644\u064a\u0648\u0646\u0627\u062a \u0645\u062a\u0645\u0627\u0633\u0643\u0629 \u0623\u0643\u062a\u0631. \u0648\u0641\u0631\u0642 \u0627\u0644\u0643\u062a\u0644\u0629 \u0628\u064a\u0638\u0647\u0631 \u0643\u0637\u0627\u0642\u0629 \u062d\u0633\u0628 E = mc2." },
-      { h:"\u0627\u0644\u0641\u0631\u0648\u0642 \u0627\u0644\u0639\u0645\u0644\u064a\u0629", p:"\u0627\u0644\u0627\u0646\u0634\u0637\u0627\u0631 \u0628\u064a\u0634\u062a\u063a\u0644 \u0641\u064a \u062f\u0631\u062c\u0629 \u062d\u0631\u0627\u0631\u0629 \u0639\u0627\u062f\u064a\u0629 \u0628\u0643\u062a\u0644\u0629 \u062d\u0631\u062c\u0629 \u0645\u0646 \u0627\u0644\u0648\u0642\u0648\u062f \u0648\u0628\u064a\u0633\u064a\u0628 \u0646\u0641\u0627\u064a\u0627\u062a \u0645\u0634\u0639\u0629. \u0648\u0627\u0644\u0627\u0646\u062f\u0645\u0627\u062c \u0645\u062d\u062a\u0627\u062c \u062d\u0631\u0627\u0631\u0629 \u0639\u0627\u0644\u064a\u0629 \u062c\u062f\u064b\u0627 \u0644\u0644\u062a\u063a\u0644\u0628 \u0639\u0644\u0649 \u0627\u0644\u062a\u0646\u0627\u0641\u0631\u060c \u0648\u0648\u0642\u0648\u062f\u0647 \u0645\u062a\u0648\u0641\u0631\u060c \u0644\u0643\u0646 \u0627\u0644\u062a\u062d\u0643\u0645 \u0641\u064a\u0647 \u0623\u0635\u0639\u0628 \u0628\u0643\u062a\u064a\u0631." }]
-  },
-  defs:[{ t:"Fission", ar:"\u0627\u0646\u0634\u0637\u0627\u0631", en:"Splitting a heavy nucleus into lighter nuclei." },
-    { t:"Fusion", ar:"\u0627\u0646\u062f\u0645\u0627\u062c", en:"Joining light nuclei into a heavier one." },
-    { t:"Binding energy", ar:"\u0637\u0627\u0642\u0629 \u0627\u0644\u062a\u0631\u0627\u0628\u0637", en:"The energy holding nucleons together in a nucleus." },
-    { t:"Mass defect", ar:"\u0646\u0642\u0635 \u0627\u0644\u0643\u062a\u0644\u0629", en:"The mass lost when nucleons bind, released as energy." }],
-  eqs:[{ f:"E = m c2", note:{ ar:"\u062a\u062d\u0648\u064a\u0644 \u0641\u0631\u0642 \u0627\u0644\u0643\u062a\u0644\u0629 \u0625\u0644\u0649 \u0637\u0627\u0642\u0629." } },
-    { f:"4 H -> He + energy (stellar fusion)", note:{ ar:"\u0627\u0646\u062f\u0645\u0627\u062c \u0627\u0644\u0647\u064a\u062f\u0631\u0648\u062c\u064a\u0646 \u0641\u064a \u0627\u0644\u0646\u062c\u0648\u0645." } }],
-  pr:[{ q:"Fusion releases energy because the product nucleus is:", o:["unstable", "lighter than the reactants in total", "radioactive", "more tightly bound"], a:3, x:"Energy comes from moving to a more tightly bound state." },
-    { q:"Fission is used in power plants because it:", o:["works at ordinary temperatures with a critical mass", "produces no waste", "requires extreme heat", "needs no fuel"], a:0, x:"Fission needs no enormous ignition temperature." },
-    { q:"The mass defect appears as:", o:["a photon of light only", "a new element", "energy", "a neutron"], a:2, x:"Lost mass is released as energy." }]
 };
