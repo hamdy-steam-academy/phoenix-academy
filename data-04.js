@@ -1,4 +1,28 @@
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['b08'] = {
+  id:'b08', n:'B8', mins:11,
+  t:{ en:"Photosynthesis", ar:"\u0627\u0644\u0628\u0646\u0627\u0621 \u0627\u0644\u0636\u0648\u0626\u064a" },
+  yt:'https://www.youtube.com/watch?v=sQK3Yr4Sc_k',
+  s:{
+    en:[{ h:"Turning light into sugar", p:"Photosynthesis uses light energy to build glucose from carbon dioxide and water, releasing oxygen. It happens in chloroplasts and it is the source of almost all energy in food chains." },
+      { h:"Two stages", p:"The light-dependent reactions in the thylakoid membranes split water, release oxygen and make ATP and NADPH. The light-independent reactions in the stroma use those to fix carbon dioxide into sugar." },
+      { h:"Limiting factors", p:"The rate depends on light intensity, carbon dioxide concentration and temperature. Raising one factor increases the rate only until another becomes limiting, which is why graphs of rate against light level flatten out." }],
+    ar:[{ h:"\u062a\u062d\u0648\u064a\u0644 \u0627\u0644\u0636\u0648\u0621 \u0644\u0633\u0643\u0631", p:"\u0627\u0644\u0628\u0646\u0627\u0621 \u0627\u0644\u0636\u0648\u0626\u064a \u0628\u064a\u0633\u062a\u062e\u062f\u0645 \u0637\u0627\u0642\u0629 \u0627\u0644\u0636\u0648\u0621 \u0644\u0628\u0646\u0627\u0621 \u0627\u0644\u062c\u0644\u0648\u0643\u0648\u0632 \u0645\u0646 \u062b\u0627\u0646\u064a \u0623\u0643\u0633\u064a\u062f \u0627\u0644\u0643\u0631\u0628\u0648\u0646 \u0648\u0627\u0644\u0645\u0627\u0621 \u0648\u064a\u0637\u0644\u0642 \u0623\u0643\u0633\u062c\u064a\u0646. \u0628\u064a\u062d\u0635\u0644 \u0641\u064a \u0627\u0644\u0628\u0644\u0627\u0633\u062a\u064a\u062f\u0627\u062a \u0627\u0644\u062e\u0636\u0631\u0627\u0621 \u0648\u0647\u0648 \u0645\u0635\u062f\u0631 \u0643\u0644 \u0627\u0644\u0637\u0627\u0642\u0629 \u0641\u064a \u0627\u0644\u0633\u0644\u0627\u0633\u0644 \u0627\u0644\u063a\u0630\u0627\u0626\u064a\u0629 \u062a\u0642\u0631\u064a\u0628\u064b\u0627." },
+      { h:"\u0645\u0631\u062d\u0644\u062a\u0627\u0646", p:"\u0627\u0644\u062a\u0641\u0627\u0639\u0644\u0627\u062a \u0627\u0644\u0636\u0648\u0626\u064a\u0629 \u0641\u064a \u0623\u063a\u0634\u064a\u0629 \u0627\u0644\u062b\u0627\u064a\u0644\u0627\u0643\u0648\u064a\u062f \u0628\u062a\u0641\u0643\u0643 \u0627\u0644\u0645\u0627\u0621 \u0648\u062a\u0637\u0644\u0642 \u0623\u0643\u0633\u062c\u064a\u0646 \u0648\u062a\u0635\u0646\u0639 ATP \u0648NADPH. \u0648\u0627\u0644\u062a\u0641\u0627\u0639\u0644\u0627\u062a \u0627\u0644\u0644\u0627\u0636\u0648\u0626\u064a\u0629 \u0641\u064a \u0627\u0644\u0633\u062a\u0631\u0648\u0645\u0627 \u0628\u062a\u0633\u062a\u062e\u062f\u0645\u0647\u0645 \u0644\u062a\u062b\u0628\u064a\u062a \u062b\u0627\u0646\u064a \u0623\u0643\u0633\u064a\u062f \u0627\u0644\u0643\u0631\u0628\u0648\u0646 \u0641\u064a \u0633\u0643\u0631." },
+      { h:"\u0627\u0644\u0639\u0648\u0627\u0645\u0644 \u0627\u0644\u0645\u062d\u062f\u062f\u0629", p:"\u0627\u0644\u0645\u0639\u062f\u0644 \u0628\u064a\u0639\u062a\u0645\u062f \u0639\u0644\u0649 \u0634\u062f\u0629 \u0627\u0644\u0636\u0648\u0621 \u0648\u062a\u0631\u0643\u064a\u0632 \u062b\u0627\u0646\u064a \u0623\u0643\u0633\u064a\u062f \u0627\u0644\u0643\u0631\u0628\u0648\u0646 \u0648\u0627\u0644\u062d\u0631\u0627\u0631\u0629. \u0648\u0632\u064a\u0627\u062f\u0629 \u0639\u0627\u0645\u0644 \u0648\u0627\u062d\u062f \u0628\u062a\u0632\u0648\u0651\u062f \u0627\u0644\u0645\u0639\u062f\u0644 \u0644\u062d\u062f \u0645\u0627 \u0639\u0627\u0645\u0644 \u062a\u0627\u0646\u064a \u064a\u0628\u0642\u0649 \u0645\u062d\u062f\u0651\u062f\u060c \u0648\u0639\u0634\u0627\u0646 \u0643\u062f\u0647 \u0627\u0644\u0645\u0646\u062d\u0646\u0649 \u0628\u064a\u0641\u0644\u0637\u062d." }]
+  },
+  defs:[{ t:"Chloroplast", ar:"\u0628\u0644\u0627\u0633\u062a\u064a\u062f\u0629 \u062e\u0636\u0631\u0627\u0621", en:"The organelle where photosynthesis takes place." },
+    { t:"Thylakoid", ar:"\u062b\u0627\u064a\u0644\u0627\u0643\u0648\u064a\u062f", en:"The membrane stacks where the light reactions happen." },
+    { t:"Stroma", ar:"\u0633\u062a\u0631\u0648\u0645\u0627", en:"The fluid around the thylakoids where carbon is fixed." },
+    { t:"Limiting factor", ar:"\u0639\u0627\u0645\u0644 \u0645\u062d\u062f\u0651\u062f", en:"The factor in shortest supply that limits the rate." }],
+  eqs:[{ f:"6 CO2 + 6 H2O + light -> C6H12O6 + 6 O2", note:{ ar:"\u0627\u0644\u0645\u0639\u0627\u062f\u0644\u0629 \u0627\u0644\u0643\u0644\u064a\u0629 \u0644\u0644\u0628\u0646\u0627\u0621 \u0627\u0644\u0636\u0648\u0626\u064a." } },
+    { f:"light reactions -> ATP + NADPH + O2", note:{ ar:"\u0646\u0648\u0627\u062a\u062c \u0627\u0644\u062a\u0641\u0627\u0639\u0644\u0627\u062a \u0627\u0644\u0636\u0648\u0626\u064a\u0629." } }],
+  pr:[{ q:"Photosynthesis releases which gas?", o:["nitrogen", "methane", "oxygen", "carbon dioxide"], a:2, x:"Splitting water releases oxygen." },
+    { q:"The light-independent reactions happen in the:", o:["mitochondrion", "stroma", "nucleus", "thylakoid membrane"], a:1, x:"Carbon fixation happens in the stroma." },
+    { q:"If light intensity rises but CO2 is fixed, the rate will:", o:["fall to zero", "keep rising forever", "level off", "double"], a:2, x:"Another factor becomes limiting." }]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
 PX.lectures['b09'] = {
   id:'b09', n:'B9', mins:11,
   t:{ en:"Heredity", ar:"\u0627\u0644\u0648\u0631\u0627\u062b\u0629" },
@@ -476,28 +500,4 @@ PX.lectures['ch12'] = {
   pr:[{ q:"Which temperature must be used in the gas law?", o:["any scale", "fahrenheit", "kelvin", "celsius"], a:2, x:"The law needs an absolute scale, so kelvin." },
     { q:"At constant temperature, doubling the pressure will:", o:["halve the volume", "leave the volume unchanged", "double the volume", "quadruple the volume"], a:0, x:"Boyle law: pressure and volume are inversely proportional." },
     { q:"One mole of gas at room conditions occupies about:", o:["24 dm3", "1 dm3", "240 dm3", "2.4 dm3"], a:0, x:"Molar volume at room conditions is about 24 dm3." }]
-};
-
-window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
-PX.lectures['ch13'] = {
-  id:'ch13', n:'C13', mins:11,
-  t:{ en:"Ideal Gas Problems", ar:"\u0645\u0633\u0627\u0626\u0644 \u0627\u0644\u063a\u0627\u0632 \u0627\u0644\u0645\u062b\u0627\u0644\u064a" },
-  yt:'https://www.youtube.com/watch?v=8SRAkXMu3d0',
-  s:{
-    en:[{ h:"Set up before you calculate", p:"Gas problems are solved by writing down what is given and what is asked, then choosing the equation that contains them. Temperature must be converted to kelvin first; forgetting this is the most common error." },
-      { h:"Choosing the right equation", p:"If the amount of gas is fixed and you compare two states, use P1V1/T1 = P2V2/T2. If you need the number of moles, use PV = nRT. If a mass is given, convert it to moles with the molar mass before using the law." },
-      { h:"Checking the answer", p:"Check that the units cancel and that the answer is physically sensible: heating a gas at constant pressure must increase its volume, and compressing it must raise its pressure. An answer that contradicts the direction of change is wrong whatever the arithmetic." }],
-    ar:[{ h:"\u0631\u062a\u0651\u0628 \u0642\u0628\u0644 \u0645\u0627 \u062a\u062d\u0633\u0628", p:"\u0645\u0633\u0627\u0626\u0644 \u0627\u0644\u063a\u0627\u0632 \u0628\u062a\u062a\u062d\u0644 \u0628\u0643\u062a\u0627\u0628\u0629 \u0627\u0644\u0645\u0639\u0637\u0649 \u0648\u0627\u0644\u0645\u0637\u0644\u0648\u0628\u060c \u0648\u0628\u0639\u062f\u064a\u0646 \u0627\u062e\u062a\u064a\u0627\u0631 \u0627\u0644\u0645\u0639\u0627\u062f\u0644\u0629 \u0627\u0644\u0644\u064a \u0641\u064a\u0647\u0627 \u0627\u0644\u0627\u062a\u0646\u064a\u0646. \u0648\u0627\u0644\u062d\u0631\u0627\u0631\u0629 \u0644\u0627\u0632\u0645 \u062a\u062a\u062d\u0648\u0644 \u0644\u0643\u0644\u0641\u0646 \u0627\u0644\u0623\u0648\u0644\u060c \u0648\u062f\u0647 \u0623\u0634\u0647\u0631 \u062e\u0637\u0623." },
-      { h:"\u0627\u062e\u062a\u064a\u0627\u0631 \u0627\u0644\u0645\u0639\u0627\u062f\u0644\u0629 \u0627\u0644\u0635\u062d", p:"\u0644\u0648 \u0643\u0645\u064a\u0629 \u0627\u0644\u063a\u0627\u0632 \u062b\u0627\u0628\u062a\u0629 \u0648\u0628\u062a\u0642\u0627\u0631\u0646 \u062d\u0627\u0644\u062a\u064a\u0646 \u0627\u0633\u062a\u062e\u062f\u0645 P1V1/T1 = P2V2/T2. \u0648\u0644\u0648 \u0639\u0627\u064a\u0632 \u0639\u062f\u062f \u0627\u0644\u0645\u0648\u0644\u0627\u062a \u0627\u0633\u062a\u062e\u062f\u0645 PV = nRT. \u0648\u0644\u0648 \u0645\u0639\u0627\u0643 \u0643\u062a\u0644\u0629 \u062d\u0648\u0651\u0644\u0647\u0627 \u0644\u0645\u0648\u0644\u0627\u062a \u0628\u0627\u0644\u0643\u062a\u0644\u0629 \u0627\u0644\u0645\u0648\u0644\u064a\u0629 \u0642\u0628\u0644 \u0627\u0644\u0642\u0627\u0646\u0648\u0646." },
-      { h:"\u0627\u062a\u0623\u0643\u062f \u0645\u0646 \u0627\u0644\u0625\u062c\u0627\u0628\u0629", p:"\u0627\u062a\u0623\u0643\u062f \u0625\u0646 \u0627\u0644\u0648\u062d\u062f\u0627\u062a \u0628\u062a\u062e\u062a\u0635\u0631 \u0648\u0625\u0646 \u0627\u0644\u0625\u062c\u0627\u0628\u0629 \u0645\u0646\u0637\u0642\u064a\u0629: \u062a\u0633\u062e\u064a\u0646 \u063a\u0627\u0632 \u0639\u0646\u062f \u0636\u063a\u0637 \u062b\u0627\u0628\u062a \u0644\u0627\u0632\u0645 \u064a\u0632\u0648\u0651\u062f \u062d\u062c\u0645\u0647\u060c \u0648\u0636\u063a\u0637\u0647 \u0644\u0627\u0632\u0645 \u064a\u0631\u0641\u0639 \u0636\u063a\u0637\u0647. \u0625\u062c\u0627\u0628\u0629 \u0628\u062a\u062e\u0627\u0644\u0641 \u0627\u062a\u062c\u0627\u0647 \u0627\u0644\u062a\u063a\u064a\u0651\u0631 \u062a\u0628\u0642\u0649 \u063a\u0644\u0637 \u0645\u0647\u0645\u0627 \u0643\u0627\u0646 \u0627\u0644\u062d\u0633\u0627\u0628." }]
-  },
-  defs:[{ t:"State variables", ar:"\u0645\u062a\u063a\u064a\u0631\u0627\u062a \u0627\u0644\u062d\u0627\u0644\u0629", en:"Pressure, volume, temperature and amount that describe a gas." },
-    { t:"Standard conditions", ar:"\u0627\u0644\u0638\u0631\u0648\u0641 \u0627\u0644\u0642\u064a\u0627\u0633\u064a\u0629", en:"A stated temperature and pressure used for comparison." },
-    { t:"Molar mass", ar:"\u0627\u0644\u0643\u062a\u0644\u0629 \u0627\u0644\u0645\u0648\u0644\u064a\u0629", en:"The mass of one mole, used to convert mass to moles." },
-    { t:"Proportionality", ar:"\u0627\u0644\u062a\u0646\u0627\u0633\u0628", en:"How one quantity changes when another changes at fixed conditions." }],
-  eqs:[{ f:"P1 V1 / T1 = P2 V2 / T2", note:{ ar:"\u0644\u0644\u0645\u0642\u0627\u0631\u0646\u0629 \u0628\u064a\u0646 \u062d\u0627\u0644\u062a\u064a\u0646 \u0644\u0643\u0645\u064a\u0629 \u062b\u0627\u0628\u062a\u0629." } },
-    { f:"n = m / M then PV = nRT", note:{ ar:"\u062d\u0648\u0651\u0644 \u0627\u0644\u0643\u062a\u0644\u0629 \u0644\u0645\u0648\u0644\u0627\u062a \u062b\u0645 \u0627\u0633\u062a\u062e\u062f\u0645 \u0627\u0644\u0642\u0627\u0646\u0648\u0646." } }],
-  pr:[{ q:"A gas at 300 K is heated to 600 K at constant pressure. Its volume:", o:["quadruples", "halves", "doubles", "stays the same"], a:2, x:"Volume is proportional to temperature in kelvin, so it doubles." },
-    { q:"Which temperature is needed for 27 C in a gas calculation?", o:["27 K", "300 K", "246 K", "273 K"], a:1, x:"K = C + 273, so 27 + 273 = 300 K." },
-    { q:"Compressing a gas at constant temperature will:", o:["lower the pressure", "change the amount of gas", "raise the pressure", "leave the pressure unchanged"], a:2, x:"Boyle law: smaller volume means higher pressure." }]
 };
