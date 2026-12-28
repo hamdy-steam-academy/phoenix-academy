@@ -223,6 +223,27 @@ Object.assign(PX.try, {
     today:{ en:'Take one percentage claim from a news story and convert it to absolute numbers.', ar:'خد نسبة مئوية من خبر وحوّلها لأرقام مطلقة.' } }
 });
 
+/* Real photographs used on the site. Every entry carries author + licence + source. */
+window.PX = window.PX || {};
+PX.imgcredits = {
+  sunflower:{ author:'Macdon', license:'CC0 1.0', source:'https://commons.wikimedia.org/wiki/File:%27ProCut_Plum%27_sunflower_IMG_4911.jpg', title:'Sunflower seed head' },
+  abacus:{ author:'Syced', license:'CC0 1.0', source:'https://commons.wikimedia.org/wiki/File:Abacus_actually_in_use_at_kimono_shop_in_Otaru.jpg', title:'Abacus in a shop, Otaru' },
+  hall:{ author:'Anonymous (Wikimedia Commons)', license:'Public domain', source:'https://commons.wikimedia.org/wiki/File:Auditorium_-_amphith%C3%A9%C3%A2tres_de_l%27europe_ULg.JPG', title:'University lecture hall' },
+  chalk:{ author:'simpleinsomnia (Flickr)', license:'CC BY 2.0', source:'https://www.flickr.com/photos/95329455@N02/11125348744', title:'Students working an equation on a chalkboard' },
+  compass:{ author:'chimpwithcan (Flickr)', license:'CC BY 2.0', source:'https://www.flickr.com/photos/188454520@N02/49906792107', title:'Drawing a circle with compasses' }
+};
+PX.imgs = {
+  l01: {
+    hero:'img/hall.webp',
+    photos:[
+      { k:'sunflower', src:'img/sunflower.webp', w:1200, h:1200, cap:{ en:'Sunflower seed head: two spiral families, 34 and 55.', ar:'رأس عبّاد الشمس: عائلتان من الحلزونات، ٣٤ و٥٥.' } },
+      { k:'abacus', src:'img/abacus.webp', w:1200, h:900, cap:{ en:'Abacus in daily use, Otaru, Japan.', ar:'معداد مستخدم فعليًا في محل بأوتارو، اليابان.' } },
+      { k:'chalk', src:'img/chalk.webp', w:1023, h:748, cap:{ en:'An equation worked through on a chalkboard.', ar:'معادلة بتتحل على السبورة خطوة بخطوة.' } },
+      { k:'compass', src:'img/compass.webp', w:799, h:558, cap:{ en:'Compasses drawing a circle you can repeat exactly.', ar:'فرجار بيرسم دايرة تقدر تكررها بالظبط.' } }
+    ]
+  }
+};
+
 window.PX = window.PX || {};
 PX.sets = [
   {
@@ -1039,4 +1060,8 @@ PX.pdfmap = {'l01':'math-01.pdf',
 'l11':'math-11.pdf',
 'l12':'math-12.pdf',
 'l13':'math-13.pdf',
-'m04':'math-m04.pdf'};
+'l14':'math-14.pdf',
+'l15':'math-15.pdf',
+'l16':'math-16.pdf',
+'m04':'math-m04.pdf',
+'m05':'math-m05.pdf'};

@@ -26,6 +26,20 @@
     h+='<div class="btnrow">'+(pdfp? '<a class="btn" href="'+esc(pdfp)+'" download>'+P.ico('dl')+' تحميل ملخص PDF</a>' : '<button class="btn" onclick="window.print()">'+P.ico('dl')+' حفظ ملخص PDF</button>')+'<button class="btn ghost" onclick="window.print()">'+P.ico('print')+' نسخة طباعة</button></div>';
     h+='</section>';
 
+    /* real photographs */
+    var IMG=(P.imgs&&P.imgs[id])||null;
+    if(IMG){
+      h+='<section class="card photos">';
+      h+='<figure class="hero-photo"><img src="'+esc(IMG.hero)+'" width="1200" height="900" alt=""><figcaption>'+esc(P.imgcredits.hall.title)+' · '+esc(P.imgcredits.hall.author)+' · '+esc(P.imgcredits.hall.license)+'</figcaption></figure>';
+      h+='<div class="sechead"><span class="bar"></span><div><h2>صور حقيقية</h2><div class="en">one real photograph per idea</div></div></div>';
+      h+='<div class="photostrip">';
+      IMG.photos.forEach(function(ph){ h+='<figure class="ph"><img src="'+esc(ph.src)+'" width="'+ph.w+'" height="'+ph.h+'" loading="lazy" alt=""><figcaption>'+esc(ph.cap.ar)+'</figcaption></figure>'; });
+      h+='</div>';
+      h+='<div class="imgcredits"><b>مصادر الصور</b>';
+      IMG.photos.forEach(function(ph){ var c=P.imgcredits[ph.k]; h+='<div class="cr-row"><span class="ltr">'+esc(c.title)+'</span> — '+esc(c.author)+' · '+esc(c.license)+' · <a class="ltr" target="_blank" rel="noopener" href="'+esc(c.source)+'">'+esc(c.source.replace('https://',''))+'</a></div>'; });
+      h+='</div></section>';
+    }
+
     /* prerequisites chain */
     var uu=u, pre=uu.pre?P.byId(uu.pre):null, us=P.subUnits(uu.sub), idx=us.map(function(x){return x.id;}).indexOf(uu.id), nxt=us[idx+1]||null;
     if(pre||nxt){
