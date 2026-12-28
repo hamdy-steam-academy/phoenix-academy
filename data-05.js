@@ -1,4 +1,28 @@
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['ch28'] = {
+  id:'ch28', n:'C28', mins:11,
+  t:{ en:"Equilibrium", ar:"\u0627\u0644\u0627\u062a\u0632\u0627\u0646" },
+  yt:'https://www.youtube.com/watch?v=g5wNg_dKsYY',
+  s:{
+    en:[{ h:"Reactions that do not finish", p:"Some reactions reach a state where the forward and reverse rates are equal. Nothing appears to change, but both reactions continue, which is dynamic equilibrium." },
+      { h:"Closed systems only", p:"Equilibrium can only be reached in a closed system, where nothing escapes. If a product is removed, the system is no longer at equilibrium and shifts to replace it." },
+      { h:"Le Chatelier principle", p:"When a system at equilibrium is disturbed, it shifts to oppose the change: adding a reactant shifts forward, raising pressure shifts towards fewer gas molecules, and heating shifts in the endothermic direction." }],
+    ar:[{ h:"\u062a\u0641\u0627\u0639\u0644\u0627\u062a \u0645\u0634 \u0628\u062a\u062e\u0644\u0635", p:"\u0641\u064a\u0647 \u062a\u0641\u0627\u0639\u0644\u0627\u062a \u0628\u062a\u0648\u0635\u0644 \u0644\u062d\u0627\u0644\u0629 \u0645\u0639\u062f\u0644 \u0627\u0644\u062a\u0641\u0627\u0639\u0644 \u0627\u0644\u0623\u0645\u0627\u0645\u064a \u0641\u064a\u0647\u0627 \u064a\u0633\u0627\u0648\u064a \u0627\u0644\u0639\u0643\u0633\u064a. \u0645\u0641\u064a\u0634 \u062a\u063a\u064a\u0651\u0631 \u0638\u0627\u0647\u0631 \u0644\u0643\u0646 \u0627\u0644\u062a\u0641\u0627\u0639\u0644\u064a\u0646 \u0645\u0633\u062a\u0645\u0631\u064a\u0646\u060c \u0648\u062f\u0647 \u0627\u0644\u0627\u062a\u0632\u0627\u0646 \u0627\u0644\u062f\u064a\u0646\u0627\u0645\u064a\u0643\u064a." },
+      { h:"\u0623\u0646\u0638\u0645\u0629 \u0645\u063a\u0644\u0642\u0629 \u0628\u0633", p:"\u0627\u0644\u0627\u062a\u0632\u0627\u0646 \u0628\u064a\u062d\u0635\u0644 \u0641\u064a \u0646\u0638\u0627\u0645 \u0645\u063a\u0644\u0642\u060c \u064a\u0639\u0646\u064a \u0645\u0641\u064a\u0634 \u062d\u0627\u062c\u0629 \u0628\u062a\u062a\u0633\u0631\u0628. \u0648\u0644\u0648 \u0634\u0644\u062a \u0646\u0627\u062a\u062c\u060c \u0627\u0644\u0646\u0638\u0627\u0645 \u064a\u062e\u0631\u062c \u0645\u0646 \u0627\u0644\u0627\u062a\u0632\u0627\u0646 \u0648\u064a\u062a\u062d\u0631\u0643 \u0644\u062a\u0639\u0648\u064a\u0636\u0647." },
+      { h:"\u0645\u0628\u062f\u0623 \u0644\u0648\u0634\u0627\u062a\u0644\u064a\u064a\u0647", p:"\u0644\u0645\u0627 \u0646\u0638\u0627\u0645 \u0641\u064a \u0627\u062a\u0632\u0627\u0646 \u064a\u062a\u0639\u0631\u0636 \u0644\u0625\u0632\u0639\u0627\u062c\u060c \u0628\u064a\u062a\u062d\u0631\u0643 \u0641\u064a \u0627\u062a\u062c\u0627\u0647 \u0645\u0642\u0627\u0648\u0645\u0629 \u0627\u0644\u062a\u063a\u064a\u0651\u0631: \u0625\u0636\u0627\u0641\u0629 \u0645\u062a\u0641\u0627\u0639\u0644 \u0628\u062a\u062f\u0641\u0639\u0647 \u0644\u0644\u0623\u0645\u0627\u0645\u060c \u0648\u0632\u064a\u0627\u062f\u0629 \u0627\u0644\u0636\u063a\u0637 \u0628\u062a\u062f\u0641\u0639\u0647 \u0644\u062c\u0647\u0629 \u0627\u0644\u062c\u0632\u064a\u0626\u0627\u062a \u0627\u0644\u0623\u0642\u0644\u060c \u0648\u0627\u0644\u062a\u0633\u062e\u064a\u0646 \u0628\u064a\u062f\u0641\u0639\u0647 \u0644\u0644\u0627\u062a\u062c\u0627\u0647 \u0627\u0644\u0645\u0627\u0635 \u0644\u0644\u062d\u0631\u0627\u0631\u0629." }]
+  },
+  defs:[{ t:"Dynamic equilibrium", ar:"\u0627\u062a\u0632\u0627\u0646 \u062f\u064a\u0646\u0627\u0645\u064a\u0643\u064a", en:"A state where forward and reverse rates are equal and both continue." },
+    { t:"Le Chatelier principle", ar:"\u0645\u0628\u062f\u0623 \u0644\u0648\u0634\u0627\u062a\u0644\u064a\u064a\u0647", en:"A system at equilibrium shifts to oppose a change." },
+    { t:"Closed system", ar:"\u0646\u0638\u0627\u0645 \u0645\u063a\u0644\u0642", en:"A system where no matter enters or leaves." },
+    { t:"Position of equilibrium", ar:"\u0645\u0648\u0636\u0639 \u0627\u0644\u0627\u062a\u0632\u0627\u0646", en:"Whether products or reactants dominate at equilibrium." }],
+  eqs:[{ f:"N2 + 3 H2 <=> 2 NH3", note:{ ar:"\u062a\u0641\u0627\u0639\u0644 \u0627\u0646\u0639\u0643\u0627\u0633\u064a \u0646\u0645\u0648\u0630\u062c\u064a." } },
+    { f:"rate(forward) = rate(reverse) at equilibrium", note:{ ar:"\u062a\u0639\u0631\u064a\u0641 \u0627\u0644\u0627\u062a\u0632\u0627\u0646 \u0627\u0644\u062f\u064a\u0646\u0627\u0645\u064a\u0643\u064a." } }],
+  pr:[{ q:"At equilibrium:", o:["only products exist", "forward and reverse rates are equal", "no reaction occurs", "reaction has stopped"], a:1, x:"Both reactions continue at equal rates." },
+    { q:"Adding more reactant to a system at equilibrium will:", o:["shift the equilibrium forward", "stop the reaction", "change nothing", "shift it backward"], a:0, x:"The system opposes the change by using up the added reactant." },
+    { q:"Raising the pressure shifts an equilibrium towards:", o:["no change ever", "the solid side", "more gas molecules", "fewer gas molecules"], a:3, x:"Higher pressure favours the side with fewer gas molecules." }]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
 PX.lectures['ch29'] = {
   id:'ch29', n:'C29', mins:11,
   t:{ en:"Equilibrium Equations", ar:"\u0645\u0639\u0627\u062f\u0644\u0627\u062a \u0627\u0644\u0627\u062a\u0632\u0627\u0646" },
@@ -500,28 +524,4 @@ PX.lectures['cm03'] = {
   pr:[{ q:"Interference and diffraction are evidence that light:", o:["behaves as a wave", "is a particle only", "has no energy", "travels instantly"], a:0, x:"Only waves interfere." },
     { q:"In the photoelectric effect, electron energy depends on:", o:["frequency", "brightness", "distance only", "the metal colour"], a:0, x:"Energy rises with frequency, not brightness." },
     { q:"Line spectra show that atomic energy levels are:", o:["quantised", "continuous", "random", "zero"], a:0, x:"Discrete lines mean discrete levels." }]
-};
-
-window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
-PX.lectures['cm04'] = {
-  id:'cm04', n:'M4', mins:11,
-  t:{ en:"MIT 5.111: Wave-Particle Duality of Matter", ar:"MIT 5.111: \u0627\u0632\u062f\u0648\u0627\u062c\u064a\u0629 \u062c\u0633\u064a\u0645-\u0645\u0648\u062c\u0629 \u0644\u0644\u0645\u0627\u062f\u0629" },
-  yt:'https://www.youtube.com/watch?v=Ae0oqvJdgJw',
-  s:{
-    en:[{ h:"Matter has a wavelength", p:"de Broglie proposed that any particle with momentum p has a wavelength lambda = h/p. For a moving ball the wavelength is unmeasurably small, but for an electron it is comparable to atomic spacing." },
-      { h:"Electron diffraction", p:"Electrons fired at a crystal produce diffraction patterns, exactly as waves would. This confirmed the prediction and turned the electron from a small ball into something that must be described by a wavefunction." },
-      { h:"What this forces", p:"If a particle is a wave, its position cannot be a single point with a definite momentum at the same time. The uncertainty relation quantifies that trade-off, and it is why electrons occupy orbitals rather than orbits." }],
-    ar:[{ h:"\u0627\u0644\u0645\u0627\u062f\u0629 \u0644\u064a\u0647\u0627 \u0637\u0648\u0644 \u0645\u0648\u062c\u064a", p:"\u062f\u064a \u0628\u0631\u0648\u0644\u064a \u0627\u0642\u062a\u0631\u062d \u0625\u0646 \u0623\u064a \u062c\u0633\u064a\u0645 \u0644\u0647 \u0632\u062e\u0645 p \u0644\u0647 \u0637\u0648\u0644 \u0645\u0648\u062c\u064a lambda = h/p. \u0628\u0627\u0644\u0646\u0633\u0628\u0629 \u0644\u0643\u0648\u0631\u0629 \u0645\u062a\u062d\u0631\u0643\u0629 \u0627\u0644\u0637\u0648\u0644 \u0627\u0644\u0645\u0648\u062c\u064a \u0635\u063a\u064a\u0631 \u0644\u062f\u0631\u062c\u0629 \u0645\u0634 \u0645\u0645\u0643\u0646 \u0642\u064a\u0627\u0633\u0647\u0627\u060c \u0644\u0643\u0646 \u0628\u0627\u0644\u0646\u0633\u0628\u0629 \u0644\u0644\u0625\u0644\u0643\u062a\u0631\u0648\u0646 \u0647\u0648 \u0642\u0631\u064a\u0628 \u0645\u0646 \u0627\u0644\u0645\u0633\u0627\u0641\u0627\u062a \u0627\u0644\u0630\u0631\u064a\u0629." },
-      { h:"\u062d\u064a\u0648\u062f \u0627\u0644\u0625\u0644\u0643\u062a\u0631\u0648\u0646", p:"\u0627\u0644\u0625\u0644\u0643\u062a\u0631\u0648\u0646\u0627\u062a \u0627\u0644\u0644\u064a \u0627\u062a\u0631\u0645\u062a \u0639\u0644\u0649 \u0628\u0644\u0648\u0631\u0629 \u0637\u0644\u0651\u0639\u062a \u0623\u0646\u0645\u0627\u0637 \u062d\u064a\u0648\u062f \u0632\u064a \u0627\u0644\u0645\u0648\u062c\u0627\u062a \u0628\u0627\u0644\u0638\u0628\u0637. \u0648\u062f\u0647 \u0623\u0643\u0651\u062f \u0627\u0644\u062a\u0648\u0642\u0639 \u0648\u062e\u0644\u0651\u0649 \u0627\u0644\u0625\u0644\u0643\u062a\u0631\u0648\u0646 \u0645\u0634 \u0643\u0648\u0631\u0629 \u0635\u063a\u064a\u0631\u0629\u060c \u0644\u0643\u0646 \u062d\u0627\u062c\u0629 \u0644\u0627\u0632\u0645 \u062a\u062a\u0648\u0635\u0641 \u0628\u062f\u0627\u0644\u0629 \u0645\u0648\u062c\u064a\u0629." },
-      { h:"\u0627\u0644\u0644\u064a \u0628\u064a\u0641\u0631\u0636\u0647 \u062f\u0647", p:"\u0644\u0648 \u0627\u0644\u062c\u0633\u064a\u0645 \u0645\u0648\u062c\u0629\u060c \u0641\u0645\u0643\u0627\u0646\u0647 \u0645\u0634 \u0645\u0645\u0643\u0646 \u064a\u0643\u0648\u0646 \u0646\u0642\u0637\u0629 \u0648\u0627\u062d\u062f\u0629 \u0628\u0632\u062e\u0645 \u0645\u062d\u062f\u062f \u0641\u064a \u0646\u0641\u0633 \u0627\u0644\u0648\u0642\u062a. \u0648\u0639\u0644\u0627\u0642\u0629 \u0639\u062f\u0645 \u0627\u0644\u064a\u0642\u064a\u0646 \u0628\u062a\u062d\u062f\u062f \u0627\u0644\u0645\u0642\u0627\u064a\u0636\u0629 \u062f\u064a\u060c \u0648\u0639\u0634\u0627\u0646 \u0643\u062f\u0647 \u0627\u0644\u0625\u0644\u0643\u062a\u0631\u0648\u0646\u0627\u062a \u0628\u062a\u0634\u063a\u0644 \u0623\u0641\u0644\u0627\u0643 (\u0623\u0648\u0631\u0628\u064a\u062a\u0627\u0644\u0627\u062a) \u0645\u0634 \u0645\u062f\u0627\u0631\u0627\u062a." }]
-  },
-  defs:[{ t:"de Broglie wavelength", ar:"\u0637\u0648\u0644 \u062f\u064a \u0628\u0631\u0648\u0644\u064a \u0627\u0644\u0645\u0648\u062c\u064a", en:"lambda = h/p for a particle of momentum p." },
-    { t:"Electron diffraction", ar:"\u062d\u064a\u0648\u062f \u0627\u0644\u0625\u0644\u0643\u062a\u0631\u0648\u0646", en:"Wave-like scattering of electrons by a crystal lattice." },
-    { t:"Wavefunction", ar:"\u062f\u0627\u0644\u0629 \u0645\u0648\u062c\u064a\u0629", en:"The function whose square gives the probability of finding a particle." },
-    { t:"Uncertainty relation", ar:"\u0639\u0644\u0627\u0642\u0629 \u0639\u062f\u0645 \u0627\u0644\u064a\u0642\u064a\u0646", en:"Position and momentum cannot both be sharp at the same time." }],
-  eqs:[{ f:"lambda = h / p", note:{ ar:"\u0627\u0644\u0637\u0648\u0644 \u0627\u0644\u0645\u0648\u062c\u064a = \u062b\u0627\u0628\u062a \u0628\u0644\u0627\u0646\u0643 \u00f7 \u0627\u0644\u0632\u062e\u0645." } },
-    { f:"smaller mass -> larger wavelength", note:{ ar:"\u0643\u062a\u0644\u0629 \u0623\u0635\u063a\u0631 \u062a\u0639\u0646\u064a \u0637\u0648\u0644 \u0645\u0648\u062c\u064a \u0623\u0643\u0628\u0631." } }],
-  pr:[{ q:"de Broglie predicted that a particle has a wavelength equal to:", o:["h/p", "hp", "p/h", "h times p squared"], a:0, x:"lambda = h/p." },
-    { q:"Electron diffraction confirmed that electrons:", o:["show wave behaviour", "are photons", "have no mass", "travel at light speed"], a:0, x:"Diffraction is wave behaviour." },
-    { q:"A practical consequence of wave behaviour is that electrons occupy:", o:["orbitals, not fixed orbits", "exact points", "nuclei", "nothing"], a:0, x:"Orbitals replace orbits." }]
 };
