@@ -1,0 +1,16 @@
+{
+  "name": "Phoenix Academy LMS",
+  "short_name": "Phoenix",
+  "description": "منصة تعلم شخصية: رياضيات، أحياء، فيزياء، كيمياء، فلسفة العلم، ذكاء اصطناعي وروبوتات.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0e1116",
+  "theme_color": "#0e1116",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    { "src": "img/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "img/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

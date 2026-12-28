@@ -218,3 +218,6 @@ img,svg{max-width:100%}
 .imgcredits .cr-row{overflow-wrap:anywhere;word-break:break-word}
 .imgcredits a{word-break:break-all}
 .hero-photo figcaption{white-space:normal}
+
+/* definitions: keep term and Arabic gloss on separate lines */
+.defs td .ar,.defs .ar{display:block;margin-top:2px;font-weight:400;color:#8b8778}

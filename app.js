@@ -93,6 +93,19 @@
     ];
   };
 
+
+  function setTitle(parts){
+    var names={home:'المواد',map:'خريطة المحتوى',sets:'مجموعات المسائل',exams:'الامتحانات',portfolio:'ملف الإنجاز',certificate:'الشهادة',project:'المشروع',vault:'خزانة المعرفة',analytics:'التحليلات'};
+    var k=parts[0]||'home', t=names[k];
+    if(k==='lecture'){ var L=lec(parts[1]); if(L) t=L.t.en; else if(byId(parts[1])) t=title(byId(parts[1])).en; }
+    if(k==='subject'){ var sj=subj(parts[1]); if(sj) t=sj.name.en; }
+    if(k==='set'||k==='exam'||k==='result') t='Assessment';
+    document.title=(t? t+' · ':'')+'Phoenix Academy';
+    var d=document.querySelector('meta[property="og:title"]');
+    if(d) d.setAttribute('content', (t||'Phoenix Academy')+' · Phoenix Academy LMS');
+  }
+  function rememberLast(id){ try{ S.last={ id:id, at:new Date().toISOString() }; P.save&&P.save(); }catch(e){} }
+
   function chrome(){
     var lm=el('logomark'); if(lm && !lm.innerHTML) lm.innerHTML=P.logoSVG(30);
     el('streakN').textContent=S.streak.n||0;
@@ -102,6 +115,7 @@
       var t=a.getAttribute('data-tab');
       var on = t===r || (t==='home'&&(r==='subject'||r==='lecture')) || (t==='sets'&&(r==='sets'||r==='set')) || (t==='portfolio'&&(r==='portfolio'||r==='certificate'||r==='project'));
       a.classList.toggle('on',!!on);
+      if(on) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current');
     });
     el('footYear').textContent=new Date().getFullYear();
   }
@@ -199,10 +213,12 @@
         case 'portfolio': h=P.viewPortfolio(); break;
         case 'project': h=P.viewProject(); break;
         case 'certificate': h=P.viewCertificate(parts[1]||'math'); break;
-        default: h=viewHome();
+        case 'vault': h=P.viewVault?P.viewVault():viewHome(); break;
+        case 'analytics': h=P.viewAnalytics?P.viewAnalytics():viewHome(); break;
+        default: h='<section class="card hero"><div class="kicker">404</div><h1 class="title">الصفحة مش موجودة<span class="ar">الرابط ده مش جزء من المنصة</span></h1><p class="muted">يمكن اللينك قديم أو فيه غلطة كتابة.</p><a class="btn primary" href="#/">ارجع للصفحة الرئيسية</a></section>';
       }
     }catch(e){ h='<div class="card">حصل خطأ في العرض: '+esc(e.message)+'</div>'; }
-    el('app').innerHTML=h; chrome();
+    el('app').innerHTML=h; chrome(); setTitle(parts);
     if(P.afterRender) P.afterRender(parts);
     window.scrollTo(0,0);
   }

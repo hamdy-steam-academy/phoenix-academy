@@ -144,7 +144,23 @@
   function pad2(n){ return (n<10?'0':'')+n; }
 
   /* ---------- problem sets ---------- */
-  function norm(s){ return String(s||'').toLowerCase().replace(/\s+/g,'').replace(/[×∗]/g,'*').replace(/²/g,'^2').replace(/³/g,'^3').replace(/−/g,'-'); }
+  var ARD='٠١٢٣٤٥٦٧٨٩', FAD='۰۱۲۳۴۵۶۷۸۹';
+  function ar2en(t){ return String(t||'').replace(/[٠-٩]/g,function(d){return ARD.indexOf(d);}).replace(/[۰-۹]/g,function(d){return FAD.indexOf(d);}); }
+  function gcd(a,b){ while(b){ var t=b; b=a%b; a=t; } return a||1; }
+  function norm(s){ return ar2en(s).toLowerCase().replace(/[×∗]/g,'*').replace(/²/g,'^2').replace(/³/g,'^3').replace(/[−–—]/g,'-').replace(/٫/g,'.').replace(/٬/g,'').replace(/\s+/g,''); }
+  /* Value form: makes 17/6, 3 5/6 and 3 و5/6 compare equal, and normalises remainders. */
+  function val(s){
+    var t=ar2en(s).trim().replace(/[−–—]/g,'-').replace(/٫/g,'.').replace(/٬/g,'').replace(/\s+/g,' ');
+    var m=t.match(/^(-?\d+)\s*(?:r|باقي|remainder)\s*(-?\d+)$/i);
+    if(m) return 'q'+m[1]+'/'+m[2];
+    m=t.match(/^(-?\d+)\s*(?:و|and)?\s*(\d+)\s*\/\s*(\d+)$/);
+    if(m){ var w=+m[1], n=+m[2], d=+m[3]; if(d){ var g=gcd(Math.abs(w*d+n),Math.abs(d)); return 'f'+((w*d+n)/g)+'/'+(d/g); } }
+    m=t.match(/^(-?\d+)\s*\/\s*(-?\d+)$/);
+    if(m){ var a=+m[1], b=+m[2]; if(b){ var sg=b<0?-1:1, g2=gcd(Math.abs(a),Math.abs(b)); return 'f'+((sg*a)/g2)+'/'+(sg*b/g2); } }
+    m=t.match(/^-?\d+(\.\d+)?$/);
+    if(m) return 'n'+parseFloat(t);
+    return 's'+norm(t);
+  }
 
   P.viewSets=function(){
     var h='<div class="kicker">Problem Sets</div><h1 class="title">مجموعات المسائل<span class="ar">سؤال تسليم + نموذج إجابة + درجة</span></h1>';
@@ -189,7 +205,7 @@
       s.qs.forEach(function(q,i){
         var v=(document.getElementById('a'+i)||{}).value||'';
         answers.push(v);
-        var ok=q.accept.some(function(a){ return norm(a)===norm(v); });
+        var ok=q.accept.some(function(a){ return val(a)===val(v) || norm(a)===norm(v); });
         if(ok) score++;
         detail.push(ok);
       });

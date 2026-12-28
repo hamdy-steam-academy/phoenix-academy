@@ -65,7 +65,7 @@ PX.plan = {
     { id:'b03', n:'B3', sub:'bio', pre:'b02', mins:11, yt:'https://www.youtube.com/watch?v=H8WJ2KENlK0', t:{ en:"Biological Molecules - You Are What You Eat: Crash Course Biology #3", ar:"الجزيئات الحيوية" } },
     { id:'b04', n:'B4', sub:'bio', pre:'b03', mins:11, yt:'https://www.youtube.com/watch?v=cj8dDTHGJBY', t:{ en:"Eukaryopolis - The City of Animal Cells: Crash Course Biology #4", ar:"الخلية الحيوانية" } },
     { id:'b05', n:'B5', sub:'bio', pre:'b04', mins:11, yt:'https://www.youtube.com/watch?v=dPKvHrD1eS4', t:{ en:"In Da Club - Membranes & Transport: Crash Course Biology #5", ar:"الأغشية والنقل" } },
-    { id:'b07', n:'B7', sub:'bio', pre:'b06', mins:11, yt:'https://www.youtube.com/watch?v=00jbG_cfGuQ', t:{ en:"ATP & Respiration: Crash Course Biology #7", ar:"ATP والتنفس الخلوي" } },
+    { id:'b07', n:'B7', sub:'bio', pre:'b05', mins:11, yt:'https://www.youtube.com/watch?v=00jbG_cfGuQ', t:{ en:"ATP & Respiration: Crash Course Biology #7", ar:"ATP والتنفس الخلوي" } },
     { id:'b08', n:'B8', sub:'bio', pre:'b07', mins:11, yt:'https://www.youtube.com/watch?v=sQK3Yr4Sc_k', t:{ en:"Photosynthesis: Crash Course Biology #8", ar:"البناء الضوئي" } },
     { id:'b09', n:'B9', sub:'bio', pre:'b08', mins:11, yt:'https://www.youtube.com/watch?v=CBezq1fFUEA', t:{ en:"Heredity: Crash Course Biology #9", ar:"الوراثة" } },
     { id:'b10', n:'B10', sub:'bio', pre:'b09', mins:11, yt:'https://www.youtube.com/watch?v=8kK2zwjRV0M', t:{ en:"DNA Structure and Replication: Crash Course Biology #10", ar:"تركيب DNA وتضاعفه" } },
@@ -73,8 +73,8 @@ PX.plan = {
     { id:'b12', n:'B12', sub:'bio', pre:'b11', mins:11, yt:'https://www.youtube.com/watch?v=L0k-enzoeOM', t:{ en:"Mitosis: Splitting Up is Complicated - Crash Course Biology #12", ar:"الانقسام الميتوزي" } },
     { id:'b13', n:'B13', sub:'bio', pre:'b12', mins:11, yt:'https://www.youtube.com/watch?v=qCLmR9-YY7o', t:{ en:"Meiosis: Where the Sex Starts - Crash Course Biology #13", ar:"الانقسام الميوزي" } },
     { id:'b14', n:'B14', sub:'bio', pre:'b13', mins:11, yt:'https://www.youtube.com/watch?v=aTftyFboC_M', t:{ en:"Natural Selection - Crash Course Biology #14", ar:"الانتخاب الطبيعي" } },
-    { id:'b20', n:'B20', sub:'bio', pre:'b19', mins:11, yt:'https://www.youtube.com/watch?v=P3GagfbA2vo', t:{ en:"Evolution: It's a Thing - Crash Course Biology #20", ar:"التطور: الحقيقة" } },
-    { id:'b40', n:'B40', sub:'bio', pre:'b39', mins:11, yt:'https://www.youtube.com/watch?v=izRvPaAWgyw', t:{ en:"Ecology - Rules for Living on Earth: Crash Course Biology #40", ar:"البيئة: قواعد الحياة" } },
+    { id:'b20', n:'B20', sub:'bio', pre:'b14', mins:11, yt:'https://www.youtube.com/watch?v=P3GagfbA2vo', t:{ en:"Evolution: It's a Thing - Crash Course Biology #20", ar:"التطور: الحقيقة" } },
+    { id:'b40', n:'B40', sub:'bio', pre:'b20', mins:11, yt:'https://www.youtube.com/watch?v=izRvPaAWgyw', t:{ en:"Ecology - Rules for Living on Earth: Crash Course Biology #40", ar:"البيئة: قواعد الحياة" } },
     { id:'f01', n:'F1', sub:'phys', extra:true, pre:'', mins:60, yt:'https://www.youtube.com/watch?v=-kFOXP026eE', t:{ en:"Feynman — Part 1 The Law of Gravitation", ar:"فاينمان — الجاذبية" } },
     { id:'f02', n:'F2', sub:'phys', extra:true, pre:'f01', mins:60, yt:'https://www.youtube.com/watch?v=zesyeIvbjLQ', t:{ en:"Feynman — Part 2 The Relation of Mathematics to Physics", ar:"فاينمان — علاقة الرياضيات بالفيزياء" } },
     { id:'f03', n:'F3', sub:'phys', extra:true, pre:'f02', mins:60, yt:'https://www.youtube.com/watch?v=ZDI7D6H0N7U', t:{ en:"Feynman — 3 The Great Conservation Principles", ar:"فاينمان — مبادئ الحفظ العظمى" } },
@@ -83,15 +83,15 @@ PX.plan = {
     { id:'f06', n:'F6', sub:'phys', extra:true, pre:'f05', mins:60, yt:'https://www.youtube.com/watch?v=Ja0HSFj8Imc', t:{ en:"Feynman — Part 6 Probability and Uncertainty", ar:"فاينمان — الاحتمال وعدم اليقين" } },
     { id:'f07', n:'F7', sub:'phys', extra:true, pre:'f06', mins:60, yt:'https://www.youtube.com/watch?v=-2NnquxdWFk', t:{ en:"Feynman — Part 7 Seeking New Laws", ar:"فاينمان — البحث عن قوانين جديدة" } }
 ,
-    { id:'p01', n:'P1', sub:'phil', pre:'', mins:60, yt:'https://www.youtube.com/watch?v=4ajX47HfaZ8', t:{ en:"Peter Achinstein — Who Needs Proof? Maxwell on Scientific Method", ar:"أكينستين — مين محتاج برهان؟ منهج ماكسويل" } },
+    { id:'p01', n:'P1', sub:'phil', pre:'', mins:60, yt:'https://www.youtube.com/watch?v=w5NNtv_kDug', t:{ en:"Peter Achinstein — Who Needs Proof? Maxwell on Scientific Method", ar:"أكينستين — مين محتاج برهان؟ منهج ماكسويل" } },
     { id:'p02', n:'P2', sub:'phil', pre:'p01', mins:60, yt:'https://www.youtube.com/watch?v=6oM7-Wa_tAs', t:{ en:"Bas van Fraassen — The Semantic Approach to Science", ar:"فان فراسين — المقاربة الدلالية للعلم" } },
     { id:'p03', n:'P3', sub:'phil', pre:'p02', mins:60, yt:'https://www.youtube.com/watch?v=VjtqGGaHQeU', t:{ en:"Michela Massimi — Perspectival Realism", ar:"ماسيمي — الواقعية المنظورية" } },
     { id:'p04', n:'P4', sub:'phil', pre:'p03', mins:60, yt:'https://www.youtube.com/watch?v=631gObE7ctA', t:{ en:"Helen Longino — Perspectives and Pluralities", ar:"لانجينو — المنظورات والتعددية" } },
     { id:'p05', n:'P5', sub:'phil', pre:'p04', mins:60, yt:'https://www.youtube.com/watch?v=XSTY-xQSzpQ', t:{ en:"John Worrall — Structural Realism", ar:"وورال — الواقعية البنيوية" } },
-    { id:'p06', n:'P6', sub:'phil', pre:'p05', mins:60, yt:'https://www.youtube.com/watch?v=Ssfobphv7zA', t:{ en:"Stathis Psillos — From Natures to Laws of Nature", ar:"بسيلوس — من الطبائع إلى قوانين الطبيعة" } },
+    { id:'p06', n:'P6', sub:'phil', pre:'p05', mins:60, yt:'https://www.youtube.com/watch?v=4ajX47HfaZ8', t:{ en:"Stathis Psillos — From Natures to Laws of Nature", ar:"بسيلوس — من الطبائع إلى قوانين الطبيعة" } },
     { id:'p07', n:'P7', sub:'phil', pre:'p06', mins:60, yt:'https://www.youtube.com/watch?v=fjDT0CSkapo', t:{ en:"Anjan Chakravartty — Scientific Ontology", ar:"تشاكرافارتي — الأنطولوجيا العلمية" } },
-    { id:'p08', n:'P8', sub:'phil', pre:'p07', mins:60, yt:'https://www.youtube.com/watch?v=NhZYvzrSMJA', t:{ en:"Susan Haack — Six Signs of Scientism", ar:"هاك — ست علامات للعلموية" } },
-    { id:'p09', n:'P9', sub:'phil', pre:'p08', mins:60, yt:'https://www.youtube.com/watch?v=rfIRwXkVo-0', t:{ en:"Jim Woodward — Pragmatism and the Philosophy of Science", ar:"وودوارد — البراجماتية وفلسفة العلم" } },
+    { id:'p08', n:'P8', sub:'phil', pre:'p07', mins:60, yt:'https://www.youtube.com/watch?v=Ssfobphv7zA', t:{ en:"Susan Haack — Six Signs of Scientism", ar:"هاك — ست علامات للعلموية" } },
+    { id:'p09', n:'P9', sub:'phil', pre:'p08', mins:60, yt:'https://www.youtube.com/watch?v=NhZYvzrSMJA', t:{ en:"Jim Woodward — Pragmatism and the Philosophy of Science", ar:"وودوارد — البراجماتية وفلسفة العلم" } },
     { id:'p10', n:'P10', sub:'phil', pre:'p09', mins:60, yt:'https://www.youtube.com/watch?v=FyEBmnbXsOc', t:{ en:"Craig Callender — Lost in Space: is the quantum state It or Bit?", ar:"كالمندر — الحالة الكمومية" } },
     { id:'p11', n:'P11', sub:'phil', pre:'p10', mins:60, yt:'https://www.youtube.com/watch?v=rfIRwXkVo-0', t:{ en:"Carlo Rovelli — Pragmatism and the Philosophy of Science", ar:"روفيللي — البراجماتية وفلسفة العلم" } },
     { id:'p12', n:'P12', sub:'phil', pre:'p11', mins:60, yt:'https://www.youtube.com/watch?v=Y93n_DKOXRo', t:{ en:"Katherine Brading — Unity, Change and What There Is", ar:"برادينج — الوحدة والتغيّر" } }
@@ -247,7 +247,7 @@ PX.imgs = {
 window.PX = window.PX || {};
 PX.sets = [
   {
-    id:'ps1', week:1, title:{ en:'Problem Set 1 — Number sense: the four operations', ar:'مجموعة مسائل ١ — الحس الإددي: العمليات الأربع' },
+    id:'ps1', week:1, title:{ en:'Problem Set 1 — Number sense: the four operations', ar:'مجموعة مسائل ١ — الحس العددي: العمليات الأربع' },
     covers:['l01','l02','l03','l04','l05'],
     intro:{ en:'Six questions, 1 mark each. Write only the answer in the box. The model answer appears after you submit.',
             ar:'ست أسئلة، درجة لكل سؤال. اكتب الإجابة بس في الصندوق، ونموذج الإجابة بيظهر بعد التسليم.' },
