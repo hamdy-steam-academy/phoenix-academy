@@ -354,3 +354,11 @@ html{scrollbar-gutter:stable}
 .pracscore{display:none;margin-top:14px;padding:12px 14px;border-radius:12px;border:1px solid rgba(184,145,42,.35);
   background:rgba(184,145,42,.08);font-size:14px}
 .pracscore.show{display:block}
+
+/* exam-board question bank */
+.msbox{margin-top:10px;padding:10px 12px;border-radius:10px;border:1px solid rgba(255,255,255,.10);background:rgba(255,255,255,.03)}
+.msline{display:block;margin:6px 0;font-size:13.5px;line-height:1.6;cursor:pointer}
+.msline input{margin-inline-end:8px}
+.lvrow{display:grid;grid-template-columns:auto 1fr;gap:6px 10px;align-items:center;margin-top:8px}
+.lvrow .progbar{margin:0}
+.qb .meta{margin-bottom:6px}
