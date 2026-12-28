@@ -1,4 +1,28 @@
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['b07'] = {
+  id:'b07', n:'B7', mins:11,
+  t:{ en:"ATP & Respiration", ar:"ATP \u0648\u0627\u0644\u062a\u0646\u0641\u0633 \u0627\u0644\u062e\u0644\u0648\u064a" },
+  yt:'https://www.youtube.com/watch?v=00jbG_cfGuQ',
+  s:{
+    en:[{ h:"ATP is the currency", p:"ATP stores energy in its phosphate bonds and releases it when the last phosphate is removed. Cells make ATP constantly and spend it constantly, so it is a currency rather than a store." },
+      { h:"Three stages", p:"Glycolysis splits glucose in the cytoplasm, the Krebs cycle completes the breakdown in the mitochondria, and the electron transport chain uses the electrons to make most of the ATP." },
+      { h:"With and without oxygen", p:"Aerobic respiration gives about 30 ATP per glucose and produces carbon dioxide and water. Anaerobic respiration is much less efficient and produces lactate in animals or ethanol in yeast." }],
+    ar:[{ h:"ATP \u0639\u0645\u0644\u0629 \u0627\u0644\u0637\u0627\u0642\u0629", p:"ATP \u0628\u064a\u062e\u0632\u0646 \u0627\u0644\u0637\u0627\u0642\u0629 \u0641\u064a \u0631\u0648\u0627\u0628\u0637 \u0627\u0644\u0641\u0648\u0633\u0641\u0627\u062a \u0648\u0628\u064a\u0637\u0644\u0642\u0647\u0627 \u0644\u0645\u0627 \u0622\u062e\u0631 \u0641\u0648\u0633\u0641\u0627\u062a \u064a\u062a\u0634\u0627\u0644. \u0648\u0627\u0644\u062e\u0644\u064a\u0629 \u0628\u062a\u0635\u0646\u0639 ATP \u0648\u062a\u0635\u0631\u0641\u0647 \u0628\u0627\u0633\u062a\u0645\u0631\u0627\u0631\u060c \u0641\u0647\u0648 \u0639\u0645\u0644\u0629 \u0645\u0634 \u0645\u062e\u0632\u0646." },
+      { h:"\u062a\u0644\u0627\u062a \u0645\u0631\u0627\u062d\u0644", p:"\u062a\u062d\u0644\u0644 \u0627\u0644\u0633\u0643\u0631 \u0628\u064a\u0642\u0633\u0651\u0645 \u0627\u0644\u062c\u0644\u0648\u0643\u0648\u0632 \u0641\u064a \u0627\u0644\u0633\u064a\u062a\u0648\u0628\u0644\u0627\u0632\u0645\u060c \u0648\u062f\u0648\u0631\u0629 \u0643\u0631\u064a\u0628\u0633 \u0628\u062a\u0643\u0645\u0644 \u0627\u0644\u062a\u0641\u0643\u064a\u0643 \u0641\u064a \u0627\u0644\u0645\u064a\u062a\u0648\u0643\u0648\u0646\u062f\u0631\u064a\u0627\u060c \u0648\u0633\u0644\u0633\u0644\u0629 \u0646\u0642\u0644 \u0627\u0644\u0625\u0644\u0643\u062a\u0631\u0648\u0646\u0627\u062a \u0628\u062a\u0633\u062a\u062e\u062f\u0645 \u0627\u0644\u0625\u0644\u0643\u062a\u0631\u0648\u0646\u0627\u062a \u0644\u062a\u0635\u0646\u064a\u0639 \u0645\u0639\u0638\u0645 \u0627\u0644\u0640ATP." },
+      { h:"\u0628\u0623\u0643\u0633\u062c\u064a\u0646 \u0648\u0628\u062f\u0648\u0646\u0647", p:"\u0627\u0644\u062a\u0646\u0641\u0633 \u0627\u0644\u0647\u0648\u0627\u0626\u064a \u0628\u064a\u062f\u064a \u062d\u0648\u0627\u0644\u064a \u0663\u0660 ATP \u0644\u0643\u0644 \u062c\u0644\u0648\u0643\u0648\u0632 \u0648\u064a\u0646\u062a\u062c \u062b\u0627\u0646\u064a \u0623\u0643\u0633\u064a\u062f \u0643\u0631\u0628\u0648\u0646 \u0648\u0645\u0627\u0621. \u0648\u0627\u0644\u0644\u0627\u0647\u0648\u0627\u0626\u064a \u0623\u0642\u0644 \u0643\u0641\u0627\u0621\u0629 \u0628\u0643\u062a\u064a\u0631 \u0648\u064a\u0646\u062a\u062c \u0644\u0627\u0643\u062a\u0627\u062a \u0641\u064a \u0627\u0644\u062d\u064a\u0648\u0627\u0646 \u0623\u0648 \u0625\u064a\u062b\u0627\u0646\u0648\u0644 \u0641\u064a \u0627\u0644\u062e\u0645\u064a\u0631\u0629." }]
+  },
+  defs:[{ t:"ATP", ar:"ATP", en:"The molecule that carries usable energy in cells." },
+    { t:"Glycolysis", ar:"\u062a\u062d\u0644\u0644 \u0627\u0644\u0633\u0643\u0631", en:"The first stage of respiration, splitting glucose in the cytoplasm." },
+    { t:"Aerobic respiration", ar:"\u062a\u0646\u0641\u0633 \u0647\u0648\u0627\u0626\u064a", en:"Respiration using oxygen, giving carbon dioxide and water." },
+    { t:"Anaerobic respiration", ar:"\u062a\u0646\u0641\u0633 \u0644\u0627\u0647\u0648\u0627\u0626\u064a", en:"Respiration without oxygen, producing lactate or ethanol." }],
+  eqs:[{ f:"C6H12O6 + 6 O2 -> 6 CO2 + 6 H2O + ~30 ATP", note:{ ar:"\u0627\u0644\u062a\u0646\u0641\u0633 \u0627\u0644\u0647\u0648\u0627\u0626\u064a \u0627\u0644\u0643\u0627\u0645\u0644." } },
+    { f:"glucose -> lactate + 2 ATP (anaerobic)", note:{ ar:"\u0627\u0644\u062a\u0646\u0641\u0633 \u0627\u0644\u0644\u0627\u0647\u0648\u0627\u0626\u064a \u0641\u064a \u0627\u0644\u0639\u0636\u0644\u0627\u062a." } }],
+  pr:[{ q:"Most ATP is made in:", o:["the cytoplasm only", "glycolysis", "the nucleus", "the electron transport chain"], a:3, x:"The chain produces the largest share of ATP." },
+    { q:"Anaerobic respiration in muscles produces:", o:["lactate", "glucose", "ethanol", "oxygen"], a:0, x:"Animal cells produce lactate." },
+    { q:"ATP releases energy when:", o:["oxygen binds", "glucose is added", "water is added", "the last phosphate is removed"], a:3, x:"Breaking the phosphate bond releases energy." }]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
 PX.lectures['b08'] = {
   id:'b08', n:'B8', mins:11,
   t:{ en:"Photosynthesis", ar:"\u0627\u0644\u0628\u0646\u0627\u0621 \u0627\u0644\u0636\u0648\u0626\u064a" },
@@ -476,28 +500,4 @@ PX.lectures['ch11'] = {
   pr:[{ q:"The formula of aluminium oxide (Al3+, O2-) is:", o:["Al2O3", "AlO", "Al3O2", "Al2O"], a:0, x:"Charges cancel in the ratio 2:3, so Al2O3." },
     { q:"The name of N2O4 is:", o:["nitrate", "nitrogen dioxide", "nitrogen oxide", "dinitrogen tetroxide"], a:3, x:"Two nitrogens and four oxygens give dinitrogen tetroxide." },
     { q:"Iron(II) chloride contains:", o:["Fe2+ and Cl2-", "Fe2+ and Cl-", "Fe3+ and Cl-", "Fe3+ and O2-"], a:1, x:"The Roman numeral II means the iron is Fe2+." }]
-};
-
-window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
-PX.lectures['ch12'] = {
-  id:'ch12', n:'C12', mins:11,
-  t:{ en:"The Ideal Gas Law", ar:"\u0642\u0627\u0646\u0648\u0646 \u0627\u0644\u063a\u0627\u0632 \u0627\u0644\u0645\u062b\u0627\u0644\u064a" },
-  yt:'https://www.youtube.com/watch?v=BxUS1K7xu30',
-  s:{
-    en:[{ h:"Four quantities that are linked", p:"Pressure, volume, temperature and amount of gas are not independent. The ideal gas law links them in one equation, so changing any three fixes the fourth. Temperature must be in kelvin, because the law needs an absolute scale." },
-      { h:"Using the law", p:"For a fixed amount of gas at constant temperature, pressure times volume is constant (Boyle). At constant pressure, volume over temperature is constant (Charles). The general equation covers both and lets you solve for any missing quantity." },
-      { h:"When gases are not ideal", p:"The ideal model assumes particles have no volume and no forces between them. Real gases deviate at high pressure, where particles are close, and at low temperature, where attractions matter. The model is still accurate enough for most laboratory work." }],
-    ar:[{ h:"\u0623\u0631\u0628\u0639 \u0643\u0645\u064a\u0627\u062a \u0645\u062a\u0631\u0627\u0628\u0637\u0629", p:"\u0627\u0644\u0636\u063a\u0637 \u0648\u0627\u0644\u062d\u062c\u0645 \u0648\u062f\u0631\u062c\u0629 \u0627\u0644\u062d\u0631\u0627\u0631\u0629 \u0648\u0643\u0645\u064a\u0629 \u0627\u0644\u063a\u0627\u0632 \u0645\u0634 \u0645\u0633\u062a\u0642\u0644\u0629. \u0642\u0627\u0646\u0648\u0646 \u0627\u0644\u063a\u0627\u0632 \u0627\u0644\u0645\u062b\u0627\u0644\u064a \u0628\u064a\u0631\u0628\u0637\u0647\u0645 \u0641\u064a \u0645\u0639\u0627\u062f\u0644\u0629 \u0648\u0627\u062d\u062f\u0629\u060c \u0641\u062a\u063a\u064a\u064a\u0631 \u0623\u064a \u062a\u0644\u0627\u062a\u0629 \u0628\u064a\u062d\u062f\u062f \u0627\u0644\u0631\u0627\u0628\u0639\u0629. \u0648\u0627\u0644\u062d\u0631\u0627\u0631\u0629 \u0644\u0627\u0632\u0645 \u0628\u0627\u0644\u0643\u0644\u0641\u0646 \u0644\u0623\u0646 \u0627\u0644\u0642\u0627\u0646\u0648\u0646 \u0645\u062d\u062a\u0627\u062c \u0645\u0642\u064a\u0627\u0633 \u0645\u0637\u0644\u0642." },
-      { h:"\u0627\u0633\u062a\u062e\u062f\u0627\u0645 \u0627\u0644\u0642\u0627\u0646\u0648\u0646", p:"\u0644\u0643\u0645\u064a\u0629 \u062b\u0627\u0628\u062a\u0629 \u0648\u062d\u0631\u0627\u0631\u0629 \u062b\u0627\u0628\u062a\u0629\u060c \u0627\u0644\u0636\u063a\u0637 \u0641\u064a \u0627\u0644\u062d\u062c\u0645 \u062b\u0627\u0628\u062a (\u0628\u0648\u064a\u0644). \u0648\u0639\u0646\u062f \u0636\u063a\u0637 \u062b\u0627\u0628\u062a\u060c \u0627\u0644\u062d\u062c\u0645 \u0639\u0644\u0649 \u0627\u0644\u062d\u0631\u0627\u0631\u0629 \u062b\u0627\u0628\u062a (\u062a\u0634\u0627\u0631\u0644\u0632). \u0648\u0627\u0644\u0645\u0639\u0627\u062f\u0644\u0629 \u0627\u0644\u0639\u0627\u0645\u0629 \u0628\u062a\u063a\u0637\u064a \u0627\u0644\u0627\u062a\u0646\u064a\u0646 \u0648\u0628\u062a\u062e\u0644\u064a\u0643 \u062a\u062d\u0633\u0628 \u0623\u064a \u0643\u0645\u064a\u0629 \u0646\u0627\u0642\u0635\u0629." },
-      { h:"\u0644\u0645\u0627 \u0627\u0644\u063a\u0627\u0632 \u0645\u064a\u0628\u0642\u0627\u0634 \u0645\u062b\u0627\u0644\u064a", p:"\u0627\u0644\u0646\u0645\u0648\u0630\u062c \u0627\u0644\u0645\u062b\u0627\u0644\u064a \u0628\u064a\u0641\u062a\u0631\u0636 \u0625\u0646 \u0627\u0644\u062c\u0632\u064a\u0626\u0627\u062a \u062d\u062c\u0645\u0647\u0627 \u0635\u0641\u0631 \u0648\u0645\u0641\u064a\u0634 \u0642\u0648\u0649 \u0628\u064a\u0646\u0647\u0627. \u0627\u0644\u063a\u0627\u0632\u0627\u062a \u0627\u0644\u062d\u0642\u064a\u0642\u064a\u0629 \u0628\u062a\u0646\u062d\u0631\u0641 \u0639\u0646\u062f \u0627\u0644\u0636\u063a\u0637 \u0627\u0644\u0639\u0627\u0644\u064a\u060c \u062d\u064a\u062b \u0627\u0644\u062c\u0632\u064a\u0626\u0627\u062a \u0642\u0631\u064a\u0628\u0629\u060c \u0648\u0639\u0646\u062f \u0627\u0644\u062d\u0631\u0627\u0631\u0629 \u0627\u0644\u0645\u0646\u062e\u0641\u0636\u0629\u060c \u062d\u064a\u062b \u0627\u0644\u062a\u062c\u0627\u0630\u0628 \u0628\u064a\u0628\u0642\u0649 \u0645\u0647\u0645. \u0648\u0627\u0644\u0646\u0645\u0648\u0630\u062c \u0644\u0633\u0647 \u062f\u0642\u064a\u0642 \u0643\u0641\u0627\u064a\u0629 \u0644\u0645\u0639\u0638\u0645 \u0634\u063a\u0644 \u0627\u0644\u0645\u0639\u0645\u0644." }]
-  },
-  defs:[{ t:"Ideal gas", ar:"\u063a\u0627\u0632 \u0645\u062b\u0627\u0644\u064a", en:"A model gas whose particles have no volume and no forces between them." },
-    { t:"Kelvin", ar:"\u0643\u0644\u0641\u0646", en:"The absolute temperature scale used in gas laws." },
-    { t:"Molar volume", ar:"\u0627\u0644\u062d\u062c\u0645 \u0627\u0644\u0645\u0648\u0644\u064a", en:"The volume of one mole of gas, about 24 dm3 at room conditions." },
-    { t:"Partial pressure", ar:"\u0627\u0644\u0636\u063a\u0637 \u0627\u0644\u062c\u0632\u0626\u064a", en:"The pressure a single gas would exert in a mixture." }],
-  eqs:[{ f:"P V = n R T", note:{ ar:"\u0642\u0627\u0646\u0648\u0646 \u0627\u0644\u063a\u0627\u0632 \u0627\u0644\u0645\u062b\u0627\u0644\u064a \u0645\u0639 R = 8.314." } },
-    { f:"P1 V1 / T1 = P2 V2 / T2", note:{ ar:"\u0627\u0644\u0635\u064a\u063a\u0629 \u0627\u0644\u0645\u0641\u064a\u062f\u0629 \u0644\u0644\u0645\u0642\u0627\u0631\u0646\u0629 \u0628\u064a\u0646 \u062d\u0627\u0644\u062a\u064a\u0646." } }],
-  pr:[{ q:"Which temperature must be used in the gas law?", o:["any scale", "fahrenheit", "kelvin", "celsius"], a:2, x:"The law needs an absolute scale, so kelvin." },
-    { q:"At constant temperature, doubling the pressure will:", o:["halve the volume", "leave the volume unchanged", "double the volume", "quadruple the volume"], a:0, x:"Boyle law: pressure and volume are inversely proportional." },
-    { q:"One mole of gas at room conditions occupies about:", o:["24 dm3", "1 dm3", "240 dm3", "2.4 dm3"], a:0, x:"Molar volume at room conditions is about 24 dm3." }]
 };
