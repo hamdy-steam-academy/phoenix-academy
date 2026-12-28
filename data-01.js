@@ -2354,7 +2354,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=7LyvAVjQUR8",
    "t": {
     "en": "Radiation History to the Present \u2014 Understanding the Discovery of the Neutron",
-    "ar": "MIT 22.01 \u2014 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629 1"
+    "ar": "\u062a\u0627\u0631\u064a\u062e \u0627\u0644\u0625\u0634\u0639\u0627\u0639 \u0648\u0627\u0643\u062a\u0634\u0627\u0641 \u0627\u0644\u0646\u064a\u0648\u062a\u0631\u0648\u0646"
    },
    "src": {
     "raw": "Radiation History to the Present \u2014 Understanding the Discovery of the Neutron",
@@ -2371,7 +2371,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=NXrGOd7gdMw",
    "t": {
     "en": "Radiation Utilizing Technology",
-    "ar": "MIT 22.01 \u2014 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629 2"
+    "ar": "\u062a\u0642\u0646\u064a\u0627\u062a \u0627\u0633\u062a\u062e\u062f\u0627\u0645 \u0627\u0644\u0625\u0634\u0639\u0627\u0639"
    },
    "src": {
     "raw": "Radiation Utilizing Technology",
@@ -2388,7 +2388,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=Gd0QPYVYnQg",
    "t": {
     "en": "Nuclear Mass and Stability, Nuclear Reactions and Notation, Introduction to Cross Section",
-    "ar": "MIT 22.01 \u2014 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629 3"
+    "ar": "\u0643\u062a\u0644\u0629 \u0627\u0644\u0646\u0648\u0627\u0629 \u0648\u0627\u0633\u062a\u0642\u0631\u0627\u0631\u0647\u0627 \u0648\u0627\u0644\u062a\u0641\u0627\u0639\u0644\u0627\u062a \u0627\u0644\u0646\u0648\u0648\u064a\u0629"
    },
    "src": {
     "raw": "Nuclear Mass and Stability, Nuclear Reactions and Notation, Introduction to Cross Section",
@@ -2405,7 +2405,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=SgM2wxELF4U",
    "t": {
     "en": "Binding Energy, the Semi-Empirical Liquid Drop Nuclear Model, and Mass Parabolas",
-    "ar": "MIT 22.01 \u2014 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629 4"
+    "ar": "\u0637\u0627\u0642\u0629 \u0627\u0644\u062a\u0631\u0627\u0628\u0637 \u0648\u0646\u0645\u0648\u0630\u062c \u0627\u0644\u0642\u0637\u0631\u0629 \u0627\u0644\u0633\u0627\u0626\u0644\u0629"
    },
    "src": {
     "raw": "Binding Energy, the Semi-Empirical Liquid Drop Nuclear Model, and Mass Parabolas",
@@ -2422,7 +2422,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=mJ54DfN95Zo",
    "t": {
     "en": "Mass Parabolas Continued, Stability, and Half Life",
-    "ar": "MIT 22.01 \u2014 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629 5"
+    "ar": "\u0645\u062e\u0637\u0637\u0627\u062a \u0627\u0644\u0643\u062a\u0644\u0629 \u0648\u0639\u0645\u0631 \u0627\u0644\u0646\u0635\u0641"
    },
    "src": {
     "raw": "Mass Parabolas Continued, Stability, and Half Life",
@@ -2439,7 +2439,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=kZAFntUFx8I",
    "t": {
     "en": "The Q-Equation \u2014 The Most General Nuclear Reaction",
-    "ar": "MIT 22.01 \u2014 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629 6"
+    "ar": "\u0645\u0639\u0627\u062f\u0644\u0629 Q"
    },
    "src": {
     "raw": "The Q-Equation \u2014 The Most General Nuclear Reaction",
@@ -2456,7 +2456,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=nAtTW8ZW33s",
    "t": {
     "en": "Q-Equation Continued and Examples",
-    "ar": "MIT 22.01 \u2014 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629 7"
+    "ar": "\u062a\u0645\u0627\u0631\u064a\u0646 \u0639\u0644\u0649 \u0645\u0639\u0627\u062f\u0644\u0629 Q"
    },
    "src": {
     "raw": "Q-Equation Continued and Examples",
@@ -2473,7 +2473,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=YLp8RziRbpg",
    "t": {
     "en": "Radioactive Decay \u2014 Modes, Energetics, and Trends",
-    "ar": "MIT 22.01 \u2014 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629 8"
+    "ar": "\u0623\u0646\u0645\u0627\u0637 \u0627\u0644\u062a\u062d\u0644\u0644 \u0627\u0644\u0625\u0634\u0639\u0627\u0639\u064a"
    },
    "src": {
     "raw": "Radioactive Decay \u2014 Modes, Energetics, and Trends",
@@ -2482,7 +2482,7 @@ PX.plan = {
   },
   {
    "id": "nu10",
-   "n": "N10",
+   "n": "N9",
    "sub": "phys",
    "pre": "nu08",
    "mins": 75,
@@ -2490,7 +2490,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=es6f90JcJ2k",
    "t": {
     "en": "Radioactive Decay Continued",
-    "ar": "MIT 22.01 \u2014 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629 10"
+    "ar": "\u0627\u0644\u062a\u062d\u0644\u0644 \u0627\u0644\u0625\u0634\u0639\u0627\u0639\u064a \u2014 \u062a\u0643\u0645\u0644\u0629"
    },
    "src": {
     "raw": "Radioactive Decay Continued",
@@ -2499,7 +2499,7 @@ PX.plan = {
   },
   {
    "id": "nu11",
-   "n": "N11",
+   "n": "N10",
    "sub": "phys",
    "pre": "nu10",
    "mins": 75,
@@ -2507,7 +2507,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=z_xyx-z6arc",
    "t": {
     "en": "Radioactivity and Series Radioactive Decays",
-    "ar": "MIT 22.01 \u2014 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629 11"
+    "ar": "\u0627\u0644\u0633\u0644\u0627\u0633\u0644 \u0627\u0644\u0625\u0634\u0639\u0627\u0639\u064a\u0629"
    },
    "src": {
     "raw": "Radioactivity and Series Radioactive Decays",
@@ -2516,7 +2516,7 @@ PX.plan = {
   },
   {
    "id": "nu12",
-   "n": "N12",
+   "n": "N11",
    "sub": "phys",
    "pre": "nu11",
    "mins": 75,
@@ -2524,7 +2524,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=jJSwWRaU9rA",
    "t": {
     "en": "Numerical Examples of Activity, Half Life, and Series Decay",
-    "ar": "MIT 22.01 \u2014 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629 12"
+    "ar": "\u0623\u0645\u062b\u0644\u0629 \u0639\u062f\u062f\u064a\u0629 \u0639\u0644\u0649 \u0627\u0644\u0646\u0634\u0627\u0637 \u0648\u0639\u0645\u0631 \u0627\u0644\u0646\u0635\u0641"
    },
    "src": {
     "raw": "Numerical Examples of Activity, Half Life, and Series Decay",
@@ -2533,7 +2533,7 @@ PX.plan = {
   },
   {
    "id": "nu13",
-   "n": "N13",
+   "n": "N12",
    "sub": "phys",
    "pre": "nu12",
    "mins": 75,
@@ -2541,7 +2541,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=ORbfdLUl0ik",
    "t": {
     "en": "Practical Radiation Counting Experiments",
-    "ar": "MIT 22.01 \u2014 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629 13"
+    "ar": "\u062a\u062c\u0627\u0631\u0628 \u0627\u0644\u0639\u062f \u0627\u0644\u0625\u0634\u0639\u0627\u0639\u064a"
    },
    "src": {
     "raw": "Practical Radiation Counting Experiments",
@@ -2550,7 +2550,7 @@ PX.plan = {
   },
   {
    "id": "nu14",
-   "n": "N14",
+   "n": "N13",
    "sub": "phys",
    "pre": "nu13",
    "mins": 75,
@@ -2558,7 +2558,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=kjX4HCtlJBY",
    "t": {
     "en": "Photon Interactions with Matter I \u2014 Interaction Methods and Gamma Spectral Identification",
-    "ar": "MIT 22.01 \u2014 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629 14"
+    "ar": "\u062a\u0641\u0627\u0639\u0644 \u0627\u0644\u0641\u0648\u062a\u0648\u0646\u0627\u062a \u0645\u0639 \u0627\u0644\u0645\u0627\u062f\u0629 1"
    },
    "src": {
     "raw": "Photon Interactions with Matter I \u2014 Interaction Methods and Gamma Spectral Identification",
@@ -2567,7 +2567,7 @@ PX.plan = {
   },
   {
    "id": "nu15",
-   "n": "N15",
+   "n": "N14",
    "sub": "phys",
    "pre": "nu14",
    "mins": 75,
@@ -2575,7 +2575,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=qAVtgc3I6ig",
    "t": {
     "en": "Photon Interaction with Matter II \u2014 More Details, Shielding Calculations",
-    "ar": "MIT 22.01 \u2014 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629 15"
+    "ar": "\u062a\u0641\u0627\u0639\u0644 \u0627\u0644\u0641\u0648\u062a\u0648\u0646\u0627\u062a \u0645\u0639 \u0627\u0644\u0645\u0627\u062f\u0629 2 \u2014 \u0627\u0644\u062d\u062c\u0628"
    },
    "src": {
     "raw": "Photon Interaction with Matter II \u2014 More Details, Shielding Calculations",
@@ -2584,7 +2584,7 @@ PX.plan = {
   },
   {
    "id": "nu16",
-   "n": "N16",
+   "n": "N15",
    "sub": "phys",
    "pre": "nu15",
    "mins": 75,
@@ -2592,7 +2592,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=qHPp458m1cs",
    "t": {
     "en": "Nuclear Reactor Construction and Operation",
-    "ar": "MIT 22.01 \u2014 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629 16"
+    "ar": "\u0628\u0646\u0627\u0621 \u0648\u062a\u0634\u063a\u064a\u0644 \u0627\u0644\u0645\u0641\u0627\u0639\u0644 \u0627\u0644\u0646\u0648\u0648\u064a"
    },
    "src": {
     "raw": "Nuclear Reactor Construction and Operation",
@@ -2601,7 +2601,7 @@ PX.plan = {
   },
   {
    "id": "nu17",
-   "n": "N17",
+   "n": "N16",
    "sub": "phys",
    "pre": "nu16",
    "mins": 75,
@@ -2609,7 +2609,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=kJu5qVfSphw",
    "t": {
     "en": "Ion-Nuclear Interactions I \u2014 Scattering and Stopping Power Derivation, Ion Range",
-    "ar": "MIT 22.01 \u2014 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629 17"
+    "ar": "\u062a\u0641\u0627\u0639\u0644 \u0627\u0644\u0623\u064a\u0648\u0646\u0627\u062a 1 \u2014 \u0642\u062f\u0631\u0629 \u0627\u0644\u0625\u064a\u0642\u0627\u0641"
    },
    "src": {
     "raw": "Ion-Nuclear Interactions I \u2014 Scattering and Stopping Power Derivation, Ion Range",
@@ -2618,7 +2618,7 @@ PX.plan = {
   },
   {
    "id": "nu18",
-   "n": "N18",
+   "n": "N17",
    "sub": "phys",
    "pre": "nu17",
    "mins": 75,
@@ -2626,7 +2626,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=rsDEuRpOHqs",
    "t": {
     "en": "Ion-Nuclear Interactions II \u2014 Bremsstrahlung, X-Ray Spectra, Cross Sections",
-    "ar": "MIT 22.01 \u2014 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629 18"
+    "ar": "\u062a\u0641\u0627\u0639\u0644 \u0627\u0644\u0623\u064a\u0648\u0646\u0627\u062a 2 \u2014 \u0623\u0634\u0639\u0629 \u0625\u0643\u0633 \u0648\u0627\u0644\u0645\u0642\u0627\u0637\u0639"
    },
    "src": {
     "raw": "Ion-Nuclear Interactions II \u2014 Bremsstrahlung, X-Ray Spectra, Cross Sections",
@@ -2635,7 +2635,7 @@ PX.plan = {
   },
   {
    "id": "nu19",
-   "n": "N19",
+   "n": "N18",
    "sub": "phys",
    "pre": "nu18",
    "mins": 75,
@@ -2643,7 +2643,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=b2VMwG1MTHg",
    "t": {
     "en": "Uses of Photon and Ion Nuclear Interactions \u2014 Characterization Techniques",
-    "ar": "MIT 22.01 \u2014 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629 19"
+    "ar": "\u062a\u0642\u0646\u064a\u0627\u062a \u0627\u0644\u062a\u0648\u0635\u064a\u0641 \u0628\u0627\u0644\u0625\u0634\u0639\u0627\u0639"
    },
    "src": {
     "raw": "Uses of Photon and Ion Nuclear Interactions \u2014 Characterization Techniques",
@@ -2652,7 +2652,7 @@ PX.plan = {
   },
   {
    "id": "nu20",
-   "n": "N20",
+   "n": "N19",
    "sub": "phys",
    "pre": "nu19",
    "mins": 75,
@@ -2660,7 +2660,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=RW2DPHAoXiQ",
    "t": {
     "en": "How Nuclear Energy Works",
-    "ar": "MIT 22.01 \u2014 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629 20"
+    "ar": "\u0643\u064a\u0641 \u062a\u0639\u0645\u0644 \u0627\u0644\u0637\u0627\u0642\u0629 \u0627\u0644\u0646\u0648\u0648\u064a\u0629"
    },
    "src": {
     "raw": "How Nuclear Energy Works",
@@ -2669,7 +2669,7 @@ PX.plan = {
   },
   {
    "id": "nu21",
-   "n": "N21",
+   "n": "N20",
    "sub": "phys",
    "pre": "nu20",
    "mins": 75,
@@ -2677,7 +2677,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=3yqpirzxudw",
    "t": {
     "en": "Neutron Transport",
-    "ar": "MIT 22.01 \u2014 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629 21"
+    "ar": "\u0627\u0646\u062a\u0642\u0627\u0644 \u0627\u0644\u0646\u064a\u0648\u062a\u0631\u0648\u0646\u0627\u062a"
    },
    "src": {
     "raw": "Neutron Transport",
@@ -2686,7 +2686,7 @@ PX.plan = {
   },
   {
    "id": "nu22",
-   "n": "N22",
+   "n": "N21",
    "sub": "phys",
    "pre": "nu21",
    "mins": 75,
@@ -2694,7 +2694,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=KhT9m9kFzv8",
    "t": {
     "en": "Simplifying Neutron Transport to Neutron Diffusion",
-    "ar": "MIT 22.01 \u2014 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629 22"
+    "ar": "\u0645\u0646 \u0627\u0644\u0627\u0646\u062a\u0642\u0627\u0644 \u0625\u0644\u0649 \u0627\u0644\u0627\u0646\u062a\u0634\u0627\u0631"
    },
    "src": {
     "raw": "Simplifying Neutron Transport to Neutron Diffusion",
@@ -2703,7 +2703,7 @@ PX.plan = {
   },
   {
    "id": "nu23",
-   "n": "N23",
+   "n": "N22",
    "sub": "phys",
    "pre": "nu22",
    "mins": 75,
@@ -2711,7 +2711,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=RCSCg40NgD4",
    "t": {
     "en": "Solving the Neutron Diffusion Equation, and Criticality Relations",
-    "ar": "MIT 22.01 \u2014 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629 23"
+    "ar": "\u0645\u0639\u0627\u062f\u0644\u0629 \u0627\u0644\u0627\u0646\u062a\u0634\u0627\u0631 \u0648\u0627\u0644\u062d\u0631\u062c\u064a\u0629"
    },
    "src": {
     "raw": "Solving the Neutron Diffusion Equation, and Criticality Relations",
@@ -2720,7 +2720,7 @@ PX.plan = {
   },
   {
    "id": "nu24",
-   "n": "N24",
+   "n": "N23",
    "sub": "phys",
    "pre": "nu23",
    "mins": 75,
@@ -2728,7 +2728,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=i3CzkU4Ft9U",
    "t": {
     "en": "Transients, Feedback, and Time-Dependent Neutronics",
-    "ar": "MIT 22.01 \u2014 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629 24"
+    "ar": "\u0627\u0644\u0646\u064a\u0648\u062a\u0631\u0648\u0646\u064a\u0627\u062a \u0627\u0644\u0645\u0639\u062a\u0645\u062f\u0629 \u0639\u0644\u0649 \u0627\u0644\u0632\u0645\u0646"
    },
    "src": {
     "raw": "Transients, Feedback, and Time-Dependent Neutronics",
@@ -2737,7 +2737,7 @@ PX.plan = {
   },
   {
    "id": "nu25",
-   "n": "N25",
+   "n": "N24",
    "sub": "phys",
    "pre": "nu24",
    "mins": 75,
@@ -2745,7 +2745,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=KWaGHCjsSAM",
    "t": {
     "en": "Review of All Nuclear Interactions and Problem Set 7 Help",
-    "ar": "MIT 22.01 \u2014 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629 25"
+    "ar": "\u0645\u0631\u0627\u062c\u0639\u0629 \u0627\u0644\u062a\u0641\u0627\u0639\u0644\u0627\u062a \u0627\u0644\u0646\u0648\u0648\u064a\u0629"
    },
    "src": {
     "raw": "Review of All Nuclear Interactions and Problem Set 7 Help",
@@ -2754,7 +2754,7 @@ PX.plan = {
   },
   {
    "id": "nu26",
-   "n": "N26",
+   "n": "N25",
    "sub": "phys",
    "pre": "nu25",
    "mins": 75,
@@ -2762,7 +2762,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=Ijst4g5KFN0",
    "t": {
     "en": "Chernobyl \u2014 How It Happened",
-    "ar": "MIT 22.01 \u2014 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629 26"
+    "ar": "\u062a\u0634\u064a\u0631\u0646\u0648\u0628\u0644 \u2014 \u0643\u064a\u0641 \u062d\u062f\u062b\u062a"
    },
    "src": {
     "raw": "Chernobyl \u2014 How It Happened",
@@ -2771,7 +2771,7 @@ PX.plan = {
   },
   {
    "id": "nu27",
-   "n": "N27",
+   "n": "N26",
    "sub": "phys",
    "pre": "nu26",
    "mins": 75,
@@ -2779,7 +2779,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=CjZjVUWMEz0",
    "t": {
     "en": "Nuclear Materials \u2014 Radiation Damage and Effects in Matter",
-    "ar": "MIT 22.01 \u2014 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629 27"
+    "ar": "\u0627\u0644\u0645\u0648\u0627\u062f \u0627\u0644\u0646\u0648\u0648\u064a\u0629 \u0648\u062a\u0644\u0641 \u0627\u0644\u0625\u0634\u0639\u0627\u0639"
    },
    "src": {
     "raw": "Nuclear Materials \u2014 Radiation Damage and Effects in Matter",
@@ -2788,7 +2788,7 @@ PX.plan = {
   },
   {
    "id": "nu28",
-   "n": "N28",
+   "n": "N27",
    "sub": "phys",
    "pre": "nu27",
    "mins": 75,
@@ -2796,7 +2796,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=9uqKU5ZDwfM",
    "t": {
     "en": "Chernobyl Trip Report by Jake Hecla",
-    "ar": "MIT 22.01 \u2014 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629 28"
+    "ar": "\u062a\u0642\u0631\u064a\u0631 \u0632\u064a\u0627\u0631\u0629 \u062a\u0634\u064a\u0631\u0646\u0648\u0628\u0644"
    },
    "src": {
     "raw": "Chernobyl Trip Report by Jake Hecla",
@@ -2805,7 +2805,7 @@ PX.plan = {
   },
   {
    "id": "nu29",
-   "n": "N29",
+   "n": "N28",
    "sub": "phys",
    "pre": "nu28",
    "mins": 75,
@@ -2813,7 +2813,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=UDAuMq-0mEo",
    "t": {
     "en": "Nuclear Materials Science Continued",
-    "ar": "MIT 22.01 \u2014 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629 29"
+    "ar": "\u0639\u0644\u0645 \u0627\u0644\u0645\u0648\u0627\u062f \u0627\u0644\u0646\u0648\u0648\u064a\u0629 \u2014 \u062a\u0643\u0645\u0644\u0629"
    },
    "src": {
     "raw": "Nuclear Materials Science Continued",
@@ -2822,7 +2822,7 @@ PX.plan = {
   },
   {
    "id": "nu30",
-   "n": "N30",
+   "n": "N29",
    "sub": "phys",
    "pre": "nu29",
    "mins": 75,
@@ -2830,7 +2830,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=Hz7ouec7dKo",
    "t": {
     "en": "Radiation Dose, Dosimetry, and Background Radiation",
-    "ar": "MIT 22.01 \u2014 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629 30"
+    "ar": "\u062c\u0631\u0639\u0629 \u0627\u0644\u0625\u0634\u0639\u0627\u0639 \u0648\u0627\u0644\u0642\u064a\u0627\u0633 \u0648\u0627\u0644\u062e\u0644\u0641\u064a\u0629"
    },
    "src": {
     "raw": "Radiation Dose, Dosimetry, and Background Radiation",
@@ -2839,7 +2839,7 @@ PX.plan = {
   },
   {
    "id": "nu31",
-   "n": "N31",
+   "n": "N30",
    "sub": "phys",
    "pre": "nu30",
    "mins": 75,
@@ -2847,7 +2847,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=kzOFhSJFihI",
    "t": {
     "en": "Frontiers in Nuclear Medicine, Where One Finds Ionizing Radiation (Background and Other Sources)",
-    "ar": "MIT 22.01 \u2014 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629 31"
+    "ar": "\u0627\u0644\u0637\u0628 \u0627\u0644\u0646\u0648\u0648\u064a"
    },
    "src": {
     "raw": "Frontiers in Nuclear Medicine, Where One Finds Ionizing Radiation (Background and Other Sources)",
@@ -2856,24 +2856,24 @@ PX.plan = {
   },
   {
    "id": "nu32",
-   "n": "N32",
+   "n": "N31",
    "sub": "phys",
    "pre": "nu31",
    "mins": 75,
    "track": "mit2201",
    "yt": "https://www.youtube.com/watch?v=HfRpkTG7Iow",
    "t": {
-    "en": "Chemical and Biological Effects of Radiation, Smelling Nuclear Bullshit",
-    "ar": "MIT 22.01 \u2014 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629 32"
+    "en": "Chemical and Biological Effects of Radiation",
+    "ar": "\u0627\u0644\u062a\u0623\u062b\u064a\u0631\u0627\u062a \u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0626\u064a\u0629 \u0648\u0627\u0644\u0628\u064a\u0648\u0644\u0648\u062c\u064a\u0629 \u0644\u0644\u0625\u0634\u0639\u0627\u0639"
    },
    "src": {
-    "raw": "Chemical and Biological Effects of Radiation, Smelling Nuclear Bullshit",
+    "raw": "Chemical and Biological Effects of Radiation",
     "series": "MIT 22.01"
    }
   },
   {
    "id": "nu33",
-   "n": "N33",
+   "n": "N32",
    "sub": "phys",
    "pre": "nu32",
    "mins": 75,
@@ -2881,7 +2881,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=yYto-sIfHjo",
    "t": {
     "en": "Long-Term Biological Effects of Radiation, Statistics, Radiation Risk",
-    "ar": "MIT 22.01 \u2014 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629 33"
+    "ar": "\u0627\u0644\u062a\u0623\u062b\u064a\u0631\u0627\u062a \u0628\u0639\u064a\u062f\u0629 \u0627\u0644\u0645\u062f\u0649 \u0648\u0627\u0644\u0645\u062e\u0627\u0637\u0631"
    },
    "src": {
     "raw": "Long-Term Biological Effects of Radiation, Statistics, Radiation Risk",
@@ -2890,7 +2890,7 @@ PX.plan = {
   },
   {
    "id": "nu34",
-   "n": "N34",
+   "n": "N33",
    "sub": "phys",
    "pre": "nu33",
    "mins": 75,
@@ -2898,7 +2898,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=HSm76SpZl7o",
    "t": {
     "en": "Radiation Hormesis",
-    "ar": "MIT 22.01 \u2014 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629 34"
+    "ar": "\u0627\u0644\u0647\u0631\u0645\u0648\u0646\u064a\u0629 \u0627\u0644\u0625\u0634\u0639\u0627\u0639\u064a\u0629"
    },
    "src": {
     "raw": "Radiation Hormesis",
@@ -2907,7 +2907,7 @@ PX.plan = {
   },
   {
    "id": "nu35",
-   "n": "N35",
+   "n": "N34",
    "sub": "phys",
    "pre": "nu34",
    "mins": 75,
@@ -2915,7 +2915,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=G8LHGY3i01Q",
    "t": {
     "en": "Food Irradiation and Its Safety",
-    "ar": "MIT 22.01 \u2014 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629 35"
+    "ar": "\u062a\u0634\u0639\u064a\u0639 \u0627\u0644\u063a\u0630\u0627\u0621 \u0648\u0633\u0644\u0627\u0645\u062a\u0647"
    },
    "src": {
     "raw": "Food Irradiation and Its Safety",
