@@ -37,6 +37,30 @@ PX.lectures['m05'] = {
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['p01'] = {
+  id:'p01', n:'P1', mins:11,
+  t:{ en:"Peter Achinstein \u2014 Who Needs Proof? Maxwell on Scientific Method", ar:"\u0623\u0643\u064a\u0646\u0633\u062a\u064a\u0646 \u2014 \u0645\u064a\u0646 \u0645\u062d\u062a\u0627\u062c \u0628\u0631\u0647\u0627\u0646\u061f \u0645\u0646\u0647\u062c \u0645\u0627\u0643\u0633\u0648\u064a\u0644" },
+  yt:'https://www.youtube.com/watch?v=w5NNtv_kDug',
+  s:{
+    en:[{ h:"Proof is rare in science", p:"Achinstein argues that scientists rarely have proof in the mathematical sense, yet they are not guessing. Maxwell worked with evidence that made a theory probable without proving it, and that is the normal condition of science." },
+      { h:"What Maxwell actually did", p:"Maxwell built and compared models, used analogies, and tested predictions rather than demanding a single decisive proof. His method shows that reasoning with models is central, not a preliminary to real science." },
+      { h:"The lesson", p:"Demanding proof before accepting anything is unrealistic, and accepting anything without evidence is careless. The workable middle is judging how much support a claim has and acting accordingly." }],
+    ar:[{ h:"\u0627\u0644\u0628\u0631\u0647\u0627\u0646 \u0646\u0627\u062f\u0631 \u0641\u064a \u0627\u0644\u0639\u0644\u0645", p:"\u0623\u0643\u064a\u0646\u0633\u062a\u064a\u0646 \u0628\u064a\u0642\u0648\u0644 \u0625\u0646 \u0627\u0644\u0639\u0644\u0645\u0627\u0621 \u0646\u0627\u062f\u0631\u064b\u0627 \u0645\u0627 \u0639\u0646\u062f\u0647\u0645 \u0628\u0631\u0647\u0627\u0646 \u0628\u0627\u0644\u0645\u0639\u0646\u0649 \u0627\u0644\u0631\u064a\u0627\u0636\u064a\u060c \u0648\u0645\u0639 \u0630\u0644\u0643 \u0645\u0634 \u0628\u064a\u062e\u0645\u0651\u0646\u0648\u0627. \u0645\u0627\u0643\u0633\u0648\u064a\u0644 \u0627\u0634\u062a\u063a\u0644 \u0628\u0623\u062f\u0644\u0629 \u0628\u062a\u062e\u0644\u064a \u0627\u0644\u0646\u0638\u0631\u064a\u0629 \u0645\u062d\u062a\u0645\u0644\u0629 \u0628\u062f\u0648\u0646 \u0625\u062b\u0628\u0627\u062a\u060c \u0648\u062f\u064a \u0627\u0644\u062d\u0627\u0644\u0629 \u0627\u0644\u0637\u0628\u064a\u0639\u064a\u0629 \u0644\u0644\u0639\u0644\u0645." },
+      { h:"\u0645\u0627\u0643\u0633\u0648\u064a\u0644 \u0639\u0645\u0644 \u0625\u064a\u0647 \u0641\u0639\u0644\u064b\u0627", p:"\u0645\u0627\u0643\u0633\u0648\u064a\u0644 \u0628\u0646\u0649 \u0646\u0645\u0627\u0630\u062c \u0648\u0642\u0627\u0631\u0646 \u0628\u064a\u0646\u0647\u0627 \u0648\u0627\u0633\u062a\u062e\u062f\u0645 \u0627\u0644\u062a\u0634\u0628\u064a\u0647\u0627\u062a \u0648\u0627\u062e\u062a\u0628\u0631 \u0627\u0644\u062a\u0648\u0642\u0639\u0627\u062a \u0628\u062f\u0644 \u0645\u0627 \u064a\u0637\u0644\u0628 \u0628\u0631\u0647\u0627\u0646\u064b\u0627 \u0648\u0627\u062d\u062f\u064b\u0627 \u062d\u0627\u0633\u0645\u064b\u0627. \u0648\u0645\u0646\u0647\u062c\u0647 \u0628\u064a\u0648\u0636\u062d \u0625\u0646 \u0627\u0644\u0627\u0633\u062a\u062f\u0644\u0627\u0644 \u0628\u0627\u0644\u0646\u0645\u0627\u0630\u062c \u062c\u0632\u0621 \u0623\u0633\u0627\u0633\u064a \u0645\u0634 \u0645\u0642\u062f\u0645\u0629 \u0644\u0644\u0639\u0644\u0645 \u0627\u0644\u062d\u0642\u064a\u0642\u064a." },
+      { h:"\u0627\u0644\u062f\u0631\u0633", p:"\u0627\u0644\u0645\u0637\u0627\u0644\u0628\u0629 \u0628\u0627\u0644\u0628\u0631\u0647\u0627\u0646 \u0642\u0628\u0644 \u0642\u0628\u0648\u0644 \u0623\u064a \u062d\u0627\u062c\u0629 \u063a\u064a\u0631 \u0648\u0627\u0642\u0639\u064a\u0629\u060c \u0648\u0642\u0628\u0648\u0644 \u0623\u064a \u062d\u0627\u062c\u0629 \u0628\u062f\u0648\u0646 \u062f\u0644\u064a\u0644 \u0625\u0647\u0645\u0627\u0644. \u0648\u0627\u0644\u0648\u0633\u0637 \u0627\u0644\u0639\u0645\u0644\u064a \u0647\u0648 \u0627\u0644\u062d\u0643\u0645 \u0639\u0644\u0649 \u0645\u0642\u062f\u0627\u0631 \u0627\u0644\u062f\u0639\u0645 \u0627\u0644\u0644\u064a \u0644\u0644\u0627\u062f\u0639\u0627\u0621 \u0648\u0627\u0644\u062a\u0635\u0631\u0641 \u0639\u0644\u0649 \u0623\u0633\u0627\u0633\u0647." }]
+  },
+  defs:[{ t:"Proof", ar:"\u0628\u0631\u0647\u0627\u0646", en:"A demonstration that a conclusion must be true, as in mathematics." },
+    { t:"Probability of a theory", ar:"\u0627\u062d\u062a\u0645\u0627\u0644\u064a\u0629 \u0627\u0644\u0646\u0638\u0631\u064a\u0629", en:"How strongly the evidence supports a claim, short of proof." },
+    { t:"Model", ar:"\u0646\u0645\u0648\u0630\u062c", en:"A simplified representation used to reason about a system." },
+    { t:"Scientific method", ar:"\u0627\u0644\u0645\u0646\u0647\u062c \u0627\u0644\u0639\u0644\u0645\u064a", en:"The practices scientists use to test and revise claims." }],
+  eqs:[{ f:"evidence -> probability, not certainty", note:{ ar:"\u0627\u0644\u0623\u062f\u0644\u0629 \u0628\u062a\u062f\u064a \u0627\u062d\u062a\u0645\u0627\u0644 \u0645\u0634 \u064a\u0642\u064a\u0646." } },
+    { f:"model + prediction + test -> support", note:{ ar:"\u0627\u0644\u0646\u0645\u0648\u0630\u062c \u0648\u0627\u0644\u062a\u0648\u0642\u0639 \u0648\u0627\u0644\u0627\u062e\u062a\u0628\u0627\u0631 \u0628\u064a\u062f\u0639\u0645\u0648\u0627 \u0627\u0644\u0646\u0638\u0631\u064a\u0629." } }],
+  pr:[{ q:"Achinstein argues that scientists usually work with:", o:["strong evidence short of proof", "mathematical proof", "no evidence", "pure guesses"], a:0, x:"Proof is rare; evidence is normal." },
+    { q:"Maxwell method relied on:", o:["models, analogies and tested predictions", "one decisive experiment", "authority", "pure mathematics only"], a:0, x:"He reasoned with models and tests." },
+    { q:"The reasonable middle is to:", o:["judge how much support a claim has", "demand proof for everything", "accept everything", "ignore evidence"], a:0, x:"Weighing support is the practical standard." }]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
 PX.lectures['sh01'] = {
   id:'sh01', n:'S1', mins:12, yt:'https://www.youtube.com/watch?v=5Y3hS_ckeJE',
   t:{ en:'Money to Burn', ar:'\u062d\u0631\u0642 \u0627\u0644\u0646\u0642\u0648\u062f \u0628\u0623\u0645\u0627\u0646' },
@@ -91,34 +115,5 @@ PX.lectures['sh02'] = {
     { q:'What role does potassium chlorate play?', o:['Fuel','Oxidiser','Catalyst','Solvent'], a:1, x:'It supplies oxygen, so the sugar burns extremely fast.' },
     { q:'Why does the reaction look almost instant?', o:['The sweet is cold','Fuel and oxidiser are in direct contact','Water is added','The salt is a catalyst'], a:1, x:'Because the oxygen comes from inside the mixture, there is no waiting for air to reach the fuel.' },
     { q:'Which safety rule follows from this demo?', o:['Store oxidisers next to fuels','Keep oxidisers separate from fuels','Heat chlorate in a paper cup','Use sugar as an extinguisher'], a:1, x:'Oxidisers and fuels are stored apart because their contact can start a violent reaction.' }
-  ]
-};
-
-window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
-PX.lectures['sh03'] = {
-  id:'sh03', n:'S3', mins:11, yt:'https://www.youtube.com/watch?v=Y9y3Xb5ocp8',
-  t:{ en:"Midas' Magic", ar:'\u0633\u062d\u0631 \u0645\u064a\u062f\u0627\u0633: \u062a\u062d\u0648\u064a\u0644 \u0627\u0644\u0639\u0645\u0644\u0629' },
-  warn:{ en:'Demonstration only. It uses hot alkali and a zinc source. Both are corrosive: eye protection, gloves and ventilation are required, and it must not be repeated at home.',
-         ar:'\u0645\u0634\u0627\u0647\u062f\u0629 \u0641\u0642\u0637. \u0627\u0644\u062a\u062c\u0631\u0628\u0629 \u0641\u064a\u0647\u0627 \u0642\u0644\u0648\u064a \u0633\u0627\u062e\u0646 \u0648\u0645\u0635\u062f\u0631 \u0632\u0646\u0643\u060c \u0648\u0627\u0644\u0627\u062a\u0646\u064a\u0646 \u0643\u0627\u0648\u064a\u064a\u0646: \u0644\u0627\u0632\u0645 \u0648\u0627\u0642\u064a \u0639\u064a\u0646 \u0648\u0642\u0641\u0627\u0632\u0627\u062a \u0648\u062a\u0647\u0648\u064a\u0629\u060c \u0648\u0645\u0645\u0646\u0648\u0639 \u062a\u0643\u0631\u0627\u0631\u0647\u0627 \u0641\u064a \u0627\u0644\u0628\u064a\u062a.' },
-  s:{ en:[
-    { h:'What you see', p:'A copper coin turns silver, then gold, without any gold being used.' },
-    { h:'Why it works', p:'The coin is boiled in a solution that deposits a thin layer of zinc on its surface: the coin looks silver. Heating it then lets the zinc and copper diffuse into each other at the surface, forming brass, which is yellow. The colour change is an alloy, not a new element.' },
-    { h:'The chemistry to take away', p:'Colour in metals comes from their electron structure, and changing the mixture changes that structure. Alloying is the oldest materials technology there is: bronze and brass are copper with a second metal added.' }
-  ], ar:[
-    { h:'\u0627\u0644\u0644\u064a \u0628\u062a\u0634\u0648\u0641\u0647', p:'\u0639\u0645\u0644\u0629 \u0646\u062d\u0627\u0633\u064a\u0629 \u0628\u062a\u062a\u062d\u0648\u0644 \u0644\u0641\u0636\u064a\u0629 \u0648\u0628\u0639\u062f\u064a\u0646 \u0644\u0630\u0647\u0628\u064a\u0629\u060c \u0645\u0646 \u063a\u064a\u0631 \u0623\u064a \u0630\u0647\u0628.' },
-    { h:'\u0644\u064a\u0647 \u0628\u064a\u0634\u062a\u063a\u0644', p:'\u0627\u0644\u0639\u0645\u0644\u0629 \u0628\u062a\u062a\u063a\u0644\u064a \u0641\u064a \u0645\u062d\u0644\u0648\u0644 \u0628\u064a\u062a\u0631\u0633\u0651\u0628 \u0637\u0628\u0642\u0629 \u0631\u0642\u064a\u0642\u0629 \u0645\u0646 \u0627\u0644\u0632\u0646\u0643 \u0639\u0644\u0649 \u0633\u0637\u062d\u0647\u0627\u060c \u0641\u062a\u0628\u0627\u0646 \u0641\u0636\u064a\u0629. \u0628\u0639\u062f \u0643\u062f\u0647 \u0627\u0644\u062a\u0633\u062e\u064a\u0646 \u0628\u064a\u062e\u0644\u064a \u0627\u0644\u0632\u0646\u0643 \u0648\u0627\u0644\u0646\u062d\u0627\u0633 \u064a\u062a\u062f\u0627\u062e\u0644\u0648\u0627 \u0639\u0644\u0649 \u0627\u0644\u0633\u0637\u062d \u0648\u064a\u0643\u0648\u0651\u0646\u0648\u0627 \u0646\u062d\u0627\u0633 \u0623\u0635\u0641\u0631 (\u0628\u0631\u0627\u0633)\u060c \u0648\u0644\u0648\u0646\u0647 \u062f\u0647\u0628\u064a. \u062a\u063a\u064a\u0651\u0631 \u0627\u0644\u0644\u0648\u0646 \u0633\u0628\u064a\u0643\u0629\u060c \u0645\u0634 \u0639\u0646\u0635\u0631 \u062c\u062f\u064a\u062f.' },
-    { h:'\u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0621 \u0627\u0644\u0644\u064a \u062a\u0627\u062e\u062f\u0647\u0627 \u0645\u0639\u0627\u0643', p:'\u0644\u0648\u0646 \u0627\u0644\u0645\u0639\u0627\u062f\u0646 \u062c\u0627\u064a \u0645\u0646 \u062a\u0631\u0643\u064a\u0628 \u0625\u0644\u0643\u062a\u0631\u0648\u0646\u0627\u062a\u0647\u0627\u060c \u0648\u062a\u063a\u064a\u064a\u0631 \u0627\u0644\u062e\u0644\u064a\u0637 \u0628\u064a\u063a\u064a\u0651\u0631 \u0627\u0644\u062a\u0631\u0643\u064a\u0628 \u062f\u0647. \u0627\u0644\u0633\u0628\u0627\u0626\u0643 \u0623\u0642\u062f\u0645 \u062a\u0642\u0646\u064a\u0629 \u0645\u0648\u0627\u062f: \u0627\u0644\u0628\u0631\u0648\u0646\u0632 \u0648\u0627\u0644\u0646\u062d\u0627\u0633 \u0627\u0644\u0623\u0635\u0641\u0631 \u0647\u0645\u0627 \u0646\u062d\u0627\u0633 \u0645\u0636\u0627\u0641 \u0644\u0647 \u0645\u0639\u062f\u0646 \u062a\u0627\u0646\u064a.' }
-  ]},
-  defs:[
-    { t:'Alloy', ar:'\u0633\u0628\u064a\u0643\u0629', en:'A mixture of a metal with one or more other elements, made to change its properties.' },
-    { t:'Brass', ar:'\u0646\u062d\u0627\u0633 \u0623\u0635\u0641\u0631', en:'An alloy of copper and zinc; its colour depends on the zinc fraction.' },
-    { t:'Electroplating', ar:'\u0637\u0644\u0627\u0621 \u0643\u0647\u0631\u0628\u0627\u0626\u064a', en:'Depositing a thin metal layer on a surface using an electric current.' },
-    { t:'Diffusion', ar:'\u0627\u0646\u062a\u0634\u0627\u0631', en:'The slow mixing of atoms inside a solid when it is heated.' }
-  ],
-  eqs:[{ f:'Zn(s) + 4 OH- -> [Zn(OH)4]2- + 2 e-   (zinc dissolves in hot alkali)', note:{ en:'The dissolved zinc is what later plates onto the coin.', ar:'\u0627\u0644\u0632\u0646\u0643 \u0627\u0644\u0645\u0630\u0627\u0628 \u0647\u0648 \u0627\u0644\u0644\u064a \u0628\u064a\u062a\u0631\u0633\u0651\u0628 \u0628\u0639\u062f\u0647\u0627 \u0639\u0644\u0649 \u0627\u0644\u0639\u0645\u0644\u0629.' } }],
-  pr:[
-    { q:'Where does the gold colour come from?', o:['A thin layer of gold','Brass formed at the surface','Paint','Oxidation of copper only'], a:1, x:'Zinc diffuses into copper and forms brass, which looks gold.' },
-    { q:'The first step makes the coin look:', o:['Silver','Black','Green','Gold'], a:0, x:'A thin zinc layer is silver-grey.' },
-    { q:'The demonstration is best described as:', o:['Transmutation of elements','Formation of an alloy','A precipitation only','A combustion'], a:1, x:'No element changes; the surface becomes an alloy of copper and zinc.' }
   ]
 };
