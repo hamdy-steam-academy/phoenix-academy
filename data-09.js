@@ -1,3 +1,123 @@
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['st04'] = {
+  id:'st04', n:'S4', mins:11,
+  t:{ en:"How Does Science Really Work? The Myth of the Great Experiment", ar:"\u0643\u064a\u0641 \u064a\u0639\u0645\u0644 \u0627\u0644\u0639\u0644\u0645 \u0641\u0639\u0644\u064b\u0627\u061f \u0623\u0633\u0637\u0648\u0631\u0629 \u0627\u0644\u062a\u062c\u0631\u0628\u0629 \u0627\u0644\u0639\u0638\u064a\u0645\u0629" },
+  yt:'https://www.youtube.com/watch?v=ba1YKP28RKY',
+  s:{
+    en:[{ h:"The myth", p:"The popular story says one brilliant experiment overturns a theory overnight. Real science rarely works that way: single results are usually weak, and change comes from many studies pointing the same way." },
+      { h:"What actually changes minds", p:"Scientists change their view when evidence accumulates, when methods are repeated by others, and when a new explanation accounts for more of the data than the old one. A single surprising result is a prompt to check, not a verdict." },
+      { h:"Why the myth is harmful", p:"If people expect one experiment to settle everything, a single failed replication looks like fraud and a single positive result looks like proof. Both readings misread how evidence works." }],
+    ar:[{ h:"\u0627\u0644\u0623\u0633\u0637\u0648\u0631\u0629", p:"\u0627\u0644\u062d\u0643\u0627\u064a\u0629 \u0627\u0644\u0634\u0627\u0626\u0639\u0629 \u0628\u062a\u0642\u0648\u0644 \u0625\u0646 \u062a\u062c\u0631\u0628\u0629 \u0648\u0627\u062d\u062f\u0629 \u0639\u0628\u0642\u0631\u064a\u0629 \u0628\u062a\u0642\u0644\u0628 \u0646\u0638\u0631\u064a\u0629 \u0628\u064a\u0646 \u0644\u064a\u0644\u0629 \u0648\u0636\u062d\u0627\u0647\u0627. \u0627\u0644\u0639\u0644\u0645 \u0627\u0644\u062d\u0642\u064a\u0642\u064a \u0646\u0627\u062f\u0631\u064b\u0627 \u0645\u0627 \u0628\u064a\u0634\u062a\u063a\u0644 \u0643\u062f\u0647: \u0627\u0644\u0646\u062a\u064a\u062c\u0629 \u0627\u0644\u0648\u0627\u062d\u062f\u0629 \u0639\u0627\u062f\u0629 \u0636\u0639\u064a\u0641\u0629\u060c \u0648\u0627\u0644\u062a\u063a\u064a\u0651\u0631 \u0628\u064a\u064a\u062c\u064a \u0645\u0646 \u062f\u0631\u0627\u0633\u0627\u062a \u0643\u062a\u064a\u0631 \u0628\u062a\u0634\u064a\u0631 \u0644\u0646\u0641\u0633 \u0627\u0644\u0627\u062a\u062c\u0627\u0647." },
+      { h:"\u0625\u064a\u0647 \u0627\u0644\u0644\u064a \u0628\u064a\u063a\u064a\u0651\u0631 \u0627\u0644\u0631\u0623\u064a \u0641\u0639\u0644\u064b\u0627", p:"\u0627\u0644\u0639\u0644\u0645\u0627\u0621 \u0628\u064a\u063a\u064a\u0651\u0631\u0648\u0627 \u0631\u0623\u064a\u0647\u0645 \u0644\u0645\u0627 \u0627\u0644\u0623\u062f\u0644\u0629 \u062a\u062a\u0631\u0627\u0643\u0645\u060c \u0648\u0644\u0645\u0627 \u063a\u064a\u0631\u0647\u0645 \u064a\u0639\u064a\u062f\u0648\u0627 \u0627\u0644\u0637\u0631\u0642\u060c \u0648\u0644\u0645\u0627 \u062a\u0641\u0633\u064a\u0631 \u062c\u062f\u064a\u062f \u064a\u063a\u0637\u064a \u0628\u064a\u0627\u0646\u0627\u062a \u0623\u0643\u062a\u0631 \u0645\u0646 \u0627\u0644\u0642\u062f\u064a\u0645. \u0648\u0627\u0644\u0646\u062a\u064a\u062c\u0629 \u0627\u0644\u0645\u0641\u0627\u062c\u0626\u0629 \u0627\u0644\u0648\u0627\u062d\u062f\u0629 \u062f\u0639\u0648\u0629 \u0644\u0644\u062a\u062d\u0642\u0642 \u0645\u0634 \u062d\u0643\u0645 \u0646\u0647\u0627\u0626\u064a." },
+      { h:"\u0644\u064a\u0647 \u0627\u0644\u0623\u0633\u0637\u0648\u0631\u0629 \u0645\u0636\u0631\u0629", p:"\u0644\u0648 \u0627\u0644\u0646\u0627\u0633 \u0641\u0627\u0643\u0631\u0629 \u0625\u0646 \u062a\u062c\u0631\u0628\u0629 \u0648\u0627\u062d\u062f\u0629 \u0628\u062a\u062d\u0633\u0645 \u0643\u0644 \u062d\u0627\u062c\u0629\u060c \u0641\u0634\u0644 \u062a\u0643\u0631\u0627\u0631 \u0648\u0627\u062d\u062f \u0628\u064a\u0628\u0627\u0646 \u0643\u062a\u0632\u0648\u064a\u0631\u060c \u0648\u0646\u062a\u064a\u062c\u0629 \u0625\u064a\u062c\u0627\u0628\u064a\u0629 \u0648\u0627\u062d\u062f\u0629 \u0628\u062a\u0628\u0627\u0646 \u0643\u062f\u0644\u064a\u0644. \u0648\u0627\u0644\u0642\u0631\u0627\u0621\u062a\u064a\u0646 \u0628\u064a\u063a\u0644\u0637\u0648\u0627 \u0641\u064a \u0641\u0647\u0645 \u0627\u0644\u0623\u062f\u0644\u0629." }]
+  },
+  defs:[{ t:"Replication", ar:"\u062a\u0643\u0631\u0627\u0631", en:"Repeating a study to see whether the result holds." },
+    { t:"Evidence accumulation", ar:"\u062a\u0631\u0627\u0643\u0645 \u0627\u0644\u0623\u062f\u0644\u0629", en:"Many independent results pointing in the same direction." },
+    { t:"Theory change", ar:"\u062a\u063a\u064a\u0651\u0631 \u0627\u0644\u0646\u0638\u0631\u064a\u0627\u062a", en:"Replacing an explanation with one that fits more evidence." },
+    { t:"Outlier result", ar:"\u0646\u062a\u064a\u062c\u0629 \u0634\u0627\u0630\u0629", en:"A result that does not fit the existing pattern." }],
+  eqs:[{ f:"one result -> check; many results -> conclusion", note:{ ar:"\u0627\u0644\u0646\u062a\u064a\u062c\u0629 \u0627\u0644\u0648\u0627\u062d\u062f\u0629 \u0645\u0634 \u062d\u0643\u0645." } },
+    { f:"replication failure -> revise confidence, not accuse", note:{ ar:"\u0641\u0634\u0644 \u0627\u0644\u062a\u0643\u0631\u0627\u0631 \u0628\u064a\u0642\u0644\u0644 \u0627\u0644\u062b\u0642\u0629 \u0645\u0634 \u0628\u064a\u062b\u0628\u062a \u0627\u0644\u062a\u0632\u0648\u064a\u0631." } }],
+  pr:[{ q:"Real scientific change usually comes from:", o:["many studies pointing the same way", "a single opinion", "a popular book", "one perfect experiment"], a:0, x:"Accumulated evidence drives change." },
+    { q:"A single surprising result should be treated as:", o:["a law", "a fraud", "final proof", "a prompt to check"], a:3, x:"It needs replication first." },
+    { q:"A failed replication means:", o:["the original was certainly fake", "confidence should be revised", "the result is proven", "science is broken"], a:1, x:"Failure lowers confidence." }]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['st05'] = {
+  id:'st05', n:'S5', mins:11,
+  t:{ en:"Peer Review and the Quest for Truth", ar:"\u0645\u0631\u0627\u062c\u0639\u0629 \u0627\u0644\u0623\u0642\u0631\u0627\u0646 \u0648\u0627\u0644\u0628\u062d\u062b \u0639\u0646 \u0627\u0644\u062d\u0642\u064a\u0642\u0629" },
+  yt:'https://www.youtube.com/watch?v=qsgjKBvxnYA',
+  s:{
+    en:[{ h:"What peer review does", p:"Before publication, independent experts check whether the method is sound, the analysis is appropriate and the conclusions follow. It filters obvious problems, not fraud and not importance." },
+      { h:"What it cannot do", p:"Reviewers see a manuscript, not the raw data or the laboratory. They cannot rerun the experiment, and they are busy and human. A published paper is therefore checked, not certified true." },
+      { h:"After publication", p:"Post-publication review, replication and correction notices do most of the real quality control. A healthy field treats a paper as a claim to test, not as a settled fact." }],
+    ar:[{ h:"\u0627\u0644\u0645\u0631\u0627\u062c\u0639\u0629 \u0628\u062a\u0639\u0645\u0644 \u0625\u064a\u0647", p:"\u0642\u0628\u0644 \u0627\u0644\u0646\u0634\u0631\u060c \u062e\u0628\u0631\u0627\u0621 \u0645\u0633\u062a\u0642\u0644\u064a\u0646 \u0628\u064a\u0631\u0627\u062c\u0639\u0648\u0627 \u0625\u0630\u0627 \u0643\u0627\u0646\u062a \u0627\u0644\u0637\u0631\u064a\u0642\u0629 \u0633\u0644\u064a\u0645\u0629 \u0648\u0627\u0644\u062a\u062d\u0644\u064a\u0644 \u0645\u0646\u0627\u0633\u0628 \u0648\u0627\u0644\u0646\u062a\u0627\u0626\u062c \u0628\u062a\u062a\u0628\u0639 \u0645\u0646 \u0627\u0644\u0628\u064a\u0627\u0646\u0627\u062a. \u0648\u0647\u064a \u0628\u062a\u0641\u0644\u062a\u0631 \u0627\u0644\u0645\u0634\u0627\u0643\u0644 \u0627\u0644\u0648\u0627\u0636\u062d\u0629\u060c \u0645\u0634 \u0627\u0644\u062a\u0632\u0648\u064a\u0631 \u0648\u0644\u0627 \u0627\u0644\u0623\u0647\u0645\u064a\u0629." },
+      { h:"\u0645\u0634 \u0628\u062a\u0642\u062f\u0631 \u062a\u0639\u0645\u0644 \u0625\u064a\u0647", p:"\u0627\u0644\u0645\u0631\u0627\u062c\u0639\u064a\u0646 \u0628\u064a\u0634\u0648\u0641\u0648\u0627 \u0645\u0633\u0648\u062f\u0629\u060c \u0645\u0634 \u0627\u0644\u0628\u064a\u0627\u0646\u0627\u062a \u0627\u0644\u062e\u0627\u0645 \u0648\u0644\u0627 \u0627\u0644\u0645\u0639\u0645\u0644. \u0648\u0645\u0634 \u0628\u064a\u0642\u062f\u0631\u0648\u0627 \u064a\u0639\u064a\u062f\u0648\u0627 \u0627\u0644\u062a\u062c\u0631\u0628\u0629\u060c \u0648\u0647\u0645 \u0645\u0634\u063a\u0648\u0644\u064a\u0646 \u0648\u0628\u0634\u0631. \u0641\u0627\u0644\u0648\u0631\u0642\u0629 \u0627\u0644\u0645\u0646\u0634\u0648\u0631\u0629 \u0645\u062a\u062d\u0642\u0642\u0629 \u0645\u0646\u0647\u0627 \u0645\u0634 \u0645\u0635\u062f\u0642 \u0639\u0644\u064a\u0647\u0627." },
+      { h:"\u0628\u0639\u062f \u0627\u0644\u0646\u0634\u0631", p:"\u0627\u0644\u0645\u0631\u0627\u062c\u0639\u0629 \u0628\u0639\u062f \u0627\u0644\u0646\u0634\u0631 \u0648\u0627\u0644\u062a\u0643\u0631\u0627\u0631 \u0648\u0625\u0634\u0639\u0627\u0631\u0627\u062a \u0627\u0644\u062a\u0635\u062d\u064a\u062d \u0628\u062a\u0639\u0645\u0644 \u0645\u0639\u0638\u0645 \u0636\u0628\u0637 \u0627\u0644\u062c\u0648\u062f\u0629 \u0627\u0644\u062d\u0642\u064a\u0642\u064a. \u0648\u0627\u0644\u0645\u062c\u0627\u0644 \u0627\u0644\u0633\u0644\u064a\u0645 \u0628\u064a\u0639\u0627\u0645\u0644 \u0627\u0644\u0648\u0631\u0642\u0629 \u0643\u0627\u062f\u0639\u0627\u0621 \u0644\u0644\u0627\u062e\u062a\u0628\u0627\u0631 \u0645\u0634 \u0643\u062d\u0642\u064a\u0642\u0629 \u0645\u0633\u062a\u0642\u0631\u0629." }]
+  },
+  defs:[{ t:"Peer review", ar:"\u0645\u0631\u0627\u062c\u0639\u0629 \u0627\u0644\u0623\u0642\u0631\u0627\u0646", en:"Independent expert checking of a manuscript before publication." },
+    { t:"Preprint", ar:"\u0646\u0633\u062e\u0629 \u0623\u0648\u0644\u064a\u0629", en:"A paper shared publicly before peer review." },
+    { t:"Retraction", ar:"\u0633\u062d\u0628 \u0627\u0644\u0628\u062d\u062b", en:"Withdrawal of a published paper because its findings are unreliable." },
+    { t:"Post-publication review", ar:"\u0645\u0631\u0627\u062c\u0639\u0629 \u0628\u0639\u062f \u0627\u0644\u0646\u0634\u0631", en:"Critique and replication after a paper appears." }],
+  eqs:[{ f:"review -> filters obvious problems", note:{ ar:"\u0627\u0644\u0645\u0631\u0627\u062c\u0639\u0629 \u0628\u062a\u0641\u0644\u062a\u0631 \u0627\u0644\u0645\u0634\u0627\u0643\u0644 \u0627\u0644\u0648\u0627\u0636\u062d\u0629." } },
+    { f:"replication -> tests the claim", note:{ ar:"\u0627\u0644\u062a\u0643\u0631\u0627\u0631 \u0647\u0648 \u0627\u0644\u0644\u064a \u0628\u064a\u062e\u062a\u0628\u0631 \u0627\u0644\u0627\u062f\u0639\u0627\u0621." } }],
+  pr:[{ q:"Peer review mainly checks:", o:["whether the method and analysis are sound", "the author fame", "the writing style", "whether the topic is popular"], a:0, x:"It checks scientific soundness." },
+    { q:"A published paper is:", o:["free of bias", "never wrong", "guaranteed true", "a checked claim, not a proven fact"], a:3, x:"Publication is a filter, not proof." },
+    { q:"Retraction happens when:", o:["the author moves", "findings are shown to be unreliable", "the journal changes name", "a paper is old"], a:1, x:"Retraction follows unreliable findings." }]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['st06'] = {
+  id:'st06', n:'S6', mins:11,
+  t:{ en:"How Scientists Build Consensus", ar:"\u0643\u064a\u0641 \u064a\u0628\u0646\u064a \u0627\u0644\u0639\u0644\u0645\u0627\u0621 \u0627\u0644\u062a\u0648\u0627\u0641\u0642" },
+  yt:'https://www.youtube.com/watch?v=9wSAeV0xX0M',
+  s:{
+    en:[{ h:"Consensus is not a vote", p:"Scientific consensus is the state of evidence after many independent lines of work. It is not a show of hands, and it is not permanent: it holds until better evidence appears." },
+      { h:"How it forms", p:"Results are published, criticised, replicated and combined in reviews and meta-analyses. Consensus forms when independent researchers, using different methods, keep reaching the same conclusion." },
+      { h:"Why it is strong evidence", p:"A conclusion supported by many methods and many groups is harder to overturn than one person result. That is why consensus carries weight, and why a single dissenting study rarely overturns it." }],
+    ar:[{ h:"\u0627\u0644\u062a\u0648\u0627\u0641\u0642 \u0645\u0634 \u062a\u0635\u0648\u064a\u062a", p:"\u0627\u0644\u062a\u0648\u0627\u0641\u0642 \u0627\u0644\u0639\u0644\u0645\u064a \u0647\u0648 \u062d\u0627\u0644\u0629 \u0627\u0644\u0623\u062f\u0644\u0629 \u0628\u0639\u062f \u062e\u0637\u0648\u0637 \u0639\u0645\u0644 \u0645\u0633\u062a\u0642\u0644\u0629 \u0643\u062a\u064a\u0631. \u0648\u0647\u0648 \u0645\u0634 \u0631\u0641\u0639 \u0625\u064a\u062f\u064a\u0646\u060c \u0648\u0645\u0634 \u062f\u0627\u0626\u0645: \u0628\u064a\u0641\u0636\u0644 \u0644\u062d\u062f \u0645\u0627 \u062f\u0644\u064a\u0644 \u0623\u062d\u0633\u0646 \u064a\u0638\u0647\u0631." },
+      { h:"\u0628\u064a\u062a\u0643\u0648\u0651\u0646 \u0625\u0632\u0627\u064a", p:"\u0627\u0644\u0646\u062a\u0627\u064a\u062c \u0628\u062a\u062a\u0646\u0634\u0631 \u0648\u062a\u062a\u0646\u0642\u062f \u0648\u062a\u062a\u0643\u0631\u0631 \u0648\u062a\u062a\u062c\u0645\u0639 \u0641\u064a \u0645\u0631\u0627\u062c\u0639\u0627\u062a \u0648\u062a\u062d\u0644\u064a\u0644\u0627\u062a \u0628\u0639\u062f\u064a\u0629. \u0648\u0627\u0644\u062a\u0648\u0627\u0641\u0642 \u0628\u064a\u062a\u0643\u0648\u0651\u0646 \u0644\u0645\u0627 \u0628\u0627\u062d\u062b\u064a\u0646 \u0645\u0633\u062a\u0642\u0644\u064a\u0646 \u0628\u0637\u0631\u0642 \u0645\u062e\u062a\u0644\u0641\u0629 \u064a\u0648\u0635\u0644\u0648\u0627 \u0644\u0646\u0641\u0633 \u0627\u0644\u0646\u062a\u064a\u062c\u0629." },
+      { h:"\u0644\u064a\u0647 \u062f\u0644\u064a\u0644 \u0642\u0648\u064a", p:"\u0646\u062a\u064a\u062c\u0629 \u0645\u062f\u0639\u0648\u0645\u0629 \u0628\u0637\u0631\u0642 \u0643\u062a\u064a\u0631 \u0648\u0645\u062c\u0645\u0648\u0639\u0627\u062a \u0643\u062a\u064a\u0631 \u0623\u0635\u0639\u0628 \u0641\u064a \u0642\u0644\u0628\u0647\u0627 \u0645\u0646 \u0646\u062a\u064a\u062c\u0629 \u0634\u062e\u0635 \u0648\u0627\u062d\u062f. \u0648\u0639\u0634\u0627\u0646 \u0643\u062f\u0647 \u0627\u0644\u062a\u0648\u0627\u0641\u0642 \u0644\u0647 \u0648\u0632\u0646\u060c \u0648\u0639\u0634\u0627\u0646 \u0643\u062f\u0647 \u062f\u0631\u0627\u0633\u0629 \u0645\u0639\u0627\u0631\u0636\u0629 \u0648\u0627\u062d\u062f\u0629 \u0646\u0627\u062f\u0631\u064b\u0627 \u0645\u0627 \u0628\u062a\u0642\u0644\u0628\u0647." }]
+  },
+  defs:[{ t:"Scientific consensus", ar:"\u0627\u0644\u062a\u0648\u0627\u0641\u0642 \u0627\u0644\u0639\u0644\u0645\u064a", en:"The settled state of evidence after many independent studies." },
+    { t:"Meta-analysis", ar:"\u062a\u062d\u0644\u064a\u0644 \u0628\u0639\u062f\u064a", en:"A statistical combination of the results of many studies." },
+    { t:"Dissenting study", ar:"\u062f\u0631\u0627\u0633\u0629 \u0645\u0639\u0627\u0631\u0636\u0629", en:"A study whose results conflict with the consensus." },
+    { t:"Weight of evidence", ar:"\u0648\u0632\u0646 \u0627\u0644\u0623\u062f\u0644\u0629", en:"How much support a claim has across studies." }],
+  eqs:[{ f:"many independent methods + same conclusion -> consensus", note:{ ar:"\u0627\u0644\u062a\u0648\u0627\u0641\u0642 \u0645\u0646 \u0627\u0633\u062a\u0642\u0644\u0627\u0644 \u0627\u0644\u0637\u0631\u0642." } },
+    { f:"consensus is revisable, not permanent", note:{ ar:"\u0627\u0644\u062a\u0648\u0627\u0641\u0642 \u0642\u0627\u0628\u0644 \u0644\u0644\u0645\u0631\u0627\u062c\u0639\u0629." } }],
+  pr:[{ q:"Scientific consensus is:", o:["permanent", "a vote among scientists", "the state of evidence after many independent studies", "a single result"], a:2, x:"It reflects accumulated independent evidence." },
+    { q:"A meta-analysis combines:", o:["two experiments", "interviews", "opinions", "results of many studies"], a:3, x:"It pools study results statistically." },
+    { q:"One dissenting study usually:", o:["changes the law", "does not overturn consensus", "proves fraud", "ends the debate"], a:1, x:"Consensus needs more than one conflicting result." }]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['st07'] = {
+  id:'st07', n:'S7', mins:11,
+  t:{ en:"Evaluating Sources & Fact Checking", ar:"\u062a\u0642\u064a\u064a\u0645 \u0627\u0644\u0645\u0635\u0627\u062f\u0631 \u0648\u0627\u0644\u062a\u062d\u0642\u0642 \u0645\u0646 \u0627\u0644\u062d\u0642\u0627\u0626\u0642" },
+  yt:'https://www.youtube.com/watch?v=Fm0MpfKIs5w',
+  s:{
+    en:[{ h:"Start with the source", p:"Before judging a claim, ask who made it, what they gain, and whether they show their evidence. A claim repeated by many outlets is not more true if all of them copied one source." },
+      { h:"Trace to the original", p:"Find the primary source: the paper, the dataset, the official record. News reports often simplify or drop the caveats, and the original is where the numbers can be checked." },
+      { h:"Check the claim, not the vibe", p:"A claim can be true and badly written, or false and beautifully presented. Check the specific number or statement against the original, and record what you found so the check can be repeated." }],
+    ar:[{ h:"\u0627\u0628\u062f\u0623 \u0628\u0627\u0644\u0645\u0635\u062f\u0631", p:"\u0642\u0628\u0644 \u0645\u0627 \u062a\u062d\u0643\u0645 \u0639\u0644\u0649 \u0627\u062f\u0639\u0627\u0621\u060c \u0627\u0633\u0623\u0644 \u0645\u064a\u0646 \u0642\u0627\u0644\u0647\u060c \u0648\u0628\u064a\u0633\u062a\u0641\u064a\u062f \u0625\u064a\u0647\u060c \u0648\u0647\u0644 \u0628\u064a\u0639\u0631\u0636 \u0623\u062f\u0644\u062a\u0647. \u0648\u0627\u0644\u0627\u062f\u0639\u0627\u0621 \u0627\u0644\u0645\u0643\u0631\u0631 \u0641\u064a \u0648\u0633\u0627\u0626\u0644 \u0643\u062a\u064a\u0631 \u0645\u0634 \u0623\u0635\u062d \u0644\u0648 \u0643\u0644\u0647\u0645 \u0646\u0642\u0644\u0627\u0648\u0647 \u0645\u0646 \u0645\u0635\u062f\u0631 \u0648\u0627\u062d\u062f." },
+      { h:"\u0627\u0631\u062c\u0639 \u0644\u0644\u0623\u0635\u0644", p:"\u0644\u0627\u0642\u064a \u0627\u0644\u0645\u0635\u062f\u0631 \u0627\u0644\u0623\u0648\u0644\u064a: \u0627\u0644\u0648\u0631\u0642\u0629 \u0623\u0648 \u0627\u0644\u0628\u064a\u0627\u0646\u0627\u062a \u0623\u0648 \u0627\u0644\u0633\u062c\u0644 \u0627\u0644\u0631\u0633\u0645\u064a. \u0627\u0644\u062a\u0642\u0627\u0631\u064a\u0631 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629 \u063a\u0627\u0644\u0628\u064b\u0627 \u0628\u062a\u0628\u0633\u0651\u0637 \u0623\u0648 \u062a\u0634\u064a\u0644 \u0627\u0644\u062a\u062d\u0641\u0638\u0627\u062a\u060c \u0648\u0627\u0644\u0623\u0635\u0644 \u0647\u0648 \u0627\u0644\u0644\u064a \u062a\u062a\u0623\u0643\u062f \u0641\u064a\u0647 \u0645\u0646 \u0627\u0644\u0623\u0631\u0642\u0627\u0645." },
+      { h:"\u0627\u062a\u062d\u0642\u0642 \u0645\u0646 \u0627\u0644\u0627\u062f\u0639\u0627\u0621 \u0645\u0634 \u0645\u0646 \u0627\u0644\u0634\u0643\u0644", p:"\u0627\u0644\u0627\u062f\u0639\u0627\u0621 \u0645\u0645\u0643\u0646 \u064a\u0643\u0648\u0646 \u0635\u062d \u0648\u0645\u0643\u062a\u0648\u0628 \u0628\u0634\u0643\u0644 \u0633\u064a\u0626\u060c \u0623\u0648 \u063a\u0644\u0637 \u0648\u0645\u0642\u062f\u0645 \u0628\u0634\u0643\u0644 \u062c\u0645\u064a\u0644. \u0627\u062a\u062d\u0642\u0642 \u0645\u0646 \u0627\u0644\u0631\u0642\u0645 \u0623\u0648 \u0627\u0644\u062c\u0645\u0644\u0629 \u0628\u0627\u0644\u062a\u062d\u062f\u064a\u062f \u0645\u0646 \u0627\u0644\u0623\u0635\u0644\u060c \u0648\u0633\u062c\u0651\u0644 \u0627\u0644\u0644\u064a \u0644\u0642\u064a\u062a\u0647 \u0639\u0634\u0627\u0646 \u0627\u0644\u062a\u062d\u0642\u0642 \u064a\u062a\u0643\u0631\u0631." }]
+  },
+  defs:[{ t:"Primary source", ar:"\u0645\u0635\u062f\u0631 \u0623\u0648\u0644\u064a", en:"The original paper, dataset or record." },
+    { t:"Secondary source", ar:"\u0645\u0635\u062f\u0631 \u062b\u0627\u0646\u0648\u064a", en:"A report or summary that describes a primary source." },
+    { t:"Circular reporting", ar:"\u0646\u0642\u0644 \u062f\u0627\u0626\u0631\u064a", en:"Many outlets repeating one original claim as if independent." },
+    { t:"Fact check", ar:"\u062a\u062d\u0642\u0642 \u0645\u0646 \u0627\u0644\u062d\u0642\u0627\u0626\u0642", en:"Checking a specific claim against its original evidence." }],
+  eqs:[{ f:"claim -> primary source -> number checked", note:{ ar:"\u0645\u0633\u0627\u0631 \u0627\u0644\u062a\u062d\u0642\u0642." } },
+    { f:"many outlets copying one source != many sources", note:{ ar:"\u0627\u0644\u062a\u0643\u0631\u0627\u0631 \u0645\u0634 \u0627\u0633\u062a\u0642\u0644\u0627\u0644." } }],
+  pr:[{ q:"The best source to check a number is:", o:["a comment thread", "the primary source", "a popular video", "a summary blog"], a:1, x:"The original holds the data." },
+    { q:"Many outlets repeating one claim means:", o:["the claim is true", "the claim has one source", "the claim is false", "many independent checks exist"], a:1, x:"Repetition is not independence." },
+    { q:"A fact check should record:", o:["the author opinion", "only the conclusion", "what was checked and where", "the date of the video"], a:2, x:"Recording the check makes it repeatable." }]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['st08'] = {
+  id:'st08', n:'S8', mins:11,
+  t:{ en:"What Happens When Science Clashes with the Public?", ar:"\u0644\u0645\u0627 \u064a\u062a\u0635\u0627\u062f\u0645 \u0627\u0644\u0639\u0644\u0645 \u0645\u0639 \u0627\u0644\u062c\u0645\u0647\u0648\u0631" },
+  yt:'https://www.youtube.com/watch?v=NaMcw8_10Yg',
+  s:{
+    en:[{ h:"Why clashes happen", p:"Scientific evidence often conflicts with personal experience, values or economic interest. A person who doubts a finding is not automatically irrational; they may be weighing other things that matter to them." },
+      { h:"The deficit model fails", p:"Telling people the facts more loudly rarely changes minds. Trust, identity and the messenger matter, and a message from a distrusted source can harden the opposite view." },
+      { h:"What works better", p:"Listening first, answering the actual concern, being clear about uncertainty and admitting what is not known. Trust is built by consistency over time, not by a single convincing graph." }],
+    ar:[{ h:"\u0644\u064a\u0647 \u0627\u0644\u062a\u0635\u0627\u062f\u0645 \u0628\u064a\u062d\u0635\u0644", p:"\u0627\u0644\u0623\u062f\u0644\u0629 \u0627\u0644\u0639\u0644\u0645\u064a\u0629 \u0643\u062b\u064a\u0631 \u0628\u062a\u062a\u0635\u0627\u062f\u0645 \u0645\u0639 \u0627\u0644\u062e\u0628\u0631\u0629 \u0627\u0644\u0634\u062e\u0635\u064a\u0629 \u0623\u0648 \u0627\u0644\u0642\u064a\u0645 \u0623\u0648 \u0627\u0644\u0645\u0635\u0644\u062d\u0629 \u0627\u0644\u0627\u0642\u062a\u0635\u0627\u062f\u064a\u0629. \u0648\u0627\u0644\u0644\u064a \u0628\u064a\u0634\u0643 \u0641\u064a \u0646\u062a\u064a\u062c\u0629 \u0645\u0634 \u0628\u0627\u0644\u0636\u0631\u0648\u0631\u0629 \u063a\u064a\u0631 \u0639\u0642\u0644\u0627\u0646\u064a\u060c \u0645\u0645\u0643\u0646 \u064a\u0643\u0648\u0646 \u0628\u064a\u0648\u0632\u0646 \u062d\u0627\u062c\u0627\u062a \u062a\u0627\u0646\u064a\u0629 \u0645\u0647\u0645\u0629 \u0644\u0647." },
+      { h:"\u0646\u0645\u0648\u0630\u062c \u0627\u0644\u0646\u0642\u0635 \u0628\u064a\u0641\u0634\u0644", p:"\u0642\u0648\u0644 \u0627\u0644\u062d\u0642\u0627\u0626\u0642 \u0628\u0635\u0648\u062a \u0623\u0639\u0644\u0649 \u0646\u0627\u062f\u0631\u064b\u0627 \u0645\u0627 \u0628\u064a\u063a\u064a\u0651\u0631 \u0627\u0644\u0631\u0623\u064a. \u0627\u0644\u062b\u0642\u0629 \u0648\u0627\u0644\u0647\u0648\u064a\u0629 \u0648\u0645\u064a\u0646 \u0627\u0644\u0644\u064a \u0628\u064a\u0642\u0648\u0644 \u0645\u0647\u0645\u064a\u0646\u060c \u0648\u0627\u0644\u0631\u0633\u0627\u0644\u0629 \u0645\u0646 \u0645\u0635\u062f\u0631 \u063a\u064a\u0631 \u0645\u0648\u062b\u0648\u0642 \u0645\u0645\u0643\u0646 \u062a\u0635\u0644\u0651\u0628 \u0627\u0644\u0631\u0623\u064a \u0627\u0644\u0645\u0639\u0627\u0643\u0633." },
+      { h:"\u0625\u064a\u0647 \u0627\u0644\u0644\u064a \u0628\u064a\u0646\u0641\u0639 \u0623\u0643\u062a\u0631", p:"\u0627\u0644\u0625\u0646\u0635\u0627\u062a \u0627\u0644\u0623\u0648\u0644\u060c \u0648\u0627\u0644\u0631\u062f \u0639\u0644\u0649 \u0627\u0644\u0642\u0644\u0642 \u0627\u0644\u062d\u0642\u064a\u0642\u064a\u060c \u0648\u0627\u0644\u0648\u0636\u0648\u062d \u0639\u0646 \u0639\u062f\u0645 \u0627\u0644\u064a\u0642\u064a\u0646\u060c \u0648\u0627\u0644\u0627\u0639\u062a\u0631\u0627\u0641 \u0628\u0627\u0644\u0644\u064a \u0645\u0634 \u0645\u0639\u0631\u0648\u0641. \u0648\u0627\u0644\u062b\u0642\u0629 \u0628\u062a\u062a\u0628\u0646\u064a \u0628\u0627\u0644\u0627\u062a\u0633\u0627\u0642 \u0645\u0639 \u0627\u0644\u0648\u0642\u062a \u0645\u0634 \u0628\u0631\u0633\u0645 \u0628\u064a\u0627\u0646\u064a \u0648\u0627\u062d\u062f \u0645\u0642\u0646\u0639." }]
+  },
+  defs:[{ t:"Deficit model", ar:"\u0646\u0645\u0648\u0630\u062c \u0627\u0644\u0646\u0642\u0635", en:"The assumption that people disagree only because they lack facts." },
+    { t:"Trust", ar:"\u062b\u0642\u0629", en:"Willingness to rely on a source based on past consistency." },
+    { t:"Uncertainty", ar:"\u0639\u062f\u0645 \u064a\u0642\u064a\u0646", en:"The range within which a scientific answer is expected to lie." },
+    { t:"Framing", ar:"\u062a\u0623\u0637\u064a\u0631", en:"How a message is presented, which shapes how it is received." }],
+  eqs:[{ f:"more facts alone != more agreement", note:{ ar:"\u0627\u0644\u062d\u0642\u0627\u0626\u0642 \u0644\u0648\u062d\u062f\u0647\u0627 \u0645\u0634 \u0643\u0641\u0627\u064a\u0629." } },
+    { f:"trust + listening -> engagement", note:{ ar:"\u0627\u0644\u062b\u0642\u0629 \u0648\u0627\u0644\u0625\u0646\u0635\u0627\u062a \u0628\u064a\u0628\u0646\u0648\u0627 \u0627\u0644\u062a\u0641\u0627\u0639\u0644." } }],
+  pr:[{ q:"The deficit model assumes disagreement is caused by:", o:["bad values", "politics only", "lack of information", "poor memory"], a:2, x:"It assumes facts are missing." },
+    { q:"Repeating facts more loudly usually:", o:["creates consensus", "does not change minds", "always convinces", "ends debate"], a:1, x:"More facts alone rarely persuade." },
+    { q:"Trust in science is built by:", o:["consistency over time", "a single paper", "a loud voice", "one strong graph"], a:0, x:"Consistency builds trust." }]
+};
+
 window.PX = window.PX || {};
 PX.pdfmap = {'b01':'bio-b01.pdf',
 'b02':'bio-b02.pdf',
@@ -64,6 +184,10 @@ PX.pdfmap = {'b01':'bio-b01.pdf',
 'cm02':'chem-cm02.pdf',
 'cm03':'chem-cm03.pdf',
 'cm04':'chem-cm04.pdf',
+'cm05':'chem-cm05.pdf',
+'cm06':'chem-cm06.pdf',
+'cm07':'chem-cm07.pdf',
+'cm08':'chem-cm08.pdf',
 'l01':'math-01.pdf',
 'l02':'math-02.pdf',
 'l03':'math-03.pdf',
