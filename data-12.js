@@ -115,7 +115,7 @@ PX.lectures['sh03'] = {
     { t:'Electroplating', ar:'\u0637\u0644\u0627\u0621 \u0643\u0647\u0631\u0628\u0627\u0626\u064a', en:'Depositing a thin metal layer on a surface using an electric current.' },
     { t:'Diffusion', ar:'\u0627\u0646\u062a\u0634\u0627\u0631', en:'The slow mixing of atoms inside a solid when it is heated.' }
   ],
-  eqs:[{ f:'Zn(s) + 2 OH- -> [Zn(OH)4]2- + 2 e-   (zinc dissolves in hot alkali)', note:{ en:'The dissolved zinc is what later plates onto the coin.', ar:'\u0627\u0644\u0632\u0646\u0643 \u0627\u0644\u0645\u0630\u0627\u0628 \u0647\u0648 \u0627\u0644\u0644\u064a \u0628\u064a\u062a\u0631\u0633\u0651\u0628 \u0628\u0639\u062f\u0647\u0627 \u0639\u0644\u0649 \u0627\u0644\u0639\u0645\u0644\u0629.' } }],
+  eqs:[{ f:'Zn(s) + 4 OH- -> [Zn(OH)4]2- + 2 e-   (zinc dissolves in hot alkali)', note:{ en:'The dissolved zinc is what later plates onto the coin.', ar:'\u0627\u0644\u0632\u0646\u0643 \u0627\u0644\u0645\u0630\u0627\u0628 \u0647\u0648 \u0627\u0644\u0644\u064a \u0628\u064a\u062a\u0631\u0633\u0651\u0628 \u0628\u0639\u062f\u0647\u0627 \u0639\u0644\u0649 \u0627\u0644\u0639\u0645\u0644\u0629.' } }],
   pr:[
     { q:'Where does the gold colour come from?', o:['A thin layer of gold','Brass formed at the surface','Paint','Oxidation of copper only'], a:1, x:'Zinc diffuses into copper and forms brass, which looks gold.' },
     { q:'The first step makes the coin look:', o:['Silver','Black','Green','Gold'], a:0, x:'A thin zinc layer is silver-grey.' },
