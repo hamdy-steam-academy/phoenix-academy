@@ -99,7 +99,9 @@
     var k=parts[0]||'home', t=names[k];
     if(k==='lecture'){ var L=lec(parts[1]); if(L) t=L.t.en; else if(byId(parts[1])) t=title(byId(parts[1])).en; }
     if(k==='subject'){ var sj=subj(parts[1]); if(sj) t=sj.name.en; }
-    if(k==='set'||k==='exam'||k==='result') t='Assessment';
+    if(k==='set'||k==='exam') t='Assessment';
+    if(k==='result'){ var rr=(S.exams||{})[parts[1]]||null, en=(P.examNames||{})[parts[1]]||'';
+      t=rr? (parts[1]==='final'?'Final exam':'Midterm exam')+' \u2014 '+rr.score+'/'+rr.total : 'Assessment'; }
     document.title=(t? t+' \u00b7 ':'')+'Phoenix Academy';
     var d=document.querySelector('meta[property="og:title"]');
     if(d) d.setAttribute('content', (t||'Phoenix Academy')+' \u00b7 Phoenix Academy LMS');
