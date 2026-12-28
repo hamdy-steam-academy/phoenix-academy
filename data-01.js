@@ -33,8 +33,8 @@ PX.subjects = [
   },
   "glyph": "\u269b",
   "desc": {
-   "en": "Mechanics, waves, electricity and modern physics.",
-   "ar": "\u0627\u0644\u0645\u064a\u0643\u0627\u0646\u064a\u0643\u0627 \u0648\u0627\u0644\u0645\u0648\u062c\u0627\u062a \u0648\u0627\u0644\u0643\u0647\u0631\u0628\u0627\u0621 \u0648\u0627\u0644\u0641\u064a\u0632\u064a\u0627\u0621 \u0627\u0644\u062d\u062f\u064a\u062b\u0629."
+   "en": "Feynman\u2019s Messenger Lectures and MIT 22.01: gravitation, conservation laws, symmetry, uncertainty and the physics of radiation.",
+   "ar": "\u0645\u062d\u0627\u0636\u0631\u0627\u062a \u0641\u0627\u064a\u0646\u0645\u0627\u0646 \u0641\u064a \u0643\u0648\u0631\u0646\u064a\u0644 \u0648 MIT 22.01: \u0627\u0644\u062c\u0627\u0630\u0628\u064a\u0629\u060c \u0642\u0648\u0627\u0646\u064a\u0646 \u0627\u0644\u062d\u0641\u0638\u060c \u0627\u0644\u062a\u0645\u0627\u062b\u0644\u060c \u0639\u062f\u0645 \u0627\u0644\u064a\u0642\u064a\u0646\u060c \u0648\u0641\u064a\u0632\u064a\u0627\u0621 \u0627\u0644\u0625\u0634\u0639\u0627\u0639."
   }
  },
  {
@@ -1375,7 +1375,7 @@ PX.plan = {
    "id": "sh01",
    "n": "S1",
    "sub": "lab",
-   "pre": "cm36",
+   "pre": "ch01",
    "mins": 12,
    "track": "magic",
    "yt": "https://www.youtube.com/watch?v=5Y3hS_ckeJE",
@@ -4300,7 +4300,7 @@ PX.plan = {
    }
   },
   {
-   "id": "cm36",
+   "id": "ch01",
    "n": "M36",
    "sub": "chem",
    "pre": "cm35",
@@ -4388,15 +4388,11 @@ PX.goals = [
   },
   "evidence": {
    "ar": [
-    "\u0645\u0634\u0631\u0648\u0639 \u0631\u0648\u0628\u0648\u062a EV3 \u0645\u0648\u062b\u0651\u0642 \u0628\u0627\u0644\u0643\u0648\u062f \u0648\u0627\u0644\u0635\u0648\u0631",
-    "\u0645\u0634\u0631\u0648\u0639 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a \u0648\u0627\u062d\u062f \u0645\u0646 \u0627\u0644\u0641\u0643\u0631\u0629 \u0644\u0644\u062a\u0634\u063a\u064a\u0644",
-    "\u0645\u0644\u0641 \u0625\u0646\u062c\u0627\u0632 \u064a\u062c\u0645\u0639 \u0627\u0644\u0627\u062a\u0646\u064a\u0646 + \u062a\u0642\u0631\u064a\u0631 \u062a\u062c\u0631\u0628\u0629 \u0645\u0648\u062b\u0651\u0642",
+    "\u0645\u0644\u0641 \u0625\u0646\u062c\u0627\u0632 \u0641\u064a\u0647 \u062a\u0642\u0631\u064a\u0631 \u062a\u062c\u0631\u0628\u0629 \u0645\u0648\u062b\u0651\u0642 + \u0645\u0634\u0631\u0648\u0639 \u0645\u0628\u0646\u064a \u0628\u062e\u0637\u0648\u0627\u062a\u0647",
     "\u0627\u0645\u062a\u062d\u0627\u0646 \u0625\u062a\u0642\u0627\u0646 \u0627\u0644\u0631\u064a\u0627\u0636\u064a\u0627\u062a"
    ],
    "en": [
-    "A documented EV3 robot project with code and photos",
-    "One AI project taken from idea to working build",
-    "A portfolio that holds both",
+    "A portfolio with one documented experiment report and one built project",
     "Mathematics mastery exam"
    ]
   }
