@@ -22,8 +22,8 @@
     idx=[];
     (P.plan.units||[]).forEach(function(u){
       var sj=(P.subjects||[]).filter(function(s){ return s.id===u.sub; })[0]||{name:{}};
-      idx.push({ k:'unit', id:u.id, sub:u.sub, t:u.t.en+' '+(u.t.ar||''), label:u.t.ar||u.t.en, sub2:u.t.en, meta:(sj.name&&sj.name.ar)||'' });
       var L=(P.lectures||{})[u.id];
+      if(!L) idx.push({ k:'unit', id:u.id, sub:u.sub, t:u.t.en+' '+(u.t.ar||''), label:u.t.ar||u.t.en, sub2:u.t.en, meta:(sj.name&&sj.name.ar)||'' });
       if(L){
         var body=[];
         (L.s&&L.s.en||[]).forEach(function(b){ body.push(b.h+' '+b.p); });
@@ -51,7 +51,9 @@
       if(hitAll) out.push({ it:it, score:score });
     });
     out.sort(function(a,b){ return b.score-a.score; });
-    return out.slice(0,40).map(function(x){ return x.it; });
+    var seen={}, uniq=[];
+    out.forEach(function(x){ var key=x.it.k+'|'+x.it.id+'|'+x.it.label; if(seen[key]) return; seen[key]=1; uniq.push(x.it); });
+    return uniq.slice(0,40);
   }
 
   P.viewSearch=function(){
