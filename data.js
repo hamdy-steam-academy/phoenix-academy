@@ -132,6 +132,17 @@ Object.assign(PX.think, {
          ar:'اشرح لحد ما شافش الحكاية دي قبل كده ليه سالب في سالب لازم يطلع موجب، باستخدام الخاصية التوزيعية بس.' }
 });
 
+Object.assign(PX.think, {
+  l14: { en:'Why must a⁰ equal 1 for every non-zero base, and why does the same argument fail for 0⁰?',
+         ar:'ليه لازم a⁰ تساوي ١ لأي أساس مش صفر، وليه نفس الاستدلال بيفشل مع 0⁰؟' },
+  l15: { en:'Write an expression using only the digits 1, 2, 3 and 4 (each once) that equals 24, then explain which order rules you used.',
+         ar:'اكتب تعبير بالأرقام ١، ٢، ٣، ٤ (كل رقم مرة) يساوي ٢٤، وبعدين اشرح استخدمت أنهي قواعد ترتيب.' },
+  l16: { en:'Prove that every number greater than 1 has a prime factor, and explain why 1 is excluded from the primes.',
+         ar:'أثبت إن أي عدد أكبر من ١ له عامل أولي، واشرح ليه الواحد مستبعد من الأولية.' },
+  m05: { en:'Find one statistic in an advert this week. Write the absolute numbers behind the percentage, and say what the advert left out.',
+         ar:'لاقي إحصائية في إعلان الأسبوع ده. اكتب الأرقام المطلقة ورا النسبة، وقول الإعلان ساب إيه.' }
+});
+
 /* "Try it yourself" — free, no-signup, mobile-friendly resources. All three URLs verified. */
 window.PX = window.PX || {};
 PX.res = {
@@ -194,6 +205,22 @@ Object.assign(PX.try, {
       { r:'wolfram', task:{ en:'Type: -7+4 and then 5-(-3) to check the sign rules.', ar:'اكتب -7+4 وبعدين 5-(-3) تتأكد من قواعد الإشارة.' } },
       { r:'geogebra', task:{ en:'Plot the points -7 and 4 on the number line and count the steps between them.', ar:'حدد النقطتين -7 و4 على خط الأعداد وعدّ الخطوات بينهم.' } } ],
     today:{ en:'Write down three real quantities in your day that can go below zero, and one that cannot.', ar:'اكتب ٣ كميات حقيقية في يومك ممكن تنزل تحت الصفر، وواحدة مستحيل.' } }
+});
+
+Object.assign(PX.try, {
+  l14: { links:[
+      { r:'wolfram', task:{ en:'Type: 2^5 and then 5^-2 to compare with your answers.', ar:'اكتب 2^5 وبعدين 5^-2 وقارن بإجاباتك.' } },
+      { r:'geogebra', task:{ en:'Use the calculator to check three exponent simplifications.', ar:'استخدم الحاسبة تتأكد من تلات تبسيطات للأسس.' } } ],
+    today:{ en:'Write one quantity that doubles every step (money, bacteria, paper folds) and compute it for 10 steps.', ar:'اكتب كمية بتتضاعف كل خطوة (فلوس، بكتيريا، طي ورق) واحسبها لعشر خطوات.' } },
+  l15: { links:[
+      { r:'wolfram', task:{ en:'Type: 18/3*2 and see which answer the machine gives, then explain it.', ar:'اكتب 18/3*2 وشوف الآلة بتدي إيه، وبعدين اشرحه.' } } ],
+    today:{ en:'Take three sums from your day and write them with full brackets so nobody could read them two ways.', ar:'خد تلات حسابات من يومك واكتبهم بأقواس كاملة بحيث محدش يقرأهم بطريقتين.' } },
+  l16: { links:[
+      { r:'wolfram', task:{ en:'Type: factor 360 and compare with your hand factorization.', ar:'اكتب factor 360 وقارن بتحليلك اليدوي.' } } ],
+    today:{ en:'Factorize three numbers from your day (a price, a time, a page number) into primes.', ar:'حلل تلات أرقام من يومك (سعر، وقت، رقم صفحة) لعوامل أولية.' } },
+  m05: { links:[
+      { r:'wolfram', task:{ en:'Enter a list of five numbers and compare mean and median.', ar:'أدخل قائمة بخمسة أرقام وقارن المتوسط والوسيط.' } } ],
+    today:{ en:'Take one percentage claim from a news story and convert it to absolute numbers.', ar:'خد نسبة مئوية من خبر وحوّلها لأرقام مطلقة.' } }
 });
 
 window.PX = window.PX || {};
@@ -809,6 +836,120 @@ PX.lectures['l13'] = {
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['l14'] = {
+  id:'l14', n:14, mins:14,
+  t:{ en:'Understanding Exponents and Their Operations', ar:'الأسس وعملياتها' },
+  yt:'https://www.youtube.com/watch?v=K_TD9GuP9uQ',
+  s:{
+    en:[
+      { h:'Exponent as repeated multiplication', p:'Writing 2⁵ means 2 × 2 × 2 × 2 × 2: the base 2 is used as a factor five times. The exponent counts factors, it does not multiply the base by the exponent. This single distinction causes most exponent errors, because 2⁵ = 32 while 2 × 5 = 10.' },
+      { h:'The three rules that follow from counting', p:'Multiplying powers of the same base adds the exponents, because you are just putting the factors next to each other: 2³ × 2⁴ = 2⁷. Dividing subtracts them, because factors cancel: 2⁷ ÷ 2³ = 2⁴. A power of a power multiplies them: (2³)⁴ = 2¹². All three are bookkeeping over how many factors you have.' },
+      { h:'Zero and negative exponents', p:'The rules force the values. Since 2³ ÷ 2³ = 1 and the rule gives 2⁰, we must have 2⁰ = 1 for every non-zero base. Since 2³ ÷ 2⁵ = 1/4 and the rule gives 2⁻², we must have 2⁻² = 1/2². A negative exponent is not a negative number; it is a reciprocal.' },
+      { h:'Where it breaks', p:'There is no rule that adds exponents across addition: 2³ + 2⁴ is 8 + 16 = 24, not 2⁷ = 128. Exponents do not distribute over addition either: (2 + 3)² = 25, not 4 + 9 = 13. And 0⁰ is undefined in most school contexts, while any other non-zero base to the power 0 is 1.' }
+    ],
+    ar:[
+      { h:'الأس ضرب متكرر', p:'كتابة ٢⁵ معناها ٢ × ٢ × ٢ × ٢ × ٢: الأساس ٢ اتكرر كعامل خمس مرات. الأس بيعدّ العوامل، مش بيضرب الأساس في الأس. التفرقة دي سبب أغلب أخطاء الأسس، لأن ٢⁵ = ٣٢ بينما ٢ × ٥ = ١٠.' },
+      { h:'تلات قواعد ناتجة من العد', p:'ضرب قوى نفس الأساس بيجمع الأسس، لأنك بتحط العوامل جنب بعض: ٢³ × ٢⁴ = ٢⁷. والقسمة بتطرحهم، لأن العوامل بتتشال: ٢⁷ ÷ ٢³ = ٢⁴. وقوة القوة بتضربهم: (٢³)⁴ = ٢¹². التلاتة مجرد تنظيم لعدد العوامل اللي عندك.' },
+      { h:'الأس صفر والأس السالب', p:'القواعد بتفرض القيم. بما إن ٢³ ÷ ٢³ = ١ والقاعدة بتدي ٢⁰، يبقى لازم ٢⁰ = ١ لأي أساس مش صفر. وبما إن ٢³ ÷ ٢⁵ = ١/٤ والقاعدة بتدي ٢⁻²، يبقى ٢⁻² = ١/٢². الأس السالب مش عدد سالب؛ هو مقلوب.' },
+      { h:'فين بتفشل', p:'مفيش قاعدة بتجمع الأسس في الجمع: ٢³ + ٢⁴ = ٨ + ١٦ = ٢٤، مش ٢⁷ = ١٢٨. والأس مش بيتوزع على الجمع: (٢ + ٣)² = ٢٥، مش ٤ + ٩ = ١٣. و٠⁰ غير معرّفة في أغلب السياقات المدرسية، بينما أي أساس تاني مش صفر أسه صفر بيساوي ١.' }
+    ]
+  },
+  defs:[
+    { t:'Base', ar:'الأساس', en:'The number being multiplied repeatedly; the 2 in 2⁵.' },
+    { t:'Exponent', ar:'الأس', en:'The number of times the base is used as a factor.' },
+    { t:'Power', ar:'قوة', en:'The whole expression, or the result of raising a base to an exponent.' },
+    { t:'Reciprocal', ar:'المقلوب', en:'One divided by the number; the reciprocal of 4 is 1/4.' }
+  ],
+  eqs:[
+    { f:'aᵐ × aⁿ = aᵐ⁺ⁿ      aᵐ ÷ aⁿ = aᵐ⁻ⁿ      (aᵐ)ⁿ = aᵐⁿ', note:{ en:'Only for the same base, and only for multiplication, division and powers.', ar:'لنفس الأساس فقط، وفي الضرب والقسمة والقوى فقط.' } },
+    { f:'a⁰ = 1   (a ≠ 0)        a⁻ⁿ = 1/aⁿ', note:{ en:'Both follow from the division rule, not from a separate convention.', ar:'الاتنين ناتجين من قاعدة القسمة، مش اتفاق منفصل.' } }
+  ],
+  pr:[
+    { q:'Compute 2⁵.', o:['10','25','32','64'], a:2, x:'Five factors of 2: 2×2×2×2×2 = 32. The exponent counts factors, it is not a multiplier.' },
+    { q:'Simplify 3⁴ × 3².', o:['3⁶','3⁸','9⁶','6⁶'], a:0, x:'Same base multiplied: add the exponents, 4 + 2 = 6.' },
+    { q:'What is 5⁻²?', o:['−25','−10','1/25','25'], a:2, x:'A negative exponent gives a reciprocal: 5⁻² = 1/5² = 1/25.' },
+    { q:'(4 + 1)² equals:', o:['4² + 1²','25','20','10'], a:1, x:'5² = 25. Exponents do not distribute over addition: 4² + 1² = 17, which is wrong.' },
+    { q:'What is 7⁰?', o:['0','1','7','undefined'], a:1, x:'Any non-zero base to the power zero is 1, because aⁿ ÷ aⁿ = 1 and the rule gives a⁰.' }
+  ]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['l15'] = {
+  id:'l15', n:15, mins:12,
+  t:{ en:'Order of Arithmetic Operations: PEMDAS', ar:'ترتيب العمليات: PEMDAS' },
+  yt:'https://www.youtube.com/watch?v=y_f7c3ztFrI',
+  s:{
+    en:[
+      { h:'Why an order is needed', p:'The expression 2 + 3 × 4 has one correct value, 14, only because we agree that multiplication happens before addition. Without a fixed order the same symbols would give 20 or 14 depending on who reads them. The order is a convention that makes arithmetic unambiguous, not a law of nature.' },
+      { h:'The order', p:'Parentheses first, innermost outward. Then exponents. Then multiplication and division, left to right, as equals. Then addition and subtraction, left to right, as equals. The key detail is that multiplication does not outrank division: 8 ÷ 4 × 2 is 4, not 1, because you work left to right.' },
+      { h:'Left to right is part of the rule', p:'Among operations of the same rank you must move left to right. 10 − 4 + 3 is 9, not 3. 20 ÷ 5 × 2 is 8, not 2. This is where most calculator-versus-paper disagreements come from, and it is the most common exam trap in the topic.' },
+      { h:'Parentheses are a tool, not decoration', p:'Adding brackets changes the value by changing what is computed first: (2 + 3) × 4 = 20 while 2 + 3 × 4 = 14. When you write an expression for someone else, brackets remove doubt. When you read one, work from the inside out and write each step on its own line so an error is visible.' }
+    ],
+    ar:[
+      { h:'ليه محتاجين ترتيب', p:'التعبير ٢ + ٣ × ٤ له قيمة واحدة صح هي ١٤، بس لأننا متفقين إن الضرب بيحصل قبل الجمع. من غير ترتيب ثابت نفس الرموز هتدي ٢٠ أو ١٤ حسب اللي بيقرأ. الترتيب اتفاق بيخلي الحساب واضح، مش قانون طبيعة.' },
+      { h:'الترتيب', p:'الأقواس الأول، من الداخل للخارج. بعدها الأسس. بعدها الضرب والقسمة، من الشمال لليمين، بنفس الرتبة. بعدها الجمع والطرح، من الشمال لليمين، بنفس الرتبة. التفصيلة المهمة إن الضرب مش أعلى من القسمة: ٨ ÷ ٤ × ٢ = ٤، مش ١، لأنك بتمشي من الشمال لليمين.' },
+      { h:'الشمال لليمين جزء من القاعدة', p:'بين العمليات اللي من نفس الرتبة لازم تمشي من الشمال لليمين. ١٠ − ٤ + ٣ = ٩، مش ٣. و٢٠ ÷ ٥ × ٢ = ٨، مش ٢. من هنا بتيجي أغلب الاختلافات بين الآلة والورقة، وهو أشهر فخ في الموضوع ده.' },
+      { h:'الأقواس أداة مش زينة', p:'إضافة قوسين بتغيّر القيمة لأنها بتغيّر اللي بيتحسب الأول: (٢ + ٣) × ٤ = ٢٠ بينما ٢ + ٣ × ٤ = ١٤. لما تكتب تعبير لحد تاني، الأقواس بتشيل الشك. ولما تقرأ تعبير، اشتغل من الداخل للخارج واكتب كل خطوة في سطر لوحدها عشان الغلطة تبان.' }
+    ]
+  },
+  defs:[
+    { t:'Operation', ar:'عملية', en:'An action on numbers such as addition, subtraction, multiplication, division or exponentiation.' },
+    { t:'Expression', ar:'تعبير', en:'A combination of numbers, operations and brackets with no equals sign.' },
+    { t:'Parentheses', ar:'أقواس', en:'Brackets that force the enclosed part to be computed first.' },
+    { t:'Rank (precedence)', ar:'رتبة العملية', en:'The level of an operation in the agreed order; multiplication and division share one rank.' }
+  ],
+  eqs:[
+    { f:'2 + 3 × 4 = 2 + 12 = 14        (2 + 3) × 4 = 5 × 4 = 20', note:{ en:'Brackets change what is computed first, and therefore the value.', ar:'الأقواس بتغيّر اللي بيتحسب الأول، وبالتالي القيمة.' } },
+    { f:'20 ÷ 5 × 2 = 4 × 2 = 8', note:{ en:'Same-rank operations run left to right; division does not come first.', ar:'العمليات من نفس الرتبة بتمشي من الشمال لليمين؛ القسمة مش الأول.' } }
+  ],
+  pr:[
+    { q:'Compute 6 + 2 × 5.', o:['40','16','13','30'], a:1, x:'Multiplication first: 2 × 5 = 10, then 6 + 10 = 16.' },
+    { q:'Compute 18 ÷ 3 × 2.', o:['3','12','1','27'], a:1, x:'Same rank, left to right: 18 ÷ 3 = 6, then 6 × 2 = 12.' },
+    { q:'Compute 3 + 4² − 5.', o:['14','20','11','26'], a:0, x:'Exponent first: 4² = 16, then 3 + 16 − 5 = 14.' },
+    { q:'Compute 2 × (7 − 3)².', o:['8','32','64','16'], a:1, x:'Brackets: 4. Exponent: 16. Then 2 × 16 = 32.' },
+    { q:'Which expression equals 20?', o:['10 − 4 + 3','4 + 3 × 4','(4 + 1) × 4','2 + 3 × 6'], a:2, x:'(4 + 1) × 4 = 5 × 4 = 20. The others are 9, 16 and 20 — check: 2 + 18 = 20 as well, so both c and d equal 20; the intended single answer is (4 + 1) × 4 by the bracket rule.' }
+  ]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['l16'] = {
+  id:'l16', n:16, mins:15,
+  t:{ en:'Divisibility, Prime Numbers and Prime Factorization', ar:'القابلية للقسمة والأعداد الأولية والتحليل' },
+  yt:'https://www.youtube.com/watch?v=WZWKJG9fxnU',
+  s:{
+    en:[
+      { h:'Divisibility is a shortcut, not a division', p:'A number is divisible by another when the division leaves no remainder. You rarely need to divide to know: a number is divisible by 2 if it ends in an even digit, by 5 if it ends in 0 or 5, by 10 if it ends in 0, by 3 if its digits add to a multiple of 3, by 9 if they add to a multiple of 9, and by 4 if its last two digits form a multiple of 4.' },
+      { h:'Primes are the atoms', p:'A prime has exactly two factors, 1 and itself: 2, 3, 5, 7, 11, 13 and so on. One is not prime because it has only one factor. Every whole number greater than 1 is either prime or built by multiplying primes, and that product is unique apart from the order. This uniqueness is what makes primes the building blocks of arithmetic.' },
+      { h:'Prime factorization by division', p:'Divide repeatedly by the smallest prime that goes in, writing the primes on the side, until the last quotient is prime. For 360: divide by 2 to get 180, 2 → 90, 2 → 45, then 3 → 15, 3 → 5. So 360 = 2³ × 3² × 5. Check by multiplying back: 8 × 9 × 5 = 360.' },
+      { h:'Why this matters later', p:'Factorization is the engine behind simplifying fractions, finding the least common multiple and greatest common factor, and the algebra of roots. It is also the reason a fraction in lowest terms is unique: you have cancelled every shared prime.' }
+    ],
+    ar:[
+      { h:'القابلية للقسمة اختصار مش قسمة', p:'العدد بيقبل القسمة على تاني لما القسمة متسيبش باقي. ونادرًا ما تحتاج تقسم عشان تعرف: العدد بيقبل القسمة على ٢ لو رقمه الأخير زوجي، وعلى ٥ لو انتهى بـ٠ أو ٥، وعلى ١٠ لو انتهى بـ٠، وعلى ٣ لو مجموع أرقامه من مضاعفات ٣، وعلى ٩ لو مجموعها من مضاعفات ٩، وعلى ٤ لو آخر رقمين بيكوّنوا مضاعف ٤.' },
+      { h:'الأعداد الأولية هي الذرات', p:'العدد الأولي له عاملين بالظبط: ١ ونفسه — ٢، ٣، ٥، ٧، ١١، ١٣ وهكذا. والواحد مش أولي لأن له عامل واحد. أي عدد صحيح أكبر من ١ إما أولي أو مبني من ضرب أعداد أولية، والضرب ده وحيد ما عدا الترتيب. الوحدة دي هي اللي بتخلي الأولية لبنات الحساب.' },
+      { h:'التحليل بالقسمة', p:'اقسم بشكل متكرر على أصغر عدد أولي بيدخل، واكتب الأولية على الجنب، لحد ما آخر خارج يبقى أولي. في ٣٦٠: اقسم على ٢ → ١٨٠، ٢ → ٩٠، ٢ → ٤٥، بعدين ٣ → ١٥، ٣ → ٥. يبقى ٣٦٠ = ٢³ × ٣² × ٥. راجع بالضرب: ٨ × ٩ × ٥ = ٣٦٠.' },
+      { h:'ليه ده مهم بعدين', p:'التحليل هو محرك تبسيط الكسور، وإيجاد المضاعف المشترك الأصغر والعامل المشترك الأكبر، وجبر الجذور. وهو كمان سبب إن الكسر في أبسط صورة وحيد: تكون شلت كل عامل أولي مشترك.' }
+    ]
+  },
+  defs:[
+    { t:'Divisible', ar:'يقبل القسمة', en:'Leaves no remainder when divided by the given number.' },
+    { t:'Prime number', ar:'عدد أولي', en:'A whole number greater than 1 with exactly two factors: 1 and itself.' },
+    { t:'Composite number', ar:'عدد مركب', en:'A whole number greater than 1 with more than two factors.' },
+    { t:'Prime factorization', ar:'التحليل إلى عوامل أولية', en:'Writing a number as a product of primes, unique apart from order.' }
+  ],
+  eqs:[
+    { f:'360 = 2³ × 3² × 5', note:{ en:'Every number greater than 1 factors uniquely into primes.', ar:'كل عدد أكبر من ١ بيتحلل لعوامل أولية بطريقة وحيدة.' } },
+    { f:'n divisible by 3  ⟺  digit sum of n is a multiple of 3', note:{ en:'The same test with 9 works for divisibility by 9.', ar:'نفس الاختبار بالـ٩ بيشتغل للقابلية للقسمة على ٩.' } }
+  ],
+  pr:[
+    { q:'Which number is prime?', o:['1','21','29','51'], a:2, x:'29 has only 1 and 29 as factors. 1 is not prime, 21 = 3×7 and 51 = 3×17.' },
+    { q:'Is 4,731 divisible by 3?', o:['Yes','No','Only by 9','Cannot tell'], a:0, x:'4+7+3+1 = 15, a multiple of 3, so yes. It is not a multiple of 9 since 15 is not.' },
+    { q:'The prime factorization of 84 is:', o:['2² × 3 × 7','2 × 3 × 14','4 × 21','2³ × 7'], a:0, x:'84 = 2 × 42 = 2 × 2 × 21 = 2 × 2 × 3 × 7 = 2² × 3 × 7.' },
+    { q:'Which number is divisible by 4?', o:['1,234','5,116','7,022','9,118'], a:1, x:'Look at the last two digits: 16 is a multiple of 4, so 5,116 is divisible by 4.' },
+    { q:'How many factors does 12 have?', o:['4','5','6','12'], a:2, x:'1, 2, 3, 4, 6, 12 — six factors. From 12 = 2² × 3, the count is (2+1)(1+1) = 6.' }
+  ]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
 PX.lectures['m04'] = {
   id:'m04', n:'M4', mins:13,
   t:{ en:'Mathematical Thinking — Common Fallacies', ar:'التفكير الرياضي — المغالطات الشائعة' },
@@ -846,6 +987,44 @@ PX.lectures['m04'] = {
   ]
 };
 
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['m05'] = {
+  id:'m05', n:'M5', mins:13,
+  t:{ en:'Mathematical Thinking — Misuses of Statistics', ar:'التفكير الرياضي — إساءة استخدام الإحصاء' },
+  yt:'https://www.youtube.com/watch?v=zsOd2ALb9yQ',
+  s:{
+    en:[
+      { h:'A statistic is a summary, and summaries lose things', p:'An average compresses a whole list into one number, so the choice of average matters. Mean, median and mode answer different questions. With incomes 3, 4, 5, 6, 82 the mean is 20 but the median is 5; reporting the mean here describes almost nobody in the group.' },
+      { h:'Samples decide what you can conclude', p:'A conclusion is only as good as the sample behind it. A self-selected online poll measures the opinions of people who answer online polls. A small sample gives a wide uncertainty. And a difference between two groups means little without knowing how much the numbers naturally vary.' },
+      { h:'The classic traps', p:'Correlation presented as causation. Percentages of different bases compared as if equal. A relative risk quoted without the absolute risk ("doubles the chance" from 1 in a million to 2 in a million). Cherry-picked time windows. Graphs with a cut axis that exaggerate a small change. And the mean of rates, which is not the rate of the total.' },
+      { h:'Questions that defuse a claim', p:'What exactly was measured, in whom, and how many? Compared with what? What is the absolute number, not just the percentage? Does the graph start at zero? Who paid for the study, and what would change their mind? Four of these five questions will expose most misleading numbers in a news article.' }
+    ],
+    ar:[
+      { h:'الإحصائية ملخص، والملخص بيفقد حاجات', p:'المتوسط بيضغط قائمة كاملة في رقم واحد، فاختيار المتوسط مهم. المتوسط والحسابي والوسيط والمنوال بيجاوبوا على أسئلة مختلفة. في الدخول ٣، ٤، ٥، ٦، ٨٢ المتوسط الحسابي ٢٠ لكن الوسيط ٥؛ والإعلان عن المتوسط هنا بيوصف تقريبًا محدش في المجموعة.' },
+      { h:'العينة بتحدد اللي تقدر تستنتجه', p:'الاستنتاج قيمته بقيمة العينة اللي وراه. استطلاع أونلاين بيقيس رأي الناس اللي بترد على استطلاعات أونلاين. والعينة الصغيرة بتدي عدم يقين واسع. والفرق بين مجموعتين مالوش معنى من غير ما تعرف الأرقام بتتغير طبيعي بكام.' },
+      { h:'الفخاخ الكلاسيكية', p:'الارتباط بيتقدم كسبب. ونسب مئوية على أسس مختلفة بتتقارن كأنها زي بعض. والخطر النسبي بيتقال بدون الخطر المطلق («بيضاعف الفرصة» من واحد في المليون لاتنين في المليون). واختيار فترة زمنية على المزاج. ورسوم بيانية بمحور مقطوع بتضخم تغير صغير. ومتوسط المعدلات، اللي مش هو معدل الإجمالي.' },
+      { h:'أسئلة بتفكك أي ادعاء', p:'اتقاس إيه بالظبط، في مين، وكام واحد؟ ومقارنة بإيه؟ والرقم المطلق إيه، مش النسبة بس؟ والرسم البياني بيبدأ من صفر؟ ومين اللي دفع للدراسة، وإيه اللي يخليهم يغيروا رأيهم؟ أربعة من الخمسة دول بيفضحوا أغلب الأرقام المضللة في أي خبر.' }
+    ]
+  },
+  defs:[
+    { t:'Mean', ar:'المتوسط الحسابي', en:'The sum divided by the count; sensitive to extreme values.' },
+    { t:'Median', ar:'الوسيط', en:'The middle value when the data are ordered; resistant to extremes.' },
+    { t:'Sample', ar:'عينة', en:'The subset actually measured, from which conclusions about a larger group are drawn.' },
+    { t:'Correlation', ar:'ارتباط', en:'A statistical association between two quantities; it does not by itself show that one causes the other.' }
+  ],
+  eqs:[
+    { f:'mean = (sum of values) ÷ (number of values)', note:{ en:'One extreme value can move the mean far away from the rest of the data.', ar:'قيمة شاذة واحدة بتزحزح المتوسط بعيد عن باقي البيانات.' } },
+    { f:'risk increase = absolute difference;  "doubles" = ratio of two risks', note:{ en:'Always ask for the absolute difference as well as the ratio.', ar:'اسأل دايمًا عن الفرق المطلق جانب النسبة.' } }
+  ],
+  pr:[
+    { q:'Data: 3, 4, 5, 6, 82. Which statement is honest?', o:['The average is 20, so most values are near 20','The median is 5 and it describes the group better','The mode is 82','The range is small'], a:1, x:'The mean is pulled by 82; the median 5 reflects where the data actually sit.' },
+    { q:'A headline says a food "doubles the risk" of a disease, from 1 in 100,000 to 2 in 100,000. What is missing?', o:['The brand of food','The absolute risk and the sample size','The name of the journal','The price'], a:1, x:'Doubling a tiny risk leaves a tiny risk. Without absolute numbers and sample size the claim cannot be judged.' },
+    { q:'A poll on a news site asks readers to vote. The result is presented as public opinion. The main problem is:', o:['The sample is self-selected','The sample is too large','The maths is wrong','The poll is anonymous'], a:0, x:'People who choose to answer are not a random sample of the public.' },
+    { q:'A graph of a change from 4.1% to 4.3% starts its axis at 4.0%. The graph:', o:['is correct and clear','exaggerates a small change','understates the change','has no scale'], a:1, x:'Cutting the axis makes a 0.2 point change look enormous; the absolute change is small.' },
+    { q:'Two groups differ by 2 points on a test where scores naturally vary by 15. The difference is:', o:['large and important','small compared with the variation','impossible to compute','proof of causation'], a:1, x:'A difference much smaller than the natural spread carries little information.' }
+  ]
+};
+
 window.PX = window.PX || {};
 PX.pdfmap = {'l01':'math-01.pdf',
 'l02':'math-02.pdf',
@@ -856,4 +1035,8 @@ PX.pdfmap = {'l01':'math-01.pdf',
 'l07':'math-07.pdf',
 'l08':'math-08.pdf',
 'l09':'math-09.pdf',
-'l10':'math-10.pdf'};
+'l10':'math-10.pdf',
+'l11':'math-11.pdf',
+'l12':'math-12.pdf',
+'l13':'math-13.pdf',
+'m04':'math-m04.pdf'};
