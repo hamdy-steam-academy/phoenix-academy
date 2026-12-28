@@ -1,4 +1,28 @@
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['ch19'] = {
+  id:'ch19', n:'C19', mins:11,
+  t:{ en:"Calorimetry", ar:"\u0627\u0644\u0642\u064a\u0627\u0633 \u0627\u0644\u062d\u0631\u0627\u0631\u064a" },
+  yt:'https://www.youtube.com/watch?v=JuWtBR-rDQk',
+  s:{
+    en:[{ h:"Measuring heat with water", p:"A calorimeter measures the energy of a reaction by the temperature change of a known mass of water. If the water warms, the reaction released energy; if it cools, the reaction absorbed it." },
+      { h:"The calculation", p:"The heat gained or lost is q = m c dT, where m is the mass of water, c its specific heat capacity (4.18 J/g C) and dT the temperature change. Dividing by the moles of reactant gives the enthalpy change per mole." },
+      { h:"Sources of error", p:"Heat lost to the surroundings, an open container and a thermometer that reads slowly all make the measured change smaller than the true one. Insulation and a lid reduce the error, but the result is still an underestimate." }],
+    ar:[{ h:"\u0642\u064a\u0627\u0633 \u0627\u0644\u062d\u0631\u0627\u0631\u0629 \u0628\u0627\u0644\u0645\u0627\u0621", p:"\u0627\u0644\u0645\u0633\u0639\u0631 \u0628\u064a\u0642\u064a\u0633 \u0637\u0627\u0642\u0629 \u0627\u0644\u062a\u0641\u0627\u0639\u0644 \u0645\u0646 \u062a\u063a\u064a\u0651\u0631 \u062d\u0631\u0627\u0631\u0629 \u0643\u062a\u0644\u0629 \u0645\u0639\u0631\u0648\u0641\u0629 \u0645\u0646 \u0627\u0644\u0645\u0627\u0621. \u0644\u0648 \u0627\u0644\u0645\u0627\u0621 \u0633\u062e\u0646 \u064a\u0628\u0642\u0649 \u0627\u0644\u062a\u0641\u0627\u0639\u0644 \u0623\u0637\u0644\u0642 \u0637\u0627\u0642\u0629\u060c \u0648\u0644\u0648 \u0628\u0631\u062f \u064a\u0628\u0642\u0649 \u0627\u0644\u062a\u0641\u0627\u0639\u0644 \u0627\u0645\u062a\u0635 \u0637\u0627\u0642\u0629." },
+      { h:"\u0627\u0644\u062d\u0633\u0627\u0628", p:"\u0627\u0644\u062d\u0631\u0627\u0631\u0629 \u0627\u0644\u0645\u0645\u062a\u0635\u0629 \u0623\u0648 \u0627\u0644\u0645\u0641\u0642\u0648\u062f\u0629 q = m c dT\u060c \u062d\u064a\u062b m \u0643\u062a\u0644\u0629 \u0627\u0644\u0645\u0627\u0621 \u0648c \u062d\u0631\u0627\u0631\u062a\u0647 \u0627\u0644\u0646\u0648\u0639\u064a\u0629 (4.18 \u062c\u0648\u0644/\u062c\u0631\u0627\u0645/\u062f\u0631\u062c\u0629) \u0648dT \u0641\u0631\u0642 \u0627\u0644\u062d\u0631\u0627\u0631\u0629. \u0648\u0627\u0644\u0642\u0633\u0645\u0629 \u0639\u0644\u0649 \u0645\u0648\u0644\u0627\u062a \u0627\u0644\u0645\u062a\u0641\u0627\u0639\u0644 \u0628\u062a\u062f\u064a \u0627\u0644\u062a\u063a\u064a\u0651\u0631 \u0644\u0643\u0644 \u0645\u0648\u0644." },
+      { h:"\u0645\u0635\u0627\u062f\u0631 \u0627\u0644\u062e\u0637\u0623", p:"\u0627\u0644\u062d\u0631\u0627\u0631\u0629 \u0627\u0644\u0645\u0641\u0642\u0648\u062f\u0629 \u0644\u0644\u0648\u0633\u0637 \u0648\u0627\u0644\u0648\u0639\u0627\u0621 \u0627\u0644\u0645\u0641\u062a\u0648\u062d \u0648\u0627\u0644\u062a\u0631\u0645\u0648\u0645\u062a\u0631 \u0627\u0644\u0628\u0637\u064a\u0621 \u0643\u0644\u0647\u0627 \u0628\u062a\u062e\u0644\u064a \u0627\u0644\u0642\u064a\u0645\u0629 \u0627\u0644\u0645\u0642\u0627\u0633\u0629 \u0623\u0635\u063a\u0631 \u0645\u0646 \u0627\u0644\u062d\u0642\u064a\u0642\u064a\u0629. \u0627\u0644\u0639\u0632\u0644 \u0648\u0627\u0644\u063a\u0637\u0627\u0621 \u0628\u064a\u0642\u0644\u0644\u0648\u0627 \u0627\u0644\u062e\u0637\u0623 \u0644\u0643\u0646 \u0627\u0644\u0646\u062a\u064a\u062c\u0629 \u062a\u0641\u0636\u0644 \u0623\u0642\u0644 \u0645\u0646 \u0627\u0644\u062d\u0642\u064a\u0642\u0629." }]
+  },
+  defs:[{ t:"Calorimeter", ar:"\u0645\u0633\u0639\u0631", en:"A device that measures energy change from a temperature change." },
+    { t:"Specific heat capacity", ar:"\u0627\u0644\u062d\u0631\u0627\u0631\u0629 \u0627\u0644\u0646\u0648\u0639\u064a\u0629", en:"The energy needed to raise 1 g of a substance by 1 C." },
+    { t:"Enthalpy of combustion", ar:"\u0625\u0646\u062b\u0627\u0644\u0628\u064a\u0629 \u0627\u0644\u0627\u062d\u062a\u0631\u0627\u0642", en:"The enthalpy change when one mole of a substance burns completely." },
+    { t:"Systematic error", ar:"\u062e\u0637\u0623 \u0645\u0646\u0638\u0645", en:"An error that shifts every result in the same direction." }],
+  eqs:[{ f:"q = m x c x dT", note:{ ar:"\u0627\u0644\u062d\u0631\u0627\u0631\u0629 = \u0627\u0644\u0643\u062a\u0644\u0629 \u00d7 \u0627\u0644\u062d\u0631\u0627\u0631\u0629 \u0627\u0644\u0646\u0648\u0639\u064a\u0629 \u00d7 \u0641\u0631\u0642 \u0627\u0644\u062d\u0631\u0627\u0631\u0629." } },
+    { f:"dH = -q / n", note:{ ar:"\u0627\u0644\u0625\u0634\u0627\u0631\u0629 \u0633\u0627\u0644\u0628\u0629 \u0644\u0623\u0646 \u062d\u0631\u0627\u0631\u0629 \u0627\u0644\u0645\u0627\u0621 \u062c\u062a \u0645\u0646 \u0627\u0644\u062a\u0641\u0627\u0639\u0644." } }],
+  pr:[{ q:"A reaction warms 200 g of water by 6 C. Using c = 4.18, the heat released is:", o:["1,254 J", "501 J", "12,540 J", "5,016 J"], a:3, x:"q = 200 x 4.18 x 6 = 5,016 J." },
+    { q:"The main reason a school calorimeter underestimates the energy released is:", o:["heat lost to the surroundings", "the water is too cold", "the reaction is too fast", "the balance is inaccurate"], a:0, x:"Escaping heat is not measured, so the value comes out low." },
+    { q:"Specific heat capacity of water is about:", o:["4.18 J/g C", "41.8 J/g C", "1 J/g C", "0.418 J/g C"], a:0, x:"Water needs about 4.18 J to raise 1 g by 1 C." }]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
 PX.lectures['ch20'] = {
   id:'ch20', n:'C20', mins:11,
   t:{ en:"Entropy: Embrace the Chaos!", ar:"\u0627\u0644\u0625\u0646\u062a\u0631\u0648\u0628\u064a\u0627" },
@@ -500,28 +524,4 @@ PX.lectures['ch40'] = {
   pr:[{ q:"Which is an alkane?", o:["propane", "ethene", "ethyne", "benzene"], a:0, x:"Propane has only single bonds." },
     { q:"Complete combustion of a hydrocarbon gives:", o:["hydrogen gas", "carbon monoxide only", "carbon and water", "carbon dioxide and water"], a:3, x:"Enough oxygen gives CO2 and H2O." },
     { q:"Alkanes are described as:", o:["unsaturated", "saturated", "aromatic", "ionic"], a:1, x:"They contain only single bonds." }]
-};
-
-window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
-PX.lectures['ch41'] = {
-  id:'ch41', n:'C41', mins:11,
-  t:{ en:"Alkenes & Alkynes", ar:"\u0627\u0644\u0623\u0644\u0643\u064a\u0646\u0627\u062a \u0648\u0627\u0644\u0623\u0644\u0643\u0627\u064a\u0646\u0627\u062a" },
-  yt:'https://www.youtube.com/watch?v=CEH3O6l1pbw',
-  s:{
-    en:[{ h:"Double and triple bonds", p:"Alkenes contain a C=C double bond and follow CnH2n. Alkynes contain a C\u2261C triple bond and follow CnH2n-2. The extra bonds make them unsaturated and more reactive than alkanes." },
-      { h:"Addition reactions", p:"The double bond can open and add atoms across it: bromine water decolourises, hydrogen adds to make an alkane, and water adds to make an alcohol. This is how alkenes are turned into useful products." },
-      { h:"Testing for unsaturation", p:"Bromine water is the standard test: it is orange-brown and becomes colourless with an alkene or alkyne, but stays coloured with an alkane. The test is qualitative and needs a control." }],
-    ar:[{ h:"\u0631\u0648\u0627\u0628\u0637 \u0645\u0632\u062f\u0648\u062c\u0629 \u0648\u062b\u0644\u0627\u062b\u064a\u0629", p:"\u0627\u0644\u0623\u0644\u0643\u064a\u0646\u0627\u062a \u0641\u064a\u0647\u0627 \u0631\u0627\u0628\u0637\u0629 \u0645\u0632\u062f\u0648\u062c\u0629 C=C \u0648\u0635\u064a\u063a\u062a\u0647\u0627 CnH2n. \u0648\u0627\u0644\u0623\u0644\u0643\u0627\u064a\u0646\u0627\u062a \u0641\u064a\u0647\u0627 \u0631\u0627\u0628\u0637\u0629 \u062b\u0644\u0627\u062b\u064a\u0629 C\u2261C \u0648\u0635\u064a\u063a\u062a\u0647\u0627 CnH2n-2. \u0627\u0644\u0631\u0648\u0627\u0628\u0637 \u0627\u0644\u0632\u064a\u0627\u062f\u0629 \u0628\u062a\u062e\u0644\u064a\u0647\u0627 \u063a\u064a\u0631 \u0645\u0634\u0628\u0639\u0629 \u0648\u0623\u0646\u0634\u0637 \u0645\u0646 \u0627\u0644\u0623\u0644\u0643\u0627\u0646\u0627\u062a." },
-      { h:"\u062a\u0641\u0627\u0639\u0644\u0627\u062a \u0627\u0644\u0625\u0636\u0627\u0641\u0629", p:"\u0627\u0644\u0631\u0627\u0628\u0637\u0629 \u0627\u0644\u0645\u0632\u062f\u0648\u062c\u0629 \u0628\u062a\u0646\u0641\u062a\u062d \u0648\u062a\u0636\u064a\u0641 \u0630\u0631\u0627\u062a: \u0645\u0627\u0621 \u0627\u0644\u0628\u0631\u0648\u0645 \u0628\u064a\u062a\u0641\u0643 \u0644\u0648\u0646\u0647\u060c \u0648\u0627\u0644\u0647\u064a\u062f\u0631\u0648\u062c\u064a\u0646 \u0628\u064a\u062a\u0636\u0627\u0641 \u0641\u064a\u0639\u0645\u0644 \u0623\u0644\u0643\u0627\u0646\u060c \u0648\u0627\u0644\u0645\u0627\u0621 \u0628\u064a\u062a\u0636\u0627\u0641 \u0641\u064a\u0639\u0645\u0644 \u0643\u062d\u0648\u0644. \u0648\u062f\u0647 \u0625\u0632\u0627\u064a \u0627\u0644\u0623\u0644\u0643\u064a\u0646\u0627\u062a \u0628\u062a\u062a\u062d\u0648\u0644 \u0644\u0645\u0646\u062a\u062c\u0627\u062a \u0645\u0641\u064a\u062f\u0629." },
-      { h:"\u0627\u062e\u062a\u0628\u0627\u0631 \u0639\u062f\u0645 \u0627\u0644\u062a\u0634\u0628\u0639", p:"\u0645\u0627\u0621 \u0627\u0644\u0628\u0631\u0648\u0645 \u0647\u0648 \u0627\u0644\u0627\u062e\u062a\u0628\u0627\u0631 \u0627\u0644\u0645\u0639\u062a\u0627\u062f: \u0644\u0648\u0646\u0647 \u0628\u0631\u062a\u0642\u0627\u0644\u064a-\u0628\u0646\u064a \u0648\u0628\u064a\u0628\u0642\u0649 \u0639\u062f\u064a\u0645 \u0627\u0644\u0644\u0648\u0646 \u0645\u0639 \u0627\u0644\u0623\u0644\u0643\u064a\u0646 \u0623\u0648 \u0627\u0644\u0623\u0644\u0643\u0627\u064a\u0646\u060c \u0648\u064a\u0641\u0636\u0644 \u0645\u0644\u0648\u0646 \u0645\u0639 \u0627\u0644\u0623\u0644\u0643\u0627\u0646. \u0648\u0627\u0644\u0627\u062e\u062a\u0628\u0627\u0631 \u0646\u0648\u0639\u064a \u0648\u0645\u062d\u062a\u0627\u062c \u0634\u0627\u0647\u062f." }]
-  },
-  defs:[{ t:"Alkene", ar:"\u0623\u0644\u0643\u064a\u0646", en:"An unsaturated hydrocarbon with one C=C double bond, CnH2n." },
-    { t:"Alkyne", ar:"\u0623\u0644\u0643\u0627\u064a\u0646", en:"An unsaturated hydrocarbon with a C\u2261C triple bond, CnH2n-2." },
-    { t:"Addition reaction", ar:"\u062a\u0641\u0627\u0639\u0644 \u0625\u0636\u0627\u0641\u0629", en:"A reaction where atoms add across a double or triple bond." },
-    { t:"Unsaturated", ar:"\u063a\u064a\u0631 \u0645\u0634\u0628\u0639", en:"Containing at least one double or triple carbon-carbon bond." }],
-  eqs:[{ f:"C2H4 + Br2 -> C2H4Br2", note:{ ar:"\u0625\u0636\u0627\u0641\u0629 \u0627\u0644\u0628\u0631\u0648\u0645 \u0639\u0644\u0649 \u0627\u0644\u0625\u064a\u062b\u064a\u0646 \u062a\u0632\u064a\u0644 \u0627\u0644\u0644\u0648\u0646." } },
-    { f:"CnH2n (alkenes)", note:{ ar:"\u0627\u0644\u0635\u064a\u063a\u0629 \u0627\u0644\u0639\u0627\u0645\u0629 \u0644\u0644\u0623\u0644\u0643\u064a\u0646\u0627\u062a." } }],
-  pr:[{ q:"Which decolourises bromine water?", o:["ethene", "methane", "ethane", "propane"], a:0, x:"The double bond adds bromine and removes the colour." },
-    { q:"An alkene with 4 carbons has the formula:", o:["C4H12", "C4H6", "C4H8", "C4H10"], a:2, x:"Alkenes follow CnH2n, so C4H8." },
-    { q:"Adding hydrogen to an alkene gives:", o:["an alkane", "an alkyne", "an acid", "an alcohol"], a:0, x:"Hydrogen adds across the double bond to saturate it." }]
 };
