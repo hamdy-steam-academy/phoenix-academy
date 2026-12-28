@@ -363,3 +363,24 @@ html{scrollbar-gutter:stable}
 .lvrow .progbar{flex:1;margin:0;min-width:60px}
 .lvrow .small{white-space:nowrap}
 .qb .meta{margin-bottom:6px}
+
+/* search + settings */
+.searchbox{width:100%;margin-top:10px;padding:12px 14px;border-radius:12px;border:1px solid var(--line);
+  background:var(--panel2);color:var(--ink);font-size:15px;font-family:inherit}
+.searchbox:focus{outline:2px solid var(--gold-dim);outline-offset:1px}
+.setrow{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.07)}
+.segs{display:flex;gap:6px;flex-wrap:wrap}
+.seg{padding:7px 12px;border-radius:9px;border:1px solid var(--line);background:transparent;color:var(--muted);font-family:inherit;font-size:13px;cursor:pointer}
+.seg.on{background:var(--gold-dim);color:var(--gold2);border-color:var(--gold)}
+.chip.icon{text-decoration:none;font-size:14px;padding:2px 8px}
+
+/* light theme */
+html[data-theme="light"]{
+  --bg:#f6f4ef; --bg2:#efece4; --panel:#ffffff; --panel2:#f4f1ea;
+  --gold:#b8912a; --gold2:#8a6a12; --gold-dim:rgba(184,145,42,.14);
+  --ink:#1d2230; --muted:#5d6472; --line:rgba(29,34,48,.14);
+  --ok:#1f8a5b; --bad:#b4453a;
+}
+html[data-theme="light"] body{background:radial-gradient(1100px 520px at 82% -12%,rgba(184,145,42,.10) 0%,transparent 62%),var(--bg)}
+html[data-theme="light"] .tabbar{background:rgba(255,255,255,.96);border-top:1px solid var(--line)}
+html[data-theme="light"] .glow{display:none}
