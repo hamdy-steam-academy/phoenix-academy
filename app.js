@@ -1,220 +1,213 @@
-/* Phoenix Academy LMS — core: state, router, home, course list */
+/* Phoenix Academy LMS — core: state, router, subjects, content map */
 (function(){
   'use strict';
-  var P = window.PX, KEY = 'phoenix_v1';
-  var DEFAULT = { v:1, start:P.plan.start, done:{}, think:{}, today:{}, ps:{}, exams:{}, proj:{}, streak:{ last:'', n:0 } };
+  var P = window.PX, KEY = 'phoenix_v2';
+  var DEFAULT = { v:2, start:P.plan.start, done:{}, think:{}, today:{}, ps:{}, exams:{}, proj:{}, streak:{ last:'', n:0 } };
   var S = load();
-
   function load(){
-    try{ var raw = localStorage.getItem(KEY); if(!raw) return JSON.parse(JSON.stringify(DEFAULT));
-      var s = JSON.parse(raw); Object.keys(DEFAULT).forEach(function(k){ if(s[k]===undefined) s[k]=JSON.parse(JSON.stringify(DEFAULT[k])); }); return s;
+    try{ var raw=localStorage.getItem(KEY); if(!raw) return JSON.parse(JSON.stringify(DEFAULT));
+      var s=JSON.parse(raw); Object.keys(DEFAULT).forEach(function(k){ if(s[k]===undefined) s[k]=JSON.parse(JSON.stringify(DEFAULT[k])); }); return s;
     }catch(e){ return JSON.parse(JSON.stringify(DEFAULT)); }
   }
   function save(){ try{ localStorage.setItem(KEY, JSON.stringify(S)); }catch(e){} }
-  P.S = S; P.save = save;
+  P.S=S; P.save=save;
 
   var ICONS={
-    play:'<svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>',
-    doc:'<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v5h5"/></svg>',
-    dl:'<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v10"/><path d="M7 11l5 5 5-5"/><path d="M5 20h14"/></svg>',
-    print:'<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 9V3h10v6"/><rect x="4" y="9" width="16" height="8" rx="2"/><path d="M7 17h10v4H7z"/></svg>',
-    fire:'<svg viewBox="0 0 24 24" width="13" height="13" fill="currentColor" aria-hidden="true"><path d="M13 2c1 4-2 5 1 8 2 2 3 3 3 6a6 6 0 1 1-12 0c0-4 4-5 5-9 1 2 2 3 3 3-1-3-1-6 0-8z"/></svg>',
-    check:'<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 13l4 4L19 7"/></svg>'
+    play:'<svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>',
+    dl:'<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4v10"/><path d="M7 11l5 5 5-5"/><path d="M5 20h14"/></svg>',
+    print:'<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 9V3h10v6"/><rect x="4" y="9" width="16" height="8" rx="2"/><path d="M7 17h10v4H7z"/></svg>',
+    arrow:'<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 6l-6 6 6 6"/></svg>'
   };
   P.ico=function(n){ return ICONS[n]||''; };
 
-  /* ---------- helpers ---------- */
+  P.logoSVG=function(size){
+    size=size||30;
+    return '<svg viewBox="0 0 64 64" width="'+size+'" height="'+size+'" aria-hidden="true">'+
+      '<defs><linearGradient id="pg" x1="0" y1="0" x2="1" y2="1">'+
+      '<stop offset="0" stop-color="#f3d27a"/><stop offset="1" stop-color="#c9a233"/></linearGradient></defs>'+
+      '<path d="M32 4c3 8 1 12 5 16 3 3 5 4 8 6-4 0-7-1-9-3 1 5 4 7 4 12 0 3-2 5-4 7 3-6 1-9-1-12-2 4-1 6-3 9-2-3-1-5-3-9-2 3-4 6-1 12-2-2-4-4-4-7 0-5 3-7 4-12-2 2-5 3-9 3 3-2 5-3 8-6 4-4 2-8 5-16z" fill="url(#pg)"/>'+
+      '<path d="M32 44c5 0 9 4 9 8 0 5-4 8-9 8s-9-3-9-8c0-4 4-8 9-8z" fill="none" stroke="url(#pg)" stroke-width="2.5"/>'+
+      '<path d="M26 52h12" stroke="url(#pg)" stroke-width="2.5" stroke-linecap="round"/></svg>';
+  };
+
+
   function el(id){ return document.getElementById(id); }
   function esc(s){ return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
-  function todayISO(){ var d=new Date(); return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate()); }
   function pad(n){ return (n<10?'0':'')+n; }
-  function daysBetween(a,b){ var A=new Date(a+'T00:00:00'), B=new Date(b+'T00:00:00'); return Math.round((B-A)/86400000); }
+  function todayISO(){ var d=new Date(); return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate()); }
+  function daysBetween(a,b){ return Math.round((new Date(a+'T00:00:00')-new Date(b+'T00:00:00'))/86400000); }
   function fmtDate(iso){ if(!iso) return ''; var d=new Date(iso.length>10?iso:iso+'T00:00:00');
-    try{ return d.toLocaleDateString('ar-SA-u-ca-gregory',{ day:'numeric', month:'long', year:'numeric' }); }catch(e){ return iso; } }
-  function lec(id){ return P.lectures[id] || null; }
+    try{ return d.toLocaleDateString('ar-SA-u-ca-gregory',{day:'numeric',month:'long',year:'numeric'}); }catch(e){ return iso; } }
   function units(){ return P.plan.units; }
-  function totalUnits(){ return units().length; }
+  function byId(id){ return units().filter(function(u){return u.id===id;})[0]||null; }
+  function lec(id){ return P.lectures[id]||null; }
+  function title(u){ var L=lec(u.id); return L? L.t : u.t; }
+  function subj(id){ return P.subjects.filter(function(s){return s.id===id;})[0]||P.subjects[0]; }
+  function subUnits(id){ return units().filter(function(u){ return u.sub===id; }); }
+  function doneIn(id){ return subUnits(id).filter(function(u){ return S.done[u.id]; }).length; }
+  function pctOf(id){ var n=subUnits(id).length; return n? Math.round(100*doneIn(id)/n):0; }
   function doneCount(){ return units().filter(function(u){ return S.done[u.id]; }).length; }
-  function pct(){ return Math.round(100*doneCount()/totalUnits()); }
-  function toast(msg){ var t=el('toast'); t.textContent=msg; t.classList.add('show'); clearTimeout(t._h); t._h=setTimeout(function(){ t.classList.remove('show'); },2200); }
+  function pct(){ return Math.round(100*doneCount()/units().length); }
+  function nextIn(id){ return subUnits(id).filter(function(u){ return !S.done[u.id]; })[0]||null; }
+  function isLocked(u){ return !!(u.pre && !S.done[u.pre]); }
+  function toast(m){ var t=el('toast'); t.textContent=m; t.classList.add('show'); clearTimeout(t._h); t._h=setTimeout(function(){t.classList.remove('show');},2200); }
+  function touchStreak(){ var t=todayISO();
+    if(S.streak.last===t) return;
+    S.streak.n = (S.streak.last && daysBetween(t,S.streak.last)===1)? (S.streak.n||0)+1 : 1;
+    S.streak.last=t; save(); }
 
-  /* ---------- schedule ---------- */
-  function planDates(){ /* map unit index -> date, counting study days only */
+  P.units=units; P.byId=byId; P.lec=lec; P.doneCount=doneCount; P.pct=pct; P.subj=subj;
+  P.fmtDate=fmtDate; P.todayISO=todayISO; P.esc=esc; P.toast=toast; P.touchStreak=touchStreak;
+  P.pctOf=pctOf; P.doneIn=doneIn; P.subUnits=subUnits; P.nextIn=nextIn; P.isLocked=isLocked;
+
+  function planDates(){
     var out=[], d=new Date((S.start||P.plan.start)+'T00:00:00'), days=P.plan.studyDays, i=0, guard=0;
-    while(i<units().length && guard<800){
-      guard++;
-      if(days.indexOf(d.getDay())>-1){ out.push({ id:units()[i].id, date:iso(d) }); i++; }
-      d.setDate(d.getDate()+1);
-    }
+    while(i<units().length && guard<1200){ guard++;
+      if(days.indexOf(d.getDay())>-1){ out.push({id:units()[i].id, date:iso(d)}); i++; }
+      d.setDate(d.getDate()+1); }
     return out;
   }
   function iso(d){ return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate()); }
-  function todayUnit(){
-    var t=todayISO(), map=planDates(), hit=null;
-    map.forEach(function(x){ if(x.date===t) hit=x; });
-    if(hit) return hit;
-    // before the start date: day 1
-    if(daysBetween(S.start||P.plan.start, t) < 0) return map[0] || null;
-    return null; // rest day or past the plan end
-  }
-  function nextUnit(){
-    var u=units().filter(function(x){ return !S.done[x.id]; });
-    return u.length? u[0] : null;
-  }
-  P.todayUnit = todayUnit; P.nextUnit = nextUnit; P.fmtDate=fmtDate; P.todayISO=todayISO; P.esc=esc; P.toast=toast;
+  function todayUnit(){ var t=todayISO(), hit=null; planDates().forEach(function(x){ if(x.date===t) hit=x; }); return hit; }
+  P.todayUnit=todayUnit; P.planDates=planDates;
 
-  /* ---------- streak ---------- */
-  function touchStreak(){
-    var t=todayISO();
-    if(S.streak.last===t) return;
-    if(S.streak.last && daysBetween(S.streak.last,t)===1) S.streak.n=(S.streak.n||0)+1;
-    else S.streak.n=1;
-    S.streak.last=t; save();
-  }
-  P.touchStreak=touchStreak;
+  function psAvg(){ var k=Object.keys(S.ps||{}); if(!k.length) return null; var tot=0,got=0;
+    k.forEach(function(id){ tot+=S.ps[id].total||0; got+=S.ps[id].score||0; }); return tot? Math.round(100*got/tot):null; }
+  P.psAvg=psAvg;
 
-  /* ---------- badges ---------- */
-  P.badges = function(){
-    var d=doneCount(), ps=psAvg(), ex=S.exams||{}, n=S.streak.n||0;
+  P.badges=function(){
+    var d=doneCount(), n=S.streak.n||0, ex=S.exams||{};
     return [
-      { id:'b1', ico:'✦', name:'أول محاضرة', on:d>=1 },
-      { id:'b5', ico:'✧', name:'٥ محاضرات', on:d>=5 },
-      { id:'b10',ico:'❖', name:'١٠ محاضرات', on:d>=10 },
-      { id:'b25',ico:'⬥', name:'٢٥ محاضرة', on:d>=25 },
-      { id:'b35',ico:'👑', name:'الترم كامل', on:d>=totalUnits() },
-      { id:'s3', ico:'🔥', name:'٣ أيام متتابعة', on:n>=3 },
-      { id:'s7', ico:'🔥', name:'أسبوع كامل', on:n>=7 },
-      { id:'s14',ico:'⚡', name:'أسبوعان', on:n>=14 },
-      { id:'p1', ico:'✎', name:'أول Problem Set', on:Object.keys(S.ps||{}).length>=1 },
-      { id:'e1', ico:'◎', name:'امتحان الفترة', on:!!(ex.midterm&&ex.midterm.score!=null) },
-      { id:'e2', ico:'◎', name:'الامتحان النهائي', on:!!(ex.final&&ex.final.score!=null) },
-      { id:'pr', ico:'★', name:'مشروع المرحلة', on:!!(S.proj.proj1&&S.proj.proj1.done) }
+      {id:'b1',ico:'✦',name:'أول محاضرة',on:d>=1},
+      {id:'b5',ico:'✧',name:'٥ محاضرات',on:d>=5},
+      {id:'b10',ico:'❖',name:'١٠ محاضرات',on:d>=10},
+      {id:'b25',ico:'⬥',name:'٢٥ محاضرة',on:d>=25},
+      {id:'bio1',ico:'🧬',name:'أول محاضرة أحياء',on:doneIn('bio')>=1},
+      {id:'s3',ico:'🔥',name:'٣ أيام متتابعة',on:n>=3},
+      {id:'s7',ico:'⚡',name:'أسبوع كامل',on:n>=7},
+      {id:'p1',ico:'✎',name:'أول Problem Set',on:Object.keys(S.ps||{}).length>=1},
+      {id:'e1',ico:'◎',name:'امتحان الفترة',on:!!(ex.midterm&&ex.midterm.score!=null)},
+      {id:'e2',ico:'◎',name:'الامتحان النهائي',on:!!(ex.final&&ex.final.score!=null)},
+      {id:'pr',ico:'★',name:'مشروع المرحلة',on:!!(S.proj.proj1&&S.proj.proj1.done)},
+      {id:'math',ico:'∑',name:'أكملت الرياضيات',on:subUnits('math').length>0 && doneIn('math')===subUnits('math').length}
     ];
   };
-  function psAvg(){
-    var k=Object.keys(S.ps||{}); if(!k.length) return null;
-    var tot=0, got=0; k.forEach(function(id){ tot+=S.ps[id].total||0; got+=S.ps[id].score||0; });
-    return tot? Math.round(100*got/tot) : null;
-  }
-  P.psAvg = psAvg;
 
-  /* ---------- chrome ---------- */
   function chrome(){
-    el('streakN').textContent = S.streak.n||0;
-    el('pctN').textContent = pct();
-    var route=(location.hash||'#/').replace('#/','').split('/')[0] || 'home';
-    Array.prototype.forEach.call(document.querySelectorAll('.tabbar a'), function(a){
+    var lm=el('logomark'); if(lm && !lm.innerHTML) lm.innerHTML=P.logoSVG(30);
+    el('streakN').textContent=S.streak.n||0;
+    el('pctN').textContent=pct();
+    var r=(location.hash||'#/').replace('#/','').split('/')[0]||'home';
+    Array.prototype.forEach.call(document.querySelectorAll('.tabbar a'),function(a){
       var t=a.getAttribute('data-tab');
-      var on = (t===route) || (t==='course' && (route==='lecture'||route==='course')) || (t==='sets' && (route==='sets'||route==='set'));
-      a.classList.toggle('on', !!on);
+      var on = t===r || (t==='home'&&(r==='subject'||r==='lecture')) || (t==='sets'&&(r==='sets'||r==='set')) || (t==='portfolio'&&(r==='portfolio'||r==='certificate'||r==='project'));
+      a.classList.toggle('on',!!on);
     });
-    el('footYear').textContent = new Date().getFullYear();
+    el('footYear').textContent=new Date().getFullYear();
   }
 
-  /* ---------- views ---------- */
+  /* ---------- home: subjects ---------- */
   function viewHome(){
-    var tu=todayUnit(), nu=nextUnit(), dc=doneCount(), pc=pct(), avg=psAvg();
-    var tuLec = tu ? lec(tu.id) : null;
-    var behind = units().filter(function(u){ var m=planDates().filter(function(x){return x.id===u.id;})[0];
-      return !S.done[u.id] && m && daysBetween(m.date, todayISO())>0; });
+    var tu=todayUnit(), tuL=tu?lec(tu.id):null;
     var h='';
-    h+='<section class="card hero">';
-    h+='<div class="kicker">'+esc(fmtDate(todayISO()))+'</div>';
-    h+='<div class="row">';
-    h+='<div class="grow">';
-    if(tuLec){
-      h+='<div class="small muted">محاضرة اليوم · Lecture '+tuLec.n+'</div>';
-      h+='<h1 class="title">'+esc(tuLec.t.en)+'<span class="ar">'+esc(tuLec.t.ar)+'</span></h1>';
-    } else if(nu){
-      var nl=lec(nu.id);
-      h+='<div class="small muted">يوم راحة · خُد نفس وكمّل براحتك</div>';
-      h+='<h1 class="title">التالي: '+esc(nl?nl.t.en:nu.t.en)+'<span class="ar">'+esc(nl?nl.t.ar:nu.t.ar)+'</span></h1>';
-    } else {
-      h+='<h1 class="title">خلصت الترم كله 🎉<span class="ar">كل المحاضرات المتاحة اتعملت</span></h1>';
+    if(tuL){
+      h+='<section class="card hero"><div class="kicker">محاضرة اليوم · '+esc(fmtDate(todayISO()))+'</div>';
+      h+='<h1 class="title ltr">'+esc(tuL.t.en)+'<span class="ar">'+esc(tuL.t.ar)+'</span></h1>';
+      h+='<div class="meta"><span class="tag">'+esc(subj(byId(tu.id).sub).name.ar)+'</span><span class="tag">'+tuL.mins+' دقيقة</span></div>';
+      h+='<a class="btn primary" target="_blank" rel="noopener" href="'+esc(tuL.yt)+'">'+P.ico('play')+' احضر المحاضرة</a>';
+      h+='<a class="btn" href="#/lecture/'+tu.id+'">الملخص والتدريبات</a></section>';
     }
-    h+='</div><div class="ring" style="--p:'+pc+'"><span>'+pc+'%</span></div></div>';
-    var target = tu && !S.done[tu.id] ? tu.id : (nu? nu.id : null);
-    if(target){
-      var L=lec(target)||{};
-      h+='<div class="meta"><span class="tag">'+(L.mins||50)+' دقيقة</span><span class="tag">MIT 18.01</span>'+(S.done[target]?'<span class="tag">خلصتها ✓</span>':'')+'</div>';
-      h+='<a class="btn primary" target="_blank" rel="noopener" href="'+esc((L.yt)||(units().filter(function(u){return u.id===target;})[0]||{}).yt||'#')+'">▶ احضر المحاضرة</a>';
-      h+='<a class="btn" href="#/lecture/'+target+'">📄 الملخص والتدريبات</a>';
-    }
-    h+='</section>';
-
-    if(behind.length){
-      h+='<div class="card tight"><div class="row"><div class="grow"><b>عندك '+behind.length+' محاضرة فايتة</b><div class="small muted">أولها: '+esc((lec(behind[0].id)||behind[0]).t.en)+'</div></div><a class="btn small" href="#/lecture/'+behind[0].id+'">ابدأ</a></div></div>';
-    }
-
-    h+='<div class="grid3">';
-    h+='<div class="stat"><b>'+dc+'/'+totalUnits()+'</b><span>محاضرات</span></div>';
-    h+='<div class="stat"><b>'+(avg==null?'—':avg+'%')+'</b><span>متوسط المسائل</span></div>';
-    h+='<div class="stat"><b>'+(S.streak.n||0)+'</b><span>أيام متتابعة</span></div>';
-    h+='</div>';
-
-    h+='<section class="card"><div class="row"><div class="grow"><div class="kicker">هذا الأسبوع</div><b>'+esc(P.project.title.ar)+'</b><div class="small muted">'+(S.proj.proj1&&S.proj.proj1.done?'تم التسليم ✓':'المشروع الحالي — rubric من ٢٠ درجة')+'</div></div><a class="btn small" href="#/project">افتح</a></div></section>';
-
-    var week=(function(){ var m=planDates(), t=todayISO(), w=null; m.forEach(function(x){ if(x.date===t) w=x; });
-      if(!w) return null; var idx=units().map(function(u){return u.id;}).indexOf(w.id); return idx<0?null:Math.floor(idx/5)+1; })();
-    if(week){
-      var set=P.sets.filter(function(s){ return s.week===week; })[0];
-      if(set){
-        var r=S.ps[set.id];
-        h+='<section class="card"><div class="row"><div class="grow"><div class="kicker">Problem Set · الأسبوع '+week+'</div><b>'+esc(set.title.ar)+'</b><div class="small muted">'+(r? ('درجتك '+r.score+'/'+r.total+' ('+Math.round(100*r.score/r.total)+'%)') : '٦ أسئلة — نموذج الإجابة بعد التسليم')+'</div></div><a class="btn small" href="#/set/'+set.id+'">'+(r?'راجع':'ابدأ')+'</a></div></section>';
+    h+='<div class="sechead"><span class="bar"></span><div><h2>المواد</h2><div class="en">Subjects — ابدأ من أي مادة</div></div></div>';
+    P.subjects.forEach(function(s){
+      var n=subUnits(s.id).length, nx=nextIn(s.id), pc=pctOf(s.id), dn=doneIn(s.id);
+      h+='<section class="card subcard'+(s.soon?' soon':'')+'">';
+      h+='<div class="row"><div class="glyph">'+s.glyph+'</div><div class="grow"><div class="ltr sname">'+esc(s.name.en)+'</div><div class="small muted">'+esc(s.name.ar)+' · '+n+' محاضرة</div></div>';
+      h+='<div class="pill">'+pc+'%</div></div>';
+      h+='<p class="small muted" style="margin:8px 0 4px">'+esc(s.desc.ar)+'</p>';
+      if(s.soon){ h+='<div class="small muted">المحتوى بيتضاف قريبًا</div>'; }
+      else{
+        h+='<div class="progbar" style="margin:8px 0"><i style="width:'+pc+'%"></i></div>';
+        if(nx){
+          h+='<div class="btnrow"><a class="btn primary" target="_blank" rel="noopener" href="'+esc(title(nx).en?nx.yt:nx.yt)+'">'+P.ico('play')+' احضر: '+esc(title(nx).en.slice(0,28))+(title(nx).en.length>28?'…':'')+'</a>';
+          h+='<a class="btn ghost" href="#/lecture/'+nx.id+'">الملخص</a></div>';
+        } else { h+='<div class="small" style="color:var(--ok)">خلصت المادة كلها ✓</div>'; }
+        h+='<a class="small muted" href="#/subject/'+s.id+'" style="display:inline-block;margin-top:8px">كل محاضرات '+esc(s.name.ar)+' →</a>';
       }
-    }
-
-    h+='<section class="card"><div class="kicker">التالي في الخطة</div><ul class="list">';
-    var shown=0;
-    units().forEach(function(u){ if(shown>=4) return; if(S.done[u.id]) return; shown++;
-      var L=lec(u.id)||{};
-      h+='<li><span class="num">'+u.n+'</span><div class="grow"><div class="ltitle ltr">'+esc((L.t&&L.t.en)||u.t.en)+'</div><div class="lsub">'+esc((L.t&&L.t.ar)||u.t.ar)+(L.s?'':' · الملخص قريبًا')+'</div></div><a class="btn small ghost" href="#/lecture/'+u.id+'">فتح</a></li>';
+      h+='</section>';
     });
-    if(!shown) h+='<li class="muted small">كل المحاضرات المتاحة خلصت.</li>';
-    h+='</ul></section>';
+    h+='<section class="card"><div class="row"><div class="grow"><div class="kicker">خريطة المحتوى</div><b>شوف المنصة كلها في صفحة واحدة</b><div class="small muted">كل مادة، فروعها، ومسارها من أولها لآخرها</div></div><a class="btn small" href="#/map">افتح</a></div></section>';
     return h;
   }
 
-  function viewCourse(){
-    var map={}; planDates().forEach(function(x){ map[x.id]=x.date; });
-    var h='<div class="kicker">Term 1 · Phase 01</div><h1 class="title">خطة الترم<span class="ar">'+totalUnits()+' محاضرة · '+esc(P.plan.course.ar)+'</span></h1>';
-    h+='<div class="card tight"><div class="row"><div class="grow small muted">البداية '+esc(fmtDate(S.start))+'</div><div class="pill">'+doneCount()+'/'+totalUnits()+'</div></div><div class="progbar" style="margin-top:8px"><i style="width:'+pct()+'%"></i></div></div>';
+  /* ---------- subject page ---------- */
+  function viewSubject(id){
+    var s=subj(id), us=subUnits(id), nx=nextIn(id), pc=pctOf(id);
+    var h='<a class="backlink" href="#/">'+P.ico('arrow')+' المواد</a>';
+    h+='<section class="card hero"><div class="kicker">'+esc(s.name.en)+'</div><h1 class="title">'+esc(s.name.ar)+'<span class="ar">'+us.length+' محاضرة · '+pc+'% مكتمل</span></h1>';
+    h+='<div class="progbar"><i style="width:'+pc+'%"></i></div>';
+    if(nx) h+='<a class="btn primary" style="margin-top:12px" target="_blank" rel="noopener" href="'+esc(nx.yt)+'">'+P.ico('play')+' احضر المحاضرة التالية</a>';
+    h+='</section>';
+    if(!us.length){ h+='<div class="card"><p class="muted">المحتوى بيتضاف قريبًا.</p></div>'; return h; }
     h+='<section class="card"><ul class="list">';
-    units().forEach(function(u){
-      var L=lec(u.id)||{}, dn=!!S.done[u.id];
-      h+='<li class="'+(dn?'done':'')+'"><span class="num">'+(dn?'✓':u.n)+'</span><div class="grow"><div class="ltitle ltr">'+esc((L.t&&L.t.en)||u.t.en)+'</div><div class="lsub">'+esc((L.t&&L.t.ar)||u.t.ar)+' · '+(map[u.id]?esc(fmtDate(map[u.id])):'')+(L.s?'':' · قريبًا')+'</div></div><a class="btn small ghost" href="#/lecture/'+u.id+'">'+(L.s?'فتح':'معاينة')+'</a></li>';
+    us.forEach(function(u){
+      var dn=!!S.done[u.id], lk=isLocked(u), L=lec(u.id);
+      h+='<li class="'+(dn?'done':'')+'"><span class="num">'+(dn?'✓':esc(u.n))+'</span><div class="grow">';
+      h+='<div class="ltitle ltr">'+esc(title(u).en)+'</div><div class="lsub">'+esc(title(u).ar)+(L?'':' · الملخص قريبًا')+'</div>';
+      if(u.pre){ var p=byId(u.pre); if(p) h+='<div class="tiny muted">قبلها: '+esc(title(p).en)+(S.done[u.pre]?' ✓':'')+'</div>'; }
+      h+='</div><a class="btn small ghost" href="#/lecture/'+u.id+'">'+(lk?'معاينة':'فتح')+'</a></li>';
     });
     h+='</ul></section>';
     return h;
   }
 
-  /* ---------- router ---------- */
+  /* ---------- content map ---------- */
+  function viewMap(){
+    var h='<div class="kicker">Content map</div><h1 class="title">خريطة المحتوى<span class="ar">كل مادة ومسارها من أولها لآخرها</span></h1>';
+    P.subjects.forEach(function(s){
+      var us=subUnits(s.id), pc=pctOf(s.id);
+      h+='<section class="card"><div class="row"><div class="glyph">'+s.glyph+'</div><div class="grow"><b class="ltr">'+esc(s.name.en)+'</b><div class="small muted">'+esc(s.name.ar)+' · '+us.length+' محاضرة · '+pc+'%</div></div><a class="btn small ghost" href="#/subject/'+s.id+'">فتح</a></div>';
+      if(!us.length){ h+='<p class="small muted" style="margin-top:8px">المحتوى بيتضاف قريبًا.</p>'; }
+      else{
+        h+='<div class="chain">';
+        us.forEach(function(u,i){
+          var dn=!!S.done[u.id];
+          h+='<a class="node'+(dn?' on':'')+'" href="#/lecture/'+u.id+'"><b>'+esc(u.n)+'</b><span class="ltr">'+esc(title(u).en)+'</span></a>';
+          if(i<us.length-1) h+='<i class="link"></i>';
+        });
+        h+='</div>';
+      }
+      h+='</section>';
+    });
+    return h;
+  }
+
   function route(){
-    var raw=(location.hash||'#/').replace(/^#/,'');
-    var parts=raw.split('/').filter(Boolean);
-    var app=el('app'), h='';
+    var parts=(location.hash||'#/').replace(/^#/,'').split('/').filter(Boolean);
+    var h='';
     try{
       switch(parts[0]||'home'){
         case 'home': h=viewHome(); break;
-        case 'course': h=viewCourse(); break;
+        case 'subject': h=viewSubject(parts[1]); break;
+        case 'map': h=viewMap(); break;
+        case 'course': h=viewSubject('math'); break;
         case 'lecture': h=P.viewLecture(parts[1]); break;
         case 'sets': h=P.viewSets(); break;
         case 'set': h=P.viewSet(parts[1]); break;
         case 'exams': h=P.viewExams(); break;
         case 'exam': h=P.viewExam(parts[1]); break;
-        case 'portfolio': h=P.viewPortfolio(); break;
         case 'result': h=P.viewResult(parts[1]); break;
+        case 'portfolio': h=P.viewPortfolio(); break;
         case 'project': h=P.viewProject(); break;
+        case 'certificate': h=P.viewCertificate(parts[1]||'math'); break;
         default: h=viewHome();
       }
     }catch(e){ h='<div class="card">حصل خطأ في العرض: '+esc(e.message)+'</div>'; }
-    app.innerHTML=h;
-    chrome();
+    el('app').innerHTML=h; chrome();
     if(P.afterRender) P.afterRender(parts);
     window.scrollTo(0,0);
   }
-  window.addEventListener('hashchange', route);
-  document.addEventListener('DOMContentLoaded', route);
+  window.addEventListener('hashchange',route);
+  document.addEventListener('DOMContentLoaded',route);
   if(document.readyState!=='loading') route();
   P.route=route;
 })();
