@@ -1,4 +1,28 @@
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['ch40'] = {
+  id:'ch40', n:'C40', mins:11,
+  t:{ en:"Hydrocarbon Power!", ar:"\u0642\u0648\u0629 \u0627\u0644\u0647\u064a\u062f\u0631\u0648\u0643\u0631\u0628\u0648\u0646\u0627\u062a" },
+  yt:'https://www.youtube.com/watch?v=UloIw7dhnlQ',
+  s:{
+    en:[{ h:"Carbon builds chains", p:"Carbon forms four bonds and can bond to itself, so it makes chains and rings of almost any length. Hydrocarbons contain only carbon and hydrogen, and they are the base of fuels and plastics." },
+      { h:"Alkanes", p:"Alkanes have only single bonds and follow CnH2n+2. They are relatively unreactive but burn well, which makes them good fuels. Methane, propane and octane are all alkanes." },
+      { h:"Fuels and the environment", p:"Burning hydrocarbons releases carbon dioxide and water, and incomplete combustion also produces carbon monoxide and soot. The energy comes from the strong bonds formed in CO2 and H2O." }],
+    ar:[{ h:"\u0627\u0644\u0643\u0631\u0628\u0648\u0646 \u0628\u064a\u0628\u0646\u064a \u0633\u0644\u0627\u0633\u0644", p:"\u0627\u0644\u0643\u0631\u0628\u0648\u0646 \u0628\u064a\u0643\u0648\u0651\u0646 \u0623\u0631\u0628\u0639 \u0631\u0648\u0627\u0628\u0637 \u0648\u064a\u0642\u062f\u0631 \u064a\u062a\u0631\u0627\u0628\u0637 \u0645\u0639 \u0646\u0641\u0633\u0647\u060c \u0641\u0628\u064a\u0639\u0645\u0644 \u0633\u0644\u0627\u0633\u0644 \u0648\u062d\u0644\u0642\u0627\u062a \u0628\u0623\u064a \u0637\u0648\u0644 \u062a\u0642\u0631\u064a\u0628\u064b\u0627. \u0648\u0627\u0644\u0647\u064a\u062f\u0631\u0648\u0643\u0631\u0628\u0648\u0646\u0627\u062a \u0641\u064a\u0647\u0627 \u0643\u0631\u0628\u0648\u0646 \u0648\u0647\u064a\u062f\u0631\u0648\u062c\u064a\u0646 \u0628\u0633\u060c \u0648\u0647\u064a \u0623\u0633\u0627\u0633 \u0627\u0644\u0648\u0642\u0648\u062f \u0648\u0627\u0644\u0628\u0644\u0627\u0633\u062a\u064a\u0643." },
+      { h:"\u0627\u0644\u0623\u0644\u0643\u0627\u0646\u0627\u062a", p:"\u0627\u0644\u0623\u0644\u0643\u0627\u0646\u0627\u062a \u0641\u064a\u0647\u0627 \u0631\u0648\u0627\u0628\u0637 \u0645\u0641\u0631\u062f\u0629 \u0628\u0633 \u0648\u0635\u064a\u063a\u062a\u0647\u0627 CnH2n+2. \u0648\u0647\u064a \u0642\u0644\u064a\u0644\u0629 \u0627\u0644\u0646\u0634\u0627\u0637 \u0644\u0643\u0646 \u0628\u062a\u062d\u062a\u0631\u0642 \u0643\u0648\u064a\u0633\u060c \u0648\u062f\u0647 \u0628\u064a\u062e\u0644\u064a\u0647\u0627 \u0648\u0642\u0648\u062f \u0645\u0646\u0627\u0633\u0628. \u0627\u0644\u0645\u064a\u062b\u0627\u0646 \u0648\u0627\u0644\u0628\u0631\u0648\u0628\u0627\u0646 \u0648\u0627\u0644\u0623\u0648\u0643\u062a\u0627\u0646 \u0643\u0644\u0647\u0627 \u0623\u0644\u0643\u0627\u0646\u0627\u062a." },
+      { h:"\u0627\u0644\u0648\u0642\u0648\u062f \u0648\u0627\u0644\u0628\u064a\u0626\u0629", p:"\u062d\u0631\u0642 \u0627\u0644\u0647\u064a\u062f\u0631\u0648\u0643\u0631\u0628\u0648\u0646\u0627\u062a \u0628\u064a\u0637\u0644\u0642 \u062b\u0627\u0646\u064a \u0623\u0643\u0633\u064a\u062f \u0627\u0644\u0643\u0631\u0628\u0648\u0646 \u0648\u0645\u0627\u0621\u060c \u0648\u0627\u0644\u0627\u062d\u062a\u0631\u0627\u0642 \u063a\u064a\u0631 \u0627\u0644\u0643\u0627\u0645\u0644 \u0628\u064a\u0639\u0645\u0644 \u0643\u0645\u0627\u0646 \u0623\u0648\u0644 \u0623\u0643\u0633\u064a\u062f \u0627\u0644\u0643\u0631\u0628\u0648\u0646 \u0648\u0633\u0646\u0627\u062c. \u0648\u0627\u0644\u0637\u0627\u0642\u0629 \u062c\u0627\u064a\u0629 \u0645\u0646 \u0627\u0644\u0631\u0648\u0627\u0628\u0637 \u0627\u0644\u0642\u0648\u064a\u0629 \u0627\u0644\u0644\u064a \u0628\u062a\u062a\u0643\u0648\u0651\u0646 \u0641\u064a CO2 \u0648H2O." }]
+  },
+  defs:[{ t:"Hydrocarbon", ar:"\u0647\u064a\u062f\u0631\u0648\u0643\u0631\u0628\u0648\u0646", en:"A compound containing only carbon and hydrogen." },
+    { t:"Alkane", ar:"\u0623\u0644\u0643\u0627\u0646", en:"A saturated hydrocarbon with only single bonds, CnH2n+2." },
+    { t:"Complete combustion", ar:"\u0627\u062d\u062a\u0631\u0627\u0642 \u0643\u0627\u0645\u0644", en:"Burning with enough oxygen to give only CO2 and water." },
+    { t:"Saturated", ar:"\u0645\u0634\u0628\u0639", en:"Containing only single carbon-carbon bonds." }],
+  eqs:[{ f:"CH4 + 2 O2 -> CO2 + 2 H2O", note:{ ar:"\u0627\u062d\u062a\u0631\u0627\u0642 \u0627\u0644\u0645\u064a\u062b\u0627\u0646 \u0627\u0644\u0643\u0627\u0645\u0644." } },
+    { f:"CnH2n+2 (alkanes)", note:{ ar:"\u0627\u0644\u0635\u064a\u063a\u0629 \u0627\u0644\u0639\u0627\u0645\u0629 \u0644\u0644\u0623\u0644\u0643\u0627\u0646\u0627\u062a." } }],
+  pr:[{ q:"Which is an alkane?", o:["propane", "ethene", "ethyne", "benzene"], a:0, x:"Propane has only single bonds." },
+    { q:"Complete combustion of a hydrocarbon gives:", o:["hydrogen gas", "carbon monoxide only", "carbon and water", "carbon dioxide and water"], a:3, x:"Enough oxygen gives CO2 and H2O." },
+    { q:"Alkanes are described as:", o:["unsaturated", "saturated", "aromatic", "ionic"], a:1, x:"They contain only single bonds." }]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
 PX.lectures['ch41'] = {
   id:'ch41', n:'C41', mins:11,
   t:{ en:"Alkenes & Alkynes", ar:"\u0627\u0644\u0623\u0644\u0643\u064a\u0646\u0627\u062a \u0648\u0627\u0644\u0623\u0644\u0643\u0627\u064a\u0646\u0627\u062a" },
@@ -476,28 +500,4 @@ PX.lectures['cm14'] = {
   pr:[{ q:"An antibonding orbital has:", o:["a node between the nuclei", "no nodes", "more density between nuclei", "no electrons ever"], a:0, x:"A node between nuclei." },
     { q:"O2 is paramagnetic because it has:", o:["two unpaired electrons in pi antibonding orbitals", "no electrons", "only sigma bonds", "ionic character"], a:0, x:"Unpaired electrons." },
     { q:"A bond order of zero means the molecule:", o:["is not stable as drawn", "is very stable", "is ionic", "is polar"], a:0, x:"Zero bond order means no net bond." }]
-};
-
-window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
-PX.lectures['cm15'] = {
-  id:'cm15', n:'M15', mins:11,
-  t:{ en:"MIT 5.111: Valence Bond Theory and Hybridisation", ar:"MIT 5.111: \u0646\u0638\u0631\u064a\u0629 \u0631\u0627\u0628\u0637\u0629 \u0627\u0644\u062a\u0643\u0627\u0641\u0624 \u0648\u0627\u0644\u062a\u0647\u062c\u064a\u0646" },
-  yt:'https://www.youtube.com/watch?v=jDmiGAA32nE',
-  s:{
-    en:[{ h:"Why hybrid orbitals", p:"Carbon has one s and three p orbitals available, yet methane has four identical bonds at 109.5 degrees. Mixing the orbitals into four equivalent sp3 hybrids explains the observed shape and equal bond lengths." },
-      { h:"The hybridisation families", p:"sp3 gives tetrahedral geometry, sp2 gives trigonal planar with one remaining p orbital for a pi bond, and sp gives linear geometry with two p orbitals for two pi bonds. The pattern follows the number of electron domains." },
-      { h:"What each theory is good for", p:"Valence bond theory gives an intuitive local picture of bonds and shapes. Molecular orbital theory gives delocalised orbitals, magnetism and spectra. Using both, for the question each answers best, is standard practice." }],
-    ar:[{ h:"\u0644\u064a\u0647 \u0623\u0648\u0631\u0628\u064a\u062a\u0627\u0644\u0627\u062a \u0645\u0647\u062c\u0646\u0629", p:"\u0627\u0644\u0643\u0631\u0628\u0648\u0646 \u0639\u0646\u062f\u0647 \u0623\u0648\u0631\u0628\u064a\u062a\u0627\u0644 s \u0648\u062a\u0644\u0627\u062a\u0629 p\u060c \u0648\u0645\u0639 \u0630\u0644\u0643 \u0627\u0644\u0645\u064a\u062b\u0627\u0646 \u0641\u064a\u0647 \u0623\u0631\u0628\u0639 \u0631\u0648\u0627\u0628\u0637 \u0645\u062a\u0637\u0627\u0628\u0642\u0629 \u0628\u0632\u0627\u0648\u064a\u0629 \u0661\u0660\u0669\u066b\u0665. \u062e\u0644\u0637 \u0627\u0644\u0623\u0648\u0631\u0628\u064a\u062a\u0627\u0644\u0627\u062a \u0641\u064a \u0623\u0631\u0628\u0639\u0629 \u0645\u0647\u062c\u0646\u0627\u062a sp3 \u0645\u062a\u0643\u0627\u0641\u0626\u0629 \u0628\u064a\u0641\u0633\u0651\u0631 \u0627\u0644\u0634\u0643\u0644 \u0627\u0644\u0645\u0644\u0627\u062d\u0638 \u0648\u062a\u0633\u0627\u0648\u064a \u0623\u0637\u0648\u0627\u0644 \u0627\u0644\u0631\u0648\u0627\u0628\u0637." },
-      { h:"\u0639\u0627\u0626\u0644\u0627\u062a \u0627\u0644\u062a\u0647\u062c\u064a\u0646", p:"sp3 \u0628\u064a\u062f\u064a \u0634\u0643\u0644 \u0631\u0628\u0627\u0639\u064a \u0627\u0644\u0633\u0637\u0648\u062d\u060c \u0648sp2 \u0628\u064a\u062f\u064a \u0645\u062b\u0644\u062b\u064a \u0645\u0633\u062a\u0648\u064a \u0648\u0641\u0627\u0636\u0644 \u0623\u0648\u0631\u0628\u064a\u062a\u0627\u0644 p \u0648\u0627\u062d\u062f \u0644\u0631\u0627\u0628\u0637\u0629 \u0628\u0627\u064a\u060c \u0648sp \u0628\u064a\u062f\u064a \u0634\u0643\u0644 \u062e\u0637\u064a \u0648\u0623\u0648\u0631\u0628\u064a\u062a\u0627\u0644\u064a\u0646 p \u0644\u0631\u0627\u0628\u0637\u062a\u064a \u0628\u0627\u064a. \u0648\u0627\u0644\u0646\u0645\u0637 \u0628\u064a\u062a\u0628\u0639 \u0639\u062f\u062f \u0646\u0637\u0627\u0642\u0627\u062a \u0627\u0644\u0625\u0644\u0643\u062a\u0631\u0648\u0646\u0627\u062a." },
-      { h:"\u0643\u0644 \u0646\u0638\u0631\u064a\u0629 \u0628\u062a\u0641\u064a\u062f \u0641\u064a \u0625\u064a\u0647", p:"\u0646\u0638\u0631\u064a\u0629 \u0631\u0627\u0628\u0637\u0629 \u0627\u0644\u062a\u0643\u0627\u0641\u0624 \u0628\u062a\u062f\u064a \u0635\u0648\u0631\u0629 \u0645\u062d\u0644\u064a\u0629 \u0645\u0641\u0647\u0648\u0645\u0629 \u0644\u0644\u0631\u0648\u0627\u0628\u0637 \u0648\u0627\u0644\u0623\u0634\u0643\u0627\u0644. \u0648\u0646\u0638\u0631\u064a\u0629 \u0627\u0644\u0645\u062f\u0627\u0631\u0627\u062a \u0627\u0644\u062c\u0632\u064a\u0626\u064a\u0629 \u0628\u062a\u062f\u064a \u0623\u0648\u0631\u0628\u064a\u062a\u0627\u0644\u0627\u062a \u0645\u0634\u062a\u062a\u0629 \u0648\u0645\u063a\u0646\u0627\u0637\u064a\u0633\u064a\u0629 \u0648\u0623\u0637\u064a\u0627\u0641. \u0648\u0627\u0633\u062a\u062e\u062f\u0627\u0645 \u0627\u0644\u0627\u062a\u0646\u064a\u0646\u060c \u0643\u0644 \u0648\u0627\u062d\u062f\u0629 \u0641\u064a \u0633\u0624\u0627\u0644\u0647\u0627\u060c \u0647\u0648 \u0627\u0644\u0645\u0645\u0627\u0631\u0633\u0629 \u0627\u0644\u0645\u0639\u062a\u0627\u062f\u0629." }]
-  },
-  defs:[{ t:"Hybridisation", ar:"\u062a\u0647\u062c\u064a\u0646", en:"Mixing atomic orbitals into equivalent orbitals that match the observed geometry." },
-    { t:"sp3", ar:"\u062a\u0647\u062c\u064a\u0646 sp3", en:"Four equivalent hybrids giving tetrahedral geometry." },
-    { t:"sp2", ar:"\u062a\u0647\u062c\u064a\u0646 sp2", en:"Three hybrids giving trigonal planar geometry plus one p orbital." },
-    { t:"Pi bond", ar:"\u0631\u0627\u0628\u0637\u0629 \u0628\u0627\u064a", en:"Side-on overlap of p orbitals, above and below the bond axis." }],
-  eqs:[{ f:"4 domains -> sp3, 3 -> sp2, 2 -> sp", note:{ ar:"\u0664 \u0646\u0637\u0627\u0642\u0627\u062a sp3\u060c \u0648\u062a\u0644\u0627\u062a\u0629 sp2\u060c \u0648\u0627\u062a\u0646\u064a\u0646 sp." } },
-    { f:"pi bond = side-on p overlap", note:{ ar:"\u0631\u0627\u0628\u0637\u0629 \u0628\u0627\u064a = \u062a\u062f\u0627\u062e\u0644 \u062c\u0627\u0646\u0628\u064a \u0644\u0623\u0648\u0631\u0628\u064a\u062a\u0627\u0644\u0627\u062a p." } }],
-  pr:[{ q:"Methane is tetrahedral because carbon is:", o:["sp3 hybridised", "sp2 hybridised", "sp hybridised", "unhybridised"], a:0, x:"Four domains means sp3." },
-    { q:"A carbon with a double bond is typically:", o:["sp2 hybridised", "sp3 hybridised", "sp hybridised", "ionic"], a:0, x:"Three domains: sp2." },
-    { q:"A pi bond forms by:", o:["side-on overlap of p orbitals", "end-on overlap of s orbitals", "electron transfer", "hydrogen bonding"], a:0, x:"Side-on p overlap." }]
 };
