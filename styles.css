@@ -29,6 +29,8 @@ b,strong{font-weight:700}
 .chip{display:inline-flex;align-items:center;gap:4px;padding:5px 9px;border:1px solid var(--line);border-radius:999px;
   font-size:12px;background:var(--panel);color:var(--gold2)}
 main{position:relative;z-index:1;max-width:760px;margin:0 auto;padding:16px 14px 8px}
+@media(min-width:768px){ main{max-width:940px;padding:22px 20px 12px} }
+@media(min-width:1100px){ main{max-width:1180px;padding:26px 28px 16px} }
 
 .card{background:linear-gradient(180deg,var(--panel) 0%,var(--bg2) 100%);border:1px solid var(--line);
   border-radius:var(--r);padding:16px;margin-bottom:14px;box-shadow:0 12px 30px rgba(0,0,0,.35)}
@@ -269,3 +271,37 @@ a.btn.primary,.btn.primary{background:linear-gradient(180deg,var(--accent,var(--
 .goalcard .gmeta{font-size:12px;color:var(--muted)}
 .goalcard .gwhy{font-size:13.5px;color:#d9d5c8;margin:8px 0}
 .tagrow{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+
+
+/* ---------- layout v3: real desktop grid, no inner scroll ---------- */
+#app{display:block}
+@media(min-width:1100px){
+  #app.p-home,#app.p-goals,#app.p-map{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:start}
+  #app.p-home>.card.hero,#app.p-home>.sechead,#app.p-home>.card:last-child{grid-column:1/-1}
+  #app.p-goals>h1,#app.p-goals>.kicker,#app.p-goals>.sechead{grid-column:1/-1}
+  #app.p-subject{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:start}
+  #app.p-subject>.card.hero,#app.p-subject>.card.tight,#app.p-subject>h1,#app.p-subject>.backlink{grid-column:1/-1}
+  #app.p-subject>.card:last-child{grid-column:1/-1}
+  #app.p-map>h1,#app.p-map>.kicker{grid-column:1/-1}
+  #app.p-lecture{max-width:1000px;margin:0 auto}
+}
+@media(min-width:768px) and (max-width:1099px){
+  #app.p-home,#app.p-goals,#app.p-map{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;align-items:start}
+  #app.p-home>.card.hero,#app.p-home>.sechead,#app.p-home>.card:last-child,
+  #app.p-goals>h1,#app.p-goals>.kicker,#app.p-map>h1,#app.p-map>.kicker{grid-column:1/-1}
+  #app.p-subject>.card.hero,#app.p-subject>.card.tight{grid-column:1/-1}
+}
+@media(max-width:767px){
+  #app{display:block}
+  #app>*+*{margin-top:12px}
+}
+/* goals card: description and evidence side by side on wide screens */
+@media(min-width:1100px){
+  .goalcard{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:6px 20px;align-items:start}
+  .goalcard .gnum,.goalcard .title,.goalcard .small.muted{grid-column:1/-1}
+  .goalcard .gwhy{grid-column:1;margin-bottom:0}
+  .goalcard .gbar,.goalcard .gmeta,.goalcard .tagrow{grid-column:1}
+  .goalcard>.small[style]{grid-column:2;grid-row:1/span 2;align-self:end}
+  .goalcard>ul.list{grid-column:2;grid-row:2/span 3;margin:0}
+}
+html{scrollbar-gutter:stable}
