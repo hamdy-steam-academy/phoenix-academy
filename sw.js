@@ -1,4 +1,4 @@
-/* Phoenix Academy — offline shell. Cache-first for the app shell, network-first for data. */
+/* Phoenix Academy \u2014 offline shell. Cache-first for the app shell, network-first for data. */
 var CACHE='phoenix-v1';
 var SHELL=['./','./index.html','./styles.css','./data.js','./app.js','./app2.js','./app3.js','./manifest.webmanifest','./img/hall.webp'];
 self.addEventListener('install',function(e){
