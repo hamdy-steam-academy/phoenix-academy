@@ -1,4 +1,28 @@
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['ch18'] = {
+  id:'ch18', n:'C18', mins:11,
+  t:{ en:"Enthalpy", ar:"\u0627\u0644\u0625\u0646\u062b\u0627\u0644\u0628\u064a\u0629" },
+  yt:'https://www.youtube.com/watch?v=SV7U4yAXL5I',
+  s:{
+    en:[{ h:"Enthalpy is heat at constant pressure", p:"Enthalpy H is the heat content of a system at constant pressure, so the change in enthalpy dH is the heat released or absorbed in most laboratory reactions. Negative dH means the reaction releases heat." },
+      { h:"Standard conditions", p:"Enthalpy changes are quoted for standard conditions: stated pressure and a stated temperature, with all substances in their standard states. That convention makes values comparable between reactions." },
+      { h:"Hess law", p:"Because enthalpy is a state function, the total change depends only on the start and end, not the route. Hess law lets you add known reactions to find an unknown dH, which is how enthalpy cycles are built." }],
+    ar:[{ h:"\u0627\u0644\u0625\u0646\u062b\u0627\u0644\u0628\u064a\u0629 \u062d\u0631\u0627\u0631\u0629 \u0639\u0646\u062f \u0636\u063a\u0637 \u062b\u0627\u0628\u062a", p:"\u0627\u0644\u0625\u0646\u062b\u0627\u0644\u0628\u064a\u0629 H \u0647\u064a \u0627\u0644\u0645\u062d\u062a\u0648\u0649 \u0627\u0644\u062d\u0631\u0627\u0631\u064a \u0644\u0644\u0646\u0638\u0627\u0645 \u0639\u0646\u062f \u0636\u063a\u0637 \u062b\u0627\u0628\u062a\u060c \u0641\u0627\u0644\u062a\u063a\u064a\u0651\u0631 dH \u0647\u0648 \u0627\u0644\u062d\u0631\u0627\u0631\u0629 \u0627\u0644\u0645\u062a\u062d\u0631\u0631\u0629 \u0623\u0648 \u0627\u0644\u0645\u0645\u062a\u0635\u0629 \u0641\u064a \u0645\u0639\u0638\u0645 \u062a\u0641\u0627\u0639\u0644\u0627\u062a \u0627\u0644\u0645\u0639\u0645\u0644. \u0648dH \u0633\u0627\u0644\u0628\u0629 \u0645\u0639\u0646\u0627\u0647\u0627 \u0627\u0644\u062a\u0641\u0627\u0639\u0644 \u0628\u064a\u0637\u0644\u0642 \u062d\u0631\u0627\u0631\u0629." },
+      { h:"\u0627\u0644\u0638\u0631\u0648\u0641 \u0627\u0644\u0642\u064a\u0627\u0633\u064a\u0629", p:"\u062a\u063a\u064a\u0651\u0631\u0627\u062a \u0627\u0644\u0625\u0646\u062b\u0627\u0644\u0628\u064a\u0629 \u0628\u062a\u062a\u0646\u0634\u0631 \u0644\u0638\u0631\u0648\u0641 \u0642\u064a\u0627\u0633\u064a\u0629: \u0636\u063a\u0637 \u0645\u062d\u062f\u062f \u0648\u062d\u0631\u0627\u0631\u0629 \u0645\u062d\u062f\u062f\u0629\u060c \u0648\u0643\u0644 \u0627\u0644\u0645\u0648\u0627\u062f \u0641\u064a \u062d\u0627\u0644\u062a\u0647\u0627 \u0627\u0644\u0642\u064a\u0627\u0633\u064a\u0629. \u0627\u0644\u0627\u062a\u0641\u0627\u0642 \u062f\u0647 \u0628\u064a\u062e\u0644\u064a \u0627\u0644\u0642\u064a\u0645 \u0642\u0627\u0628\u0644\u0629 \u0644\u0644\u0645\u0642\u0627\u0631\u0646\u0629." },
+      { h:"\u0642\u0627\u0646\u0648\u0646 \u0647\u0633", p:"\u0644\u0623\u0646 \u0627\u0644\u0625\u0646\u062b\u0627\u0644\u0628\u064a\u0629 \u062f\u0627\u0644\u0629 \u062d\u0627\u0644\u0629\u060c \u0627\u0644\u062a\u063a\u064a\u0651\u0631 \u0627\u0644\u0643\u0644\u064a \u0628\u064a\u0639\u062a\u0645\u062f \u0639\u0644\u0649 \u0627\u0644\u0628\u062f\u0627\u064a\u0629 \u0648\u0627\u0644\u0646\u0647\u0627\u064a\u0629 \u0645\u0634 \u0639\u0644\u0649 \u0627\u0644\u0637\u0631\u064a\u0642. \u0642\u0627\u0646\u0648\u0646 \u0647\u0633 \u0628\u064a\u062e\u0644\u064a\u0643 \u062a\u062c\u0645\u0639 \u062a\u0641\u0627\u0639\u0644\u0627\u062a \u0645\u0639\u0631\u0648\u0641\u0629 \u0644\u0625\u064a\u062c\u0627\u062f dH \u0645\u062c\u0647\u0648\u0644\u0629\u060c \u0648\u062f\u0647 \u0623\u0633\u0627\u0633 \u062f\u0648\u0631\u0627\u062a \u0627\u0644\u0625\u0646\u062b\u0627\u0644\u0628\u064a\u0629." }]
+  },
+  defs:[{ t:"Enthalpy", ar:"\u0627\u0644\u0625\u0646\u062b\u0627\u0644\u0628\u064a\u0629", en:"The heat content of a system at constant pressure." },
+    { t:"Standard enthalpy of formation", ar:"\u0625\u0646\u062b\u0627\u0644\u0628\u064a\u0629 \u0627\u0644\u062a\u0643\u0648\u064a\u0646 \u0627\u0644\u0642\u064a\u0627\u0633\u064a\u0629", en:"The enthalpy change when one mole of a compound forms from its elements in standard states." },
+    { t:"State function", ar:"\u062f\u0627\u0644\u0629 \u062d\u0627\u0644\u0629", en:"A quantity that depends only on the current state, not the route." },
+    { t:"Hess law", ar:"\u0642\u0627\u0646\u0648\u0646 \u0647\u0633", en:"The total enthalpy change is independent of the route taken." }],
+  eqs:[{ f:"dH(reaction) = sum dHf(products) - sum dHf(reactants)", note:{ ar:"\u062d\u0633\u0627\u0628 dH \u0645\u0646 \u0625\u0646\u062b\u0627\u0644\u0628\u064a\u0629 \u0627\u0644\u062a\u0643\u0648\u064a\u0646." } },
+    { f:"dH < 0 exothermic; dH > 0 endothermic", note:{ ar:"\u0625\u0634\u0627\u0631\u0629 dH \u0628\u062a\u062d\u062f\u062f \u0646\u0648\u0639 \u0627\u0644\u062a\u0641\u0627\u0639\u0644." } }],
+  pr:[{ q:"A reaction with dH = -450 kJ/mol is:", o:["exothermic", "at equilibrium", "endothermic", "not a reaction"], a:0, x:"A negative enthalpy change means heat is released." },
+    { q:"Hess law works because enthalpy is:", o:["a state function", "a rate", "a catalyst", "an equilibrium constant"], a:0, x:"State functions depend only on the start and end states." },
+    { q:"For an exothermic reaction, the products have:", o:["no enthalpy", "the same enthalpy", "lower enthalpy than the reactants", "higher enthalpy"], a:2, x:"Energy is released, so the products sit lower in enthalpy." }]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
 PX.lectures['ch19'] = {
   id:'ch19', n:'C19', mins:11,
   t:{ en:"Calorimetry", ar:"\u0627\u0644\u0642\u064a\u0627\u0633 \u0627\u0644\u062d\u0631\u0627\u0631\u064a" },
@@ -500,28 +524,4 @@ PX.lectures['ch39'] = {
   pr:[{ q:"Fusion releases energy because the product nucleus is:", o:["unstable", "lighter than the reactants in total", "radioactive", "more tightly bound"], a:3, x:"Energy comes from moving to a more tightly bound state." },
     { q:"Fission is used in power plants because it:", o:["works at ordinary temperatures with a critical mass", "produces no waste", "requires extreme heat", "needs no fuel"], a:0, x:"Fission needs no enormous ignition temperature." },
     { q:"The mass defect appears as:", o:["a photon of light only", "a new element", "energy", "a neutron"], a:2, x:"Lost mass is released as energy." }]
-};
-
-window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
-PX.lectures['ch40'] = {
-  id:'ch40', n:'C40', mins:11,
-  t:{ en:"Hydrocarbon Power!", ar:"\u0642\u0648\u0629 \u0627\u0644\u0647\u064a\u062f\u0631\u0648\u0643\u0631\u0628\u0648\u0646\u0627\u062a" },
-  yt:'https://www.youtube.com/watch?v=UloIw7dhnlQ',
-  s:{
-    en:[{ h:"Carbon builds chains", p:"Carbon forms four bonds and can bond to itself, so it makes chains and rings of almost any length. Hydrocarbons contain only carbon and hydrogen, and they are the base of fuels and plastics." },
-      { h:"Alkanes", p:"Alkanes have only single bonds and follow CnH2n+2. They are relatively unreactive but burn well, which makes them good fuels. Methane, propane and octane are all alkanes." },
-      { h:"Fuels and the environment", p:"Burning hydrocarbons releases carbon dioxide and water, and incomplete combustion also produces carbon monoxide and soot. The energy comes from the strong bonds formed in CO2 and H2O." }],
-    ar:[{ h:"\u0627\u0644\u0643\u0631\u0628\u0648\u0646 \u0628\u064a\u0628\u0646\u064a \u0633\u0644\u0627\u0633\u0644", p:"\u0627\u0644\u0643\u0631\u0628\u0648\u0646 \u0628\u064a\u0643\u0648\u0651\u0646 \u0623\u0631\u0628\u0639 \u0631\u0648\u0627\u0628\u0637 \u0648\u064a\u0642\u062f\u0631 \u064a\u062a\u0631\u0627\u0628\u0637 \u0645\u0639 \u0646\u0641\u0633\u0647\u060c \u0641\u0628\u064a\u0639\u0645\u0644 \u0633\u0644\u0627\u0633\u0644 \u0648\u062d\u0644\u0642\u0627\u062a \u0628\u0623\u064a \u0637\u0648\u0644 \u062a\u0642\u0631\u064a\u0628\u064b\u0627. \u0648\u0627\u0644\u0647\u064a\u062f\u0631\u0648\u0643\u0631\u0628\u0648\u0646\u0627\u062a \u0641\u064a\u0647\u0627 \u0643\u0631\u0628\u0648\u0646 \u0648\u0647\u064a\u062f\u0631\u0648\u062c\u064a\u0646 \u0628\u0633\u060c \u0648\u0647\u064a \u0623\u0633\u0627\u0633 \u0627\u0644\u0648\u0642\u0648\u062f \u0648\u0627\u0644\u0628\u0644\u0627\u0633\u062a\u064a\u0643." },
-      { h:"\u0627\u0644\u0623\u0644\u0643\u0627\u0646\u0627\u062a", p:"\u0627\u0644\u0623\u0644\u0643\u0627\u0646\u0627\u062a \u0641\u064a\u0647\u0627 \u0631\u0648\u0627\u0628\u0637 \u0645\u0641\u0631\u062f\u0629 \u0628\u0633 \u0648\u0635\u064a\u063a\u062a\u0647\u0627 CnH2n+2. \u0648\u0647\u064a \u0642\u0644\u064a\u0644\u0629 \u0627\u0644\u0646\u0634\u0627\u0637 \u0644\u0643\u0646 \u0628\u062a\u062d\u062a\u0631\u0642 \u0643\u0648\u064a\u0633\u060c \u0648\u062f\u0647 \u0628\u064a\u062e\u0644\u064a\u0647\u0627 \u0648\u0642\u0648\u062f \u0645\u0646\u0627\u0633\u0628. \u0627\u0644\u0645\u064a\u062b\u0627\u0646 \u0648\u0627\u0644\u0628\u0631\u0648\u0628\u0627\u0646 \u0648\u0627\u0644\u0623\u0648\u0643\u062a\u0627\u0646 \u0643\u0644\u0647\u0627 \u0623\u0644\u0643\u0627\u0646\u0627\u062a." },
-      { h:"\u0627\u0644\u0648\u0642\u0648\u062f \u0648\u0627\u0644\u0628\u064a\u0626\u0629", p:"\u062d\u0631\u0642 \u0627\u0644\u0647\u064a\u062f\u0631\u0648\u0643\u0631\u0628\u0648\u0646\u0627\u062a \u0628\u064a\u0637\u0644\u0642 \u062b\u0627\u0646\u064a \u0623\u0643\u0633\u064a\u062f \u0627\u0644\u0643\u0631\u0628\u0648\u0646 \u0648\u0645\u0627\u0621\u060c \u0648\u0627\u0644\u0627\u062d\u062a\u0631\u0627\u0642 \u063a\u064a\u0631 \u0627\u0644\u0643\u0627\u0645\u0644 \u0628\u064a\u0639\u0645\u0644 \u0643\u0645\u0627\u0646 \u0623\u0648\u0644 \u0623\u0643\u0633\u064a\u062f \u0627\u0644\u0643\u0631\u0628\u0648\u0646 \u0648\u0633\u0646\u0627\u062c. \u0648\u0627\u0644\u0637\u0627\u0642\u0629 \u062c\u0627\u064a\u0629 \u0645\u0646 \u0627\u0644\u0631\u0648\u0627\u0628\u0637 \u0627\u0644\u0642\u0648\u064a\u0629 \u0627\u0644\u0644\u064a \u0628\u062a\u062a\u0643\u0648\u0651\u0646 \u0641\u064a CO2 \u0648H2O." }]
-  },
-  defs:[{ t:"Hydrocarbon", ar:"\u0647\u064a\u062f\u0631\u0648\u0643\u0631\u0628\u0648\u0646", en:"A compound containing only carbon and hydrogen." },
-    { t:"Alkane", ar:"\u0623\u0644\u0643\u0627\u0646", en:"A saturated hydrocarbon with only single bonds, CnH2n+2." },
-    { t:"Complete combustion", ar:"\u0627\u062d\u062a\u0631\u0627\u0642 \u0643\u0627\u0645\u0644", en:"Burning with enough oxygen to give only CO2 and water." },
-    { t:"Saturated", ar:"\u0645\u0634\u0628\u0639", en:"Containing only single carbon-carbon bonds." }],
-  eqs:[{ f:"CH4 + 2 O2 -> CO2 + 2 H2O", note:{ ar:"\u0627\u062d\u062a\u0631\u0627\u0642 \u0627\u0644\u0645\u064a\u062b\u0627\u0646 \u0627\u0644\u0643\u0627\u0645\u0644." } },
-    { f:"CnH2n+2 (alkanes)", note:{ ar:"\u0627\u0644\u0635\u064a\u063a\u0629 \u0627\u0644\u0639\u0627\u0645\u0629 \u0644\u0644\u0623\u0644\u0643\u0627\u0646\u0627\u062a." } }],
-  pr:[{ q:"Which is an alkane?", o:["propane", "ethene", "ethyne", "benzene"], a:0, x:"Propane has only single bonds." },
-    { q:"Complete combustion of a hydrocarbon gives:", o:["hydrogen gas", "carbon monoxide only", "carbon and water", "carbon dioxide and water"], a:3, x:"Enough oxygen gives CO2 and H2O." },
-    { q:"Alkanes are described as:", o:["unsaturated", "saturated", "aromatic", "ionic"], a:1, x:"They contain only single bonds." }]
 };
