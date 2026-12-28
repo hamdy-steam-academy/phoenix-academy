@@ -1,4 +1,3 @@
-/* ---- plan.js ---- */
 /* Phoenix Academy — platform data (v7)
    Subjects → courses → units. Every YouTube link in this file was opened and checked.
    Spine: Professor Dave Explains — Mathematics (All of It) in its own easy-to-hard order,
@@ -98,7 +97,6 @@ PX.plan = {
     { id:'p12', n:'P12', sub:'phil', pre:'p11', mins:60, yt:'https://www.youtube.com/watch?v=Y93n_DKOXRo', t:{ en:"Katherine Brading — Unity, Change and What There Is", ar:"برادينج — الوحدة والتغيّر" } }
   ]
 };
-/* ---- think.js ---- */
 window.PX = window.PX || {};
 PX.think = {
   l01: { en:'Mathematics is described here as a language of patterns. Write down one pattern you have noticed in your own daily life, and state it precisely enough that someone else could predict the next value.',
@@ -123,7 +121,17 @@ PX.think = {
          ar:'ابتكر طريقتين للحساب الذهني بالخاصية التوزيعية، وتأكد منهم بالآلة الحاسبة.' }
 };
 
-/* ---- try.js ---- */
+Object.assign(PX.think, {
+  l11: { en:'Pick any two-digit number and multiply it by 11 in your head. Find the rule that makes it fast, then prove the rule works for every two-digit number.',
+         ar:'خد أي عدد من رقمين واضربه في ١١ في دماغك. لاقي القاعدة اللي بتخليها سريعة، وبعدين أثبت إن القاعدة شغالة مع أي عدد من رقمين.' },
+  l12: { en:'Long division produces one digit of the quotient at a time. Explain why the algorithm is guaranteed to stop, and why the remainder is always smaller than the divisor.',
+         ar:'القسمة المطولة بتطلع رقم من الخارج كل مرة. اشرح ليه الخوارزمية مضمون إنها تقف، وليه الباقي دايمًا أصغر من المقسوم عليه.' },
+  m04: { en:'Find one fallacy in an advert or a headline you saw this week. Name it, and write the counterexample that shows the reasoning fails.',
+         ar:'لاقي مغالطة في إعلان أو عنوان خبر شفته الأسبوع ده. سمّيها، واكتب المثال الناقض اللي بيوضح إن الاستدلال باطل.' },
+  l13: { en:'Explain to someone who has never seen it why a negative times a negative must be positive, using only the distributive property.',
+         ar:'اشرح لحد ما شافش الحكاية دي قبل كده ليه سالب في سالب لازم يطلع موجب، باستخدام الخاصية التوزيعية بس.' }
+});
+
 /* "Try it yourself" — free, no-signup, mobile-friendly resources. All three URLs verified. */
 window.PX = window.PX || {};
 PX.res = {
@@ -170,7 +178,24 @@ PX.try = {
     today:{ en:'Do three multiplications today by splitting the number (distributive property) instead of using the calculator.', ar:'اعمل ٣ عمليات ضرب النهاردة بتقسيم العدد بدل الآلة.' } }
 };
 
-/* ---- sets.js ---- */
+Object.assign(PX.try, {
+  l11: { links:[
+      { r:'wolfram', task:{ en:'Type: 47*23 and compare with your hand answer.', ar:'اكتب 47*23 وقارن بإجابتك اليدوية.' } },
+      { r:'geogebra', task:{ en:'Use the calculator to check three of your practice answers.', ar:'استخدم الحاسبة تتحقق من تلات إجابات من التدريب.' } } ],
+    today:{ en:'Multiply the price of something you bought by the quantity, by hand, then check with a calculator.', ar:'اضرب سعر حاجة اشتريتها في الكمية بإيدك، وبعدين راجع بالحاسبة.' } },
+  l12: { links:[
+      { r:'wolfram', task:{ en:'Type: 4872/6 and then 9137/7 to see quotient and remainder.', ar:'اكتب 4872/6 وبعدين 9137/7 تشوف الخارج والباقي.' } },
+      { r:'geogebra', task:{ en:'Check two of your long divisions by multiplying back.', ar:'راجع قسمتين من اللي حلّيتهم بالضرب من تاني.' } } ],
+    today:{ en:'Split a bill of 137 riyals between 4 people by hand and say what the remainder means in money.', ar:'اقسم فاتورة ١٣٧ ريال على ٤ أفراد بإيدك وقول الباقي معناه إيه بالفلوس.' } },
+  m04: { links:[
+      { r:'wolfram', task:{ en:'Test a conditional claim: ask whether the converse is true.', ar:'اختبر جملة شرطية: اسأل هل العكس صحيح.' } } ],
+    today:{ en:'Take one argument you heard today and write its premises and conclusion in two separate lines.', ar:'خد حجة سمعتها النهاردة واكتب مقدماتها ونتيجتها في سطرين منفصلين.' } },
+  l13: { links:[
+      { r:'wolfram', task:{ en:'Type: -7+4 and then 5-(-3) to check the sign rules.', ar:'اكتب -7+4 وبعدين 5-(-3) تتأكد من قواعد الإشارة.' } },
+      { r:'geogebra', task:{ en:'Plot the points -7 and 4 on the number line and count the steps between them.', ar:'حدد النقطتين -7 و4 على خط الأعداد وعدّ الخطوات بينهم.' } } ],
+    today:{ en:'Write down three real quantities in your day that can go below zero, and one that cannot.', ar:'اكتب ٣ كميات حقيقية في يومك ممكن تنزل تحت الصفر، وواحدة مستحيل.' } }
+});
+
 window.PX = window.PX || {};
 PX.sets = [
   {
@@ -203,7 +228,6 @@ PX.sets = [
   }
 ];
 
-/* ---- project.js ---- */
 window.PX = window.PX || {};
 PX.project = {
   id:'proj1',
@@ -234,7 +258,6 @@ PX.project = {
   total:20
 };
 
-/* ---- exams.js ---- */
 window.PX = window.PX || {};
 PX.bank = [
   /* midterm pool — lectures 1–5 */
@@ -265,7 +288,6 @@ PX.bank = [
   { id:'f12', lec:'l08', q:'Which is largest?', o:['0.7','2/3','65%','3/5'], a:0, x:'0.7 = 70%, the biggest of the four.' }
 ];
 
-/* ---- l01.js ---- */
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
 PX.lectures['l01'] = {
   id:'l01', n:1, mins:12,
@@ -306,7 +328,6 @@ PX.lectures['l01'] = {
   ]
 };
 
-/* ---- l02.js ---- */
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
 PX.lectures['l02'] = {
   id:'l02', n:2, mins:10,
@@ -347,7 +368,6 @@ PX.lectures['l02'] = {
   ]
 };
 
-/* ---- l03.js ---- */
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
 PX.lectures['l03'] = {
   id:'l03', n:3, mins:11,
@@ -388,7 +408,6 @@ PX.lectures['l03'] = {
   ]
 };
 
-/* ---- l04.js ---- */
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
 PX.lectures['l04'] = {
   id:'l04', n:4, mins:13,
@@ -431,7 +450,6 @@ PX.lectures['l04'] = {
   ]
 };
 
-/* ---- l05.js ---- */
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
 PX.lectures['l05'] = {
   id:'l05', n:5, mins:12,
@@ -472,7 +490,6 @@ PX.lectures['l05'] = {
   ]
 };
 
-/* ---- l06.js ---- */
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
 PX.lectures['l06'] = {
   id:'l06', n:6, mins:12,
@@ -514,7 +531,6 @@ PX.lectures['l06'] = {
   ]
 };
 
-/* ---- l07.js ---- */
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
 PX.lectures['l07'] = {
   id:'l07', n:7, mins:11,
@@ -556,7 +572,6 @@ PX.lectures['l07'] = {
   ]
 };
 
-/* ---- l08.js ---- */
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
 PX.lectures['l08'] = {
   id:'l08', n:8, mins:11,
@@ -598,7 +613,6 @@ PX.lectures['l08'] = {
   ]
 };
 
-/* ---- l09.js ---- */
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
 PX.lectures['l09'] = {
   id:'l09', n:9, mins:11,
@@ -639,7 +653,6 @@ PX.lectures['l09'] = {
   ]
 };
 
-/* ---- l10.js ---- */
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
 PX.lectures['l10'] = {
   id:'l10', n:10, mins:12,
@@ -681,7 +694,158 @@ PX.lectures['l10'] = {
   ]
 };
 
-/* ---- pdfmap.js ---- */
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['l11'] = {
+  id:'l11', n:11, mins:14,
+  t:{ en:'Multiplication of Large Numbers', ar:'ضرب الأعداد الكبيرة' },
+  yt:'https://www.youtube.com/watch?v=s1Ly3cX4yHc',
+  s:{
+    en:[
+      { h:'What multiplying large numbers really means', p:'Multiplying 47 by 23 means making 47 copies of 23 and adding them. That is slow, so we split the copies into groups that are easy to add: 47 copies of 20 plus 47 copies of 3. Each of those is a partial product, and the whole method is bookkeeping over that one idea.' },
+      { h:'The standard algorithm', p:'Multiply the top number by the ones digit, write the result. Multiply by the tens digit, then shift that row one place to the left and write it under the first. Add the rows. With 47 × 23: 47 × 3 = 141, and 47 × 2 = 94 shifted to 940, giving 1081.' },
+      { h:'Why the shift is not a trick', p:'The 2 in 23 is worth 20, not 2. Writing the row one place left is shorthand for multiplying by ten, which is what the 2 actually represents. If you forget the shift you have multiplied by 2 instead of 20 and your answer is ten times too small in that row.' },
+      { h:'Checking your answer', p:'Two cheap checks catch almost every mistake. Estimate first: 47 × 23 is close to 50 × 20 = 1000, so 1081 is plausible and 10,810 is not. Then check the digit sum: the sum of digits of 47 is 11 → 2, of 23 is 5, and 2 × 5 = 10 → 1; the answer 1081 has digit sum 10 → 1. If the two do not match, there is an arithmetic error.' }
+    ],
+    ar:[
+      { h:'الضرب في الأعداد الكبيرة معناه إيه', p:'ضرب ٤٧ في ٢٣ معناه إنك تجيب ٤٧ نسخة من ٢٣ وتجمعهم. ده بطيء، فبنقسّم النسخ لمجموعات سهلة الجمع: ٤٧ نسخة من ٢٠ زائد ٤٧ نسخة من ٣. كل واحدة من دول اسمها ضرب جزئي، والطريقة كلها مجرد تنظيم لهذه الفكرة الواحدة.' },
+      { h:'الطريقة المعتادة', p:'اضرب الرقم العلوي في خانة الأحاد واكتب الناتج. بعدها اضربه في خانة العشرات، وزحزح الصف خطوة شمال، واكتبه تحت الأول. اجمع الصفين. في ٤٧ × ٢٣: ٤٧ × ٣ = ١٤١، و٤٧ × ٢ = ٩٤ مزحزحة بقت ٩٤٠، والمجموع ١٠٨١.' },
+      { h:'ليه الزحزحة مش حيلة', p:'الـ ٢ اللي في ٢٣ قيمتها ٢٠ مش ٢. كتابة الصف مزحزح خطوة شمال هي اختصار للضرب في عشرة، وده اللي الـ ٢ بيمثله فعلاً. لو نسيت الزحزحة تبقى ضربت في ٢ بدل ٢٠، والصف ده هيطلع أصغر بعشر مرات.' },
+      { h:'إزاي تتأكد من إجابتك', p:'فيه فحصين رخيصين بيمسكوا أغلب الأخطاء. الأول تقدير: ٤٧ × ٢٣ قريبة من ٥٠ × ٢٠ = ١٠٠٠، فـ ١٠٨١ معقولة و١٠٨١٠ مش معقولة. التاني مجموع الأرقام: ٤٧ مجموعها ١١ ← ٢، و٢٣ مجموعها ٥، و٢ × ٥ = ١٠ ← ١؛ والإجابة ١٠٨١ مجموعها ١٠ ← ١. لو الاتنين مش متطابقين يبقى فيه غلطة حسابية.' }
+    ]
+  },
+  defs:[
+    { t:'Factor', ar:'عامل', en:'A number that is multiplied by another to make a product.' },
+    { t:'Product', ar:'ناتج الضرب', en:'The result of a multiplication.' },
+    { t:'Partial product', ar:'ضرب جزئي', en:'The result of multiplying by one digit of the multiplier before the rows are added.' },
+    { t:'Place value', ar:'القيمة المكانية', en:'The value a digit carries because of its position; the 2 in 23 is worth 20.' }
+  ],
+  eqs:[
+    { f:'47 × 23 = 47 × 20 + 47 × 3 = 940 + 141 = 1081', note:{ en:'Split the multiplier by place value and add the partial products.', ar:'قسّم المضروب حسب القيمة المكانية واجمع الضروب الجزئية.' } },
+    { f:'a × (b + c) = a×b + a×c', note:{ en:'The distributive property is the reason the method works at all.', ar:'الخاصية التوزيعية هي سبب نجاح الطريقة من الأساس.' } }
+  ],
+  pr:[
+    { q:'Compute 36 × 24.', o:['764','864','834','926'], a:1, x:'36 × 4 = 144, and 36 × 2 = 72 shifted gives 720. 144 + 720 = 864.' },
+    { q:'In the standard algorithm for 58 × 47, the row from the tens digit is written as:', o:['232','2320','23200','2032'], a:1, x:'58 × 4 = 232, and the 4 is worth 40, so the row is 2320.' },
+    { q:'Estimate 312 × 19. The closest estimate is:', o:['about 600','about 6,000','about 60,000','about 600,000'], a:1, x:'300 × 20 = 6000, so the answer is near 6000 (it is 5928).' },
+    { q:'You compute 405 × 12 and get 486. What is the most likely error?', o:['Forgot to shift the tens row','Multiplied by 12 twice','Wrote a digit wrong in the units row','Divided instead'], a:0, x:'405 × 2 = 810 and 405 × 1 shifted = 4050, total 4860. Getting 486 means the tens row was not shifted.' },
+    { q:'Which check can catch an error in a multiplication?', o:['Reading the answer backwards','Digit-sum check','Adding the digits of the top number only','Reversing the order of the digits'], a:1, x:'The digit-sum check compares the digit sums of both factors and the product; a mismatch means an error.' }
+  ]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['l12'] = {
+  id:'l12', n:12, mins:15,
+  t:{ en:'Division of Large Numbers: Long Division', ar:'قسمة الأعداد الكبيرة: القسمة المطولة' },
+  yt:'https://www.youtube.com/watch?v=rI2peJT2Ty8',
+  s:{
+    en:[
+      { h:'Division as the reverse of multiplication', p:'Division answers two different questions with the same operation: how many groups of 6 fit into 4,872, and how big is each share when 4,872 is split into 6 equal parts. Because division undoes multiplication, every division can be checked by multiplying back.' },
+      { h:'The long division loop', p:'Work left to right one digit at a time and repeat four moves: divide how many times the divisor fits, multiply that digit by the divisor, subtract, bring down the next digit. The loop ends when no digits are left. The digits you write on top are the quotient.' },
+      { h:'Remainders', p:'When the last subtraction leaves something smaller than the divisor, that leftover is the remainder. It is not a decimal and it is not an error: 9,135 ÷ 7 gives 1,305 with remainder 0, while 9,137 ÷ 7 gives 1,305 remainder 2. A remainder must always be smaller than the divisor, or you stopped dividing too early.' },
+      { h:'Two rules that are not negotiable', p:'Division by zero is undefined: there is no number that multiplied by 0 gives 5, so 5 ÷ 0 has no answer, and 0 ÷ 0 has every answer at once. And the check is not optional: divisor × quotient + remainder must return the dividend exactly. That one line catches almost every long-division slip.' }
+    ],
+    ar:[
+      { h:'القسمة عكس الضرب', p:'القسمة بتجاوب على سؤالين مختلفين بنفس العملية: كام مجموعة من ٦ بتدخل في ٤٨٧٢، وكام نصيب كل واحد لو قسّمنا ٤٨٧٢ على ٦ أجزاء متساوية. ولأن القسمة بتفك الضرب، أي قسمة تقدر تتأكد منها بالضرب من تاني.' },
+      { h:'دورة القسمة المطولة', p:'اشتغل من الشمال لليمين رقم رقم، وكرر أربع خطوات: اقسم كام مرة المقسوم عليه بيدخل، اضرب الرقم في المقسوم عليه، اطرح، ونزّل الرقم اللي بعده. الدورة بتخلص لما الأرقام تخلص. الأرقام اللي بتكتبها فوق هي الخارج.' },
+      { h:'الباقي', p:'لما آخر طرح يفضل حاجة أصغر من المقسوم عليه، الفاضل ده هو الباقي. مش كسر عشري ومش غلطة: ٩١٣٥ ÷ ٧ = ١٣٠٥ بدون باقي، لكن ٩١٣٧ ÷ ٧ = ١٣٠٥ والباقي ٢. والباقي لازم يكون أصغر من المقسوم عليه دايمًا، وإلا تكون وقفت القسمة بدري.' },
+      { h:'قاعدتين مش قابلين للتفاوض', p:'القسمة على صفر غير معرّفة: مفيش رقم مضروب في ٠ بيدي ٥، فـ ٥ ÷ ٠ ملهاش إجابة، و٠ ÷ ٠ ليها كل الإجابات. والتأكد مش رفاهية: المقسوم عليه × الخارج + الباقي لازم يرجعوا المقسوم بالظبط. السطر ده بيمسك أغلب أخطاء القسمة المطولة.' }
+    ]
+  },
+  defs:[
+    { t:'Dividend', ar:'المقسوم', en:'The number being divided.' },
+    { t:'Divisor', ar:'المقسوم عليه', en:'The number you divide by.' },
+    { t:'Quotient', ar:'الخارج', en:'The result of the division, before any remainder is considered.' },
+    { t:'Remainder', ar:'الباقي', en:'What is left over after the largest whole number of groups is taken; always smaller than the divisor.' }
+  ],
+  eqs:[
+    { f:'dividend = divisor × quotient + remainder', note:{ en:'The check line. Use it after every long division.', ar:'سطر التحقق. استخدمه بعد كل قسمة مطولة.' } },
+    { f:'a ÷ b = c  ⟺  b × c = a   (b ≠ 0)', note:{ en:'Division is defined as the inverse of multiplication, which is why dividing by zero is undefined.', ar:'القسمة معرّفة كعكس الضرب، ولهذا القسمة على صفر غير معرّفة.' } }
+  ],
+  pr:[
+    { q:'Compute 4,872 ÷ 6.', o:['802','812','822','808'], a:1, x:'6 × 800 = 4800, remainder 72, and 6 × 12 = 72, so the quotient is 812. Check 812 × 6 = 4872.' },
+    { q:'Compute 9,137 ÷ 7. Give quotient and remainder.', o:['1,305 r 2','1,305 r 0','1,295 r 2','1,315 r 2'], a:0, x:'7 × 1305 = 9135, and 9137 − 9135 = 2, so 1305 remainder 2.' },
+    { q:'A remainder of 9 appears after dividing by 7. What does that mean?', o:['The answer is correct','The division stopped too early','The divisor is wrong','The dividend was odd'], a:1, x:'A remainder must be smaller than the divisor. A remainder of 9 with divisor 7 means one more group of 7 was possible.' },
+    { q:'What is 5 ÷ 0?', o:['0','5','undefined','infinity'], a:2, x:'No number multiplied by 0 gives 5, so the expression has no value. Infinity is not a number you can reach by this operation.' },
+    { q:'The check for 2,148 ÷ 4 = 537 is:', o:['537 + 4 = 541','537 × 4 = 2148','2148 − 537 = 1611','537 ÷ 4 = 134.25'], a:1, x:'Multiplying the quotient by the divisor must return the dividend: 537 × 4 = 2148, with no remainder.' }
+  ]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['l13'] = {
+  id:'l13', n:13, mins:13,
+  t:{ en:'Negative Numbers', ar:'الأعداد السالبة' },
+  yt:'https://www.youtube.com/watch?v=3-5DKCLJspM',
+  s:{
+    en:[
+      { h:'What a negative number is', p:'A negative number is a position on the other side of zero. On a number line, −7 is seven steps left of zero, exactly as far from zero as +7 is to the right. Nothing about it is impossible: it is the same line, extended, and it appears whenever a quantity can go below a reference point such as sea level, a bank balance, or zero degrees.' },
+      { h:'Adding and subtracting', p:'Adding a positive moves right, adding a negative moves left. Subtracting a negative moves right, because subtracting a debt is the same as gaining. So 5 − (−3) = 8, and −2 − 4 = −6. The rule that carries all of this: a − b = a + (−b), and a − (−b) = a + b.' },
+      { h:'Multiplying and dividing', p:'Same signs give a positive result, different signs give a negative one. (−4) × (−3) = 12 and (−4) × 3 = −12. The reason two negatives give a positive is not a rule invented for convenience: it is the only choice that keeps the distributive property true, since 3 × 0 = 3 × (2 + (−2)) must equal 6 + 3 × (−2), forcing 3 × (−2) = −6.' },
+      { h:'Order and absolute value', p:'On the number line, further left is smaller, so −9 < −2 even though 9 > 2. The absolute value strips the sign and gives distance from zero: |−9| = 9. This is why "the smaller number has the bigger absolute value" is true for negatives and is the source of most sign errors in algebra.' }
+    ],
+    ar:[
+      { h:'العدد السالب إيه', p:'العدد السالب موقع على الناحية التانية من الصفر. على خط الأعداد، −٧ سبع خطوات شمال الصفر، بنفس بعد +٧ يمين. مفيش فيه أي استحالة: نفس الخط بس ممدود، وبيظهر كل ما كمية تنزل تحت نقطة مرجعية زي سطح البحر أو رصيد الحساب أو درجة الصفر.' },
+      { h:'الجمع والطرح', p:'جمع عدد موجب بيحركك يمين، وجمع سالب بيحركك شمال. وطرح سالب بيحركك يمين، لأن إنك تشيل دَين زي إنك تكسب. يعني ٥ − (−٣) = ٨، و−٢ − ٤ = −٦. والقاعدة اللي شايلة كل ده: a − b = a + (−b)، و a − (−b) = a + b.' },
+      { h:'الضرب والقسمة', p:'الإشارتين المتشابهتين بيدّوا موجب، والمختلفتين بيدّوا سالب. (−٤) × (−٣) = ١٢، و(−٤) × ٣ = −١٢. وسبب إن سالب في سالب موجب مش قاعدة اتفقنا عليها للتسهيل: ده الاختيار الوحيد اللي بيخلي الخاصية التوزيعية صحيحة، لأن ٣ × ٠ = ٣ × (٢ + (−٢)) لازم يساوي ٦ + ٣ × (−٢)، وده بيفرض إن ٣ × (−٢) = −٦.' },
+      { h:'الترتيب والقيمة المطلقة', p:'على خط الأعداد، الأبعد شمال هو الأصغر، فـ −٩ < −٢ رغم إن ٩ > ٢. والقيمة المطلقة بتشيل الإشارة وبتدي البعد عن الصفر: |−٩| = ٩. عشان كده جملة «الرقم الأصغر قيمته المطلقة أكبر» صح في السوالب، ومن هنا بتيجي أغلب أخطاء الإشارات في الجبر.' }
+    ]
+  },
+  defs:[
+    { t:'Negative number', ar:'عدد سالب', en:'A number less than zero, lying to the left of zero on the number line.' },
+    { t:'Opposite (additive inverse)', ar:'المعكوس الجمعي', en:'The number that adds to a given number to make zero; the opposite of 7 is −7.' },
+    { t:'Absolute value', ar:'القيمة المطلقة', en:'The distance of a number from zero, always non-negative; written |a|.' },
+    { t:'Integers', ar:'الأعداد الصحيحة', en:'The whole numbers together with their negatives and zero: … −2, −1, 0, 1, 2 …' }
+  ],
+  eqs:[
+    { f:'a − (−b) = a + b', note:{ en:'Subtracting a negative is adding.', ar:'طرح السالب جمع.' } },
+    { f:'(−a) × (−b) = ab   and   (−a) × b = −ab', note:{ en:'Same signs give positive, different signs give negative.', ar:'الإشارات المتشابهة موجب والمختلفة سالب.' } }
+  ],
+  pr:[
+    { q:'Compute 5 − (−3).', o:['2','−2','8','−8'], a:2, x:'Subtracting −3 is adding 3: 5 + 3 = 8.' },
+    { q:'Compute −7 + 4.', o:['−11','−3','3','11'], a:1, x:'Start at −7 and move 4 right: −6, −5, −4, −3.' },
+    { q:'Compute (−6) × (−4).', o:['−24','24','−10','10'], a:1, x:'Same signs give a positive product: 6 × 4 = 24.' },
+    { q:'Which statement is true?', o:['−9 > −2','−9 < −2','|−9| < |−2|','−9 = 9'], a:1, x:'Further left is smaller, so −9 is less than −2, although its absolute value is larger.' },
+    { q:'A bank balance is −250, then a deposit of 400 is made. The new balance is:', o:['−650','150','650','−150'], a:1, x:'−250 + 400 = 150: the deposit first clears the debt, then adds 150.' }
+  ]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['m04'] = {
+  id:'m04', n:'M4', mins:13,
+  t:{ en:'Mathematical Thinking — Common Fallacies', ar:'التفكير الرياضي — المغالطات الشائعة' },
+  yt:'https://www.youtube.com/watch?v=83NjJ12fcxw',
+  s:{
+    en:[
+      { h:'What a fallacy is', p:'A fallacy is an argument whose conclusion does not follow from its premises, even when every premise is true. The premises can be perfectly correct and the conclusion can even be correct by luck; what fails is the link between them. Learning to see that link is the whole skill.' },
+      { h:'Two formal fallacies', p:'Affirming the consequent: from "if it rains the ground is wet" and "the ground is wet", concluding "it rained" is invalid, because a sprinkler also wets the ground. Denying the antecedent: from "if it rains the ground is wet" and "it did not rain", concluding "the ground is dry" is invalid for the same reason. Both reverse or cancel the arrow without justification.' },
+      { h:'Informal fallacies you meet daily', p:'Attacking the person instead of the claim (ad hominem), appealing to authority outside its field, presenting two options when more exist (false dilemma), attacking a distorted version of an argument (straw man), assuming one event caused another because it came first (post hoc), and sliding from a small step to an extreme consequence (slippery slope).' },
+      { h:'The test that works', p:'Ask two questions. Is there a case where the premises are all true and the conclusion false? If yes, the argument is invalid, and that case is your counterexample. And: what would have to be observed for the conclusion to be wrong? An argument that cannot fail in principle tells you nothing.' }
+    ],
+    ar:[
+      { h:'المغالطة إيه', p:'المغالطة استدلال نتيجته مش لازمة من مقدماته، حتى لو كل مقدمة صحيحة. المقدمات ممكن تكون سليمة تمامًا والنتيجة كمان صح بالحظ؛ اللي بيفشل هو الرابط بينهم. إنك تشوف الرابط ده هو المهارة كلها.' },
+      { h:'مغالطتان صوريتان', p:'تأكيد التالي: من «لو مطرت الأرض تبتل» و«الأرض مبتلة» تستنتج «مطرت» — ده باطل، لأن رشاش المية كمان بيبلّ الأرض. وإنكار المقدم: من «لو مطرت الأرض تبتل» و«مطرتش» تستنتج «الأرض ناشفة» — باطل لنفس السبب. الاتنين بيقلبوا السهم أو بيلغوه بدون مبرر.' },
+      { h:'مغالطات غير صورية بتقابلها كل يوم', p:'مهاجمة الشخص بدل الفكرة، والاحتكام لمرجع خارج تخصصه، وتقديم اختيارين والموجود أكثر، ومهاجمة نسخة مشوّهة من الحجة، والافتراض إن حدث سبب حدثًا لأنه جه قبله، والانزلاق من خطوة صغيرة لنتيجة قصوى.' },
+      { h:'الاختبار اللي بيشتغل', p:'اسأل سؤالين. فيه حالة تكون فيها كل المقدمات صحيحة والنتيجة غلط؟ لو أيوة، الاستدلال باطل، والحالة دي هي المثال الناقض. والتاني: إيه اللي لازم يتلاحظ عشان النتيجة تطلع غلط؟ الحجة اللي مستحيل تفشل مفيش منها فايدة.' }
+    ]
+  },
+  defs:[
+    { t:'Premise', ar:'مقدمة', en:'A statement offered as a reason in an argument.' },
+    { t:'Conclusion', ar:'نتيجة', en:'The statement the argument is trying to establish.' },
+    { t:'Valid', ar:'صحيح صوريًا', en:'An argument where the conclusion must be true if the premises are true.' },
+    { t:'Counterexample', ar:'مثال ناقض', en:'A case where the premises are true and the conclusion is false; it proves the argument invalid.' }
+  ],
+  eqs:[
+    { f:'P → Q ,  P  ⊢  Q        (modus ponens, valid)', note:{ en:'Affirming the antecedent is valid.', ar:'تأكيد المقدم استدلال صحيح.' } },
+    { f:'P → Q ,  Q  ⊬  P        (affirming the consequent, invalid)', note:{ en:'The reverse direction is not given by the implication.', ar:'الاتجاه العكسي غير مضمون في التلازم.' } }
+  ],
+  pr:[
+    { q:'"If a shape is a square, it has four sides. This shape has four sides. So it is a square." This argument is:', o:['valid','invalid: affirming the consequent','valid but unsound','invalid: denying the antecedent'], a:1, x:'Many four-sided shapes are not squares. The conclusion reverses the implication.' },
+    { q:'"If she studied, she passed. She did not study. So she did not pass." This is:', o:['valid','invalid: denying the antecedent','a false dilemma','valid and sound'], a:1, x:'She might have passed without studying. Denying the antecedent does not deny the consequent.' },
+    { q:'A speaker says: "You cannot trust his view on vaccines, he is a bad driver." Which fallacy?', o:['ad hominem','slippery slope','post hoc','straw man'], a:0, x:'The attack is on the person, not on the evidence about vaccines.' },
+    { q:'"Either we ban all cars or the planet is lost." Which fallacy?', o:['false dilemma','circular reasoning','appeal to authority','straw man'], a:0, x:'Other options exist (electric cars, public transport, regulation), so the two-option frame is false.' },
+    { q:'What is the strongest way to show an argument is invalid?', o:['Say the conclusion is false','Give a case where the premises are true and the conclusion false','Cite an expert who disagrees','Show the author is biased'], a:1, x:'A single counterexample with true premises and a false conclusion settles invalidity.' }
+  ]
+};
+
 window.PX = window.PX || {};
 PX.pdfmap = {'l01':'math-01.pdf',
 'l02':'math-02.pdf',
