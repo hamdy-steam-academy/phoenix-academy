@@ -1,4 +1,28 @@
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['ch16'] = {
+  id:'ch16', n:'C16', mins:11,
+  t:{ en:"Passing Gases: Effusion, Diffusion, and the Velocity of a Gas", ar:"\u0627\u0646\u062a\u0634\u0627\u0631 \u0627\u0644\u063a\u0627\u0632\u0627\u062a \u0648\u0633\u0631\u0639\u062a\u0647\u0627" },
+  yt:'https://www.youtube.com/watch?v=TLRZAFU_9Kg',
+  s:{
+    en:[{ h:"Diffusion and effusion", p:"Diffusion is a gas spreading through another substance because its particles move randomly. Effusion is a gas escaping through a tiny hole into a vacuum. Both depend on how fast the particles move." },
+      { h:"Speed depends on mass", p:"At the same temperature all gases have the same average kinetic energy, so lighter molecules must move faster. That is why a light gas escapes through a small hole faster than a heavy one." },
+      { h:"Graham law", p:"The rate of effusion is inversely proportional to the square root of the molar mass. Doubling the mass does not halve the rate: it divides it by the square root of two." }],
+    ar:[{ h:"\u0627\u0644\u0627\u0646\u062a\u0634\u0627\u0631 \u0648\u0627\u0644\u0627\u0646\u0628\u062b\u0627\u0642", p:"\u0627\u0644\u0627\u0646\u062a\u0634\u0627\u0631 \u0647\u0648 \u0627\u0646\u062a\u0634\u0627\u0631 \u063a\u0627\u0632 \u0641\u064a \u0645\u0627\u062f\u0629 \u062a\u0627\u0646\u064a\u0629 \u0644\u0623\u0646 \u062c\u0632\u064a\u0626\u0627\u062a\u0647 \u0628\u062a\u062a\u062d\u0631\u0643 \u0639\u0634\u0648\u0627\u0626\u064a\u064b\u0627. \u0648\u0627\u0644\u0627\u0646\u0628\u062b\u0627\u0642 \u0647\u0648 \u062e\u0631\u0648\u062c \u063a\u0627\u0632 \u0645\u0646 \u062b\u0642\u0628 \u0635\u063a\u064a\u0631 \u0644\u0641\u0631\u0627\u063a. \u0648\u0627\u0644\u0627\u062a\u0646\u064a\u0646 \u0628\u064a\u0639\u062a\u0645\u062f\u0627 \u0639\u0644\u0649 \u0633\u0631\u0639\u0629 \u0627\u0644\u062c\u0632\u064a\u0626\u0627\u062a." },
+      { h:"\u0627\u0644\u0633\u0631\u0639\u0629 \u0628\u062a\u0639\u062a\u0645\u062f \u0639\u0644\u0649 \u0627\u0644\u0643\u062a\u0644\u0629", p:"\u0639\u0646\u062f \u0646\u0641\u0633 \u0627\u0644\u062d\u0631\u0627\u0631\u0629 \u0643\u0644 \u0627\u0644\u063a\u0627\u0632\u0627\u062a \u0644\u0647\u0627 \u0646\u0641\u0633 \u0645\u062a\u0648\u0633\u0637 \u0627\u0644\u0637\u0627\u0642\u0629 \u0627\u0644\u062d\u0631\u0643\u064a\u0629\u060c \u0641\u0627\u0644\u062c\u0632\u064a\u0626\u0627\u062a \u0627\u0644\u0623\u062e\u0641 \u0644\u0627\u0632\u0645 \u062a\u062a\u062d\u0631\u0643 \u0623\u0633\u0631\u0639. \u0648\u0639\u0634\u0627\u0646 \u0643\u062f\u0647 \u0627\u0644\u063a\u0627\u0632 \u0627\u0644\u062e\u0641\u064a\u0641 \u0628\u064a\u0646\u0628\u062b\u0642 \u0645\u0646 \u062b\u0642\u0628 \u0635\u063a\u064a\u0631 \u0623\u0633\u0631\u0639 \u0645\u0646 \u0627\u0644\u062b\u0642\u064a\u0644." },
+      { h:"\u0642\u0627\u0646\u0648\u0646 \u062c\u0631\u0627\u0647\u0627\u0645", p:"\u0645\u0639\u062f\u0644 \u0627\u0644\u0627\u0646\u0628\u062b\u0627\u0642 \u064a\u062a\u0646\u0627\u0633\u0628 \u0639\u0643\u0633\u064a\u064b\u0627 \u0645\u0639 \u0627\u0644\u062c\u0630\u0631 \u0627\u0644\u062a\u0631\u0628\u064a\u0639\u064a \u0644\u0644\u0643\u062a\u0644\u0629 \u0627\u0644\u0645\u0648\u0644\u064a\u0629. \u0645\u0636\u0627\u0639\u0641\u0629 \u0627\u0644\u0643\u062a\u0644\u0629 \u0645\u0634 \u0628\u062a\u0646\u0635\u0651\u0641 \u0627\u0644\u0645\u0639\u062f\u0644\u060c \u0644\u0643\u0646 \u0628\u062a\u0642\u0633\u0645\u0647 \u0639\u0644\u0649 \u062c\u0630\u0631 \u0662." }]
+  },
+  defs:[{ t:"Diffusion", ar:"\u0627\u0646\u062a\u0634\u0627\u0631", en:"A gas spreading through another substance by random motion." },
+    { t:"Effusion", ar:"\u0627\u0646\u0628\u062b\u0627\u0642", en:"A gas escaping through a small hole into a vacuum." },
+    { t:"RMS speed", ar:"\u0633\u0631\u0639\u0629 \u0627\u0644\u062c\u0630\u0631 \u0627\u0644\u062a\u0631\u0628\u064a\u0639\u064a \u0644\u0644\u0645\u062a\u0648\u0633\u0637", en:"A measure of the typical speed of gas particles." },
+    { t:"Graham law", ar:"\u0642\u0627\u0646\u0648\u0646 \u062c\u0631\u0627\u0647\u0627\u0645", en:"Effusion rate is inversely proportional to the square root of molar mass." }],
+  eqs:[{ f:"rate1 / rate2 = sqrt(M2 / M1)", note:{ ar:"\u0642\u0627\u0646\u0648\u0646 \u062c\u0631\u0627\u0647\u0627\u0645 \u0644\u0644\u0627\u0646\u0628\u062b\u0627\u0642." } },
+    { f:"KE(avg) = 3/2 k T", note:{ ar:"\u0646\u0641\u0633 \u0645\u062a\u0648\u0633\u0637 \u0627\u0644\u0637\u0627\u0642\u0629 \u0627\u0644\u062d\u0631\u0643\u064a\u0629 \u0639\u0646\u062f \u0646\u0641\u0633 \u0627\u0644\u062d\u0631\u0627\u0631\u0629." } }],
+  pr:[{ q:"Which gas effuses fastest at the same temperature?", o:["N2", "H2", "CO2", "O2"], a:1, x:"The lightest gas moves fastest, and H2 has the smallest molar mass." },
+    { q:"If the molar mass is quadrupled, the effusion rate becomes:", o:["unchanged", "one quarter", "half", "double"], a:2, x:"Rate goes as 1/sqrt(M), and sqrt(4) = 2, so the rate halves." },
+    { q:"At the same temperature, lighter molecules have:", o:["no motion", "higher average speed", "lower average speed", "the same speed"], a:1, x:"Equal kinetic energy with smaller mass means greater speed." }]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
 PX.lectures['ch17'] = {
   id:'ch17', n:'C17', mins:11,
   t:{ en:"Energy & Chemistry", ar:"\u0627\u0644\u0637\u0627\u0642\u0629 \u0648\u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0621" },
@@ -500,28 +524,4 @@ PX.lectures['ch37'] = {
   pr:[{ q:"Rutherford concluded that the atom is:", o:["a solid sphere", "mostly empty with a small dense nucleus", "made only of electrons", "a pudding of charge"], a:1, x:"Most alpha particles passed through, so most of the atom is empty." },
     { q:"Bohr explained the hydrogen spectrum by:", o:["electrons being created", "the nucleus splitting", "electrons dropping between fixed energy levels", "electrons orbiting freely"], a:2, x:"The lines come from transitions between levels." },
     { q:"Dalton model described atoms as:", o:["orbitals", "nuclei with electrons", "clouds of probability", "indivisible solid spheres"], a:3, x:"Dalton atoms were solid and indivisible." }]
-};
-
-window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
-PX.lectures['ch38'] = {
-  id:'ch38', n:'C38', mins:11,
-  t:{ en:"Nuclear Chemistry", ar:"\u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0621 \u0627\u0644\u0646\u0648\u0648\u064a\u0629" },
-  yt:'https://www.youtube.com/watch?v=KWAsz59F8gA',
-  s:{
-    en:[{ h:"The nucleus can change", p:"Chemical reactions rearrange electrons, but nuclear reactions change the nucleus itself, turning one element into another and releasing far more energy per atom." },
-      { h:"Types of decay", p:"Alpha decay emits a helium nucleus, reducing mass number by 4 and atomic number by 2. Beta decay converts a neutron into a proton and emits an electron, raising the atomic number by 1. Gamma emission releases energy without changing the element." },
-      { h:"Half-life", p:"Radioactive decay is random for a single nucleus but predictable for a large sample. The half-life is the time for half the nuclei to decay, and after n half-lives the fraction left is (1/2)^n." }],
-    ar:[{ h:"\u0627\u0644\u0646\u0648\u0627\u0629 \u0628\u062a\u062a\u063a\u064a\u0631", p:"\u0627\u0644\u062a\u0641\u0627\u0639\u0644\u0627\u062a \u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0626\u064a\u0629 \u0628\u062a\u0639\u064a\u062f \u062a\u0631\u062a\u064a\u0628 \u0627\u0644\u0625\u0644\u0643\u062a\u0631\u0648\u0646\u0627\u062a\u060c \u0644\u0643\u0646 \u0627\u0644\u0646\u0648\u0648\u064a\u0629 \u0628\u062a\u063a\u064a\u0651\u0631 \u0627\u0644\u0646\u0648\u0627\u0629 \u0646\u0641\u0633\u0647\u0627 \u0641\u062a\u062d\u0648\u0651\u0644 \u0639\u0646\u0635\u0631 \u0644\u0639\u0646\u0635\u0631 \u0648\u062a\u0637\u0644\u0642 \u0637\u0627\u0642\u0629 \u0623\u0643\u0628\u0631 \u0628\u0643\u062a\u064a\u0631 \u0644\u0643\u0644 \u0630\u0631\u0629." },
-      { h:"\u0623\u0646\u0648\u0627\u0639 \u0627\u0644\u062a\u062d\u0644\u0644", p:"\u062a\u062d\u0644\u0644 \u0623\u0644\u0641\u0627 \u0628\u064a\u0637\u0644\u0642 \u0646\u0648\u0627\u0629 \u0647\u064a\u0644\u064a\u0648\u0645 \u0641\u064a\u0642\u0644 \u0627\u0644\u0639\u062f\u062f \u0627\u0644\u0643\u062a\u0644\u064a \u0664 \u0648\u0627\u0644\u0630\u0631\u064a \u0662. \u0648\u062a\u062d\u0644\u0644 \u0628\u064a\u062a\u0627 \u0628\u064a\u062d\u0648\u0651\u0644 \u0646\u064a\u0648\u062a\u0631\u0648\u0646 \u0644\u0628\u0631\u0648\u062a\u0648\u0646 \u0648\u064a\u0637\u0644\u0642 \u0625\u0644\u0643\u062a\u0631\u0648\u0646 \u0641\u064a\u0632\u064a\u062f \u0627\u0644\u0639\u062f\u062f \u0627\u0644\u0630\u0631\u064a \u0661. \u0648\u0625\u0634\u0639\u0627\u0639 \u062c\u0627\u0645\u0627 \u0628\u064a\u0637\u0644\u0642 \u0637\u0627\u0642\u0629 \u0645\u0646 \u063a\u064a\u0631 \u062a\u063a\u064a\u064a\u0631 \u0627\u0644\u0639\u0646\u0635\u0631." },
-      { h:"\u0639\u0645\u0631 \u0627\u0644\u0646\u0635\u0641", p:"\u0627\u0644\u062a\u062d\u0644\u0644 \u0639\u0634\u0648\u0627\u0626\u064a \u0644\u0646\u0648\u0627\u0629 \u0648\u0627\u062d\u062f\u0629 \u0644\u0643\u0646\u0647 \u0645\u0646\u062a\u0638\u0645 \u0644\u0639\u064a\u0646\u0629 \u0643\u0628\u064a\u0631\u0629. \u0639\u0645\u0631 \u0627\u0644\u0646\u0635\u0641 \u0647\u0648 \u0627\u0644\u0632\u0645\u0646 \u0627\u0644\u0644\u064a \u0628\u064a\u062a\u062d\u0644\u0644 \u0641\u064a\u0647 \u0646\u0635\u0641 \u0627\u0644\u0623\u0646\u0648\u064a\u0629\u060c \u0648\u0628\u0639\u062f n \u0623\u0646\u0635\u0627\u0641 \u064a\u0641\u0636\u0644 (\u0661/\u0662)^n." }]
-  },
-  defs:[{ t:"Alpha decay", ar:"\u062a\u062d\u0644\u0644 \u0623\u0644\u0641\u0627", en:"Emission of a helium nucleus from a nucleus." },
-    { t:"Beta decay", ar:"\u062a\u062d\u0644\u0644 \u0628\u064a\u062a\u0627", en:"Conversion of a neutron into a proton with an emitted electron." },
-    { t:"Half-life", ar:"\u0639\u0645\u0631 \u0627\u0644\u0646\u0635\u0641", en:"The time for half the nuclei in a sample to decay." },
-    { t:"Isotope", ar:"\u0646\u0638\u064a\u0631", en:"Atoms of the same element with different neutron numbers." }],
-  eqs:[{ f:"A -> A-4, Z -> Z-2 (alpha)", note:{ ar:"\u062a\u063a\u064a\u0651\u0631 \u0627\u0644\u0639\u062f\u062f \u0627\u0644\u0643\u062a\u0644\u064a \u0648\u0627\u0644\u0630\u0631\u064a \u0641\u064a \u062a\u062d\u0644\u0644 \u0623\u0644\u0641\u0627." } },
-    { f:"N = N0 x (1/2)^n", note:{ ar:"\u0627\u0644\u0643\u0645\u064a\u0629 \u0627\u0644\u0645\u062a\u0628\u0642\u064a\u0629 \u0628\u0639\u062f n \u0623\u0646\u0635\u0627\u0641 \u0639\u0645\u0631." } }],
-  pr:[{ q:"Alpha decay changes the atomic number by:", o:["-2", "+1", "-4", "0"], a:0, x:"Emitting a helium nucleus removes two protons." },
-    { q:"Beta decay changes the atomic number by:", o:["-2", "-1", "0", "+1"], a:3, x:"A neutron becomes a proton, so Z rises by one." },
-    { q:"After 3 half-lives the fraction remaining is:", o:["1/2", "1/3", "1/6", "1/8"], a:3, x:"(1/2)^3 = 1/8." }]
 };
