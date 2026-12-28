@@ -1,3 +1,33 @@
+window.PX = window.PX || {};
+PX.bank = [
+  /* midterm pool \u2014 lectures 1\u20135 */
+  { id:'m01', lec:'l01', q:'Which of these is an equation?', o:['3 + 4 \u00d7 2','2x + 5','3 + 4 = 7','(8 \u2212 2) / 3'], a:2, x:'An equation contains an equals sign between two expressions.' },
+  { id:'m02', lec:'l02', q:'68 + 27 = ?', o:['85','95','811','94'], a:1, x:'8+7=15, write 5 carry 1; 6+2+1=9, so 95.' },
+  { id:'m03', lec:'l02', q:'84 \u2212 57 = ?', o:['27','33','37','23'], a:0, x:'Borrow: 14\u22127=7, 7\u22125=2, so 27. Check 27+57=84.' },
+  { id:'m04', lec:'l02', q:'3 \u2212 11 = ?', o:['8','\u22128','\u221214','14'], a:1, x:'Moving 11 places left from 3 passes zero and lands on \u22128.' },
+  { id:'m05', lec:'l03', q:'45 \u00f7 6 gives:', o:['7 remainder 3','6 remainder 9','7 remainder 5','8 remainder 1'], a:0, x:'6 \u00d7 7 = 42 and 45 \u2212 42 = 3.' },
+  { id:'m06', lec:'l03', q:'Which is undefined?', o:['0 \u00f7 5','5 \u00f7 0','0 \u00f7 0.5','5 \u00f7 1'], a:1, x:'Division by zero has no value.' },
+  { id:'m07', lec:'l04', q:'Write 3 2/5 as an improper fraction.', o:['17/5','11/5','15/5','32/5'], a:0, x:'(3 \u00d7 5 + 2)/5 = 17/5.' },
+  { id:'m08', lec:'l04', q:'Write 23/6 as a mixed number.', o:['3 5/6','4 1/6','3 1/6','6 3/4'], a:0, x:'23 \u00f7 6 = 3 remainder 5.' },
+  { id:'m09', lec:'l05', q:'The digit 7 in 5,174,000 is worth:', o:['7,000','70,000','700,000','7'], a:1, x:'It sits in the ten-thousands place.' },
+  { id:'m10', lec:'l05', q:'Round 8,647 to the nearest hundred.', o:['8,600','8,650','8,700','8,000'], a:0, x:'The tens digit is 4, so round down.' },
+  { id:'m11', lec:'l04', q:'Which fraction equals 2/3?', o:['3/4','4/6','6/8','5/7'], a:1, x:'Multiply top and bottom by 2: 4/6.' },
+
+  /* final pool \u2014 lectures 6\u201310 plus mixed */
+  { id:'f01', lec:'l06', q:'2.5 + 0.75 = ?', o:['3.25','3.00','2.80','3.5'], a:0, x:'2.50 + 0.75 = 3.25.' },
+  { id:'f02', lec:'l06', q:'0.6 \u00d7 0.5 = ?', o:['0.3','3.0','0.03','0.11'], a:0, x:'6 \u00d7 5 = 30 with two decimal places: 0.30.' },
+  { id:'f03', lec:'l06', q:'7.2 \u00f7 10 = ?', o:['0.72','72','0.072','7.02'], a:0, x:'The point moves one place left.' },
+  { id:'f04', lec:'l07', q:'What is 20% of 150?', o:['30','20','35','45'], a:0, x:'0.20 \u00d7 150 = 30.' },
+  { id:'f05', lec:'l07', q:'A price falls from 80 to 60. The percentage decrease is:', o:['20%','25%','33%','75%'], a:1, x:'20/80 = 0.25 = 25%.' },
+  { id:'f06', lec:'l07', q:'After a 20% discount an item costs 64. The original price was:', o:['80','84','76','78'], a:0, x:'64 \u00f7 0.80 = 80.' },
+  { id:'f07', lec:'l08', q:'5/8 as a decimal is:', o:['0.625','0.58','0.85','0.375'], a:0, x:'5 \u00f7 8 = 0.625.' },
+  { id:'f08', lec:'l08', q:'12.5% as a fraction in simplest form is:', o:['1/8','1/4','5/8','12/5'], a:0, x:'0.125 = 125/1000 = 1/8.' },
+  { id:'f09', lec:'l09', q:'5,000 \u2212 2,736 = ?', o:['2,264','2,364','3,264','2,164'], a:0, x:'Borrow through the zeros: 2,264. Check 2,264 + 2,736 = 5,000.' },
+  { id:'f10', lec:'l10', q:'6 \u00d7 47 using the distributive property is:', o:['282','272','292','242'], a:0, x:'6 \u00d7 40 + 6 \u00d7 7 = 240 + 42 = 282.' },
+  { id:'f11', lec:'l10', q:'Factor 24 + 36 by the largest common factor.', o:['12(2 + 3)','6(4 + 6)','4(6 + 9)','2(12 + 18)'], a:0, x:'The largest common factor is 12.' },
+  { id:'f12', lec:'l08', q:'Which is largest?', o:['0.7','2/3','65%','3/5'], a:0, x:'0.7 = 70%, the biggest of the four.' }
+];
+
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
 PX.lectures['l01'] = {
   id:'l01', n:1, mins:12,
@@ -115,47 +145,5 @@ PX.lectures['l03'] = {
     { q:'Which division is impossible?', o:['0 \u00f7 5','5 \u00f7 0','0 \u00f7 0.5','5 \u00f7 1'], a:1, x:'Division by zero is undefined; 0 \u00f7 5 is simply 0.' },
     { q:'A box holds 12 pens. How many boxes for 80 pens?', o:['6 boxes with 8 left','7 boxes with 4 left','7 boxes with 8 left','8 boxes'], a:1, x:'80 = 12 \u00d7 6 + 8, so 6 full boxes and 8 left over, needing a 7th box: 7 boxes with 4 spare places.' },
     { q:'What is 9 \u00d7 0 + 4?', o:['4','0','13','36'], a:0, x:'9 \u00d7 0 = 0, then 0 + 4 = 4. Multiplication happens before addition.' }
-  ]
-};
-
-window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
-PX.lectures['l04'] = {
-  id:'l04', n:4, mins:13,
-  t:{ en:'Understanding Fractions: Proper, Improper and Mixed', ar:'\u0641\u0647\u0645 \u0627\u0644\u0643\u0633\u0648\u0631: \u0627\u0644\u0635\u062d\u064a\u062d\u0629 \u0648\u063a\u064a\u0631 \u0627\u0644\u0635\u062d\u064a\u062d\u0629 \u0648\u0627\u0644\u0645\u062e\u062a\u0644\u0637\u0629' },
-  yt:'https://www.youtube.com/watch?v=qyW2mWvvtZ8',
-  s:{
-    en:[
-      { h:'A fraction is a division and a part', p:'3/4 means three of four equal parts, and it also means 3 \u00f7 4 = 0.75. The bottom number (denominator) says how many equal parts the whole is cut into; the top number (numerator) says how many you have.' },
-      { h:'Proper, improper, mixed', p:'In a proper fraction the numerator is smaller than the denominator, so the value is less than 1: 3/4. In an improper fraction the numerator is larger: 7/4, which is more than one whole. A mixed number writes that as a whole plus a fraction: 1\u00be.' },
-      { h:'Converting between them', p:'To turn 2\u2157 into a fraction, multiply the whole by the denominator and add the numerator: (2 \u00d7 5 + 3)/5 = 13/5. To go back, divide: 13 \u00f7 5 = 2 remainder 3, so 2\u2157.' },
-      { h:'Equivalent fractions', p:'Multiplying or dividing top and bottom by the same number does not change the value: 3/4 = 6/8 = 9/12. That is why you can simplify 6/8 to 3/4 and why fractions with different denominators can be compared once they share one.' }
-    ],
-    ar:[
-      { h:'\u0627\u0644\u0643\u0633\u0631 \u0642\u0633\u0645\u0629 \u0648\u062c\u0632\u0621', p:'\u0663/\u0664 \u0645\u0639\u0646\u0627\u0647\u0627 \u062b\u0644\u0627\u062b\u0629 \u0645\u0646 \u0623\u0631\u0628\u0639\u0629 \u0623\u062c\u0632\u0627\u0621 \u0645\u062a\u0633\u0627\u0648\u064a\u0629\u060c \u0648\u0645\u0639\u0646\u0627\u0647\u0627 \u0643\u0645\u0627\u0646 \u0663 \u00f7 \u0664 = \u0660\u066b\u0667\u0665. \u0627\u0644\u0631\u0642\u0645 \u0627\u0644\u0644\u064a \u062a\u062d\u062a (\u0627\u0644\u0645\u0642\u0627\u0645) \u0628\u064a\u0642\u0648\u0644 \u0627\u0644\u0643\u0644 \u0627\u062a\u0642\u0633\u0645 \u0644\u0643\u0627\u0645 \u062c\u0632\u0621\u060c \u0648\u0627\u0644\u0644\u064a \u0641\u0648\u0642 (\u0627\u0644\u0628\u0633\u0637) \u0628\u064a\u0642\u0648\u0644 \u0639\u0646\u062f\u0643 \u0643\u0627\u0645 \u062c\u0632\u0621.' },
-      { h:'\u0635\u062d\u064a\u062d\u060c \u063a\u064a\u0631 \u0635\u062d\u064a\u062d\u060c \u0645\u062e\u062a\u0644\u0637', p:'\u0641\u064a \u0627\u0644\u0643\u0633\u0631 \u0627\u0644\u0635\u062d\u064a\u062d \u0627\u0644\u0628\u0633\u0637 \u0623\u0635\u063a\u0631 \u0645\u0646 \u0627\u0644\u0645\u0642\u0627\u0645\u060c \u0641\u0627\u0644\u0642\u064a\u0645\u0629 \u0623\u0642\u0644 \u0645\u0646 \u0661: \u0663/\u0664. \u0641\u064a \u063a\u064a\u0631 \u0627\u0644\u0635\u062d\u064a\u062d \u0627\u0644\u0628\u0633\u0637 \u0623\u0643\u0628\u0631: \u0667/\u0664\u060c \u0648\u0647\u064a \u0623\u0643\u0628\u0631 \u0645\u0646 \u0648\u0627\u062d\u062f \u0635\u062d\u064a\u062d. \u0648\u0627\u0644\u0639\u062f\u062f \u0627\u0644\u0645\u062e\u062a\u0644\u0637 \u0628\u064a\u0643\u062a\u0628\u0647\u0627 \u0643\u0648\u062d\u062f\u0629 \u0635\u062d\u064a\u062d\u0629 + \u0643\u0633\u0631: \u0661\u00be.' },
-      { h:'\u0627\u0644\u062a\u062d\u0648\u064a\u0644 \u0628\u064a\u0646\u0647\u0645', p:'\u0644\u062a\u062d\u0648\u064a\u0644 \u0662\u2157 \u0644\u0643\u0633\u0631: \u0627\u0636\u0631\u0628 \u0627\u0644\u0635\u062d\u064a\u062d \u0641\u064a \u0627\u0644\u0645\u0642\u0627\u0645 \u0648\u0627\u062c\u0645\u0639 \u0627\u0644\u0628\u0633\u0637: (\u0662 \u00d7 \u0665 + \u0663)/\u0665 = \u0661\u0663/\u0665. \u0648\u0644\u0644\u0631\u062c\u0648\u0639\u060c \u0627\u0642\u0633\u0645: \u0661\u0663 \u00f7 \u0665 = \u0662 \u0648\u0627\u0644\u0628\u0627\u0642\u064a \u0663\u060c \u0641\u064a\u0628\u0642\u0649 \u0662\u2157.' },
-      { h:'\u0627\u0644\u0643\u0633\u0648\u0631 \u0627\u0644\u0645\u062a\u0643\u0627\u0641\u0626\u0629', p:'\u0636\u0631\u0628 \u0623\u0648 \u0642\u0633\u0645\u0629 \u0627\u0644\u0628\u0633\u0637 \u0648\u0627\u0644\u0645\u0642\u0627\u0645 \u0639\u0644\u0649 \u0646\u0641\u0633 \u0627\u0644\u0639\u062f\u062f \u0645\u0628\u064a\u063a\u064a\u0651\u0631\u0634 \u0627\u0644\u0642\u064a\u0645\u0629: \u0663/\u0664 = \u0666/\u0668 = \u0669/\u0661\u0662. \u0648\u0639\u0634\u0627\u0646 \u0643\u062f\u0647 \u062a\u0642\u062f\u0631 \u062a\u0628\u0633\u0651\u0637 \u0666/\u0668 \u0644\u0640 \u0663/\u0664\u060c \u0648\u062a\u0642\u0627\u0631\u0646 \u0643\u0633\u0648\u0631 \u0628\u0645\u0642\u0627\u0645\u0627\u062a \u0645\u062e\u062a\u0644\u0641\u0629 \u0628\u0639\u062f \u0645\u0627 \u062a\u0648\u062d\u0651\u062f\u0647\u0627.' }
-    ]
-  },
-  defs:[
-    { t:'Numerator', en:'The top number: how many parts you have.', ar:'\u0627\u0644\u0628\u0633\u0637: \u0639\u062f\u062f \u0627\u0644\u0623\u062c\u0632\u0627\u0621 \u0627\u0644\u0644\u064a \u0639\u0646\u062f\u0643.' },
-    { t:'Denominator', en:'The bottom number: how many equal parts the whole is divided into.', ar:'\u0627\u0644\u0645\u0642\u0627\u0645: \u0639\u062f\u062f \u0627\u0644\u0623\u062c\u0632\u0627\u0621 \u0627\u0644\u0645\u062a\u0633\u0627\u0648\u064a\u0629 \u0627\u0644\u0644\u064a \u0627\u062a\u0642\u0633\u0645 \u0644\u064a\u0647\u0627 \u0627\u0644\u0643\u0644.' },
-    { t:'Proper fraction', en:'Numerator smaller than denominator; value below 1.', ar:'\u0627\u0644\u0628\u0633\u0637 \u0623\u0635\u063a\u0631 \u0645\u0646 \u0627\u0644\u0645\u0642\u0627\u0645\u060c \u0648\u0627\u0644\u0642\u064a\u0645\u0629 \u0623\u0642\u0644 \u0645\u0646 \u0661.' },
-    { t:'Improper fraction', en:'Numerator larger than denominator; value above 1.', ar:'\u0627\u0644\u0628\u0633\u0637 \u0623\u0643\u0628\u0631 \u0645\u0646 \u0627\u0644\u0645\u0642\u0627\u0645\u060c \u0648\u0627\u0644\u0642\u064a\u0645\u0629 \u0623\u0643\u0628\u0631 \u0645\u0646 \u0661.' },
-    { t:'Mixed number', en:'A whole number plus a fraction, such as 2\u2157.', ar:'\u0639\u062f\u062f \u0635\u062d\u064a\u062d \u0645\u0639 \u0643\u0633\u0631.' },
-    { t:'Equivalent fractions', en:'Fractions with the same value, such as 3/4 and 6/8.', ar:'\u0643\u0633\u0648\u0631 \u0644\u0647\u0627 \u0646\u0641\u0633 \u0627\u0644\u0642\u064a\u0645\u0629.' }
-  ],
-  eqs:[
-    { f:'a/b = (a \u00d7 k)/(b \u00d7 k)', note:{ en:'Multiplying top and bottom by the same number keeps the value.', ar:'\u0636\u0631\u0628 \u0627\u0644\u0628\u0633\u0637 \u0648\u0627\u0644\u0645\u0642\u0627\u0645 \u0641\u064a \u0646\u0641\u0633 \u0627\u0644\u0639\u062f\u062f \u064a\u062d\u0641\u0638 \u0627\u0644\u0642\u064a\u0645\u0629.' } },
-    { f:'2\u2157 = (2 \u00d7 5 + 3)/5 = 13/5', note:{ en:'Mixed to improper.', ar:'\u0645\u0646 \u0645\u062e\u062a\u0644\u0637 \u0625\u0644\u0649 \u063a\u064a\u0631 \u0635\u062d\u064a\u062d.' } },
-    { f:'13/5 = 2 remainder 3 = 2\u2157', note:{ en:'Improper to mixed.', ar:'\u0645\u0646 \u063a\u064a\u0631 \u0635\u062d\u064a\u062d \u0625\u0644\u0649 \u0645\u062e\u062a\u0644\u0637.' } },
-    { f:'3/4 = 3 \u00f7 4 = 0.75', note:{ en:'Every fraction is a division.', ar:'\u0643\u0644 \u0643\u0633\u0631 \u0647\u0648 \u0642\u0633\u0645\u0629.' } }
-  ],
-  pr:[
-    { q:'Which fraction is improper?', o:['2/7','5/8','9/4','3/3'], a:2, x:'9/4 has a numerator larger than its denominator, so it is greater than 1.' },
-    { q:'Write 3\u2156 as an improper fraction.', o:['17/5','11/5','15/5','32/5'], a:0, x:'(3 \u00d7 5 + 2)/5 = 17/5.' },
-    { q:'Write 23/6 as a mixed number.', o:['3\u215a','4\u2159','3\u2159','6\u00be'], a:0, x:'23 \u00f7 6 = 3 remainder 5, so 3\u215a.' },
-    { q:'Which fraction equals 2/3?', o:['3/4','4/6','6/8','5/7'], a:1, x:'Multiply top and bottom of 2/3 by 2: 4/6.' },
-    { q:'A recipe needs \u00be cup of milk for one batch. How much for two batches?', o:['1\u00bd cups','1\u00bc cups','\u00be cup','2\u00be cups'], a:0, x:'\u00be + \u00be = 6/4 = 1\u00bd cups.' }
   ]
 };
