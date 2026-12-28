@@ -134,7 +134,8 @@
     h+='<h1 class="title">'+score+'/'+total+'<span class="ar">'+pc+'% '+(passed?'\u2014 \u0646\u0627\u062c\u062d \u2713':'\u2014 \u0645\u062d\u062a\u0627\u062c \u0645\u0631\u0627\u062c\u0639\u0629')+'</span></h1>';
     h+='<div class="meta"><span class="tag">'+esc(P.fmtDate(r.at))+'</span></div>';
     h+='<div class="btnrow">';
-    if(wrong.length) h+='<button class="btn primary" id="retryWrong" data-id="'+id+'">\u0623\u0639\u062f \u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646 \u0639\u0644\u0649 \u0627\u0644\u063a\u0644\u0637 \u0628\u0633 ('+wrong.length+')</button>';
+    var wrongN=((r.review||[]).filter(function(x){return !x.ok;})).length;
+    if(wrongN) h+='<button class="btn primary" id="retryWrong" data-id="'+id+'">\u0623\u0639\u062f \u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646 \u0639\u0644\u0649 \u0627\u0644\u063a\u0644\u0637 \u0628\u0633 ('+wrong.length+')</button>';
     h+='<a class="btn ghost" href="#/exams">\u0631\u062c\u0648\u0639 \u0644\u0644\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a</a></div></section>';
     h+='<section class="card"><div class="sechead"><span class="bar"></span><div><h2>\u0645\u0631\u0627\u062c\u0639\u0629 \u0627\u0644\u0623\u062e\u0637\u0627\u0621</h2><div class="en">Review</div></div></div>';
     var wrong=(r.review||[]).filter(function(x){return !x.ok;});
