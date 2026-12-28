@@ -11,6 +11,8 @@
     });
   }
   function completed(){ return Object.keys(S.done||{}); }
+  function shuf(a){ a=a.slice(); for(var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var t=a[i]; a[i]=a[j]; a[j]=t; } return a; }
+  var retryMode=null;
 
   var EXAMS={
     midterm:{ id:'midterm', n:20, mins:20, title:{ar:'\u0627\u0645\u062a\u062d\u0627\u0646 \u0627\u0644\u0641\u062a\u0631\u0629 (\u0646\u0635 \u0627\u0644\u062a\u0631\u0645)',en:'Midterm exam'},
@@ -26,25 +28,32 @@
     Object.keys(EXAMS).forEach(function(k){
       var e=EXAMS[k], r=S.exams[k];
       h+='<section class="card"><div class="kicker">'+esc(e.title.en)+'</div><h2 style="font-size:17px">'+esc(e.title.ar)+'</h2>';
+      var avail=pool(k).filter(function(q){ return completed().indexOf(q.lec)>-1; });
+      var useN=(avail.length>=5?avail:pool(k)).length, takeN=Math.min(e.n, useN);
       h+='<p class="small muted">'+esc(e.desc.ar)+'</p>';
+      h+='<div class="meta"><span class="tag">\u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0645\u062a\u0627\u062d\u0629: '+useN+'</span><span class="tag">\u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646: '+takeN+' \u0633\u0624\u0627\u0644</span><span class="tag">'+e.mins+' \u062f\u0642\u064a\u0642\u0629</span></div>';
       if(r) h+='<div class="meta"><span class="tag">\u0623\u0641\u0636\u0644 \u062f\u0631\u062c\u0629 '+r.score+'/'+r.total+'</span><span class="tag">'+Math.round(100*r.score/r.total)+'%</span><span class="tag">'+esc(P.fmtDate(r.at))+'</span></div>';
       h+='<a class="btn '+(r?'ghost':'primary')+'" href="#/exam/'+k+'">'+(r?'\u0623\u0639\u062f \u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646':'\u0627\u0628\u062f\u0623 \u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646')+'</a></section>';
     });
     return h;
   };
 
-  function pick(id){
+  function pick(id, source){
     var e=EXAMS[id], done=completed();
     var avail=pool(id).filter(function(q){ return done.indexOf(q.lec)>-1; });
-    var use = avail.length>=5 ? avail : pool(id);
-    var shuffled=use.slice().sort(function(){ return Math.random()-0.5; });
-    return shuffled.slice(0, Math.min(e.n, shuffled.length));
+    var use = source || (avail.length>=5 ? avail : pool(id));
+    return shuf(use).slice(0, Math.min(e.n, use.length)).map(function(q){
+      var perm=shuf(q.o.map(function(_,i){ return i; }));
+      return { id:q.id, lec:q.lec, q:q.q, o:perm.map(function(k){ return q.o[k]; }), a:perm.indexOf(q.a), x:q.x };
+    });
   }
 
   P.viewExam=function(id){
     var e=EXAMS[id]; if(!e) return '<div class="card">\u0627\u0645\u062a\u062d\u0627\u0646 \u063a\u064a\u0631 \u0645\u0648\u062c\u0648\u062f</div>';
     if(live && live.id===id) return renderExam();
-    var qs=pick(id);
+    var src=null;
+    if(retryMode===id){ src=((S.exams[id]||{}).lastWrong)||[]; retryMode=null; }
+    var qs=pick(id, (src && src.length)? src : null);
     var h='<a class="backlink" href="#/exams">\u2192 \u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a</a>';
     h+='<section class="card"><div class="kicker">'+esc(e.title.en)+'</div><h1 class="title">'+esc(e.title.ar)+'</h1><p class="small muted">'+esc(e.desc.ar)+'</p>';
     h+='<div class="meta"><span class="tag">'+qs.length+' \u0633\u0624\u0627\u0644</span><span class="tag">'+e.mins+' \u062f\u0642\u064a\u0642\u0629</span></div>';
@@ -107,8 +116,10 @@
     });
     var id=live.id, total=qs.length, at=new Date().toISOString();
     var prev=S.exams[id];
+    var wrongQs = qs.filter(function(q,i){ return live.ans[i]!==q.a; }).map(function(q){ return { id:q.id, lec:q.lec, q:q.q, o:q.o, a:q.a, x:q.x }; });
     if(!prev || score>prev.score) S.exams[id]={ score:score, total:total, at:at, review:review };
     else S.exams[id]=prev;
+    S.exams[id].lastWrong=wrongQs;
     S.exams[id].lastScore=score; S.exams[id].lastAt=at;
     P.touchStreak(); P.save();
     live=null;
@@ -122,7 +133,9 @@
     h+='<section class="card hero"><div class="kicker">'+(EXAMS[id]?esc(EXAMS[id].title.ar):'\u0646\u062a\u064a\u062c\u0629')+'</div>';
     h+='<h1 class="title">'+score+'/'+total+'<span class="ar">'+pc+'% '+(passed?'\u2014 \u0646\u0627\u062c\u062d \u2713':'\u2014 \u0645\u062d\u062a\u0627\u062c \u0645\u0631\u0627\u062c\u0639\u0629')+'</span></h1>';
     h+='<div class="meta"><span class="tag">'+esc(P.fmtDate(r.at))+'</span></div>';
-    h+='<a class="btn ghost" href="#/exams">\u0631\u062c\u0648\u0639 \u0644\u0644\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a</a></section>';
+    h+='<div class="btnrow">';
+    if(wrong.length) h+='<button class="btn primary" id="retryWrong" data-id="'+id+'">\u0623\u0639\u062f \u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646 \u0639\u0644\u0649 \u0627\u0644\u063a\u0644\u0637 \u0628\u0633 ('+wrong.length+')</button>';
+    h+='<a class="btn ghost" href="#/exams">\u0631\u062c\u0648\u0639 \u0644\u0644\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a</a></div></section>';
     h+='<section class="card"><div class="sechead"><span class="bar"></span><div><h2>\u0645\u0631\u0627\u062c\u0639\u0629 \u0627\u0644\u0623\u062e\u0637\u0627\u0621</h2><div class="en">Review</div></div></div>';
     var wrong=(r.review||[]).filter(function(x){return !x.ok;});
     if(!wrong.length) h+='<p class="small muted">\u0645\u0641\u064a\u0634 \u0623\u062e\u0637\u0627\u0621 \u0641\u064a \u0627\u0644\u0645\u062d\u0627\u0648\u0644\u0629 \u062f\u064a \u2014 \u0643\u0644 \u0627\u0644\u0625\u062c\u0627\u0628\u0627\u062a \u0635\u062d.</p>';
@@ -206,6 +219,14 @@
   var origAfter=P.afterRender;
   P.afterRender=function(parts){
     if(origAfter) origAfter(parts);
+    if(parts[0]==='result'){
+      var rw=document.getElementById('retryWrong');
+      if(rw) rw.addEventListener('click', function(){
+        var id=rw.getAttribute('data-id');
+        retryMode=id; live=null;
+        if(location.hash==='#/exam/'+id){ P.route(); } else { location.hash='#/exam/'+id; }
+      });
+    }
     if(parts[0]==='project'){
       var sv=document.getElementById('saveProj');
       if(sv) sv.addEventListener('click', function(){
