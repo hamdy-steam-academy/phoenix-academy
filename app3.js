@@ -215,4 +215,28 @@
       });
     }
   };
+
+  /* ---------- certificate ---------- */
+  P.viewCertificate=function(subId){
+    var s=P.subj(subId), us=P.subUnits(subId), done=P.doneIn(subId), n=us.length, pc=n?Math.round(100*done/n):0;
+    var complete = n>0 && done===n;
+    var h='<a class="backlink" href="#/portfolio">→ ملف الإنجاز</a>';
+    h+='<div class="card tight"><div class="row"><div class="grow small muted">شهادة إتمام '+esc(s.name.ar)+'</div><div class="pill">'+done+'/'+n+'</div></div></div>';
+    h+='<section class="certificate'+(complete?'':' draft')+'">';
+    h+='<div class="cert-inner">';
+    h+='<div class="cert-logo">'+P.logoSVG(64)+'</div>';
+    h+='<div class="cert-kicker">PHOENIX ACADEMY</div>';
+    h+='<h1>Certificate of Completion</h1>';
+    h+='<div class="cert-sub">شهادة إتمام</div>';
+    h+='<p class="cert-line">This certifies that</p>';
+    h+='<div class="cert-name">Mohamed Hamdy Elgalady</div>';
+    h+='<p class="cert-line">has completed the course</p>';
+    h+='<div class="cert-course">'+esc(s.name.en)+'</div>';
+    h+='<div class="cert-meta">'+n+' lectures · '+esc(P.fmtDate(P.todayISO()))+'</div>';
+    h+='<div class="cert-foot"><span>إعداد د. محمد حمدي</span><span>Phoenix Academy</span></div>';
+    if(!complete) h+='<div class="cert-draft">معاينة — الشهادة بتتولد بعد إكمال كل محاضرات المادة</div>';
+    h+='</div></section>';
+    h+='<button class="btn ghost" onclick="window.print()">'+P.ico('print')+' اطبع / حفظ PDF</button>';
+    return h;
+  };
 })();
