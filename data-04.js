@@ -1,4 +1,28 @@
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['b13'] = {
+  id:'b13', n:'B13', mins:11,
+  t:{ en:"Meiosis: Where the Sex Starts", ar:"\u0627\u0644\u0627\u0646\u0642\u0633\u0627\u0645 \u0627\u0644\u0645\u064a\u0648\u0632\u064a" },
+  yt:'https://www.youtube.com/watch?v=qCLmR9-YY7o',
+  s:{
+    en:[{ h:"Halving the chromosomes", p:"Meiosis produces four cells, each with half the chromosome number. When two gametes join, the full number is restored, which keeps the species count stable across generations." },
+      { h:"Two divisions", p:"Meiosis I separates homologous chromosomes and meiosis II separates sister chromatids. Crossing over in prophase I swaps sections between homologous chromosomes, which is why offspring differ from both parents." },
+      { h:"Meiosis and mitosis compared", p:"Mitosis copies a cell; meiosis makes gametes. The differences are the number of divisions, the chromosome number of the products and the genetic mixing, which only happens in meiosis." }],
+    ar:[{ h:"\u062a\u0646\u0635\u064a\u0641 \u0627\u0644\u0643\u0631\u0648\u0645\u0648\u0633\u0648\u0645\u0627\u062a", p:"\u0627\u0644\u0645\u064a\u0648\u0632\u064a \u0628\u064a\u0646\u062a\u062c \u0623\u0631\u0628\u0639 \u062e\u0644\u0627\u064a\u0627 \u0643\u0644 \u0648\u0627\u062d\u062f\u0629 \u0628\u0646\u0635 \u0639\u062f\u062f \u0627\u0644\u0643\u0631\u0648\u0645\u0648\u0633\u0648\u0645\u0627\u062a. \u0648\u0644\u0645\u0627 \u062c\u0627\u0645\u064a\u062a\u064a\u0646 \u064a\u062a\u062d\u062f\u0648\u0627 \u064a\u0631\u062c\u0639 \u0627\u0644\u0639\u062f\u062f \u0627\u0644\u0643\u0627\u0645\u0644\u060c \u0641\u0627\u0644\u0639\u062f\u062f \u0628\u064a\u0641\u0636\u0644 \u062b\u0627\u0628\u062a \u0639\u0628\u0631 \u0627\u0644\u0623\u062c\u064a\u0627\u0644." },
+      { h:"\u0627\u0646\u0642\u0633\u0627\u0645\u0627\u0646", p:"\u0627\u0644\u0645\u064a\u0648\u0632\u064a \u0627\u0644\u0623\u0648\u0644 \u0628\u064a\u0641\u0635\u0644 \u0627\u0644\u0643\u0631\u0648\u0645\u0648\u0633\u0648\u0645\u0627\u062a \u0627\u0644\u0645\u062a\u0645\u0627\u062b\u0644\u0629\u060c \u0648\u0627\u0644\u062a\u0627\u0646\u064a \u0628\u064a\u0641\u0635\u0644 \u0627\u0644\u0643\u0631\u0648\u0645\u0627\u062a\u064a\u062f\u0627\u062a \u0627\u0644\u0634\u0642\u064a\u0642\u0629. \u0648\u0627\u0644\u0639\u0628\u0648\u0631 \u0641\u064a \u0627\u0644\u0637\u0648\u0631 \u0627\u0644\u062a\u0645\u0647\u064a\u062f\u064a \u0627\u0644\u0623\u0648\u0644 \u0628\u064a\u0628\u062f\u0651\u0644 \u0623\u062c\u0632\u0627\u0621 \u0628\u064a\u0646 \u0627\u0644\u0643\u0631\u0648\u0645\u0648\u0633\u0648\u0645\u0627\u062a \u0627\u0644\u0645\u062a\u0645\u0627\u062b\u0644\u0629\u060c \u0648\u0639\u0634\u0627\u0646 \u0643\u062f\u0647 \u0627\u0644\u0646\u0633\u0644 \u0628\u064a\u062e\u062a\u0644\u0641 \u0639\u0646 \u0627\u0644\u0623\u0628\u0648\u064a\u0646." },
+      { h:"\u0627\u0644\u0645\u0642\u0627\u0631\u0646\u0629", p:"\u0627\u0644\u0645\u064a\u062a\u0648\u0632\u064a \u0628\u064a\u0646\u0633\u062e \u062e\u0644\u064a\u0629\u060c \u0648\u0627\u0644\u0645\u064a\u0648\u0632\u064a \u0628\u064a\u0639\u0645\u0644 \u062c\u0627\u0645\u064a\u062a\u0627\u062a. \u0648\u0627\u0644\u0641\u0631\u0648\u0642 \u0641\u064a \u0639\u062f\u062f \u0627\u0644\u0627\u0646\u0642\u0633\u0627\u0645\u0627\u062a \u0648\u0639\u062f\u062f \u0627\u0644\u0643\u0631\u0648\u0645\u0648\u0633\u0648\u0645\u0627\u062a \u0648\u0627\u0644\u062e\u0644\u0637 \u0627\u0644\u062c\u064a\u0646\u064a \u0627\u0644\u0644\u064a \u0628\u064a\u062d\u0635\u0644 \u0641\u064a \u0627\u0644\u0645\u064a\u0648\u0632\u064a \u0628\u0633." }]
+  },
+  defs:[{ t:"Meiosis", ar:"\u0645\u064a\u0648\u0632\u064a", en:"Cell division producing four haploid gametes." },
+    { t:"Crossing over", ar:"\u0639\u0628\u0648\u0631", en:"Exchange of sections between homologous chromosomes." },
+    { t:"Haploid", ar:"\u0623\u062d\u0627\u062f\u064a \u0627\u0644\u0639\u062f\u062f", en:"Having one set of chromosomes." },
+    { t:"Gamete", ar:"\u062c\u0627\u0645\u064a\u062a", en:"A sex cell such as a sperm or egg." }],
+  eqs:[{ f:"1 diploid cell -> 4 haploid cells", note:{ ar:"\u0646\u0627\u062a\u062c \u0627\u0644\u0645\u064a\u0648\u0632\u064a." } },
+    { f:"2n -> n", note:{ ar:"\u062a\u0646\u0635\u064a\u0641 \u0639\u062f\u062f \u0627\u0644\u0643\u0631\u0648\u0645\u0648\u0633\u0648\u0645\u0627\u062a." } }],
+  pr:[{ q:"Meiosis produces:", o:["two identical cells", "eight cells", "four haploid cells", "one diploid cell"], a:2, x:"Four cells with half the chromosome number." },
+    { q:"Crossing over happens during:", o:["anaphase I", "prophase I", "telophase", "metaphase II"], a:1, x:"Exchange occurs in prophase I." },
+    { q:"Gametes must be haploid so that:", o:["they can photosynthesise", "they contain more DNA", "fertilisation restores the diploid number", "they can divide faster"], a:2, x:"Two haploids make one diploid zygote." }]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
 PX.lectures['b14'] = {
   id:'b14', n:'B14', mins:11,
   t:{ en:"Natural Selection", ar:"\u0627\u0644\u0627\u0646\u062a\u062e\u0627\u0628 \u0627\u0644\u0637\u0628\u064a\u0639\u064a" },
@@ -476,28 +500,4 @@ PX.lectures['ch17'] = {
   pr:[{ q:"A reaction that feels cold to the touch is:", o:["neutral", "catalytic", "endothermic", "exothermic"], a:2, x:"It takes energy from the surroundings, so it is endothermic." },
     { q:"Breaking bonds:", o:["releases heat only", "does nothing", "releases energy", "requires energy"], a:3, x:"Energy must be supplied to break a bond." },
     { q:"Water of mass 100 g rises by 5 C. Using c = 4.18, q is about:", o:["418 J", "20,900 J", "2,090 J", "209 J"], a:2, x:"q = 100 x 4.18 x 5 = 2,090 J." }]
-};
-
-window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
-PX.lectures['ch18'] = {
-  id:'ch18', n:'C18', mins:11,
-  t:{ en:"Enthalpy", ar:"\u0627\u0644\u0625\u0646\u062b\u0627\u0644\u0628\u064a\u0629" },
-  yt:'https://www.youtube.com/watch?v=SV7U4yAXL5I',
-  s:{
-    en:[{ h:"Enthalpy is heat at constant pressure", p:"Enthalpy H is the heat content of a system at constant pressure, so the change in enthalpy dH is the heat released or absorbed in most laboratory reactions. Negative dH means the reaction releases heat." },
-      { h:"Standard conditions", p:"Enthalpy changes are quoted for standard conditions: stated pressure and a stated temperature, with all substances in their standard states. That convention makes values comparable between reactions." },
-      { h:"Hess law", p:"Because enthalpy is a state function, the total change depends only on the start and end, not the route. Hess law lets you add known reactions to find an unknown dH, which is how enthalpy cycles are built." }],
-    ar:[{ h:"\u0627\u0644\u0625\u0646\u062b\u0627\u0644\u0628\u064a\u0629 \u062d\u0631\u0627\u0631\u0629 \u0639\u0646\u062f \u0636\u063a\u0637 \u062b\u0627\u0628\u062a", p:"\u0627\u0644\u0625\u0646\u062b\u0627\u0644\u0628\u064a\u0629 H \u0647\u064a \u0627\u0644\u0645\u062d\u062a\u0648\u0649 \u0627\u0644\u062d\u0631\u0627\u0631\u064a \u0644\u0644\u0646\u0638\u0627\u0645 \u0639\u0646\u062f \u0636\u063a\u0637 \u062b\u0627\u0628\u062a\u060c \u0641\u0627\u0644\u062a\u063a\u064a\u0651\u0631 dH \u0647\u0648 \u0627\u0644\u062d\u0631\u0627\u0631\u0629 \u0627\u0644\u0645\u062a\u062d\u0631\u0631\u0629 \u0623\u0648 \u0627\u0644\u0645\u0645\u062a\u0635\u0629 \u0641\u064a \u0645\u0639\u0638\u0645 \u062a\u0641\u0627\u0639\u0644\u0627\u062a \u0627\u0644\u0645\u0639\u0645\u0644. \u0648dH \u0633\u0627\u0644\u0628\u0629 \u0645\u0639\u0646\u0627\u0647\u0627 \u0627\u0644\u062a\u0641\u0627\u0639\u0644 \u0628\u064a\u0637\u0644\u0642 \u062d\u0631\u0627\u0631\u0629." },
-      { h:"\u0627\u0644\u0638\u0631\u0648\u0641 \u0627\u0644\u0642\u064a\u0627\u0633\u064a\u0629", p:"\u062a\u063a\u064a\u0651\u0631\u0627\u062a \u0627\u0644\u0625\u0646\u062b\u0627\u0644\u0628\u064a\u0629 \u0628\u062a\u062a\u0646\u0634\u0631 \u0644\u0638\u0631\u0648\u0641 \u0642\u064a\u0627\u0633\u064a\u0629: \u0636\u063a\u0637 \u0645\u062d\u062f\u062f \u0648\u062d\u0631\u0627\u0631\u0629 \u0645\u062d\u062f\u062f\u0629\u060c \u0648\u0643\u0644 \u0627\u0644\u0645\u0648\u0627\u062f \u0641\u064a \u062d\u0627\u0644\u062a\u0647\u0627 \u0627\u0644\u0642\u064a\u0627\u0633\u064a\u0629. \u0627\u0644\u0627\u062a\u0641\u0627\u0642 \u062f\u0647 \u0628\u064a\u062e\u0644\u064a \u0627\u0644\u0642\u064a\u0645 \u0642\u0627\u0628\u0644\u0629 \u0644\u0644\u0645\u0642\u0627\u0631\u0646\u0629." },
-      { h:"\u0642\u0627\u0646\u0648\u0646 \u0647\u0633", p:"\u0644\u0623\u0646 \u0627\u0644\u0625\u0646\u062b\u0627\u0644\u0628\u064a\u0629 \u062f\u0627\u0644\u0629 \u062d\u0627\u0644\u0629\u060c \u0627\u0644\u062a\u063a\u064a\u0651\u0631 \u0627\u0644\u0643\u0644\u064a \u0628\u064a\u0639\u062a\u0645\u062f \u0639\u0644\u0649 \u0627\u0644\u0628\u062f\u0627\u064a\u0629 \u0648\u0627\u0644\u0646\u0647\u0627\u064a\u0629 \u0645\u0634 \u0639\u0644\u0649 \u0627\u0644\u0637\u0631\u064a\u0642. \u0642\u0627\u0646\u0648\u0646 \u0647\u0633 \u0628\u064a\u062e\u0644\u064a\u0643 \u062a\u062c\u0645\u0639 \u062a\u0641\u0627\u0639\u0644\u0627\u062a \u0645\u0639\u0631\u0648\u0641\u0629 \u0644\u0625\u064a\u062c\u0627\u062f dH \u0645\u062c\u0647\u0648\u0644\u0629\u060c \u0648\u062f\u0647 \u0623\u0633\u0627\u0633 \u062f\u0648\u0631\u0627\u062a \u0627\u0644\u0625\u0646\u062b\u0627\u0644\u0628\u064a\u0629." }]
-  },
-  defs:[{ t:"Enthalpy", ar:"\u0627\u0644\u0625\u0646\u062b\u0627\u0644\u0628\u064a\u0629", en:"The heat content of a system at constant pressure." },
-    { t:"Standard enthalpy of formation", ar:"\u0625\u0646\u062b\u0627\u0644\u0628\u064a\u0629 \u0627\u0644\u062a\u0643\u0648\u064a\u0646 \u0627\u0644\u0642\u064a\u0627\u0633\u064a\u0629", en:"The enthalpy change when one mole of a compound forms from its elements in standard states." },
-    { t:"State function", ar:"\u062f\u0627\u0644\u0629 \u062d\u0627\u0644\u0629", en:"A quantity that depends only on the current state, not the route." },
-    { t:"Hess law", ar:"\u0642\u0627\u0646\u0648\u0646 \u0647\u0633", en:"The total enthalpy change is independent of the route taken." }],
-  eqs:[{ f:"dH(reaction) = sum dHf(products) - sum dHf(reactants)", note:{ ar:"\u062d\u0633\u0627\u0628 dH \u0645\u0646 \u0625\u0646\u062b\u0627\u0644\u0628\u064a\u0629 \u0627\u0644\u062a\u0643\u0648\u064a\u0646." } },
-    { f:"dH < 0 exothermic; dH > 0 endothermic", note:{ ar:"\u0625\u0634\u0627\u0631\u0629 dH \u0628\u062a\u062d\u062f\u062f \u0646\u0648\u0639 \u0627\u0644\u062a\u0641\u0627\u0639\u0644." } }],
-  pr:[{ q:"A reaction with dH = -450 kJ/mol is:", o:["exothermic", "at equilibrium", "endothermic", "not a reaction"], a:0, x:"A negative enthalpy change means heat is released." },
-    { q:"Hess law works because enthalpy is:", o:["a state function", "a rate", "a catalyst", "an equilibrium constant"], a:0, x:"State functions depend only on the start and end states." },
-    { q:"For an exothermic reaction, the products have:", o:["no enthalpy", "the same enthalpy", "lower enthalpy than the reactants", "higher enthalpy"], a:2, x:"Energy is released, so the products sit lower in enthalpy." }]
 };
