@@ -1,4 +1,28 @@
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['ch31'] = {
+  id:'ch31', n:'C31', mins:11,
+  t:{ en:"Buffers, the Acid Rain Slayer", ar:"\u0627\u0644\u0645\u0646\u0638\u0645\u0627\u062a \u0648\u0627\u0644\u0645\u0637\u0631 \u0627\u0644\u062d\u0645\u0636\u064a" },
+  yt:'https://www.youtube.com/watch?v=8Fdt5WnYn1k',
+  s:{
+    en:[{ h:"A solution that resists change", p:"A buffer keeps its pH almost constant when small amounts of acid or base are added. It is a mixture of a weak acid and its conjugate base, both present in comparable amounts." },
+      { h:"How it works", p:"Added acid is taken up by the base part of the buffer; added base is neutralised by the weak acid. The pH moves only a little because the added ions are consumed rather than left free in solution." },
+      { h:"Why it matters", p:"Blood is buffered near pH 7.4 and lakes are buffered by dissolved carbonate. Acid rain overwhelms a lake once its buffer is used up, which is why some lakes turn acidic quickly while others resist for decades." }],
+    ar:[{ h:"\u0645\u062d\u0644\u0648\u0644 \u0628\u064a\u0642\u0627\u0648\u0645 \u0627\u0644\u062a\u063a\u064a\u0651\u0631", p:"\u0627\u0644\u0645\u0646\u0638\u0645 \u0628\u064a\u062d\u0627\u0641\u0638 \u0639\u0644\u0649 pH \u062b\u0627\u0628\u062a \u062a\u0642\u0631\u064a\u0628\u064b\u0627 \u0644\u0645\u0627 \u062a\u0636\u064a\u0641 \u0643\u0645\u064a\u0629 \u0635\u063a\u064a\u0631\u0629 \u0645\u0646 \u062d\u0645\u0636 \u0623\u0648 \u0642\u0627\u0639\u062f\u0629. \u0648\u0647\u0648 \u062e\u0644\u064a\u0637 \u0645\u0646 \u062d\u0645\u0636 \u0636\u0639\u064a\u0641 \u0648\u0642\u0627\u0639\u062f\u062a\u0647 \u0627\u0644\u0645\u0631\u0627\u0641\u0642\u0629 \u0628\u0643\u0645\u064a\u0627\u062a \u0645\u062a\u0642\u0627\u0631\u0628\u0629." },
+      { h:"\u0625\u0632\u0627\u064a \u0628\u064a\u0634\u062a\u063a\u0644", p:"\u0627\u0644\u062d\u0645\u0636 \u0627\u0644\u0645\u0636\u0627\u0641 \u0628\u064a\u0633\u062a\u0647\u0644\u0643\u0647 \u0627\u0644\u062c\u0632\u0621 \u0627\u0644\u0642\u0627\u0639\u062f\u064a \u0641\u064a \u0627\u0644\u0645\u0646\u0638\u0645\u060c \u0648\u0627\u0644\u0642\u0627\u0639\u062f\u0629 \u0627\u0644\u0645\u0636\u0627\u0641\u0629 \u0628\u064a\u0639\u0627\u062f\u0644\u0647\u0627 \u0627\u0644\u062d\u0645\u0636 \u0627\u0644\u0636\u0639\u064a\u0641. \u0648\u0627\u0644\u0640pH \u0628\u064a\u062a\u062d\u0631\u0643 \u0634\u0648\u064a\u0629 \u0628\u0633 \u0644\u0623\u0646 \u0627\u0644\u0623\u064a\u0648\u0646\u0627\u062a \u0627\u0644\u0645\u0636\u0627\u0641\u0629 \u0628\u062a\u0633\u062a\u0647\u0644\u0643 \u0645\u0634 \u0628\u062a\u0641\u0636\u0644 \u062d\u0631\u0629." },
+      { h:"\u0644\u064a\u0647 \u0645\u0647\u0645", p:"\u0627\u0644\u062f\u0645 \u0645\u0646\u0638\u0645 \u0639\u0646\u062f pH \u0667\u066b\u0664 \u062a\u0642\u0631\u064a\u0628\u064b\u0627 \u0648\u0627\u0644\u0628\u062d\u064a\u0631\u0627\u062a \u0628\u062a\u062a\u0646\u0638\u0645 \u0628\u0627\u0644\u0643\u0631\u0628\u0648\u0646\u0627\u062a \u0627\u0644\u0630\u0627\u064a\u0628\u0629. \u0648\u0627\u0644\u0645\u0637\u0631 \u0627\u0644\u062d\u0645\u0636\u064a \u0628\u064a\u063a\u0644\u0628 \u0645\u0646\u0638\u0645 \u0627\u0644\u0628\u062d\u064a\u0631\u0629 \u0644\u0645\u0627 \u064a\u062e\u0644\u0635\u060c \u0648\u0639\u0634\u0627\u0646 \u0643\u062f\u0647 \u0628\u062d\u064a\u0631\u0627\u062a \u0628\u062a\u062d\u0645\u0636 \u0628\u0633\u0631\u0639\u0629 \u0648\u063a\u064a\u0631\u0647\u0627 \u0628\u062a\u0642\u0627\u0648\u0645 \u0644\u0639\u0634\u0631\u0627\u062a \u0627\u0644\u0633\u0646\u064a\u0646." }]
+  },
+  defs:[{ t:"Buffer", ar:"\u0645\u0646\u0638\u0645", en:"A solution of a weak acid and its conjugate base that resists pH change." },
+    { t:"Conjugate base", ar:"\u0642\u0627\u0639\u062f\u0629 \u0645\u0631\u0627\u0641\u0642\u0629", en:"The species left after a weak acid donates a proton." },
+    { t:"Buffer capacity", ar:"\u0633\u0639\u0629 \u0627\u0644\u062a\u0646\u0638\u064a\u0645", en:"The amount of acid or base a buffer can absorb before the pH changes greatly." },
+    { t:"Acid rain", ar:"\u0645\u0637\u0631 \u062d\u0645\u0636\u064a", en:"Rain made acidic by dissolved sulfur and nitrogen oxides." }],
+  eqs:[{ f:"CH3COOH <=> CH3COO- + H+", note:{ ar:"\u062a\u0648\u0627\u0632\u0646 \u0627\u0644\u062d\u0645\u0636 \u0627\u0644\u0636\u0639\u064a\u0641 \u0627\u0644\u0644\u064a \u0628\u064a\u0628\u0646\u064a \u0627\u0644\u0645\u0646\u0638\u0645." } },
+    { f:"pH = pKa + log([A-]/[HA])", note:{ ar:"\u0645\u0639\u0627\u062f\u0644\u0629 \u0647\u0646\u062f\u0631son-\u0647\u0627\u0633\u0644\u0628\u0627\u0644\u062e \u0644\u062d\u0633\u0627\u0628 pH \u0627\u0644\u0645\u0646\u0638\u0645." } }],
+  pr:[{ q:"A buffer resists pH change because it contains:", o:["a salt only", "pure water", "a weak acid and its conjugate base", "a strong acid"], a:2, x:"Both parts are needed to absorb added acid or base." },
+    { q:"Adding a small amount of acid to a buffer will:", o:["destroy the buffer at once", "change the pH only slightly", "lower the pH to 1", "raise the pH"], a:1, x:"The base part consumes the added acid." },
+    { q:"Blood is buffered near pH:", o:["7.4", "7.0", "9.0", "5.5"], a:0, x:"Blood pH is tightly controlled around 7.4." }]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
 PX.lectures['ch32'] = {
   id:'ch32', n:'C32', mins:11,
   t:{ en:"Kinetics: Chemistry's Demolition Derby", ar:"\u062d\u0631\u0643\u064a\u0629 \u0627\u0644\u062a\u0641\u0627\u0639\u0644\u0627\u062a" },
@@ -500,28 +524,4 @@ PX.lectures['cm06'] = {
   pr:[{ q:"The square of the wavefunction gives:", o:["probability density", "the electron speed", "the charge", "the mass"], a:0, x:"|psi|^2 is probability density." },
     { q:"Which quantum number sets the shape of an orbital?", o:["l", "n", "m", "spin"], a:0, x:"l sets shape." },
     { q:"A node is a place where:", o:["the probability of finding the electron is zero", "the electron moves fastest", "the nucleus sits", "energy is infinite"], a:0, x:"Wavefunction is zero at a node." }]
-};
-
-window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
-PX.lectures['cm07'] = {
-  id:'cm07', n:'M7', mins:11,
-  t:{ en:"MIT 5.111: p Orbitals", ar:"MIT 5.111: \u0623\u0648\u0631\u0628\u064a\u062a\u0627\u0644\u0627\u062a p" },
-  yt:'https://www.youtube.com/watch?v=6mn4nEQ4pZY',
-  s:{
-    en:[{ h:"Three orientations", p:"A p subshell holds three orbitals of equal energy that point along three perpendicular axes. Each has two lobes separated by a nodal plane through the nucleus." },
-      { h:"Where the electrons are", p:"The electron density in a p orbital is concentrated in the lobes, not at the nucleus. That is why p orbitals are not spherical and why the direction of a bond matters." },
-      { h:"Filling and Hund rule", p:"The three p orbitals are filled singly first, with parallel spins, before any is paired. That arrangement keeps electrons apart and is what makes the unpaired electron count of an atom match its chemistry." }],
-    ar:[{ h:"\u062a\u0644\u0627\u062a \u0627\u062a\u062c\u0627\u0647\u0627\u062a", p:"\u0627\u0644\u063a\u0644\u0627\u0641 \u0627\u0644\u0641\u0631\u0639\u064a p \u0641\u064a\u0647 \u062a\u0644\u0627\u062a \u0623\u0648\u0631\u0628\u064a\u062a\u0627\u0644\u0627\u062a \u0628\u0646\u0641\u0633 \u0627\u0644\u0637\u0627\u0642\u0629 \u0628\u064a\u0634\u0627\u0648\u0631\u0648\u0627 \u0639\u0644\u0649 \u062a\u0644\u0627\u062a \u0645\u062d\u0627\u0648\u0631 \u0645\u062a\u0639\u0627\u0645\u062f\u0629. \u0648\u0643\u0644 \u0648\u0627\u062d\u062f \u0641\u064a\u0647\u0645 \u0644\u0647 \u0641\u0635\u064a\u0646 \u0628\u064a\u0641\u0635\u0644\u0647\u0645 \u0645\u0633\u062a\u0648\u0649 \u0639\u0642\u062f\u064a \u0628\u064a\u0645\u0631 \u0628\u0627\u0644\u0646\u0648\u0627\u0629." },
-      { h:"\u0627\u0644\u0625\u0644\u0643\u062a\u0631\u0648\u0646\u0627\u062a \u0641\u064a\u0646", p:"\u0643\u062b\u0627\u0641\u0629 \u0627\u0644\u0625\u0644\u0643\u062a\u0631\u0648\u0646 \u0641\u064a \u0623\u0648\u0631\u0628\u064a\u062a\u0627\u0644 p \u0645\u062a\u0631\u0643\u0632\u0629 \u0641\u064a \u0627\u0644\u0641\u0635\u064a\u0646 \u0645\u0634 \u0639\u0646\u062f \u0627\u0644\u0646\u0648\u0627\u0629. \u0648\u0639\u0634\u0627\u0646 \u0643\u062f\u0647 \u0623\u0648\u0631\u0628\u064a\u062a\u0627\u0644\u0627\u062a p \u0645\u0634 \u0643\u0631\u0648\u064a\u0629\u060c \u0648\u0639\u0634\u0627\u0646 \u0643\u062f\u0647 \u0627\u062a\u062c\u0627\u0647 \u0627\u0644\u0631\u0627\u0628\u0637\u0629 \u0645\u0647\u0645." },
-      { h:"\u0627\u0644\u0645\u0644\u0621 \u0648\u0642\u0627\u0639\u062f\u0629 \u0647\u0648\u0646\u062f", p:"\u0627\u0644\u062a\u0644\u0627\u062a \u0623\u0648\u0631\u0628\u064a\u062a\u0627\u0644\u0627\u062a \u0628\u062a\u062a\u0645\u0644\u0649 \u0641\u0631\u062f\u064a \u0627\u0644\u0623\u0648\u0644\u060c \u0628\u0644\u0641\u0627\u062a \u0645\u062a\u0648\u0627\u0632\u064a\u0629\u060c \u0642\u0628\u0644 \u0623\u064a \u0627\u0632\u062f\u0648\u0627\u062c. \u0648\u0627\u0644\u062a\u0631\u062a\u064a\u0628 \u062f\u0647 \u0628\u064a\u0628\u0627\u0639\u062f \u0627\u0644\u0625\u0644\u0643\u062a\u0631\u0648\u0646\u0627\u062a\u060c \u0648\u0647\u0648 \u0627\u0644\u0644\u064a \u0628\u064a\u062e\u0644\u064a \u0639\u062f\u062f \u0627\u0644\u0625\u0644\u0643\u062a\u0631\u0648\u0646\u0627\u062a \u0627\u0644\u0641\u0631\u062f\u064a\u0629 \u0641\u064a \u0627\u0644\u0630\u0631\u0629 \u0645\u0637\u0627\u0628\u0642 \u0644\u0643\u064a\u0645\u064a\u0627\u0621\u0647\u0627." }]
-  },
-  defs:[{ t:"Subshell", ar:"\u063a\u0644\u0627\u0641 \u0641\u0631\u0639\u064a", en:"A set of orbitals of the same l value." },
-    { t:"Nodal plane", ar:"\u0645\u0633\u062a\u0648\u0649 \u0639\u0642\u062f\u064a", en:"A plane where the probability is zero." },
-    { t:"Hund rule", ar:"\u0642\u0627\u0639\u062f\u0629 \u0647\u0648\u0646\u062f", en:"Fill degenerate orbitals singly before pairing." },
-    { t:"Unpaired electron", ar:"\u0625\u0644\u0643\u062a\u0631\u0648\u0646 \u0641\u0631\u062f\u064a", en:"An electron alone in an orbital, usually giving a radical or magnetic behaviour." }],
-  eqs:[{ f:"p subshell = 3 orbitals, 6 electrons", note:{ ar:"\u0627\u0644\u063a\u0644\u0627\u0641 p \u0641\u064a\u0647 \u0663 \u0623\u0648\u0631\u0628\u064a\u062a\u0627\u0644\u0627\u062a \u0648\u0666 \u0625\u0644\u0643\u062a\u0631\u0648\u0646\u0627\u062a." } },
-    { f:"fill singly first (Hund)", note:{ ar:"\u0627\u0645\u0644\u0627 \u0641\u0631\u062f\u064a \u0627\u0644\u0623\u0648\u0644." } }],
-  pr:[{ q:"A p subshell contains how many orbitals?", o:["3", "1", "5", "7"], a:0, x:"Three orbitals." },
-    { q:"A p orbital has how many lobes?", o:["2", "1", "4", "0"], a:0, x:"Two lobes with a nodal plane." },
-    { q:"Hund rule says electrons fill degenerate orbitals:", o:["singly first", "in pairs first", "randomly", "never"], a:0, x:"Singly first, parallel spins." }]
 };
