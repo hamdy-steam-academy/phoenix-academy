@@ -162,6 +162,7 @@
     if(nx) h+='<a class="btn primary" style="margin-top:12px" target="_blank" rel="noopener" href="'+esc(nx.yt)+'">'+P.ico('play')+' \u0627\u062d\u0636\u0631 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629 \u0627\u0644\u062a\u0627\u0644\u064a\u0629</a>';
     h+='</section>';
     if(!us.length){ h+='<div class="card"><p class="muted">\u0627\u0644\u0645\u062d\u062a\u0648\u0649 \u0628\u064a\u062a\u0636\u0627\u0641 \u0642\u0631\u064a\u0628\u064b\u0627.</p></div>'; return h; }
+    if(s.srcNote){ h+='<section class="card tight"><div class="small muted" style="line-height:1.75">'+esc(s.srcNote.ar)+'</div></section>'; }
     h+='<section class="card"><ul class="list">';
     us.forEach(function(u){
       var dn=!!S.done[u.id], lk=isLocked(u), L=lec(u.id);
