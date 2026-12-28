@@ -1,4 +1,28 @@
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['b12'] = {
+  id:'b12', n:'B12', mins:11,
+  t:{ en:"Mitosis: Splitting Up is Complicated", ar:"\u0627\u0644\u0627\u0646\u0642\u0633\u0627\u0645 \u0627\u0644\u0645\u064a\u062a\u0648\u0632\u064a" },
+  yt:'https://www.youtube.com/watch?v=L0k-enzoeOM',
+  s:{
+    en:[{ h:"One cell becomes two identical cells", p:"Mitosis produces two daughter cells with the same number of chromosomes as the parent. It is used for growth, repair and asexual reproduction." },
+      { h:"The stages", p:"Prophase: chromosomes condense and the nuclear envelope breaks down. Metaphase: chromosomes line up at the centre. Anaphase: chromatids are pulled apart. Telophase: two nuclei form. Cytokinesis then divides the cytoplasm." },
+      { h:"Why copying matters", p:"Before mitosis the DNA is replicated, so each daughter gets a complete set. If replication or separation fails, the daughter cells end up with the wrong number of chromosomes." }],
+    ar:[{ h:"\u062e\u0644\u064a\u0629 \u0648\u0627\u062d\u062f\u0629 \u0628\u062a\u0635\u064a\u0631 \u062e\u0644\u064a\u062a\u064a\u0646 \u0645\u062a\u0637\u0627\u0628\u0642\u062a\u064a\u0646", p:"\u0627\u0644\u0645\u064a\u062a\u0648\u0632\u064a \u0628\u064a\u0646\u062a\u062c \u062e\u0644\u064a\u062a\u064a\u0646 \u0628\u0646\u062a\u064a\u0646 \u0628\u0646\u0641\u0633 \u0639\u062f\u062f \u0627\u0644\u0643\u0631\u0648\u0645\u0648\u0633\u0648\u0645\u0627\u062a. \u0648\u0628\u064a\u0633\u062a\u062e\u062f\u0645 \u0641\u064a \u0627\u0644\u0646\u0645\u0648 \u0648\u0627\u0644\u0625\u0635\u0644\u0627\u062d \u0648\u0627\u0644\u062a\u0643\u0627\u062b\u0631 \u0627\u0644\u0644\u0627\u062c\u0646\u0633\u064a." },
+      { h:"\u0627\u0644\u0645\u0631\u0627\u062d\u0644", p:"\u0627\u0644\u0637\u0648\u0631 \u0627\u0644\u062a\u0645\u0647\u064a\u062f\u064a: \u0627\u0644\u0643\u0631\u0648\u0645\u0648\u0633\u0648\u0645\u0627\u062a \u062a\u062a\u0643\u062b\u0641 \u0648\u0627\u0644\u063a\u0644\u0627\u0641 \u0627\u0644\u0646\u0648\u0648\u064a \u064a\u062e\u062a\u0641\u064a. \u0627\u0644\u0637\u0648\u0631 \u0627\u0644\u0627\u0633\u062a\u0648\u0627\u0626\u064a: \u0627\u0644\u0643\u0631\u0648\u0645\u0648\u0633\u0648\u0645\u0627\u062a \u062a\u0635\u0637\u0641 \u0641\u064a \u0627\u0644\u0648\u0633\u0637. \u0627\u0644\u0637\u0648\u0631 \u0627\u0644\u0627\u0646\u0641\u0635\u0627\u0644\u064a: \u0627\u0644\u0643\u0631\u0648\u0645\u0627\u062a\u064a\u062f\u0627\u062a \u062a\u062a\u0641\u0635\u0644. \u0627\u0644\u0637\u0648\u0631 \u0627\u0644\u0646\u0647\u0627\u0626\u064a: \u062a\u062a\u0643\u0648\u0646 \u0646\u0648\u0627\u062a\u0627\u0646. \u0648\u0628\u0639\u062f\u0647\u0627 \u0627\u0646\u0642\u0633\u0627\u0645 \u0627\u0644\u0633\u064a\u062a\u0648\u0628\u0644\u0627\u0632\u0645." },
+      { h:"\u0644\u064a\u0647 \u0627\u0644\u0646\u0633\u062e \u0645\u0647\u0645", p:"\u0642\u0628\u0644 \u0627\u0644\u0645\u064a\u062a\u0648\u0632\u064a \u0628\u064a\u062a\u0636\u0627\u0639\u0641 DNA\u060c \u0641\u0643\u0644 \u0628\u0646\u062a \u0628\u062a\u0627\u062e\u062f \u0645\u062c\u0645\u0648\u0639\u0629 \u0643\u0627\u0645\u0644\u0629. \u0648\u0644\u0648 \u0627\u0644\u062a\u0636\u0627\u0639\u0641 \u0623\u0648 \u0627\u0644\u0641\u0635\u0644 \u0641\u0634\u0644\u060c \u0627\u0644\u0628\u0646\u062a \u0628\u062a\u0637\u0644\u0639 \u0628\u0639\u062f\u062f \u0643\u0631\u0648\u0645\u0648\u0633\u0648\u0645\u0627\u062a \u063a\u0644\u0637." }]
+  },
+  defs:[{ t:"Mitosis", ar:"\u0645\u064a\u062a\u0648\u0632\u064a", en:"Cell division producing two identical daughter cells." },
+    { t:"Chromatid", ar:"\u0643\u0631\u0648\u0645\u0627\u062a\u064a\u062f", en:"One of two identical copies of a chromosome joined at the centromere." },
+    { t:"Cytokinesis", ar:"\u0627\u0646\u0642\u0633\u0627\u0645 \u0627\u0644\u0633\u064a\u062a\u0648\u0628\u0644\u0627\u0632\u0645", en:"The division of the cytoplasm after mitosis." },
+    { t:"Diploid", ar:"\u062b\u0646\u0627\u0626\u064a \u0627\u0644\u0639\u062f\u062f", en:"Having two sets of chromosomes." }],
+  eqs:[{ f:"1 diploid cell -> 2 identical diploid cells", note:{ ar:"\u0646\u0627\u062a\u062c \u0627\u0644\u0645\u064a\u062a\u0648\u0632\u064a." } },
+    { f:"prophase -> metaphase -> anaphase -> telophase", note:{ ar:"\u062a\u0631\u062a\u064a\u0628 \u0627\u0644\u0645\u0631\u0627\u062d\u0644." } }],
+  pr:[{ q:"Mitosis produces:", o:["two identical cells", "four different cells", "one cell", "two cells with half the chromosomes"], a:0, x:"The products are genetically identical." },
+    { q:"Chromosomes line up at the centre during:", o:["prophase", "anaphase", "telophase", "metaphase"], a:3, x:"Metaphase is the alignment stage." },
+    { q:"Mitosis is used for:", o:["digestion", "making proteins", "making gametes", "growth and repair"], a:3, x:"Growth and repair need identical cells." }]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
 PX.lectures['b13'] = {
   id:'b13', n:'B13', mins:11,
   t:{ en:"Meiosis: Where the Sex Starts", ar:"\u0627\u0644\u0627\u0646\u0642\u0633\u0627\u0645 \u0627\u0644\u0645\u064a\u0648\u0632\u064a" },
@@ -476,28 +500,4 @@ PX.lectures['ch16'] = {
   pr:[{ q:"Which gas effuses fastest at the same temperature?", o:["N2", "H2", "CO2", "O2"], a:1, x:"The lightest gas moves fastest, and H2 has the smallest molar mass." },
     { q:"If the molar mass is quadrupled, the effusion rate becomes:", o:["unchanged", "one quarter", "half", "double"], a:2, x:"Rate goes as 1/sqrt(M), and sqrt(4) = 2, so the rate halves." },
     { q:"At the same temperature, lighter molecules have:", o:["no motion", "higher average speed", "lower average speed", "the same speed"], a:1, x:"Equal kinetic energy with smaller mass means greater speed." }]
-};
-
-window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
-PX.lectures['ch17'] = {
-  id:'ch17', n:'C17', mins:11,
-  t:{ en:"Energy & Chemistry", ar:"\u0627\u0644\u0637\u0627\u0642\u0629 \u0648\u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0621" },
-  yt:'https://www.youtube.com/watch?v=GqtUWyDR1fg',
-  s:{
-    en:[{ h:"Energy is conserved", p:"Every chemical reaction either releases energy to the surroundings or takes energy from them. The total energy is conserved; what changes is the form, and how much is stored in the bonds." },
-      { h:"Breaking and making bonds", p:"Breaking bonds needs energy and making bonds releases it. A reaction is exothermic when the energy released in forming products exceeds the energy needed to break the reactants, and endothermic when the reverse is true." },
-      { h:"Measuring the change", p:"The energy change can be measured by heating or cooling a known mass of water in a calorimeter: q = m c dT. Insulation matters, because lost heat becomes a systematic error in every result." }],
-    ar:[{ h:"\u0627\u0644\u0637\u0627\u0642\u0629 \u0645\u062d\u0641\u0648\u0638\u0629", p:"\u0643\u0644 \u062a\u0641\u0627\u0639\u0644 \u0643\u064a\u0645\u064a\u0627\u0626\u064a \u0625\u0645\u0627 \u0628\u064a\u0637\u0644\u0642 \u0637\u0627\u0642\u0629 \u0644\u0644\u0648\u0633\u0637 \u0623\u0648 \u0628\u064a\u0627\u062e\u062f \u0637\u0627\u0642\u0629 \u0645\u0646\u0647. \u0645\u062c\u0645\u0648\u0639 \u0627\u0644\u0637\u0627\u0642\u0629 \u0645\u062d\u0641\u0648\u0638\u060c \u0627\u0644\u0644\u064a \u0628\u064a\u062a\u063a\u064a\u0651\u0631 \u0647\u0648 \u0627\u0644\u0634\u0643\u0644 \u0648\u0645\u0642\u062f\u0627\u0631 \u0627\u0644\u0645\u062e\u0632\u0648\u0646 \u0641\u064a \u0627\u0644\u0631\u0648\u0627\u0628\u0637." },
-      { h:"\u0643\u0633\u0631 \u0627\u0644\u0631\u0648\u0627\u0628\u0637 \u0648\u062a\u0643\u0648\u064a\u0646\u0647\u0627", p:"\u0643\u0633\u0631 \u0627\u0644\u0631\u0648\u0627\u0628\u0637 \u0645\u062d\u062a\u0627\u062c \u0637\u0627\u0642\u0629 \u0648\u062a\u0643\u0648\u064a\u0646\u0647\u0627 \u0628\u064a\u0637\u0644\u0642\u0647\u0627. \u0627\u0644\u062a\u0641\u0627\u0639\u0644 \u0637\u0627\u0631\u062f \u0644\u0644\u062d\u0631\u0627\u0631\u0629 \u0644\u0645\u0627 \u0627\u0644\u0637\u0627\u0642\u0629 \u0627\u0644\u0645\u062a\u062d\u0631\u0631\u0629 \u0645\u0646 \u062a\u0643\u0648\u064a\u0646 \u0627\u0644\u0646\u0648\u0627\u062a\u062c \u062a\u0632\u064a\u062f \u0639\u0644\u0649 \u0627\u0644\u0645\u0637\u0644\u0648\u0628\u0629 \u0644\u0643\u0633\u0631 \u0627\u0644\u0645\u062a\u0641\u0627\u0639\u0644\u0627\u062a\u060c \u0648\u0645\u0627\u0635 \u0644\u0644\u062d\u0631\u0627\u0631\u0629 \u0641\u064a \u0627\u0644\u0639\u0643\u0633." },
-      { h:"\u0642\u064a\u0627\u0633 \u0627\u0644\u062a\u063a\u064a\u0651\u0631", p:"\u0627\u0644\u062a\u063a\u064a\u0651\u0631 \u0641\u064a \u0627\u0644\u0637\u0627\u0642\u0629 \u0628\u064a\u062a\u0642\u0627\u0633 \u0628\u062a\u0633\u062e\u064a\u0646 \u0623\u0648 \u062a\u0628\u0631\u064a\u062f \u0643\u062a\u0644\u0629 \u0645\u0639\u0631\u0648\u0641\u0629 \u0645\u0646 \u0627\u0644\u0645\u0627\u0621 \u0641\u064a \u0645\u0633\u0639\u0631: q = m c dT. \u0648\u0627\u0644\u0639\u0632\u0644 \u0645\u0647\u0645 \u0644\u0623\u0646 \u0627\u0644\u062d\u0631\u0627\u0631\u0629 \u0627\u0644\u0645\u0641\u0642\u0648\u062f\u0629 \u0628\u062a\u0628\u0642\u0649 \u062e\u0637\u0623 \u0645\u0646\u0638\u0645 \u0641\u064a \u0643\u0644 \u0646\u062a\u064a\u062c\u0629." }]
-  },
-  defs:[{ t:"Exothermic", ar:"\u0637\u0627\u0631\u062f \u0644\u0644\u062d\u0631\u0627\u0631\u0629", en:"A reaction that releases energy to the surroundings." },
-    { t:"Endothermic", ar:"\u0645\u0627\u0635 \u0644\u0644\u062d\u0631\u0627\u0631\u0629", en:"A reaction that takes in energy from the surroundings." },
-    { t:"Bond energy", ar:"\u0637\u0627\u0642\u0629 \u0627\u0644\u0631\u0627\u0628\u0637\u0629", en:"The energy needed to break one mole of a given bond." },
-    { t:"Calorimetry", ar:"\u0642\u064a\u0627\u0633 \u0627\u0644\u0633\u0639\u0631\u0627\u062a", en:"Measuring energy change by the temperature change of a known mass." }],
-  eqs:[{ f:"q = m x c x dT", note:{ ar:"\u0627\u0644\u062d\u0631\u0627\u0631\u0629 = \u0627\u0644\u0643\u062a\u0644\u0629 \u00d7 \u0627\u0644\u062d\u0631\u0627\u0631\u0629 \u0627\u0644\u0646\u0648\u0639\u064a\u0629 \u00d7 \u0641\u0631\u0642 \u0627\u0644\u062d\u0631\u0627\u0631\u0629." } },
-    { f:"dH = energy to break bonds - energy released forming bonds", note:{ ar:"\u0635\u0627\u0641\u064a \u0627\u0644\u062a\u063a\u064a\u0651\u0631 \u0641\u064a \u0627\u0644\u0625\u0646\u062b\u0627\u0644\u0628\u064a\u0629." } }],
-  pr:[{ q:"A reaction that feels cold to the touch is:", o:["neutral", "catalytic", "endothermic", "exothermic"], a:2, x:"It takes energy from the surroundings, so it is endothermic." },
-    { q:"Breaking bonds:", o:["releases heat only", "does nothing", "releases energy", "requires energy"], a:3, x:"Energy must be supplied to break a bond." },
-    { q:"Water of mass 100 g rises by 5 C. Using c = 4.18, q is about:", o:["418 J", "20,900 J", "2,090 J", "209 J"], a:2, x:"q = 100 x 4.18 x 5 = 2,090 J." }]
 };
