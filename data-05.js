@@ -28,6 +28,63 @@ PX.bank = [
   { id:'f12', lec:'l08', q:'Which is largest?', o:['0.7','2/3','65%','3/5'], a:0, x:'0.7 = 70%, the biggest of the four.' }
 ];
 
+window.PX = window.PX || {};
+/* Exam-board style question bank. Each question carries: type, concept, level, marks, mark scheme. */
+PX.bank2 = {
+ l17: [
+  { t:'mcq', c:'LCM by prime factors', lv:'recall', m:1,
+    q:'What is the least common multiple of 12 and 18?',
+    o:['36','6','216','72'], a:0,
+    x:'12 = 2\u00b2\u00b73 and 18 = 2\u00b73\u00b2, so the LCM takes the highest power of each prime: 2\u00b2\u00b73\u00b2 = 36.' },
+  { t:'short', c:'Meaning of LCM', lv:'application', m:2, cw:'Describe',
+    q:'Describe what the least common multiple of two numbers is, and give one everyday situation where it is needed.',
+    ms:['States it is the smallest number that is a multiple of both numbers','Gives a valid situation (e.g. two repeating events lining up again)'],
+    model:'The LCM is the smallest number that both numbers divide into exactly. It is needed when two repeating events must coincide again, such as two buses with different route times leaving together.' },
+  { t:'calc', c:'LCM of three numbers', lv:'application', m:3,
+    q:'Find the LCM of 8, 12 and 18. Show your working.',
+    ms:['Writes each number as a product of primes (8 = 2\u00b3, 12 = 2\u00b2\u00b73, 18 = 2\u00b73\u00b2)','Takes the highest power of each prime: 2\u00b3 and 3\u00b2','Multiplies to get 72'],
+    model:'8 = 2\u00b3, 12 = 2\u00b2\u00b73, 18 = 2\u00b73\u00b2. Highest powers: 2\u00b3 and 3\u00b2. LCM = 8 \u00d7 9 = 72.' },
+  { t:'data', c:'LCM in a timetable problem', lv:'analysis', m:3,
+    q:'Machine A restarts every 15 minutes, machine B every 20 minutes. They restart together at 08:00. The table shows restarts: A 08:15, 08:30, 08:45, 09:00; B 08:20, 08:40, 09:00. Use the data to state when they next restart together and explain the pattern.',
+    ms:['Identifies 09:00 as the next shared restart from the table','Calculates LCM(15, 20) = 60 minutes','Explains that shared restarts repeat every LCM minutes'],
+    model:'From the table both machines restart at 09:00. LCM(15, 20) = 60, so they coincide every 60 minutes and the next shared restart after that is 10:00.' },
+  { t:'design', c:'Planning a measurement', lv:'analysis', m:4,
+    q:'You want to test how often two flashing lights coincide. Describe how you would plan the test, naming the independent variable, the dependent variable and one variable you must control.',
+    ms:['Independent variable: the flash interval of one light','Dependent variable: time between coincidences','Control: keep the other light interval fixed / same stopwatch / same start moment','Describes a repeat or check (e.g. repeat three times and average)'],
+    model:'Set light A to a fixed interval and change light B (independent). Measure the time between coincidences with a stopwatch (dependent). Keep light A fixed and start both at the same moment (control). Repeat three times and average.' },
+  { t:'eval', c:'Choosing a method', lv:'evaluation', m:4,
+    q:'A student says: "To find the LCM I always list multiples until I find a match." Evaluate this method for the numbers 24 and 36.',
+    ms:['Recognises listing works but is slow and error-prone for larger numbers','Applies prime factors to 24 and 36 (2\u00b3\u00b73 and 2\u00b2\u00b73\u00b2)','States the LCM is 72','Justifies which method is better and why'],
+    model:'Listing works for small numbers but for 24 and 36 it is slow and easy to miss a value. Prime factors give 24 = 2\u00b3\u00b73 and 36 = 2\u00b2\u00b73\u00b2, so the LCM is 2\u00b3\u00b73\u00b2 = 72. The factor method is more reliable because it cannot miss a multiple.' }
+ ],
+ l18: [
+  { t:'mcq', c:'GCF definition', lv:'recall', m:1,
+    q:'What is the greatest common factor of 36 and 48?',
+    o:['12','6','4','24'], a:0,
+    x:'36 = 2\u00b2\u00b73\u00b2 and 48 = 2\u2074\u00b73, so the shared part is 2\u00b2\u00b73 = 12.' },
+  { t:'short', c:'Simplifying with the GCF', lv:'application', m:2, cw:'Explain',
+    q:'Explain how the greatest common factor is used to simplify the fraction 42/56.',
+    ms:['States the GCF of 42 and 56 is 14','Divides numerator and denominator by 14 to get 3/4'],
+    model:'The GCF of 42 and 56 is 14. Dividing both parts by 14 gives 3/4, which is the simplest form.' },
+  { t:'calc', c:'GCF of three numbers', lv:'application', m:3,
+    q:'Find the greatest common factor of 60, 84 and 96. Show your working.',
+    ms:['Writes the prime factorisation of each number','Identifies the shared primes with the lowest powers (2\u00b2\u00b73)','States the GCF is 12'],
+    model:'60 = 2\u00b2\u00b73\u00b75, 84 = 2\u00b2\u00b73\u00b77, 96 = 2\u2075\u00b73. Shared primes with lowest powers: 2\u00b2\u00b73 = 12.' },
+  { t:'data', c:'Equal grouping problem', lv:'analysis', m:3,
+    q:'A teacher has 48 pencils, 72 rulers and 96 erasers and wants identical packs with nothing left over. Use the numbers to decide the largest number of packs, and explain what limits the answer.',
+    ms:['Recognises the answer is the GCF of the three numbers','Calculates GCF(48, 72, 96) = 24','Explains that a larger number of packs would leave a remainder'],
+    model:'The largest number of identical packs is the GCF of 48, 72 and 96, which is 24. Any larger number of packs would leave a remainder from at least one item.' },
+  { t:'design', c:'Designing an equal-sharing task', lv:'analysis', m:4,
+    q:'Design a classroom task that would require students to use the GCF. State the materials, the question you would ask, and how you would check the answer.',
+    ms:['Names concrete quantities of two or more items','Asks for the largest number of identical groups','States the check: no remainder and groups identical','Mentions comparing with the LCM or with a listing method'],
+    model:'Give 36 counters and 60 cards. Ask for the largest number of identical packs. Check by dividing both quantities by the answer with no remainder, and compare with listing factors.' },
+  { t:'eval', c:'GCF versus LCM', lv:'evaluation', m:4,
+    q:'Two students disagree: one says the GCF is always smaller than the LCM, the other says it can be equal. Evaluate both claims with examples.',
+    ms:['States GCF \u2264 LCM for positive integers','Gives an example where they are equal (e.g. 6 and 6, or 5 and 5)','Gives an example where GCF is smaller (e.g. 12 and 18: GCF 6, LCM 36)','Reaches a justified conclusion'],
+    model:'For positive integers the GCF is never larger than the LCM. They are equal when the numbers are equal, e.g. 6 and 6 give GCF 6 and LCM 6. For 12 and 18 the GCF is 6 and the LCM is 36. So the first student is right except in the equal case.' }
+ ]
+};
+
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
 PX.lectures['l01'] = {
   id:'l01', n:1, mins:12,
@@ -105,45 +162,5 @@ PX.lectures['l02'] = {
     { q:'What is 3 \u2212 11?', o:['8','\u22128','\u221214','14'], a:1, x:'Start at 3 and move 11 places left, past zero, landing on \u22128.' },
     { q:'Which property fails for subtraction?', o:['Associativity','Commutativity','Neither','Both'], a:1, x:'5 \u2212 3 \u2260 3 \u2212 5, so subtraction is not commutative. (It is not associative either, but commutativity is the standard example.)' },
     { q:'A shop had 250 items and sold 187. How many are left?', o:['63','73','53','137'], a:0, x:'250 \u2212 187 = 63. Check: 63 + 187 = 250.' }
-  ]
-};
-
-window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
-PX.lectures['l03'] = {
-  id:'l03', n:3, mins:11,
-  t:{ en:'Multiplication and Division of Small Numbers', ar:'\u0636\u0631\u0628 \u0648\u0642\u0633\u0645\u0629 \u0627\u0644\u0623\u0639\u062f\u0627\u062f \u0627\u0644\u0635\u063a\u064a\u0631\u0629' },
-  yt:'https://www.youtube.com/watch?v=fr04p6Ar9ic',
-  s:{
-    en:[
-      { h:'Multiplication is fast addition', p:'3 \u00d7 4 means four groups of 3, or 3 added four times: 3 + 3 + 3 + 3 = 12. The multiplication table is just this repeated addition, memorised so you do not have to count every time.' },
-      { h:'Division undoes multiplication', p:'12 \u00f7 4 asks how many groups of 4 fit into 12. The answer is 3 because 4 \u00d7 3 = 12. Every division question can be checked by multiplying back, which is why the two operations are learned together.' },
-      { h:'Remainders', p:'Division does not always come out exact. 13 \u00f7 4 gives 3 groups of 4 with 1 left over: 13 = 4 \u00d7 3 + 1. The leftover is the remainder, and it must always be smaller than the divisor.' },
-      { h:'Zero and one', p:'Multiplying by 1 leaves a number unchanged, and multiplying by 0 always gives 0. You cannot divide by 0: asking how many groups of 0 fit into 5 has no answer, because any number of zero groups still adds to 0.' }
-    ],
-    ar:[
-      { h:'\u0627\u0644\u0636\u0631\u0628 \u062c\u0645\u0639 \u0633\u0631\u064a\u0639', p:'\u0663 \u00d7 \u0664 \u0645\u0639\u0646\u0627\u0647\u0627 \u0623\u0631\u0628\u0639 \u0645\u062c\u0645\u0648\u0639\u0627\u062a \u0645\u0646 \u0663\u060c \u0623\u0648 \u0663 \u0645\u0636\u0627\u0641\u0629 \u0623\u0631\u0628\u0639 \u0645\u0631\u0627\u062a: \u0663+\u0663+\u0663+\u0663 = \u0661\u0662. \u062c\u062f\u0648\u0644 \u0627\u0644\u0636\u0631\u0628 \u0647\u0648 \u0646\u0641\u0633 \u0627\u0644\u062c\u0645\u0639 \u0627\u0644\u0645\u062a\u0643\u0631\u0631\u060c \u0628\u0633 \u0645\u062d\u0641\u0648\u0638 \u0639\u0634\u0627\u0646 \u0645\u0634 \u062a\u0639\u062f \u0643\u0644 \u0645\u0631\u0629.' },
-      { h:'\u0627\u0644\u0642\u0633\u0645\u0629 \u0639\u0643\u0633 \u0627\u0644\u0636\u0631\u0628', p:'\u0661\u0662 \u00f7 \u0664 \u0628\u064a\u0633\u0623\u0644: \u0643\u0627\u0645 \u0645\u062c\u0645\u0648\u0639\u0629 \u0645\u0646 \u0664 \u062a\u062f\u062e\u0644 \u0641\u064a \u0661\u0662\u061f \u0627\u0644\u0625\u062c\u0627\u0628\u0629 \u0663 \u0644\u0623\u0646 \u0664 \u00d7 \u0663 = \u0661\u0662. \u0623\u064a \u0642\u0633\u0645\u0629 \u062a\u062a\u0623\u0643\u062f \u0645\u0646\u0647\u0627 \u0628\u0627\u0644\u0636\u0631\u0628\u060c \u0648\u0639\u0634\u0627\u0646 \u0643\u062f\u0647 \u0627\u0644\u0639\u0645\u0644\u064a\u062a\u064a\u0646 \u0628\u064a\u062a\u0639\u0644\u0645\u0648\u0627 \u0645\u0639 \u0628\u0639\u0636.' },
-      { h:'\u0627\u0644\u0628\u0627\u0642\u064a', p:'\u0627\u0644\u0642\u0633\u0645\u0629 \u0645\u0634 \u062f\u0627\u064a\u0645\u064b\u0627 \u0628\u062a\u0637\u0644\u0639 \u0628\u0627\u0644\u0638\u0628\u0637. \u0661\u0663 \u00f7 \u0664 \u0628\u062a\u062f\u064a \u0663 \u0645\u062c\u0645\u0648\u0639\u0627\u062a \u0645\u0646 \u0664 \u0648\u0641\u0627\u0636\u0644 \u0661: \u0661\u0663 = \u0664 \u00d7 \u0663 + \u0661. \u0627\u0644\u0628\u0627\u0642\u064a \u0644\u0627\u0632\u0645 \u064a\u0643\u0648\u0646 \u0623\u0635\u063a\u0631 \u0645\u0646 \u0627\u0644\u0645\u0642\u0633\u0648\u0645 \u0639\u0644\u064a\u0647 \u062f\u0627\u064a\u0645\u064b\u0627.' },
-      { h:'\u0627\u0644\u0635\u0641\u0631 \u0648\u0627\u0644\u0648\u0627\u062d\u062f', p:'\u0627\u0644\u0636\u0631\u0628 \u0641\u064a \u0661 \u0645\u0628\u064a\u063a\u064a\u0651\u0631\u0634 \u0627\u0644\u0639\u062f\u062f\u060c \u0648\u0627\u0644\u0636\u0631\u0628 \u0641\u064a \u0660 \u0628\u064a\u062f\u064a \u0660 \u062f\u0627\u064a\u0645\u064b\u0627. \u0648\u0627\u0644\u0642\u0633\u0645\u0629 \u0639\u0644\u0649 \u0660 \u0645\u0645\u0646\u0648\u0639\u0629: \u0643\u0627\u0645 \u0645\u062c\u0645\u0648\u0639\u0629 \u0645\u0646 \u0635\u0641\u0631 \u062a\u062f\u062e\u0644 \u0641\u064a \u0665\u061f \u0645\u0641\u064a\u0634 \u0625\u062c\u0627\u0628\u0629\u060c \u0644\u0623\u0646 \u0623\u064a \u0639\u062f\u062f \u0645\u0646 \u0627\u0644\u0645\u062c\u0645\u0648\u0639\u0627\u062a \u0627\u0644\u0635\u0641\u0631\u064a\u0629 \u0628\u064a\u062c\u0645\u0639 \u0635\u0641\u0631.' }
-    ]
-  },
-  defs:[
-    { t:'Product', en:'The result of a multiplication.', ar:'\u0646\u0627\u062a\u062c \u0627\u0644\u0636\u0631\u0628.' },
-    { t:'Quotient', en:'The result of a division.', ar:'\u0646\u0627\u062a\u062c \u0627\u0644\u0642\u0633\u0645\u0629.' },
-    { t:'Remainder', en:'What is left over after dividing; always less than the divisor.', ar:'\u0627\u0644\u0641\u0627\u0636\u0644 \u0628\u0639\u062f \u0627\u0644\u0642\u0633\u0645\u0629\u060c \u0648\u0623\u0635\u063a\u0631 \u0645\u0646 \u0627\u0644\u0645\u0642\u0633\u0648\u0645 \u0639\u0644\u064a\u0647.' },
-    { t:'Factor', en:'A number that divides another exactly.', ar:'\u0639\u062f\u062f \u064a\u0642\u0633\u0645 \u0639\u062f\u062f\u064b\u0627 \u0622\u062e\u0631 \u0628\u062f\u0648\u0646 \u0628\u0627\u0642\u064a.' },
-    { t:'Inverse operations', en:'Multiplication and division undo each other.', ar:'\u0627\u0644\u0636\u0631\u0628 \u0648\u0627\u0644\u0642\u0633\u0645\u0629 \u064a\u0644\u063a\u064a\u0627\u0646 \u0628\u0639\u0636\u0647\u0645\u0627.' }
-  ],
-  eqs:[
-    { f:'a \u00d7 b = b \u00d7 a', note:{ en:'Order does not matter in multiplication.', ar:'\u0627\u0644\u062a\u0631\u062a\u064a\u0628 \u0644\u0627 \u064a\u0647\u0645 \u0641\u064a \u0627\u0644\u0636\u0631\u0628.' } },
-    { f:'13 = 4 \u00d7 3 + 1', note:{ en:'Dividend = divisor \u00d7 quotient + remainder.', ar:'\u0627\u0644\u0645\u0642\u0633\u0648\u0645 = \u0627\u0644\u0645\u0642\u0633\u0648\u0645 \u0639\u0644\u064a\u0647 \u00d7 \u0627\u0644\u0646\u0627\u062a\u062c + \u0627\u0644\u0628\u0627\u0642\u064a.' } },
-    { f:'a \u00f7 b = c  \u27fa  b \u00d7 c = a', note:{ en:'Use this to check every division.', ar:'\u0627\u0633\u062a\u062e\u062f\u0645\u0647\u0627 \u0644\u0644\u062a\u062d\u0642\u0642 \u0645\u0646 \u0623\u064a \u0642\u0633\u0645\u0629.' } }
-  ],
-  pr:[
-    { q:'What is 7 \u00d7 8?', o:['48','54','56','64'], a:2, x:'7 \u00d7 8 = 56. Remember 7 \u00d7 8 = 7 \u00d7 4 \u00d7 2 = 28 \u00d7 2 = 56.' },
-    { q:'What is 45 \u00f7 6?', o:['7 remainder 3','6 remainder 9','7 remainder 5','8 remainder 1'], a:0, x:'6 \u00d7 7 = 42, and 45 \u2212 42 = 3, so the answer is 7 remainder 3.' },
-    { q:'Which division is impossible?', o:['0 \u00f7 5','5 \u00f7 0','0 \u00f7 0.5','5 \u00f7 1'], a:1, x:'Division by zero is undefined; 0 \u00f7 5 is simply 0.' },
-    { q:'A box holds 12 pens. How many boxes for 80 pens?', o:['6 boxes with 8 left','7 boxes with 4 left','7 boxes with 8 left','8 boxes'], a:1, x:'80 = 12 \u00d7 6 + 8, so 6 full boxes and 8 left over, needing a 7th box: 7 boxes with 4 spare places.' },
-    { q:'What is 9 \u00d7 0 + 4?', o:['4','0','13','36'], a:0, x:'9 \u00d7 0 = 0, then 0 + 4 = 4. Multiplication happens before addition.' }
   ]
 };
