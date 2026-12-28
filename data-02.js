@@ -317,7 +317,15 @@ Object.assign(PX.think, {
   nu24:{ en:"Explain why a negative Doppler coefficient is the most important natural brake in a reactor.",
         ar:"\u0627\u0634\u0631\u062d \u0644\u064a\u0647 \u0645\u0639\u0627\u0645\u0644 \u062f\u0648\u0628\u0644\u0631 \u0627\u0644\u0633\u0627\u0644\u0628 \u0623\u0647\u0645 \u0641\u0631\u0627\u0645\u0644 \u0637\u0628\u064a\u0639\u064a\u0629 \u0641\u064a \u0627\u0644\u0645\u0641\u0627\u0639\u0644." },
   nu25:{ en:"Draw a mind map linking cross sections, mean free paths, half-lives, Q values and k.",
-        ar:"\u0627\u0639\u0645\u0644 \u062e\u0631\u064a\u0637\u0629 \u0630\u0647\u0646\u064a\u0629 \u062a\u0631\u0628\u0637 \u0627\u0644\u0645\u0642\u0627\u0637\u0639 \u0648\u0627\u0644\u0645\u0633\u0627\u0631\u0627\u062a \u0627\u0644\u062d\u0631\u0629 \u0648\u0623\u0646\u0635\u0627\u0641 \u0627\u0644\u0623\u0639\u0645\u0627\u0631 \u0648\u0642\u064a\u0645 Q \u0648k." }
+        ar:"\u0627\u0639\u0645\u0644 \u062e\u0631\u064a\u0637\u0629 \u0630\u0647\u0646\u064a\u0629 \u062a\u0631\u0628\u0637 \u0627\u0644\u0645\u0642\u0627\u0637\u0639 \u0648\u0627\u0644\u0645\u0633\u0627\u0631\u0627\u062a \u0627\u0644\u062d\u0631\u0629 \u0648\u0623\u0646\u0635\u0627\u0641 \u0627\u0644\u0623\u0639\u0645\u0627\u0631 \u0648\u0642\u064a\u0645 Q \u0648k." },
+  nu26:{ en:"Name two design features of the RBMK that contributed to the accident and explain each in your own words.",
+        ar:"\u0627\u0630\u0643\u0631 \u062e\u0627\u0635\u064a\u062a\u064a\u0646 \u062a\u0635\u0645\u064a\u0645\u064a\u062a\u064a\u0646 \u0641\u064a RBMK \u0633\u0627\u0647\u0645\u062a\u0627 \u0641\u064a \u0627\u0644\u062d\u0627\u062f\u062b\u0629\u060c \u0648\u0627\u0634\u0631\u062d \u0643\u0644 \u0648\u0627\u062d\u062f\u0629 \u0628\u0646\u0641\u0633\u0643." },
+  nu27:{ en:"Why is helium formed in structural metals a problem even when the amount is small?",
+        ar:"\u0644\u064a\u0647 \u0627\u0644\u0647\u064a\u0644\u064a\u0648\u0645 \u0627\u0644\u0645\u062a\u0643\u0648\u0651\u0646 \u0641\u064a \u0627\u0644\u0645\u0639\u0627\u062f\u0646 \u0627\u0644\u0625\u0646\u0634\u0627\u0626\u064a\u0629 \u0645\u0634\u0643\u0644\u0629 \u062d\u062a\u0649 \u0644\u0648 \u0627\u0644\u0643\u0645\u064a\u0629 \u0635\u063a\u064a\u0631\u0629\u061f" },
+  nu28:{ en:"With a dose-rate meter in an exclusion zone, how would you decide whether a spot is safe to stand in for a minute?",
+        ar:"\u0644\u0648 \u0645\u0639\u0627\u0643 \u0645\u0642\u064a\u0627\u0633 \u062c\u0631\u0639\u0629 \u0641\u064a \u0645\u0646\u0637\u0642\u0629 \u0625\u062e\u0644\u0627\u0621\u060c \u0625\u0632\u0627\u064a \u062a\u0642\u0631\u0631 \u0625\u0646 \u0646\u0642\u0637\u0629 \u0645\u0639\u064a\u0646\u0629 \u0622\u0645\u0646\u0629 \u0644\u0644\u0648\u0642\u0648\u0641 \u0641\u064a\u0647\u0627 \u062f\u0642\u064a\u0642\u0629\u061f" },
+  nu29:{ en:"Explain why testing surveillance specimens is more reliable than relying on a theoretical ageing calculation.",
+        ar:"\u0627\u0634\u0631\u062d \u0644\u064a\u0647 \u0627\u062e\u062a\u0628\u0627\u0631 \u0639\u064a\u0646\u0627\u062a \u0627\u0644\u0645\u0631\u0627\u0642\u0628\u0629 \u0623\u062f\u0642 \u0645\u0646 \u0627\u0644\u0627\u0639\u062a\u0645\u0627\u062f \u0639\u0644\u0649 \u062d\u0633\u0627\u0628 \u0646\u0638\u0631\u064a \u0644\u062a\u0642\u0627\u062f\u0645 \u0627\u0644\u0645\u0627\u062f\u0629." }
 });
 
 /* Try-it resources for the Physics track. Free, no signup. */
@@ -431,67 +439,17 @@ Object.assign(PX.try, {
     today:{ en:"Write the reactivity for k = 1.002 and say whether it is above or below the delayed fraction.", ar:"\u0627\u0643\u062a\u0628 \u0627\u0644\u062a\u0641\u0627\u0639\u0644\u064a\u0629 \u0644\u0640 k = \u0661\u066b\u0660\u0660\u0662 \u0648\u0642\u0648\u0644 \u0647\u0644 \u0647\u064a \u0641\u0648\u0642 \u0643\u0633\u0631 \u0627\u0644\u0646\u064a\u0648\u062a\u0631\u0648\u0646\u0627\u062a \u0627\u0644\u0645\u062a\u0623\u062e\u0631\u0629 \u0648\u0644\u0627 \u062a\u062d\u062a\u0647." } },
   nu25:{ links:[
       { r:'wolfram', task:{ en:"Type \"1 barn in square metres\" and check it against 10^-28 m^2.", ar:"\u0627\u0643\u062a\u0628 1 barn in square metres \u0648\u062a\u0623\u0643\u062f \u0625\u0646\u0647\u0627 \u0661\u0660\u207b\u00b2\u2078 \u0645\u062a\u0631 \u0645\u0631\u0628\u0639." } } ],
-    today:{ en:"Write one exam-style question for each of the five key quantities and answer two of them.", ar:"\u0627\u0643\u062a\u0628 \u0633\u0624\u0627\u0644 \u0628\u0646\u0645\u0637 \u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646 \u0644\u0643\u0644 \u0643\u0645\u064a\u0629 \u0645\u0646 \u0627\u0644\u062e\u0645\u0633\u0629 \u0648\u0623\u062c\u0628 \u0639\u0644\u0649 \u0627\u062a\u0646\u064a\u0646." } }
+    today:{ en:"Write one exam-style question for each of the five key quantities and answer two of them.", ar:"\u0627\u0643\u062a\u0628 \u0633\u0624\u0627\u0644 \u0628\u0646\u0645\u0637 \u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646 \u0644\u0643\u0644 \u0643\u0645\u064a\u0629 \u0645\u0646 \u0627\u0644\u062e\u0645\u0633\u0629 \u0648\u0623\u062c\u0628 \u0639\u0644\u0649 \u0627\u062a\u0646\u064a\u0646." } },
+  nu26:{ links:[
+      { r:'wolfram', task:{ en:"Look up the void coefficient of the RBMK design and compare with a PWR.", ar:"\u062f\u0648\u0631 \u0639\u0644\u0649 \u0645\u0639\u0627\u0645\u0644 \u0627\u0644\u0641\u0631\u0627\u063a \u0641\u064a \u062a\u0635\u0645\u064a\u0645 RBMK \u0648\u0642\u0627\u0631\u0646\u0647 \u0628\u0645\u0641\u0627\u0639\u0644 PWR." } } ],
+    today:{ en:"Draw a simple diagram of an RBMK and mark the moderator, coolant and control rods.", ar:"\u0627\u0631\u0633\u0645 \u0631\u0633\u0645 \u0628\u0633\u064a\u0637 \u0644\u0640RBMK \u0648\u062d\u062f\u062f \u0627\u0644\u0645\u0647\u062f\u0651\u0626 \u0648\u0627\u0644\u0645\u0628\u0631\u0651\u062f \u0648\u0642\u0636\u0628\u0627\u0646 \u0627\u0644\u062a\u062d\u0643\u0645." } },
+  nu27:{ links:[
+      { r:'wolfram', task:{ en:"Compute how many helium atoms 1 g of boron-10 produces under neutron irradiation.", ar:"\u0627\u062d\u0633\u0628 \u0643\u0627\u0645 \u0630\u0631\u0629 \u0647\u064a\u0644\u064a\u0648\u0645 \u064a\u0646\u062a\u062c\u0647\u0627 \u0661 \u062c\u0631\u0627\u0645 \u0628\u0648\u0631\u0648\u0646-10 \u062a\u062d\u062a \u062a\u0634\u0639\u064a\u0639 \u0646\u064a\u0648\u062a\u0631\u0648\u0646\u064a." } } ],
+    today:{ en:"List three ways a material can fail in a reactor and the measurement that detects each.", ar:"\u0627\u0643\u062a\u0628 \u062a\u0644\u0627\u062a \u0637\u0631\u0642 \u062a\u0641\u0634\u0644 \u0628\u064a\u0647\u0627 \u0645\u0627\u062f\u0629 \u0641\u064a \u0645\u0641\u0627\u0639\u0644 \u0648\u0627\u0644\u0642\u064a\u0627\u0633 \u0627\u0644\u0644\u064a \u0628\u064a\u0643\u062a\u0634\u0641 \u0643\u0644 \u0648\u0627\u062d\u062f\u0629." } },
+  nu28:{ links:[
+      { r:'wolfram', task:{ en:"Convert a dose rate of 1 microsievert per hour into the dose accumulated in 8 hours.", ar:"\u062d\u0648\u0651\u0644 \u0645\u0639\u062f\u0644 \u062c\u0631\u0639\u0629 \u0661 \u0645\u064a\u0643\u0631\u0648\u0633\u064a\u0641\u0631\u062a \u0641\u064a \u0627\u0644\u0633\u0627\u0639\u0629 \u0644\u0644\u062c\u0631\u0639\u0629 \u0627\u0644\u0645\u062a\u0631\u0627\u0643\u0645\u0629 \u0641\u064a \u0668 \u0633\u0627\u0639\u0627\u062a." } } ],
+    today:{ en:"Compare three everyday dose rates (flight, dental X-ray, background) and rank them.", ar:"\u0642\u0627\u0631\u0646 \u062a\u0644\u0627\u062a \u0645\u0639\u062f\u0644\u0627\u062a \u062c\u0631\u0639\u0629 \u064a\u0648\u0645\u064a\u0629 (\u0637\u064a\u0631\u0627\u0646\u060c \u0623\u0634\u0639\u0629 \u0623\u0633\u0646\u0627\u0646\u060c \u062e\u0644\u0641\u064a\u0629) \u0648\u0631\u062a\u0628\u0647\u0645." } },
+  nu29:{ links:[
+      { r:'wolfram', task:{ en:"Look up the half-life of caesium-137 and compute the fraction left after 100 years.", ar:"\u062f\u0648\u0631 \u0639\u0644\u0649 \u0639\u0645\u0631 \u0646\u0635\u0641 \u0627\u0644\u0633\u064a\u0632\u064a\u0648\u0645-137 \u0648\u0627\u062d\u0633\u0628 \u0627\u0644\u0643\u0633\u0631 \u0627\u0644\u0628\u0627\u0642\u064a \u0628\u0639\u062f \u0661\u0660\u0660 \u0633\u0646\u0629." } } ],
+    today:{ en:"Explain vitrification and one barrier after the glass in a disposal concept.", ar:"\u0627\u0634\u0631\u062d \u0627\u0644\u062a\u062d\u0648\u064a\u0644 \u0644\u0632\u062c\u0627\u062c \u0648\u062d\u0627\u062c\u0632 \u0648\u0627\u062d\u062f \u0628\u0639\u062f \u0627\u0644\u0632\u062c\u0627\u062c \u0641\u064a \u062a\u0635\u0648\u0631 \u0627\u0644\u062a\u062e\u0644\u0635." } }
 });
-
-/* Real photographs used on the site. Author, licence and source for every image. */
-window.PX = window.PX || {};
-PX.imgcredits = {
-  sunflower:{ author:"Macdon", license:"CC0 1.0", source:"https://commons.wikimedia.org/wiki/File:%27ProCut_Plum%27_sunflower_IMG_4911.jpg", title:"Sunflower, Fibonacci spirals in the seed head", w:1200, h:1200 },
-  abacus:{ author:"Syced", license:"CC0 1.0", source:"https://commons.wikimedia.org/wiki/File:Abacus_actually_in_use_at_kimono_shop_in_Otaru.jpg", title:"Abacus in daily use, Otaru, Japan", w:1200, h:900 },
-  hall:{ author:"Anonymous (Wikimedia Commons)", license:"Public domain", source:"https://commons.wikimedia.org/wiki/File:Auditorium_-_amphith%C3%A9%C3%A2tres_de_l%27europe_ULg.JPG", title:"University lecture hall", w:1200, h:900 },
-  chalk:{ author:"simpleinsomnia (Flickr)", license:"CC BY 2.0", source:"https://www.flickr.com/photos/95329455@N02/11125348744", title:"Students working an equation on a chalkboard", w:1023, h:748 },
-  compass:{ author:"chimpwithcan (Flickr)", license:"CC BY 2.0", source:"https://www.flickr.com/photos/188454520@N02/49906792107", title:"Drawing a circle with a pair of compasses", w:799, h:558 },
-  galaxy:{ author:"NASA Goddard Photo and Video (Flickr)", license:"CC BY 2.0", source:"https://live.staticflickr.com/7582/15618006994_03c516ff37_b.jpg", title:"Hubble panoramic view of a galaxy", w:1023, h:317 },
-  chem:{ author:"Horia Varlan (Flickr)", license:"CC BY 2.0", source:"https://live.staticflickr.com/2777/4273968004_4a7b1490c0_b.jpg", title:"Test tubes and glassware in a chemistry lab", w:683, h:1024 },
-  bio:{ author:"nimrlondon (Flickr)", license:"CC BY 2.0", source:"https://live.staticflickr.com/456/18705201343_c6c42b4482_b.jpg", title:"Histology slide under the microscope", w:975, h:1023 },
-  gsci:{ author:"quinet (Flickr)", license:"CC BY 2.0", source:"https://live.staticflickr.com/4693/39127140021_ef69a2368b_b.jpg", title:"Antique scientific instrument", w:1024, h:683 },
-  ai:{ author:"BotheredByBees (Flickr)", license:"CC BY 2.0", source:"https://live.staticflickr.com/2411/2389301860_8f9e7cb9e0_b.jpg", title:"Circuit board", w:1024, h:768 },
-  flame:{ author:"Elisabeth Kac (Wikimedia Commons)", license:"CC BY 4.0", source:"https://commons.wikimedia.org/wiki/File:Blue_Flame.jpg", title:"Bunsen burner flame", w:1200, h:974 }
-};
-PX.imgs = {
-  l01: {
-    hero:'img/hall.webp',
-    photos:[
-      { k:'sunflower', src:'img/sunflower.webp', w:1200, h:1200, cap:{ en:'Sunflower seed head: two spiral families, 34 and 55.', ar:'\u0631\u0623\u0633 \u0639\u0628\u0651\u0627\u062f \u0627\u0644\u0634\u0645\u0633: \u0639\u0627\u0626\u0644\u062a\u0627\u0646 \u0645\u0646 \u0627\u0644\u062d\u0644\u0632\u0648\u0646\u0627\u062a\u060c \u0663\u0664 \u0648\u0665\u0665.' } },
-      { k:'abacus', src:'img/abacus.webp', w:1200, h:900, cap:{ en:'Abacus in daily use, Otaru, Japan.', ar:'\u0645\u0639\u062f\u0627\u062f \u0645\u0633\u062a\u062e\u062f\u0645 \u0641\u0639\u0644\u064a\u064b\u0627 \u0641\u064a \u0645\u062d\u0644 \u0628\u0623\u0648\u062a\u0627\u0631\u0648\u060c \u0627\u0644\u064a\u0627\u0628\u0627\u0646.' } },
-      { k:'chalk', src:'img/chalk.webp', w:1023, h:748, cap:{ en:'An equation worked through on a chalkboard.', ar:'\u0645\u0639\u0627\u062f\u0644\u0629 \u0628\u062a\u062a\u062d\u0644 \u0639\u0644\u0649 \u0627\u0644\u0633\u0628\u0648\u0631\u0629 \u062e\u0637\u0648\u0629 \u0628\u062e\u0637\u0648\u0629.' } },
-      { k:'compass', src:'img/compass.webp', w:799, h:558, cap:{ en:'Compasses drawing a circle you can repeat exactly.', ar:'\u0641\u0631\u062c\u0627\u0631 \u0628\u064a\u0631\u0633\u0645 \u062f\u0627\u064a\u0631\u0629 \u062a\u0642\u062f\u0631 \u062a\u0643\u0631\u0631\u0647\u0627 \u0628\u0627\u0644\u0638\u0628\u0637.' } }
-    ]
-  }
-};
-
-window.PX = window.PX || {};
-PX.subjectImgs = {"math": "chalk", "phys": "galaxy", "chem": "chem", "bio": "bio", "phil": "hall", "gsci": "gsci", "ai": "ai", "lab": "flame"};
-
-window.PX = window.PX || {};
-PX.sets = [
-  {
-    id:'ps1', week:1, title:{ en:'Problem Set 1 \u2014 Number sense: the four operations', ar:'\u0645\u062c\u0645\u0648\u0639\u0629 \u0645\u0633\u0627\u0626\u0644 \u0661 \u2014 \u0627\u0644\u062d\u0633 \u0627\u0644\u0639\u062f\u062f\u064a: \u0627\u0644\u0639\u0645\u0644\u064a\u0627\u062a \u0627\u0644\u0623\u0631\u0628\u0639' },
-    covers:['l01','l02','l03','l04','l05'],
-    intro:{ en:'Six questions, 1 mark each. Write only the answer in the box. The model answer appears after you submit.',
-            ar:'\u0633\u062a \u0623\u0633\u0626\u0644\u0629\u060c \u062f\u0631\u062c\u0629 \u0644\u0643\u0644 \u0633\u0624\u0627\u0644. \u0627\u0643\u062a\u0628 \u0627\u0644\u0625\u062c\u0627\u0628\u0629 \u0628\u0633 \u0641\u064a \u0627\u0644\u0635\u0646\u062f\u0648\u0642\u060c \u0648\u0646\u0645\u0648\u0630\u062c \u0627\u0644\u0625\u062c\u0627\u0628\u0629 \u0628\u064a\u0638\u0647\u0631 \u0628\u0639\u062f \u0627\u0644\u062a\u0633\u0644\u064a\u0645.' },
-    qs:[
-      { q:'Compute 68 + 27.', accept:['95'], model:'8 + 7 = 15, write 5 carry 1; 6 + 2 + 1 = 9, so 95.' },
-      { q:'Compute 84 \u2212 57.', accept:['27'], model:'Borrow: 14 \u2212 7 = 7; 7 \u2212 5 = 2, giving 27. Check 27 + 57 = 84.' },
-      { q:'Compute 45 \u00f7 6. Give quotient and remainder as "q r".', accept:['7 r 3','7r3','7 remainder 3'], model:'6 \u00d7 7 = 42 and 45 \u2212 42 = 3, so 7 remainder 3.' },
-      { q:'Write 23/6 as a mixed number (form: a b/c).', accept:['3 5/6','3 5/6'], model:'23 \u00f7 6 = 3 remainder 5, so 3 5/6.' },
-      { q:'Round 8,647 to the nearest hundred.', accept:['8600','8,600'], model:'The tens digit is 4, so round down: 8,600.' },
-      { q:'Write 0.6 as a fraction in simplest form.', accept:['3/5'], model:'0.6 = 6/10 = 3/5.' }
-    ]
-  },
-  {
-    id:'ps2', week:2, title:{ en:'Problem Set 2 \u2014 Percentages, conversions and the distributive property', ar:'\u0645\u062c\u0645\u0648\u0639\u0629 \u0645\u0633\u0627\u0626\u0644 \u0662 \u2014 \u0627\u0644\u0646\u0633\u0628 \u0648\u0627\u0644\u062a\u062d\u0648\u064a\u0644\u0627\u062a \u0648\u0627\u0644\u062a\u0648\u0632\u064a\u0639' },
-    covers:['l06','l07','l08','l09','l10'],
-    intro:{ en:'Six questions, 1 mark each. Simplify where you can.',
-            ar:'\u0633\u062a \u0623\u0633\u0626\u0644\u0629\u060c \u062f\u0631\u062c\u0629 \u0644\u0643\u0644 \u0633\u0624\u0627\u0644. \u0628\u0633\u0651\u0637 \u0625\u062c\u0627\u0628\u062a\u0643 \u0644\u0648 \u062a\u0642\u062f\u0631.' },
-    qs:[
-      { q:'Compute 0.6 \u00d7 0.5.', accept:['0.3','.3','0.30'], model:'6 \u00d7 5 = 30 with two decimal places: 0.30 = 0.3.' },
-      { q:'Compute 7.2 \u00f7 10.', accept:['0.72','.72'], model:'Dividing by 10 moves the decimal point one place left: 0.72.' },
-      { q:'What is 20% of 150?', accept:['30'], model:'0.20 \u00d7 150 = 30.' },
-      { q:'A price falls from 80 to 60. Give the percentage decrease (number only).', accept:['25','25%'], model:'(80 \u2212 60)/80 = 0.25 = 25%.' },
-      { q:'Compute 5,000 \u2212 2,736.', accept:['2264','2,264'], model:'Borrowing through the zeros gives 2,264. Check 2,264 + 2,736 = 5,000.' },
-      { q:'Use the distributive property: 8 \u00d7 99.', accept:['792'], model:'8 \u00d7 100 \u2212 8 = 800 \u2212 8 = 792.' }
-    ]
-  }
-];
