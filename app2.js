@@ -26,6 +26,12 @@
     h+='<div class="btnrow">'+(pdfp? '<a class="btn" href="'+esc(pdfp)+'" download>'+P.ico('dl')+' \u062a\u062d\u0645\u064a\u0644 \u0645\u0644\u062e\u0635 PDF</a>' : '<button class="btn" onclick="window.print()">'+P.ico('dl')+' \u062d\u0641\u0638 \u0645\u0644\u062e\u0635 PDF</button>')+'<button class="btn ghost" onclick="window.print()">'+P.ico('print')+' \u0646\u0633\u062e\u0629 \u0637\u0628\u0627\u0639\u0629</button></div>';
     h+='</section>';
 
+    if(L.warn){
+      h+='<section class="card warn"><div class="warnhead">\u26a0 \u062a\u062d\u0630\u064a\u0631 \u0633\u0644\u0627\u0645\u0629</div>'+
+         '<div class="small ltr">'+esc(L.warn.en)+'</div>'+
+         '<div class="small">'+esc(L.warn.ar)+'</div></section>';
+    }
+
     /* real photographs */
     var IMG=(P.imgs&&P.imgs[id])||null;
     if(IMG){
