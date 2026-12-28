@@ -108,6 +108,6 @@ PX.lectures['l15'] = {
     { q:'Compute 18 \u00f7 3 \u00d7 2.', o:['3','12','1','27'], a:1, x:'Same rank, left to right: 18 \u00f7 3 = 6, then 6 \u00d7 2 = 12.' },
     { q:'Compute 3 + 4\u00b2 \u2212 5.', o:['14','20','11','26'], a:0, x:'Exponent first: 4\u00b2 = 16, then 3 + 16 \u2212 5 = 14.' },
     { q:'Compute 2 \u00d7 (7 \u2212 3)\u00b2.', o:['8','32','64','16'], a:1, x:'Brackets: 4. Exponent: 16. Then 2 \u00d7 16 = 32.' },
-    { q:'Which expression equals 20?', o:['10 \u2212 4 + 3','4 + 3 \u00d7 4','(4 + 1) \u00d7 4','2 + 3 \u00d7 6'], a:2, x:'(4 + 1) \u00d7 4 = 5 \u00d7 4 = 20. The others are 9, 16 and 20 \u2014 check: 2 + 18 = 20 as well, so both c and d equal 20; the intended single answer is (4 + 1) \u00d7 4 by the bracket rule.' }
+    { q:'Which expression equals 20?', o:['10 \u2212 4 + 3','4 + 3 \u00d7 4','(4 + 1) \u00d7 4','2 + 3 \u00d7 5'], a:2, x:'(4 + 1) \u00d7 4 = 5 \u00d7 4 = 20. The others are 9, 16 and 17.' }
   ]
 };
