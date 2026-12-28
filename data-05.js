@@ -47,9 +47,9 @@ PX.lectures['b01'] = {
     { t:"Carbon cycle", ar:"\u062f\u0648\u0631\u0629 \u0627\u0644\u0643\u0631\u0628\u0648\u0646", en:"The movement of carbon between atmosphere, life, oceans and rocks." }],
   eqs:[{ f:"6 CO2 + 6 H2O -> C6H12O6 + 6 O2", note:{ ar:"\u0627\u0644\u0628\u0646\u0627\u0621 \u0627\u0644\u0636\u0648\u0626\u064a \u0628\u064a\u062b\u0628\u062a \u0627\u0644\u0643\u0631\u0628\u0648\u0646." } },
     { f:"C6H12O6 + 6 O2 -> 6 CO2 + 6 H2O", note:{ ar:"\u0627\u0644\u062a\u0646\u0641\u0633 \u0628\u064a\u062d\u0631\u0631 \u0627\u0644\u0637\u0627\u0642\u0629." } }],
-  pr:[{ q:"Carbon forms how many covalent bonds?", o:["4", "2", "3", "1"], a:0, x:"Four valence electrons give four bonds." },
-    { q:"Which group of molecules stores genetic information?", o:["nucleic acids", "carbohydrates", "lipids", "proteins"], a:0, x:"DNA and RNA carry the information." },
-    { q:"Photosynthesis does what to carbon dioxide?", o:["removes it from the atmosphere", "releases it", "converts it to nitrogen", "nothing"], a:0, x:"It fixes carbon into glucose." }]
+  pr:[{ q:"Carbon forms how many covalent bonds?", o:["1", "2", "3", "4"], a:3, x:"Four valence electrons give four bonds." },
+    { q:"Which group of molecules stores genetic information?", o:["carbohydrates", "lipids", "nucleic acids", "proteins"], a:2, x:"DNA and RNA carry the information." },
+    { q:"Photosynthesis does what to carbon dioxide?", o:["removes it from the atmosphere", "converts it to nitrogen", "releases it", "nothing"], a:0, x:"It fixes carbon into glucose." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -71,9 +71,9 @@ PX.lectures['b02'] = {
     { t:"Specific heat capacity", ar:"\u0627\u0644\u062d\u0631\u0627\u0631\u0629 \u0627\u0644\u0646\u0648\u0639\u064a\u0629", en:"The energy needed to raise 1 g of a substance by 1 C." }],
   eqs:[{ f:"water: high specific heat (4.18 J/g C)", note:{ ar:"\u0627\u0644\u0645\u0627\u0621 \u0628\u064a\u0642\u0627\u0648\u0645 \u062a\u063a\u064a\u0651\u0631 \u0627\u0644\u062d\u0631\u0627\u0631\u0629." } },
     { f:"cohesion + adhesion -> capillary action", note:{ ar:"\u0627\u0644\u062a\u0645\u0627\u0633\u0643 \u0648\u0627\u0644\u0627\u0644\u062a\u0635\u0627\u0642 \u0628\u064a\u0631\u0641\u0639\u0648\u0627 \u0627\u0644\u0645\u0627\u0621 \u0641\u064a \u0627\u0644\u0623\u0646\u0627\u0628\u064a\u0628." } }],
-  pr:[{ q:"Water has a high boiling point because of:", o:["hydrogen bonds", "its small size", "its low mass", "ionic bonds"], a:0, x:"Hydrogen bonds need a lot of energy to break." },
-    { q:"Water climbing a narrow tube is due to:", o:["cohesion and adhesion", "gravity", "evaporation only", "freezing"], a:0, x:"Both forces act together." },
-    { q:"Ice floats because:", o:["its hydrogen bonds hold molecules further apart", "it is heavier", "it has no bonds", "it dissolves in water"], a:0, x:"The lattice in ice is less dense than liquid water." }]
+  pr:[{ q:"Water has a high boiling point because of:", o:["its small size", "its low mass", "ionic bonds", "hydrogen bonds"], a:3, x:"Hydrogen bonds need a lot of energy to break." },
+    { q:"Water climbing a narrow tube is due to:", o:["cohesion and adhesion", "freezing", "gravity", "evaporation only"], a:0, x:"Both forces act together." },
+    { q:"Ice floats because:", o:["it has no bonds", "it is heavier", "it dissolves in water", "its hydrogen bonds hold molecules further apart"], a:3, x:"The lattice in ice is less dense than liquid water." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -95,9 +95,9 @@ PX.lectures['b03'] = {
     { t:"Denaturation", ar:"\u0641\u0642\u062f\u0627\u0646 \u0627\u0644\u0628\u0646\u064a\u0629", en:"Loss of a protein shape and function by heat or pH change." }],
   eqs:[{ f:"amino acids -> protein + water", note:{ ar:"\u062a\u0643\u0627\u062b\u0641 \u0627\u0644\u0623\u062d\u0645\u0627\u0636 \u0627\u0644\u0623\u0645\u064a\u0646\u064a\u0629." } },
     { f:"glucose + glucose -> maltose + water", note:{ ar:"\u0645\u062b\u0627\u0644 \u0639\u0644\u0649 \u062a\u0643\u0648\u064a\u0646 \u0633\u0643\u0631 \u062b\u0646\u0627\u0626\u064a." } }],
-  pr:[{ q:"Proteins are made of:", o:["amino acids", "fatty acids", "nucleotides", "monosaccharides"], a:0, x:"Amino acids are the monomers of proteins." },
-    { q:"A reaction that releases water when joining units is:", o:["condensation", "hydrolysis", "oxidation", "neutralisation"], a:0, x:"Condensation joins and releases water." },
-    { q:"Heating an enzyme usually:", o:["changes its shape and stops its action", "makes it work faster forever", "has no effect", "turns it into DNA"], a:0, x:"Heat denatures the protein." }]
+  pr:[{ q:"Proteins are made of:", o:["fatty acids", "monosaccharides", "amino acids", "nucleotides"], a:2, x:"Amino acids are the monomers of proteins." },
+    { q:"A reaction that releases water when joining units is:", o:["hydrolysis", "oxidation", "neutralisation", "condensation"], a:3, x:"Condensation joins and releases water." },
+    { q:"Heating an enzyme usually:", o:["turns it into DNA", "has no effect", "makes it work faster forever", "changes its shape and stops its action"], a:3, x:"Heat denatures the protein." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -119,9 +119,9 @@ PX.lectures['b04'] = {
     { t:"Surface area to volume ratio", ar:"\u0646\u0633\u0628\u0629 \u0627\u0644\u0633\u0637\u062d \u0625\u0644\u0649 \u0627\u0644\u062d\u062c\u0645", en:"A measure that limits how large a cell can grow." }],
   eqs:[{ f:"surface area / volume falls as size rises", note:{ ar:"\u0627\u0644\u0646\u0633\u0628\u0629 \u0628\u062a\u0642\u0644 \u0645\u0639 \u0627\u0644\u0643\u0628\u0631 \u0641\u062a\u0628\u0627\u062f\u0644 \u0627\u0644\u0645\u0648\u0627\u062f \u0628\u064a\u0635\u0639\u0628." } },
     { f:"C6H12O6 + 6 O2 -> 6 CO2 + 6 H2O + energy", note:{ ar:"\u0627\u0644\u062a\u0646\u0641\u0633 \u0627\u0644\u0647\u0648\u0627\u0626\u064a \u0641\u064a \u0627\u0644\u0645\u064a\u062a\u0648\u0643\u0648\u0646\u062f\u0631\u064a\u0627." } }],
-  pr:[{ q:"Which organelle releases energy?", o:["mitochondrion", "nucleus", "ribosome", "Golgi"], a:0, x:"Mitochondria carry out aerobic respiration." },
-    { q:"Proteins are built by:", o:["ribosomes", "lysosomes", "the nucleus", "the membrane"], a:0, x:"Ribosomes are the site of protein synthesis." },
-    { q:"A cell cannot grow very large because:", o:["its surface area to volume ratio falls", "its DNA runs out", "it loses its membrane", "organelles disappear"], a:0, x:"Exchange cannot keep up with the volume." }]
+  pr:[{ q:"Which organelle releases energy?", o:["ribosome", "nucleus", "mitochondrion", "Golgi"], a:2, x:"Mitochondria carry out aerobic respiration." },
+    { q:"Proteins are built by:", o:["ribosomes", "the nucleus", "lysosomes", "the membrane"], a:0, x:"Ribosomes are the site of protein synthesis." },
+    { q:"A cell cannot grow very large because:", o:["its surface area to volume ratio falls", "it loses its membrane", "its DNA runs out", "organelles disappear"], a:0, x:"Exchange cannot keep up with the volume." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -143,7 +143,7 @@ PX.lectures['b05'] = {
     { t:"Active transport", ar:"\u0646\u0642\u0644 \u0646\u0634\u0637", en:"Movement against a gradient using energy from ATP." }],
   eqs:[{ f:"diffusion: high -> low concentration", note:{ ar:"\u0627\u0644\u0627\u0646\u062a\u0634\u0627\u0631 \u0628\u062f\u0648\u0646 \u0637\u0627\u0642\u0629." } },
     { f:"active transport: low -> high, uses ATP", note:{ ar:"\u0627\u0644\u0646\u0642\u0644 \u0627\u0644\u0646\u0634\u0637 \u0636\u062f \u0627\u0644\u062a\u062f\u0631\u062c." } }],
-  pr:[{ q:"Osmosis is the movement of:", o:["water across a membrane", "salts only", "proteins", "glucose only"], a:0, x:"Osmosis concerns water." },
-    { q:"Active transport requires:", o:["energy from ATP", "no energy", "a high temperature only", "light"], a:0, x:"Moving against a gradient costs energy." },
-    { q:"The membrane is described as a fluid mosaic because:", o:["proteins float in a lipid bilayer", "it is solid", "it has one layer", "it contains only water"], a:0, x:"The mosaic of proteins moves in the fluid lipid layer." }]
+  pr:[{ q:"Osmosis is the movement of:", o:["salts only", "proteins", "water across a membrane", "glucose only"], a:2, x:"Osmosis concerns water." },
+    { q:"Active transport requires:", o:["energy from ATP", "a high temperature only", "no energy", "light"], a:0, x:"Moving against a gradient costs energy." },
+    { q:"The membrane is described as a fluid mosaic because:", o:["proteins float in a lipid bilayer", "it is solid", "it contains only water", "it has one layer"], a:0, x:"The mosaic of proteins moves in the fluid lipid layer." }]
 };
