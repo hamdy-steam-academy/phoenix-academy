@@ -86,7 +86,7 @@ PX.imgs = {
 };
 
 window.PX = window.PX || {};
-PX.subjectImgs = {"math": "chalk", "phys": "galaxy", "chem": "chem", "bio": "bio", "phil": "hall", "gsci": "gsci", "ai": "ai", "lab": "chem"};
+PX.subjectImgs = {"math": "chalk", "phys": "galaxy", "chem": "chem", "bio": "bio", "phil": "hall", "gsci": "gsci", "ai": "ai", "lab": "flame"};
 
 window.PX = window.PX || {};
 PX.sets = [
