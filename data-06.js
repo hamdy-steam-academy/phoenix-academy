@@ -1,4 +1,52 @@
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['ch05'] = {
+  id:'ch05', n:'C5', mins:11,
+  t:{ en:"The Electron", ar:"\u0627\u0644\u0625\u0644\u0643\u062a\u0631\u0648\u0646" },
+  yt:'https://www.youtube.com/watch?v=rcKilE9CdaA',
+  s:{
+    en:[{ h:"The particle that makes chemistry", p:"Chemical behaviour is decided by electrons, not by the nucleus. Their arrangement in shells explains bonding, ionisation and the shape of the periodic table." },
+      { h:"Energy levels and orbitals", p:"Electrons occupy shells and, inside them, orbitals with fixed shapes: s, p, d and f. Each orbital holds two electrons with opposite spin. The filling order explains the structure of the table and anomalies such as chromium and copper." },
+      { h:"Evidence for shells", p:"The evidence is measurement, not a picture: ionisation energies jump sharply when an electron is taken from a new inner shell, and atomic radii shrink across a period. Emission spectra show only certain energies are allowed, so energy in an atom is quantised." }],
+    ar:[{ h:"\u0627\u0644\u062c\u0632\u064a\u0621 \u0627\u0644\u0644\u064a \u0628\u064a\u0639\u0645\u0644 \u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0621", p:"\u0627\u0644\u0633\u0644\u0648\u0643 \u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0626\u064a \u0628\u064a\u062a\u062d\u062f\u062f \u0628\u0627\u0644\u0625\u0644\u0643\u062a\u0631\u0648\u0646\u0627\u062a \u0645\u0634 \u0628\u0627\u0644\u0646\u0648\u0627\u0629. \u062a\u0631\u062a\u064a\u0628\u0647\u0627 \u0641\u064a \u0627\u0644\u0645\u0633\u062a\u0648\u064a\u0627\u062a \u0647\u0648 \u0627\u0644\u0644\u064a \u0628\u064a\u0641\u0633\u0651\u0631 \u0627\u0644\u0631\u0648\u0627\u0628\u0637 \u0648\u0627\u0644\u062a\u0623\u064a\u0646 \u0648\u0634\u0643\u0644 \u0627\u0644\u062c\u062f\u0648\u0644 \u0627\u0644\u062f\u0648\u0631\u064a." },
+      { h:"\u0645\u0633\u062a\u0648\u064a\u0627\u062a \u0627\u0644\u0637\u0627\u0642\u0629 \u0648\u0627\u0644\u0623\u0648\u0631\u0628\u064a\u062a\u0627\u0644\u0627\u062a", p:"\u0627\u0644\u0625\u0644\u0643\u062a\u0631\u0648\u0646\u0627\u062a \u0628\u062a\u0634\u063a\u0644 \u0645\u0633\u062a\u0648\u064a\u0627\u062a \u0648\u062c\u0648\u0627\u0647\u0627 \u0623\u0648\u0631\u0628\u064a\u062a\u0627\u0644\u0627\u062a \u0628\u0623\u0634\u0643\u0627\u0644 \u062b\u0627\u0628\u062a\u0629: s \u0648p \u0648d \u0648f. \u0643\u0644 \u0623\u0648\u0631\u0628\u064a\u062a\u0627\u0644 \u0628\u064a\u0627\u062e\u062f \u0625\u0644\u0643\u062a\u0631\u0648\u0646\u064a\u0646 \u0628\u0639\u0632\u0645 \u0645\u062a\u0636\u0627\u062f. \u062a\u0631\u062a\u064a\u0628 \u0627\u0644\u0627\u0645\u062a\u0644\u0627\u0621 \u0628\u064a\u0641\u0633\u0651\u0631 \u0628\u0646\u0627\u0621 \u0627\u0644\u062c\u062f\u0648\u0644 \u0648\u0634\u0630\u0648\u0630 \u0632\u064a \u0627\u0644\u0643\u0631\u0648\u0645 \u0648\u0627\u0644\u0646\u062d\u0627\u0633." },
+      { h:"\u0627\u0644\u062f\u0644\u064a\u0644 \u0639\u0644\u0649 \u0627\u0644\u0645\u0633\u062a\u0648\u064a\u0627\u062a", p:"\u0627\u0644\u062f\u0644\u064a\u0644 \u0642\u064a\u0627\u0633\u0627\u062a \u0645\u0634 \u0635\u0648\u0631\u0629: \u0637\u0627\u0642\u0627\u062a \u0627\u0644\u062a\u0623\u064a\u0646 \u0628\u062a\u0642\u0641\u0632 \u0644\u0645\u0627 \u0625\u0644\u0643\u062a\u0631\u0648\u0646 \u064a\u062a\u0634\u0627\u0644 \u0645\u0646 \u0645\u0633\u062a\u0648\u0649 \u062f\u0627\u062e\u0644\u064a \u062c\u062f\u064a\u062f\u060c \u0648\u0646\u0635\u0641 \u0627\u0644\u0642\u0637\u0631 \u0628\u064a\u0635\u063a\u0631 \u0639\u0628\u0631 \u0627\u0644\u062f\u0648\u0631\u0629. \u0648\u0623\u0637\u064a\u0627\u0641 \u0627\u0644\u0627\u0646\u0628\u0639\u0627\u062b \u0628\u062a\u0628\u064a\u0651\u0646 \u0625\u0646 \u0641\u064a\u0647 \u0637\u0627\u0642\u0627\u062a \u0645\u0633\u0645\u0648\u062d\u0629 \u0628\u0633\u060c \u064a\u0639\u0646\u064a \u0627\u0644\u0637\u0627\u0642\u0629 \u0645\u064f\u0643\u0645\u0651\u0627\u0629." }]
+  },
+  defs:[{ t:"Orbital", ar:"\u0623\u0648\u0631\u0628\u064a\u062a\u0627\u0644", en:"A region where an electron is likely to be found; it holds up to two electrons." },
+    { t:"Quantised energy", ar:"\u0637\u0627\u0642\u0629 \u0645\u064f\u0643\u0645\u0651\u0627\u0629", en:"Energy that can take only certain allowed values." },
+    { t:"Emission spectrum", ar:"\u0637\u064a\u0641 \u0627\u0644\u0627\u0646\u0628\u0639\u0627\u062b", en:"The wavelengths emitted when excited electrons fall to lower levels." },
+    { t:"Aufbau principle", ar:"\u0645\u0628\u062f\u0623 \u0627\u0644\u0628\u0646\u0627\u0621", en:"Electrons fill the lowest available energy level first." }],
+  eqs:[{ f:"1s 2s 2p 3s 3p 4s 3d", note:{ ar:"\u062a\u0631\u062a\u064a\u0628 \u0627\u0644\u0627\u0645\u062a\u0644\u0627\u0621 \u062d\u0633\u0628 \u0627\u0644\u0637\u0627\u0642\u0629." } },
+    { f:"E = h x f", note:{ ar:"\u0637\u0627\u0642\u0629 \u0627\u0644\u0641\u0648\u062a\u0648\u0646 \u0628\u062a\u0633\u0627\u0648\u064a \u0641\u0631\u0642 \u0627\u0644\u0637\u0627\u0642\u0629 \u0628\u064a\u0646 \u0627\u0644\u0645\u0633\u062a\u0648\u064a\u064a\u0646." } }],
+  pr:[{ q:"How many electrons can one orbital hold?", o:["2", "1", "6", "8"], a:0, x:"An orbital holds at most two electrons with opposite spins." },
+    { q:"An emission spectrum shows:", o:["only certain wavelengths", "all wavelengths", "no pattern", "only red light"], a:0, x:"Only certain wavelengths appear, evidence that energy levels are quantised." },
+    { q:"Which subshell fills after 3p?", o:["4s", "3d", "4p", "3s"], a:0, x:"4s lies lower in energy than 3d, so it fills first." }]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['ch06'] = {
+  id:'ch06', n:'C6', mins:11,
+  t:{ en:"Stoichiometry - Chemistry for Massive Creatures", ar:"\u0627\u0644\u062d\u0633\u0627\u0628\u0627\u062a \u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0626\u064a\u0629 (\u0633\u062a\u0648\u064a\u0643\u064a\u0648\u0645\u062a\u0631\u064a)" },
+  yt:'https://www.youtube.com/watch?v=UL1jmJaUkaQ',
+  s:{
+    en:[{ h:"The mole as a counting unit", p:"A mole is 6.022 x 10^23 particles, chosen so that one mole of a substance has a mass in grams equal to its relative formula mass. It lets chemists count particles by weighing them." },
+      { h:"The three steps", p:"Almost every calculation follows one path: mass to moles, moles to moles using the balanced equation, then moles back to mass or volume. The balanced equation supplies the ratio; without it the numbers mean nothing." },
+      { h:"Limiting reagent and yield", p:"The limiting reagent runs out first and decides how much product forms. Real yields fall below the theoretical maximum through side reactions and losses, so percentage yield compares what you obtained with what the equation allows." }],
+    ar:[{ h:"\u0627\u0644\u0645\u0648\u0644 \u0643\u0648\u062d\u062f\u0629 \u0639\u062f", p:"\u0627\u0644\u0645\u0648\u0644 \u0647\u0648 \u0666\u066b\u0660\u0662\u0662 \u00d7 \u0661\u0660\u00b2\u00b3 \u062c\u0632\u064a\u0621\u060c \u0648\u0627\u062a\u062e\u062a\u0627\u0631 \u0639\u0634\u0627\u0646 \u0645\u0648\u0644 \u0645\u0646 \u0645\u0627\u062f\u0629 \u0643\u062a\u0644\u062a\u0647 \u0628\u0627\u0644\u062c\u0631\u0627\u0645 \u062a\u0633\u0627\u0648\u064a \u0643\u062a\u0644\u062a\u0647 \u0627\u0644\u0635\u064a\u063a\u064a\u0629 \u0627\u0644\u0646\u0633\u0628\u064a\u0629. \u0643\u062f\u0647 \u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0626\u064a \u064a\u0639\u062f\u0651 \u0627\u0644\u062c\u0632\u064a\u0626\u0627\u062a \u0628\u0627\u0644\u0648\u0632\u0646." },
+      { h:"\u0627\u0644\u062a\u0644\u0627\u062a \u062e\u0637\u0648\u0627\u062a", p:"\u062a\u0642\u0631\u064a\u0628\u064b\u0627 \u0643\u0644 \u062d\u0633\u0627\u0628 \u0628\u064a\u0645\u0634\u064a \u0628\u0646\u0641\u0633 \u0627\u0644\u0637\u0631\u064a\u0642: \u0643\u062a\u0644\u0629 \u0625\u0644\u0649 \u0645\u0648\u0644\u0627\u062a\u060c \u0648\u0645\u0648\u0644\u0627\u062a \u0625\u0644\u0649 \u0645\u0648\u0644\u0627\u062a \u0628\u0627\u0644\u0645\u0639\u0627\u062f\u0644\u0629 \u0627\u0644\u0645\u0648\u0632\u0648\u0646\u0629\u060c \u0648\u0628\u0639\u062f\u0647\u0627 \u0645\u0648\u0644\u0627\u062a \u0625\u0644\u0649 \u0643\u062a\u0644\u0629 \u0623\u0648 \u062d\u062c\u0645. \u0627\u0644\u0645\u0639\u0627\u062f\u0644\u0629 \u0627\u0644\u0645\u0648\u0632\u0648\u0646\u0629 \u0647\u064a \u0627\u0644\u0644\u064a \u0628\u062a\u062f\u064a \u0627\u0644\u0646\u0633\u0628\u0629." },
+      { h:"\u0627\u0644\u0645\u062a\u0641\u0627\u0639\u0644 \u0627\u0644\u0645\u062d\u062f\u062f \u0648\u0627\u0644\u0645\u0631\u062f\u0648\u062f", p:"\u0627\u0644\u0645\u062a\u0641\u0627\u0639\u0644 \u0627\u0644\u0645\u062d\u062f\u062f \u0628\u064a\u062e\u0644\u0635 \u0627\u0644\u0623\u0648\u0644 \u0648\u0647\u0648 \u0627\u0644\u0644\u064a \u0628\u064a\u062d\u062f\u062f \u0643\u0645\u064a\u0629 \u0627\u0644\u0646\u0627\u062a\u062c. \u0627\u0644\u0645\u0631\u062f\u0648\u062f \u0627\u0644\u062d\u0642\u064a\u0642\u064a \u0623\u0642\u0644 \u0645\u0646 \u0627\u0644\u0646\u0638\u0631\u064a \u0628\u0633\u0628\u0628 \u062a\u0641\u0627\u0639\u0644\u0627\u062a \u062c\u0627\u0646\u0628\u064a\u0629 \u0648\u0641\u0642\u062f\u060c \u0648\u0627\u0644\u0646\u0633\u0628\u0629 \u0627\u0644\u0645\u0626\u0648\u064a\u0629 \u0628\u062a\u0642\u0627\u0631\u0646 \u0627\u0644\u0644\u064a \u062d\u0635\u0644\u062a\u0647 \u0628\u0627\u0644\u0644\u064a \u0627\u0644\u0645\u0639\u0627\u062f\u0644\u0629 \u0628\u062a\u0633\u0645\u062d \u0628\u064a\u0647." }]
+  },
+  defs:[{ t:"Mole", ar:"\u0645\u0648\u0644", en:"The amount containing 6.022 x 10^23 particles." },
+    { t:"Molar mass", ar:"\u0627\u0644\u0643\u062a\u0644\u0629 \u0627\u0644\u0645\u0648\u0644\u064a\u0629", en:"The mass of one mole of a substance in g/mol." },
+    { t:"Limiting reagent", ar:"\u0627\u0644\u0645\u062a\u0641\u0627\u0639\u0644 \u0627\u0644\u0645\u062d\u062f\u062f", en:"The reactant used up first, which limits the product." },
+    { t:"Percentage yield", ar:"\u0627\u0644\u0646\u0633\u0628\u0629 \u0627\u0644\u0645\u0626\u0648\u064a\u0629 \u0644\u0644\u0645\u0631\u062f\u0648\u062f", en:"Actual yield divided by theoretical yield, times 100." }],
+  eqs:[{ f:"n = m / M", note:{ ar:"\u0627\u0644\u0645\u0648\u0644\u0627\u062a = \u0627\u0644\u0643\u062a\u0644\u0629 \u00f7 \u0627\u0644\u0643\u062a\u0644\u0629 \u0627\u0644\u0645\u0648\u0644\u064a\u0629." } },
+    { f:"% yield = (actual / theoretical) x 100", note:{ ar:"\u0645\u0642\u0627\u0631\u0646\u0629 \u0627\u0644\u0646\u0627\u062a\u062c \u0627\u0644\u062d\u0642\u064a\u0642\u064a \u0628\u0627\u0644\u0646\u0638\u0631\u064a." } }],
+  pr:[{ q:"How many moles are in 36 g of water? (M = 18 g/mol)", o:["2", "18", "36", "0.5"], a:0, x:"n = m/M = 36/18 = 2 mol." },
+    { q:"2 H2 + O2 -> 2 H2O. How many moles of water form from 3 mol of H2?", o:["3", "2", "6", "1.5"], a:0, x:"The ratio is 2:2, so 3 mol H2 gives 3 mol water." },
+    { q:"A reaction should give 10 g but gives 8 g. The percentage yield is:", o:["80%", "8%", "125%", "20%"], a:0, x:"8/10 x 100 = 80%." }]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
 PX.lectures['l01'] = {
   id:'l01', n:1, mins:12,
   t:{ en:'Introduction to Mathematics', ar:'\u0645\u0642\u062f\u0645\u0629 \u0641\u064a \u0627\u0644\u0631\u064a\u0627\u0636\u064a\u0627\u062a' },
@@ -75,45 +123,5 @@ PX.lectures['l02'] = {
     { q:'What is 3 \u2212 11?', o:['8','\u22128','\u221214','14'], a:1, x:'Start at 3 and move 11 places left, past zero, landing on \u22128.' },
     { q:'Which property fails for subtraction?', o:['Associativity','Commutativity','Neither','Both'], a:1, x:'5 \u2212 3 \u2260 3 \u2212 5, so subtraction is not commutative. (It is not associative either, but commutativity is the standard example.)' },
     { q:'A shop had 250 items and sold 187. How many are left?', o:['63','73','53','137'], a:0, x:'250 \u2212 187 = 63. Check: 63 + 187 = 250.' }
-  ]
-};
-
-window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
-PX.lectures['l03'] = {
-  id:'l03', n:3, mins:11,
-  t:{ en:'Multiplication and Division of Small Numbers', ar:'\u0636\u0631\u0628 \u0648\u0642\u0633\u0645\u0629 \u0627\u0644\u0623\u0639\u062f\u0627\u062f \u0627\u0644\u0635\u063a\u064a\u0631\u0629' },
-  yt:'https://www.youtube.com/watch?v=fr04p6Ar9ic',
-  s:{
-    en:[
-      { h:'Multiplication is fast addition', p:'3 \u00d7 4 means four groups of 3, or 3 added four times: 3 + 3 + 3 + 3 = 12. The multiplication table is just this repeated addition, memorised so you do not have to count every time.' },
-      { h:'Division undoes multiplication', p:'12 \u00f7 4 asks how many groups of 4 fit into 12. The answer is 3 because 4 \u00d7 3 = 12. Every division question can be checked by multiplying back, which is why the two operations are learned together.' },
-      { h:'Remainders', p:'Division does not always come out exact. 13 \u00f7 4 gives 3 groups of 4 with 1 left over: 13 = 4 \u00d7 3 + 1. The leftover is the remainder, and it must always be smaller than the divisor.' },
-      { h:'Zero and one', p:'Multiplying by 1 leaves a number unchanged, and multiplying by 0 always gives 0. You cannot divide by 0: asking how many groups of 0 fit into 5 has no answer, because any number of zero groups still adds to 0.' }
-    ],
-    ar:[
-      { h:'\u0627\u0644\u0636\u0631\u0628 \u062c\u0645\u0639 \u0633\u0631\u064a\u0639', p:'\u0663 \u00d7 \u0664 \u0645\u0639\u0646\u0627\u0647\u0627 \u0623\u0631\u0628\u0639 \u0645\u062c\u0645\u0648\u0639\u0627\u062a \u0645\u0646 \u0663\u060c \u0623\u0648 \u0663 \u0645\u0636\u0627\u0641\u0629 \u0623\u0631\u0628\u0639 \u0645\u0631\u0627\u062a: \u0663+\u0663+\u0663+\u0663 = \u0661\u0662. \u062c\u062f\u0648\u0644 \u0627\u0644\u0636\u0631\u0628 \u0647\u0648 \u0646\u0641\u0633 \u0627\u0644\u062c\u0645\u0639 \u0627\u0644\u0645\u062a\u0643\u0631\u0631\u060c \u0628\u0633 \u0645\u062d\u0641\u0648\u0638 \u0639\u0634\u0627\u0646 \u0645\u0634 \u062a\u0639\u062f \u0643\u0644 \u0645\u0631\u0629.' },
-      { h:'\u0627\u0644\u0642\u0633\u0645\u0629 \u0639\u0643\u0633 \u0627\u0644\u0636\u0631\u0628', p:'\u0661\u0662 \u00f7 \u0664 \u0628\u064a\u0633\u0623\u0644: \u0643\u0627\u0645 \u0645\u062c\u0645\u0648\u0639\u0629 \u0645\u0646 \u0664 \u062a\u062f\u062e\u0644 \u0641\u064a \u0661\u0662\u061f \u0627\u0644\u0625\u062c\u0627\u0628\u0629 \u0663 \u0644\u0623\u0646 \u0664 \u00d7 \u0663 = \u0661\u0662. \u0623\u064a \u0642\u0633\u0645\u0629 \u062a\u062a\u0623\u0643\u062f \u0645\u0646\u0647\u0627 \u0628\u0627\u0644\u0636\u0631\u0628\u060c \u0648\u0639\u0634\u0627\u0646 \u0643\u062f\u0647 \u0627\u0644\u0639\u0645\u0644\u064a\u062a\u064a\u0646 \u0628\u064a\u062a\u0639\u0644\u0645\u0648\u0627 \u0645\u0639 \u0628\u0639\u0636.' },
-      { h:'\u0627\u0644\u0628\u0627\u0642\u064a', p:'\u0627\u0644\u0642\u0633\u0645\u0629 \u0645\u0634 \u062f\u0627\u064a\u0645\u064b\u0627 \u0628\u062a\u0637\u0644\u0639 \u0628\u0627\u0644\u0638\u0628\u0637. \u0661\u0663 \u00f7 \u0664 \u0628\u062a\u062f\u064a \u0663 \u0645\u062c\u0645\u0648\u0639\u0627\u062a \u0645\u0646 \u0664 \u0648\u0641\u0627\u0636\u0644 \u0661: \u0661\u0663 = \u0664 \u00d7 \u0663 + \u0661. \u0627\u0644\u0628\u0627\u0642\u064a \u0644\u0627\u0632\u0645 \u064a\u0643\u0648\u0646 \u0623\u0635\u063a\u0631 \u0645\u0646 \u0627\u0644\u0645\u0642\u0633\u0648\u0645 \u0639\u0644\u064a\u0647 \u062f\u0627\u064a\u0645\u064b\u0627.' },
-      { h:'\u0627\u0644\u0635\u0641\u0631 \u0648\u0627\u0644\u0648\u0627\u062d\u062f', p:'\u0627\u0644\u0636\u0631\u0628 \u0641\u064a \u0661 \u0645\u0628\u064a\u063a\u064a\u0651\u0631\u0634 \u0627\u0644\u0639\u062f\u062f\u060c \u0648\u0627\u0644\u0636\u0631\u0628 \u0641\u064a \u0660 \u0628\u064a\u062f\u064a \u0660 \u062f\u0627\u064a\u0645\u064b\u0627. \u0648\u0627\u0644\u0642\u0633\u0645\u0629 \u0639\u0644\u0649 \u0660 \u0645\u0645\u0646\u0648\u0639\u0629: \u0643\u0627\u0645 \u0645\u062c\u0645\u0648\u0639\u0629 \u0645\u0646 \u0635\u0641\u0631 \u062a\u062f\u062e\u0644 \u0641\u064a \u0665\u061f \u0645\u0641\u064a\u0634 \u0625\u062c\u0627\u0628\u0629\u060c \u0644\u0623\u0646 \u0623\u064a \u0639\u062f\u062f \u0645\u0646 \u0627\u0644\u0645\u062c\u0645\u0648\u0639\u0627\u062a \u0627\u0644\u0635\u0641\u0631\u064a\u0629 \u0628\u064a\u062c\u0645\u0639 \u0635\u0641\u0631.' }
-    ]
-  },
-  defs:[
-    { t:'Product', en:'The result of a multiplication.', ar:'\u0646\u0627\u062a\u062c \u0627\u0644\u0636\u0631\u0628.' },
-    { t:'Quotient', en:'The result of a division.', ar:'\u0646\u0627\u062a\u062c \u0627\u0644\u0642\u0633\u0645\u0629.' },
-    { t:'Remainder', en:'What is left over after dividing; always less than the divisor.', ar:'\u0627\u0644\u0641\u0627\u0636\u0644 \u0628\u0639\u062f \u0627\u0644\u0642\u0633\u0645\u0629\u060c \u0648\u0623\u0635\u063a\u0631 \u0645\u0646 \u0627\u0644\u0645\u0642\u0633\u0648\u0645 \u0639\u0644\u064a\u0647.' },
-    { t:'Factor', en:'A number that divides another exactly.', ar:'\u0639\u062f\u062f \u064a\u0642\u0633\u0645 \u0639\u062f\u062f\u064b\u0627 \u0622\u062e\u0631 \u0628\u062f\u0648\u0646 \u0628\u0627\u0642\u064a.' },
-    { t:'Inverse operations', en:'Multiplication and division undo each other.', ar:'\u0627\u0644\u0636\u0631\u0628 \u0648\u0627\u0644\u0642\u0633\u0645\u0629 \u064a\u0644\u063a\u064a\u0627\u0646 \u0628\u0639\u0636\u0647\u0645\u0627.' }
-  ],
-  eqs:[
-    { f:'a \u00d7 b = b \u00d7 a', note:{ en:'Order does not matter in multiplication.', ar:'\u0627\u0644\u062a\u0631\u062a\u064a\u0628 \u0644\u0627 \u064a\u0647\u0645 \u0641\u064a \u0627\u0644\u0636\u0631\u0628.' } },
-    { f:'13 = 4 \u00d7 3 + 1', note:{ en:'Dividend = divisor \u00d7 quotient + remainder.', ar:'\u0627\u0644\u0645\u0642\u0633\u0648\u0645 = \u0627\u0644\u0645\u0642\u0633\u0648\u0645 \u0639\u0644\u064a\u0647 \u00d7 \u0627\u0644\u0646\u0627\u062a\u062c + \u0627\u0644\u0628\u0627\u0642\u064a.' } },
-    { f:'a \u00f7 b = c  \u27fa  b \u00d7 c = a', note:{ en:'Use this to check every division.', ar:'\u0627\u0633\u062a\u062e\u062f\u0645\u0647\u0627 \u0644\u0644\u062a\u062d\u0642\u0642 \u0645\u0646 \u0623\u064a \u0642\u0633\u0645\u0629.' } }
-  ],
-  pr:[
-    { q:'What is 7 \u00d7 8?', o:['48','54','56','64'], a:2, x:'7 \u00d7 8 = 56. Remember 7 \u00d7 8 = 7 \u00d7 4 \u00d7 2 = 28 \u00d7 2 = 56.' },
-    { q:'What is 45 \u00f7 6?', o:['7 remainder 3','6 remainder 9','7 remainder 5','8 remainder 1'], a:0, x:'6 \u00d7 7 = 42, and 45 \u2212 42 = 3, so the answer is 7 remainder 3.' },
-    { q:'Which division is impossible?', o:['0 \u00f7 5','5 \u00f7 0','0 \u00f7 0.5','5 \u00f7 1'], a:1, x:'Division by zero is undefined; 0 \u00f7 5 is simply 0.' },
-    { q:'A box holds 12 pens. How many boxes for 80 pens?', o:['6 boxes with 8 left','7 boxes with 4 left','7 boxes with 8 left','8 boxes'], a:1, x:'80 = 12 \u00d7 6 + 8, so 6 full boxes and 8 left over, needing a 7th box: 7 boxes with 4 spare places.' },
-    { q:'What is 9 \u00d7 0 + 4?', o:['4','0','13','36'], a:0, x:'9 \u00d7 0 = 0, then 0 + 4 = 4. Multiplication happens before addition.' }
   ]
 };
