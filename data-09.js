@@ -1,4 +1,110 @@
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['p11'] = {
+  id:'p11', n:'P11', mins:11,
+  t:{ en:"Carlo Rovelli: Relational Quantum Mechanics and Pragmatism", ar:"\u0643\u0627\u0631\u0644\u0648 \u0631\u0648\u0641\u064a\u0644\u064a: \u0627\u0644\u0645\u064a\u0643\u0627\u0646\u064a\u0643\u0627 \u0627\u0644\u0643\u0645\u0648\u0645\u064a\u0629 \u0627\u0644\u0639\u0644\u0627\u0626\u0642\u064a\u0629 \u0648\u0627\u0644\u0628\u0631\u0627\u063a\u0645\u0627\u062a\u064a\u0629" },
+  yt:'https://www.youtube.com/watch?v=rfIRwXkVo-0',
+  s:{
+    en:[{ h:"States are relative", p:"Rovelli proposes that a quantum state is never a description of a system by itself. It is always a description relative to another physical system that interacts with it. There is no further, observer-free state of affairs that the theory is describing." },
+      { h:"The observer is just a physical system", p:"This removes the special role of consciousness. Any physical system can play the role of the observer, because what matters is the physical interaction that fixes a value for one system relative to another." },
+      { h:"The pragmatist strand", p:"Read this way, quantum mechanics is a tool for predicting the outcomes of interactions, not a picture of reality as it is in itself. That is not a rejection of physics: it is a claim about what the theory is for, and about how far its descriptions reach." }],
+    ar:[{ h:"\u0627\u0644\u062d\u0627\u0644\u0627\u062a \u0646\u0633\u0628\u064a\u0629", p:"\u0631\u0648\u0641\u064a\u0644\u064a \u0628\u064a\u0642\u062a\u0631\u062d \u0625\u0646 \u0627\u0644\u062d\u0627\u0644\u0629 \u0627\u0644\u0643\u0645\u0648\u0645\u064a\u0629 \u0645\u0634 \u0648\u0635\u0641 \u0644\u0644\u0646\u0638\u0627\u0645 \u0644\u0648\u062d\u062f\u0647 \u0623\u0628\u062f\u064b\u0627. \u0647\u064a \u062f\u0627\u064a\u0645\u064b\u0627 \u0648\u0635\u0641 \u0628\u0627\u0644\u0646\u0633\u0628\u0629 \u0644\u0646\u0638\u0627\u0645 \u0641\u064a\u0632\u064a\u0627\u0626\u064a \u062a\u0627\u0646\u064a \u0628\u064a\u062a\u0641\u0627\u0639\u0644 \u0645\u0639\u0627\u0647. \u0648\u0645\u0641\u064a\u0634 \u062d\u0627\u0644\u0629 \u0623\u062e\u0631\u0649 \u0645\u0633\u062a\u0642\u0644\u0629 \u0639\u0646 \u0623\u064a \u0645\u0631\u0627\u0642\u0628 \u0627\u0644\u0646\u0638\u0631\u064a\u0629 \u0628\u062a\u0648\u0635\u0641\u0647\u0627." },
+      { h:"\u0627\u0644\u0645\u0631\u0627\u0642\u0628 \u0645\u062c\u0631\u062f \u0646\u0638\u0627\u0645 \u0641\u064a\u0632\u064a\u0627\u0626\u064a", p:"\u0643\u062f\u0647 \u0627\u0644\u062f\u0648\u0631 \u0627\u0644\u062e\u0627\u0635 \u0644\u0644\u0648\u0639\u064a \u0628\u064a\u062a\u0634\u0627\u0644. \u0623\u064a \u0646\u0638\u0627\u0645 \u0641\u064a\u0632\u064a\u0627\u0626\u064a \u064a\u0642\u062f\u0631 \u064a\u0628\u0642\u0649 \u0627\u0644\u0645\u0631\u0627\u0642\u0628\u060c \u0644\u0623\u0646 \u0627\u0644\u0645\u0647\u0645 \u0647\u0648 \u0627\u0644\u062a\u0641\u0627\u0639\u0644 \u0627\u0644\u0641\u064a\u0632\u064a\u0627\u0626\u064a \u0627\u0644\u0644\u064a \u0628\u064a\u062b\u0628\u062a \u0642\u064a\u0645\u0629 \u0644\u0646\u0638\u0627\u0645 \u0628\u0627\u0644\u0646\u0633\u0628\u0629 \u0644\u0646\u0638\u0627\u0645 \u062a\u0627\u0646\u064a." },
+      { h:"\u0627\u0644\u062c\u0632\u0621 \u0627\u0644\u0628\u0631\u0627\u063a\u0645\u0627\u062a\u064a", p:"\u0645\u0642\u0631\u0648\u0621\u0629 \u0643\u062f\u0647\u060c \u0645\u064a\u0643\u0627\u0646\u064a\u0643\u0627 \u0627\u0644\u0643\u0645 \u0623\u062f\u0627\u0629 \u0644\u0644\u062a\u0646\u0628\u0624 \u0628\u0646\u062a\u0627\u064a\u062c \u0627\u0644\u062a\u0641\u0627\u0639\u0644\u0627\u062a\u060c \u0645\u0634 \u0635\u0648\u0631\u0629 \u0644\u0644\u0648\u0627\u0642\u0639 \u0643\u0645\u0627 \u0647\u0648 \u0641\u064a \u0630\u0627\u062a\u0647. \u0648\u062f\u0647 \u0645\u0634 \u0631\u0641\u0636 \u0644\u0644\u0641\u064a\u0632\u064a\u0627\u0621: \u0647\u0648 \u0627\u062f\u0639\u0627\u0621 \u0639\u0646 \u0627\u0644\u0646\u0638\u0631\u064a\u0629 \u0628\u062a\u0639\u0645\u0644 \u0625\u064a\u0647\u060c \u0648\u062d\u062f\u0648\u062f \u0648\u0635\u0641\u0647\u0627." }]
+  },
+  defs:[{ t:"Relational quantum mechanics", ar:"\u0627\u0644\u0645\u064a\u0643\u0627\u0646\u064a\u0643\u0627 \u0627\u0644\u0643\u0645\u0648\u0645\u064a\u0629 \u0627\u0644\u0639\u0644\u0627\u0626\u0642\u064a\u0629", en:"The view that quantum states are always relative to another system." },
+    { t:"Relational fact", ar:"\u062d\u0642\u064a\u0642\u0629 \u0639\u0644\u0627\u0626\u0642\u064a\u0629", en:"A value that holds relative to a given system, not absolutely." },
+    { t:"Observer", ar:"\u0645\u0631\u0627\u0642\u0628", en:"Any physical system that interacts and thereby fixes a value." },
+    { t:"Pragmatism about theory", ar:"\u0628\u0631\u0627\u063a\u0645\u0627\u062a\u064a\u0629 \u0627\u0644\u0646\u0638\u0631\u064a\u0629", en:"Treating a theory as a tool for prediction rather than a picture." }],
+  eqs:[{ f:"state = relation, not absolute property", note:{ ar:"\u0627\u0644\u062d\u0627\u0644\u0629 \u0639\u0644\u0627\u0642\u0629\u060c \u0645\u0634 \u062e\u0627\u0635\u064a\u0629 \u0645\u0637\u0644\u0642\u0629." } },
+    { f:"observer = any physical system", note:{ ar:"\u0627\u0644\u0645\u0631\u0627\u0642\u0628 = \u0623\u064a \u0646\u0638\u0627\u0645 \u0641\u064a\u0632\u064a\u0627\u0626\u064a." } }],
+  pr:[{ q:"In relational quantum mechanics, a quantum state is:", o:["always relative to another system", "absolute and observer-free", "a classical field", "a hidden variable"], a:0, x:"States are relational." },
+    { q:"Who can count as an observer?", o:["Any physical system", "Only a conscious mind", "Only a human", "Only a laboratory"], a:0, x:"Any interacting system." },
+    { q:"The pragmatist reading treats the theory as:", o:["a tool for predicting interaction outcomes", "a final picture of reality", "a philosophy", "a mistake"], a:0, x:"Prediction is the job." }]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['p12'] = {
+  id:'p12', n:'P12', mins:11,
+  t:{ en:"Katherine Brading: Unity, Change and What There Is", ar:"\u0643\u0627\u062b\u0631\u064a\u0646 \u0628\u0631\u0627\u062f\u064a\u0646\u062c: \u0627\u0644\u0648\u062d\u062f\u0629 \u0648\u0627\u0644\u062a\u063a\u064a\u0651\u0631 \u0648\u0645\u0627 \u064a\u0648\u062c\u062f" },
+  yt:'https://www.youtube.com/watch?v=Y93n_DKOXRo',
+  s:{
+    en:[{ h:"Two questions at once", p:"Brading works on two questions that look separate and are not: is physics one unified account of nature, or a patchwork of theories that only overlap at the edges? And how does physics handle change, when its most fundamental equations treat time in a strange way?" },
+      { h:"What theories share", p:"Her work on symmetry and on the relations between physical theories asks what survives when one theory is replaced by another. If two theories share a structure, that structure is the best candidate for what the world is like, rather than the story either theory tells about underlying stuff." },
+      { h:"Why history matters", p:"She treats the history of physics as evidence, not decoration. Reconstructing how a concept like a field or a symmetry principle was built tells you what the concept is doing, and that is exactly what a philosophical account of it has to explain." }],
+    ar:[{ h:"\u0633\u0624\u0627\u0644\u064a\u0646 \u0641\u064a \u0646\u0641\u0633 \u0627\u0644\u0648\u0642\u062a", p:"\u0628\u0631\u0627\u062f\u064a\u0646\u062c \u0628\u062a\u0634\u062a\u063a\u0644 \u0639\u0644\u0649 \u0633\u0624\u0627\u0644\u064a\u0646 \u0634\u0643\u0644\u0647\u0645\u0627 \u0645\u0646\u0641\u0635\u0644\u064a\u0646 \u0648\u0647\u0645\u0627 \u0645\u0634 \u0643\u062f\u0647: \u0647\u0644 \u0627\u0644\u0641\u064a\u0632\u064a\u0627\u0621 \u0631\u0648\u0627\u064a\u0629 \u0648\u0627\u062d\u062f\u0629 \u0645\u0648\u062d\u062f\u0629 \u0639\u0646 \u0627\u0644\u0637\u0628\u064a\u0639\u0629\u060c \u0648\u0644\u0627 \u062e\u0644\u064a\u0637 \u0645\u0646 \u0646\u0638\u0631\u064a\u0627\u062a \u0628\u062a\u062a\u0642\u0627\u0628\u0644 \u0639\u0646\u062f \u0627\u0644\u062d\u0648\u0627\u0641\u061f \u0648\u062a\u0627\u0646\u064a\u064b\u0627\u060c \u0627\u0644\u0641\u064a\u0632\u064a\u0627\u0621 \u0628\u062a\u062a\u0639\u0627\u0645\u0644 \u0645\u0639 \u0627\u0644\u062a\u063a\u064a\u0651\u0631 \u0625\u0632\u0627\u064a\u060c \u0648\u0623\u0647\u0645 \u0645\u0639\u0627\u062f\u0644\u0627\u062a\u0647\u0627 \u0628\u062a\u0639\u0627\u0645\u0644 \u0627\u0644\u0632\u0645\u0646 \u0628\u0634\u0643\u0644 \u063a\u0631\u064a\u0628\u061f" },
+      { h:"\u0627\u0644\u0646\u0638\u0631\u064a\u0627\u062a \u0628\u062a\u0634\u062a\u0631\u0643 \u0641\u064a \u0625\u064a\u0647", p:"\u0634\u063a\u0644\u0647\u0627 \u0639\u0644\u0649 \u0627\u0644\u062a\u0645\u0627\u062b\u0644 \u0648\u0639\u0644\u0649 \u0627\u0644\u0639\u0644\u0627\u0642\u0627\u062a \u0628\u064a\u0646 \u0627\u0644\u0646\u0638\u0631\u064a\u0627\u062a \u0628\u064a\u0633\u0623\u0644: \u0625\u064a\u0647 \u0627\u0644\u0644\u064a \u0628\u064a\u0641\u0636\u0644 \u0644\u0645\u0627 \u0646\u0638\u0631\u064a\u0629 \u062a\u062d\u0644 \u0645\u0643\u0627\u0646 \u0646\u0638\u0631\u064a\u0629\u061f \u0648\u0644\u0648 \u0646\u0638\u0631\u064a\u062a\u064a\u0646 \u0628\u064a\u062a\u0634\u0627\u0631\u0643\u0648\u0627 \u0628\u0646\u064a\u0629\u060c \u0641\u0627\u0644\u0628\u0646\u064a\u0629 \u062f\u064a \u0647\u064a \u0623\u062d\u0633\u0646 \u0645\u0631\u0634\u062d \u0644\u0648\u0635\u0641 \u0627\u0644\u0639\u0627\u0644\u0645\u060c \u0645\u0634 \u062d\u0643\u0627\u064a\u0629 \u0623\u064a \u0646\u0638\u0631\u064a\u0629 \u0639\u0646 \u0627\u0644\u0645\u0627\u062f\u0629 \u0627\u0644\u0644\u064a \u062a\u062d\u062a." },
+      { h:"\u0644\u064a\u0647 \u0627\u0644\u062a\u0627\u0631\u064a\u062e \u0645\u0647\u0645", p:"\u0647\u064a \u0628\u062a\u0639\u0627\u0645\u0644 \u062a\u0627\u0631\u064a\u062e \u0627\u0644\u0641\u064a\u0632\u064a\u0627\u0621 \u0643\u062f\u0644\u064a\u0644 \u0645\u0634 \u062f\u064a\u0643\u0648\u0631. \u0625\u0639\u0627\u062f\u0629 \u0628\u0646\u0627\u0621 \u0625\u0632\u0627\u064a \u0627\u062a\u0628\u0646\u0649 \u0645\u0641\u0647\u0648\u0645 \u0632\u064a \u0627\u0644\u0645\u062c\u0627\u0644 \u0623\u0648 \u0645\u0628\u062f\u0623 \u0627\u0644\u062a\u0645\u0627\u062b\u0644 \u0628\u062a\u0642\u0648\u0644\u0643 \u0627\u0644\u0645\u0641\u0647\u0648\u0645 \u0628\u064a\u0639\u0645\u0644 \u0625\u064a\u0647\u060c \u0648\u062f\u0647 \u0628\u0627\u0644\u0638\u0628\u0637 \u0627\u0644\u0644\u064a \u0623\u064a \u062a\u0641\u0633\u064a\u0631 \u0641\u0644\u0633\u0641\u064a \u0644\u0627\u0632\u0645 \u064a\u0641\u0633\u0651\u0631\u0647." }]
+  },
+  defs:[{ t:"Unity of physics", ar:"\u0648\u062d\u062f\u0629 \u0627\u0644\u0641\u064a\u0632\u064a\u0627\u0621", en:"Whether physics is one account or a patchwork of theories." },
+    { t:"Symmetry principle", ar:"\u0645\u0628\u062f\u0623 \u0627\u0644\u062a\u0645\u0627\u062b\u0644", en:"A principle saying what can change without changing the physics." },
+    { t:"Structural continuity", ar:"\u0627\u0633\u062a\u0645\u0631\u0627\u0631\u064a\u0629 \u0628\u0646\u064a\u0648\u064a\u0629", en:"Shared structure across a change of theory." },
+    { t:"History as evidence", ar:"\u0627\u0644\u062a\u0627\u0631\u064a\u062e \u0643\u062f\u0644\u064a\u0644", en:"Using how a concept was built to understand what it does." }],
+  eqs:[{ f:"shared structure -> best candidate for what there is", note:{ ar:"\u0627\u0644\u0628\u0646\u064a\u0629 \u0627\u0644\u0645\u0634\u062a\u0631\u0643\u0629 \u0623\u062d\u0633\u0646 \u0645\u0631\u0634\u062d \u0644\u0644\u0648\u062c\u0648\u062f." } },
+    { f:"history of a concept -> what the concept does", note:{ ar:"\u062a\u0627\u0631\u064a\u062e \u0627\u0644\u0645\u0641\u0647\u0648\u0645 \u0628\u064a\u0648\u0636\u0651\u062d \u0648\u0638\u064a\u0641\u062a\u0647." } }],
+  pr:[{ q:"Brading asks whether physics is:", o:["one unified account or a patchwork", "only mathematics", "a single experiment", "finished"], a:0, x:"Unity versus patchwork is her question." },
+    { q:"When one theory replaces another, the best candidate for what the world is like is:", o:["the structure they share", "the older theory", "the newer names", "the experiments alone"], a:0, x:"Shared structure is the candidate." },
+    { q:"She treats the history of physics as:", o:["evidence about what concepts do", "decoration", "irrelevant", "a source of quotes"], a:0, x:"History explains the concept." }]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['sh01'] = {
+  id:'sh01', n:'S1', mins:12, yt:'https://www.youtube.com/watch?v=5Y3hS_ckeJE',
+  t:{ en:'Money to Burn', ar:'\u062d\u0631\u0642 \u0627\u0644\u0646\u0642\u0648\u062f \u0628\u0623\u0645\u0627\u0646' },
+  warn:{ en:'Demonstration only. This experiment uses open flame and a flammable liquid. Never repeat it at home or in a classroom without a trained supervisor, a fire extinguisher and proper safety equipment.',
+         ar:'\u0645\u0634\u0627\u0647\u062f\u0629 \u0641\u0642\u0637. \u0627\u0644\u062a\u062c\u0631\u0628\u0629 \u0641\u064a\u0647\u0627 \u0644\u0647\u0628 \u0645\u0643\u0634\u0648\u0641 \u0648\u0633\u0627\u0626\u0644 \u0642\u0627\u0628\u0644 \u0644\u0644\u0627\u0634\u062a\u0639\u0627\u0644. \u0645\u0645\u0646\u0648\u0639 \u062a\u0643\u0631\u0627\u0631\u0647\u0627 \u0641\u064a \u0627\u0644\u0628\u064a\u062a \u0623\u0648 \u0627\u0644\u0645\u062f\u0631\u0633\u0629 \u0645\u0646 \u063a\u064a\u0631 \u0645\u0634\u0631\u0641 \u0645\u062f\u0631\u064e\u0651\u0628 \u0648\u0637\u0641\u0627\u064a\u0629 \u062d\u0631\u064a\u0642 \u0648\u0645\u0639\u062f\u0627\u062a \u0633\u0644\u0627\u0645\u0629.' },
+  s:{ en:[
+    { h:'What you see', p:'A banknote is soaked, set alight, and burns with a bright flame while the paper survives.' },
+    { h:'Why it works', p:'The note is soaked in a mixture of alcohol and water. Alcohol burns at a low temperature and evaporates quickly; the water holds the paper near 100 \u00b0C, well below the temperature at which cellulose catches fire. The flame you see is the alcohol vapour burning, not the paper.' },
+    { h:'The chemistry to take away', p:'Combustion needs fuel, oxygen and a temperature above the ignition point. Remove any one and burning stops. Here the water keeps the temperature below ignition, which is the same reason a candle will not light a wet paper towel.' }
+  ], ar:[
+    { h:'\u0627\u0644\u0644\u064a \u0628\u062a\u0634\u0648\u0641\u0647', p:'\u0639\u0645\u0644\u0629 \u0648\u0631\u0642\u064a\u0629 \u0628\u062a\u062a\u063a\u0645\u0633 \u0641\u064a \u0633\u0627\u0626\u0644 \u0648\u0628\u062a\u062a\u0648\u0644\u0651\u0639\u060c \u0648\u0644\u0647\u0628 \u0644\u0627\u0645\u0639 \u0628\u064a\u0637\u0644\u0639\u060c \u0648\u0627\u0644\u0648\u0631\u0642\u0629 \u0646\u0641\u0633\u0647\u0627 \u0628\u062a\u0641\u0636\u0644 \u0633\u0644\u064a\u0645\u0629.' },
+    { h:'\u0644\u064a\u0647 \u0628\u064a\u0634\u062a\u063a\u0644', p:'\u0627\u0644\u0648\u0631\u0642\u0629 \u0645\u062a\u063a\u0645\u0651\u0633\u0629 \u0641\u064a \u062e\u0644\u064a\u0637 \u0643\u062d\u0648\u0644 \u0648\u0645\u0627\u0621. \u0627\u0644\u0643\u062d\u0648\u0644 \u0628\u064a\u062d\u062a\u0631\u0642 \u0639\u0644\u0649 \u062d\u0631\u0627\u0631\u0629 \u0645\u0646\u062e\u0641\u0636\u0629 \u0648\u0628\u064a\u062a\u0628\u062e\u0631 \u0628\u0633\u0631\u0639\u0629\u060c \u0648\u0627\u0644\u0645\u0627\u0621 \u0628\u064a\u062d\u0627\u0641\u0638 \u0639\u0644\u0649 \u0627\u0644\u0648\u0631\u0642\u0629 \u0642\u0631\u0628 \u0661\u0660\u0660 \u062f\u0631\u062c\u0629\u060c \u0648\u062f\u0647 \u0623\u0642\u0644 \u0628\u0643\u062a\u064a\u0631 \u0645\u0646 \u0627\u0644\u062d\u0631\u0627\u0631\u0629 \u0627\u0644\u0644\u064a \u0628\u064a\u0648\u0644\u0651\u0639 \u0639\u0646\u062f\u0647\u0627 \u0627\u0644\u0633\u0644\u064a\u0644\u0648\u0632. \u0627\u0644\u0644\u0647\u0628 \u0627\u0644\u0644\u064a \u0628\u062a\u0634\u0648\u0641\u0647 \u0647\u0648 \u0628\u062e\u0627\u0631 \u0627\u0644\u0643\u062d\u0648\u0644 \u0628\u064a\u062d\u062a\u0631\u0642\u060c \u0645\u0634 \u0627\u0644\u0648\u0631\u0642\u0629.' },
+    { h:'\u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0621 \u0627\u0644\u0644\u064a \u062a\u0627\u062e\u062f\u0647\u0627 \u0645\u0639\u0627\u0643', p:'\u0627\u0644\u0627\u062d\u062a\u0631\u0627\u0642 \u0645\u062d\u062a\u0627\u062c \u0648\u0642\u0648\u062f \u0648\u0623\u0643\u0633\u062c\u064a\u0646 \u0648\u062d\u0631\u0627\u0631\u0629 \u0641\u0648\u0642 \u0646\u0642\u0637\u0629 \u0627\u0644\u0627\u0634\u062a\u0639\u0627\u0644. \u0634\u064a\u0644 \u0623\u064a \u0648\u0627\u062d\u062f \u0645\u0646\u0647\u0645 \u0648\u0627\u0644\u0646\u0627\u0631 \u0628\u062a\u0642\u0641. \u0647\u0646\u0627 \u0627\u0644\u0645\u0627\u0621 \u0628\u064a\u062e\u0644\u064a \u0627\u0644\u062d\u0631\u0627\u0631\u0629 \u062a\u062d\u062a \u0646\u0642\u0637\u0629 \u0627\u0644\u0627\u0634\u062a\u0639\u0627\u0644\u060c \u0648\u062f\u0647 \u0646\u0641\u0633 \u0633\u0628\u0628 \u0625\u0646 \u0627\u0644\u0634\u0645\u0639\u0629 \u0645\u0634 \u0628\u062a\u0648\u0644\u0651\u0639 \u0645\u0646\u0634\u0641\u0629 \u0648\u0631\u0642 \u0645\u0628\u0644\u0648\u0644\u0629.' }
+  ]},
+  defs:[
+    { t:'Ethanol', ar:'\u0625\u064a\u062b\u0627\u0646\u0648\u0644', en:'The alcohol in the mixture; it burns readily at a low flame temperature.' },
+    { t:'Ignition temperature', ar:'\u0646\u0642\u0637\u0629 \u0627\u0644\u0627\u0634\u062a\u0639\u0627\u0644', en:'The temperature at which a material starts to burn without an external spark.' },
+    { t:'Cellulose', ar:'\u0633\u0644\u064a\u0644\u0648\u0632', en:'The main polymer of paper; it burns above roughly 230 \u00b0C.' },
+    { t:'Vapour', ar:'\u0628\u062e\u0627\u0631', en:'The gas form of a liquid; the alcohol vapour is what actually burns.' }
+  ],
+  eqs:[{ f:'C2H5OH + 3 O2 -> 2 CO2 + 3 H2O', note:{ en:'Complete combustion of ethanol; the water produced also helps cool the paper.', ar:'\u0627\u0644\u0627\u062d\u062a\u0631\u0627\u0642 \u0627\u0644\u0643\u0627\u0645\u0644 \u0644\u0644\u0625\u064a\u062b\u0627\u0646\u0648\u0644\u061b \u0648\u0627\u0644\u0645\u0627\u0621 \u0627\u0644\u0646\u0627\u062a\u062c \u0628\u064a\u0633\u0627\u0639\u062f \u0641\u064a \u062a\u0628\u0631\u064a\u062f \u0627\u0644\u0648\u0631\u0642\u0629.' } }],
+  pr:[
+    { q:'What is actually burning during the demonstration?', o:['The paper','The alcohol vapour','The water','The ink'], a:1, x:'The visible flame is alcohol vapour; the paper stays below its ignition temperature.' },
+    { q:'Why does the water protect the paper?', o:['It dilutes the alcohol','It keeps the paper near 100 \u00b0C','It adds oxygen','It stops the flame colour'], a:1, x:'Evaporating water holds the paper close to its boiling point, below the ignition temperature of cellulose.' },
+    { q:'Which condition is NOT needed for combustion?', o:['Fuel','Oxygen','A temperature above ignition','A catalyst'], a:3, x:'A catalyst speeds a reaction but is not required for burning.' }
+  ]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['sh02'] = {
+  id:'sh02', n:'S2', mins:12, yt:'https://www.youtube.com/watch?v=iSVu2XHH_NY',
+  t:{ en:'Death of a Gummy Bear', ar:'\u0645\u0648\u062a \u062f\u0628\u062f\u0648\u0628 \u0627\u0644\u062c\u064a\u0644\u064a' },
+  warn:{ en:'Demonstration only. Molten potassium chlorate is a powerful oxidiser: it reacts violently with sugar and with anything organic. Never attempt this outside a controlled laboratory with a blast shield.',
+         ar:'\u0645\u0634\u0627\u0647\u062f\u0629 \u0641\u0642\u0637. \u0643\u0644\u0648\u0631\u0627\u062a \u0627\u0644\u0628\u0648\u062a\u0627\u0633\u064a\u0648\u0645 \u0627\u0644\u0645\u0635\u0647\u0648\u0631\u0629 \u0645\u0624\u0643\u0633\u062f \u0642\u0648\u064a \u062c\u062f\u064b\u0627: \u0628\u062a\u062a\u0641\u0627\u0639\u0644 \u0628\u0639\u0646\u0641 \u0645\u0639 \u0627\u0644\u0633\u0643\u0631 \u0648\u0645\u0639 \u0623\u064a \u0645\u0627\u062f\u0629 \u0639\u0636\u0648\u064a\u0629. \u0645\u0645\u0646\u0648\u0639 \u062a\u0646\u0641\u064a\u0630\u0647\u0627 \u062e\u0627\u0631\u062c \u0645\u0639\u0645\u0644 \u0645\u0646\u0636\u0628\u0637 \u0648\u0628\u062d\u0627\u062c\u0632 \u0648\u0627\u0642\u064d.' },
+  s:{ en:[
+    { h:'What you see', p:'A gummy bear dropped into molten potassium chlorate disappears in a flash of flame and a cloud of smoke.' },
+    { h:'Why it works', p:'Potassium chlorate releases oxygen easily when heated. The sugar in the sweet is fuel, and the molten salt supplies oxygen in intimate contact with it, so the reaction runs almost instantly instead of slowly. It is combustion with the oxidiser built in.' },
+    { h:'The chemistry to take away', p:'A reaction that normally needs air can be made violent by supplying oxygen from inside the mixture. This is the same principle as a solid rocket propellant, and the reason oxidisers are stored apart from fuels.' }
+  ], ar:[
+    { h:'\u0627\u0644\u0644\u064a \u0628\u062a\u0634\u0648\u0641\u0647', p:'\u062f\u0628\u062f\u0648\u0628 \u062c\u064a\u0644\u064a \u0628\u064a\u062a\u062d\u0637 \u0641\u064a \u0643\u0644\u0648\u0631\u0627\u062a \u0628\u0648\u062a\u0627\u0633\u064a\u0648\u0645 \u0645\u0635\u0647\u0648\u0631\u0629\u060c \u0641\u064a\u062e\u062a\u0641\u064a \u0641\u064a \u0648\u0645\u0636\u0629 \u0644\u0647\u0628 \u0648\u0633\u062d\u0627\u0628\u0629 \u062f\u062e\u0627\u0646.' },
+    { h:'\u0644\u064a\u0647 \u0628\u064a\u0634\u062a\u063a\u0644', p:'\u0643\u0644\u0648\u0631\u0627\u062a \u0627\u0644\u0628\u0648\u062a\u0627\u0633\u064a\u0648\u0645 \u0628\u062a\u0633\u064a\u0628 \u0623\u0643\u0633\u062c\u064a\u0646 \u0628\u0633\u0647\u0648\u0644\u0629 \u0644\u0645\u0627 \u062a\u062a\u0633\u062e\u0651\u0646. \u0627\u0644\u0633\u0643\u0631 \u0641\u064a \u0627\u0644\u062d\u0644\u0648\u0649 \u0648\u0642\u0648\u062f\u060c \u0648\u0627\u0644\u0645\u0644\u062d \u0627\u0644\u0645\u0635\u0647\u0648\u0631 \u0628\u064a\u0648\u0641\u0651\u0631 \u0627\u0644\u0623\u0643\u0633\u062c\u064a\u0646 \u0645\u0644\u0627\u0635\u0642 \u0644\u0644\u0648\u0642\u0648\u062f\u060c \u0641\u0627\u0644\u062a\u0641\u0627\u0639\u0644 \u0628\u064a\u062c\u0631\u064a \u0641\u064a \u0644\u062d\u0638\u0629 \u0628\u062f\u0644 \u0645\u0627 \u064a\u0627\u062e\u062f \u0648\u0642\u062a. \u062f\u0647 \u0627\u062d\u062a\u0631\u0627\u0642 \u0648\u0627\u0644\u0623\u0643\u0633\u062c\u064a\u0646 \u062c\u0648\u0627\u0647.' },
+    { h:'\u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0621 \u0627\u0644\u0644\u064a \u062a\u0627\u062e\u062f\u0647\u0627 \u0645\u0639\u0627\u0643', p:'\u062a\u0641\u0627\u0639\u0644 \u0645\u062d\u062a\u0627\u062c \u0647\u0648\u0627 \u0639\u0627\u062f\u064a \u0645\u0645\u0643\u0646 \u064a\u0628\u0642\u0649 \u0639\u0646\u064a\u0641 \u0644\u0648 \u0648\u0641\u0651\u0631\u062a \u0627\u0644\u0623\u0643\u0633\u062c\u064a\u0646 \u0645\u0646 \u062f\u0627\u062e\u0644 \u0627\u0644\u062e\u0644\u064a\u0637. \u062f\u0647 \u0646\u0641\u0633 \u0645\u0628\u062f\u0623 \u0648\u0642\u0648\u062f \u0627\u0644\u0635\u0648\u0627\u0631\u064a\u062e \u0627\u0644\u0635\u0644\u0628\u060c \u0648\u0633\u0628\u0628 \u062a\u062e\u0632\u064a\u0646 \u0627\u0644\u0645\u0624\u0643\u0633\u062f\u0627\u062a \u0628\u0639\u064a\u062f \u0639\u0646 \u0627\u0644\u0648\u0642\u0648\u062f.' }
+  ]},
+  defs:[
+    { t:'Oxidiser', ar:'\u0645\u0624\u0643\u0633\u062f', en:'A substance that supplies oxygen or removes electrons from another substance.' },
+    { t:'Potassium chlorate', ar:'\u0643\u0644\u0648\u0631\u0627\u062a \u0627\u0644\u0628\u0648\u062a\u0627\u0633\u064a\u0648\u0645', en:'KClO3, a strong solid oxidiser that decomposes on heating to release oxygen.' },
+    { t:'Exothermic', ar:'\u0637\u0627\u0631\u062f \u0644\u0644\u062d\u0631\u0627\u0631\u0629', en:'A reaction that releases energy, usually as heat and light.' },
+    { t:'Activation energy', ar:'\u0637\u0627\u0642\u0629 \u0627\u0644\u062a\u0646\u0634\u064a\u0637', en:'The energy needed to start a reaction; heat supplies it here.' }
+  ],
+  eqs:[{ f:'2 KClO3(s) -> 2 KCl(s) + 3 O2(g)', note:{ en:'Heating the chlorate releases oxygen; the sugar burns in that oxygen.', ar:'\u062a\u0633\u062e\u064a\u0646 \u0627\u0644\u0643\u0644\u0648\u0631\u0627\u062a \u0628\u064a\u062d\u0631\u0631 \u0623\u0643\u0633\u062c\u064a\u0646\u061b \u0648\u0627\u0644\u0633\u0643\u0631 \u0628\u064a\u062d\u062a\u0631\u0642 \u0641\u064a \u0627\u0644\u0623\u0643\u0633\u062c\u064a\u0646 \u062f\u0647.' } }],
+  pr:[
+    { q:'What role does potassium chlorate play?', o:['Fuel','Oxidiser','Catalyst','Solvent'], a:1, x:'It supplies oxygen, so the sugar burns extremely fast.' },
+    { q:'Why does the reaction look almost instant?', o:['The sweet is cold','Fuel and oxidiser are in direct contact','Water is added','The salt is a catalyst'], a:1, x:'Because the oxygen comes from inside the mixture, there is no waiting for air to reach the fuel.' },
+    { q:'Which safety rule follows from this demo?', o:['Store oxidisers next to fuels','Keep oxidisers separate from fuels','Heat chlorate in a paper cup','Use sugar as an extinguisher'], a:1, x:'Oxidisers and fuels are stored apart because their contact can start a violent reaction.' }
+  ]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
 PX.lectures['sh03'] = {
   id:'sh03', n:'S3', mins:11, yt:'https://www.youtube.com/watch?v=Y9y3Xb5ocp8',
   t:{ en:"Midas' Magic", ar:'\u0633\u062d\u0631 \u0645\u064a\u062f\u0627\u0633: \u062a\u062d\u0648\u064a\u0644 \u0627\u0644\u0639\u0645\u0644\u0629' },
@@ -412,245 +518,3 @@ PX.lectures['st04'] = {
     { q:"A single surprising result should be treated as:", o:["a law", "a fraud", "final proof", "a prompt to check"], a:3, x:"It needs replication first." },
     { q:"A failed replication means:", o:["the original was certainly fake", "confidence should be revised", "the result is proven", "science is broken"], a:1, x:"Failure lowers confidence." }]
 };
-
-window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
-PX.lectures['st05'] = {
-  id:'st05', n:'S5', mins:11,
-  t:{ en:"Peer Review and the Quest for Truth", ar:"\u0645\u0631\u0627\u062c\u0639\u0629 \u0627\u0644\u0623\u0642\u0631\u0627\u0646 \u0648\u0627\u0644\u0628\u062d\u062b \u0639\u0646 \u0627\u0644\u062d\u0642\u064a\u0642\u0629" },
-  yt:'https://www.youtube.com/watch?v=qsgjKBvxnYA',
-  s:{
-    en:[{ h:"What peer review does", p:"Before publication, independent experts check whether the method is sound, the analysis is appropriate and the conclusions follow. It filters obvious problems, not fraud and not importance." },
-      { h:"What it cannot do", p:"Reviewers see a manuscript, not the raw data or the laboratory. They cannot rerun the experiment, and they are busy and human. A published paper is therefore checked, not certified true." },
-      { h:"After publication", p:"Post-publication review, replication and correction notices do most of the real quality control. A healthy field treats a paper as a claim to test, not as a settled fact." }],
-    ar:[{ h:"\u0627\u0644\u0645\u0631\u0627\u062c\u0639\u0629 \u0628\u062a\u0639\u0645\u0644 \u0625\u064a\u0647", p:"\u0642\u0628\u0644 \u0627\u0644\u0646\u0634\u0631\u060c \u062e\u0628\u0631\u0627\u0621 \u0645\u0633\u062a\u0642\u0644\u064a\u0646 \u0628\u064a\u0631\u0627\u062c\u0639\u0648\u0627 \u0625\u0630\u0627 \u0643\u0627\u0646\u062a \u0627\u0644\u0637\u0631\u064a\u0642\u0629 \u0633\u0644\u064a\u0645\u0629 \u0648\u0627\u0644\u062a\u062d\u0644\u064a\u0644 \u0645\u0646\u0627\u0633\u0628 \u0648\u0627\u0644\u0646\u062a\u0627\u0626\u062c \u0628\u062a\u062a\u0628\u0639 \u0645\u0646 \u0627\u0644\u0628\u064a\u0627\u0646\u0627\u062a. \u0648\u0647\u064a \u0628\u062a\u0641\u0644\u062a\u0631 \u0627\u0644\u0645\u0634\u0627\u0643\u0644 \u0627\u0644\u0648\u0627\u0636\u062d\u0629\u060c \u0645\u0634 \u0627\u0644\u062a\u0632\u0648\u064a\u0631 \u0648\u0644\u0627 \u0627\u0644\u0623\u0647\u0645\u064a\u0629." },
-      { h:"\u0645\u0634 \u0628\u062a\u0642\u062f\u0631 \u062a\u0639\u0645\u0644 \u0625\u064a\u0647", p:"\u0627\u0644\u0645\u0631\u0627\u062c\u0639\u064a\u0646 \u0628\u064a\u0634\u0648\u0641\u0648\u0627 \u0645\u0633\u0648\u062f\u0629\u060c \u0645\u0634 \u0627\u0644\u0628\u064a\u0627\u0646\u0627\u062a \u0627\u0644\u062e\u0627\u0645 \u0648\u0644\u0627 \u0627\u0644\u0645\u0639\u0645\u0644. \u0648\u0645\u0634 \u0628\u064a\u0642\u062f\u0631\u0648\u0627 \u064a\u0639\u064a\u062f\u0648\u0627 \u0627\u0644\u062a\u062c\u0631\u0628\u0629\u060c \u0648\u0647\u0645 \u0645\u0634\u063a\u0648\u0644\u064a\u0646 \u0648\u0628\u0634\u0631. \u0641\u0627\u0644\u0648\u0631\u0642\u0629 \u0627\u0644\u0645\u0646\u0634\u0648\u0631\u0629 \u0645\u062a\u062d\u0642\u0642\u0629 \u0645\u0646\u0647\u0627 \u0645\u0634 \u0645\u0635\u062f\u0642 \u0639\u0644\u064a\u0647\u0627." },
-      { h:"\u0628\u0639\u062f \u0627\u0644\u0646\u0634\u0631", p:"\u0627\u0644\u0645\u0631\u0627\u062c\u0639\u0629 \u0628\u0639\u062f \u0627\u0644\u0646\u0634\u0631 \u0648\u0627\u0644\u062a\u0643\u0631\u0627\u0631 \u0648\u0625\u0634\u0639\u0627\u0631\u0627\u062a \u0627\u0644\u062a\u0635\u062d\u064a\u062d \u0628\u062a\u0639\u0645\u0644 \u0645\u0639\u0638\u0645 \u0636\u0628\u0637 \u0627\u0644\u062c\u0648\u062f\u0629 \u0627\u0644\u062d\u0642\u064a\u0642\u064a. \u0648\u0627\u0644\u0645\u062c\u0627\u0644 \u0627\u0644\u0633\u0644\u064a\u0645 \u0628\u064a\u0639\u0627\u0645\u0644 \u0627\u0644\u0648\u0631\u0642\u0629 \u0643\u0627\u062f\u0639\u0627\u0621 \u0644\u0644\u0627\u062e\u062a\u0628\u0627\u0631 \u0645\u0634 \u0643\u062d\u0642\u064a\u0642\u0629 \u0645\u0633\u062a\u0642\u0631\u0629." }]
-  },
-  defs:[{ t:"Peer review", ar:"\u0645\u0631\u0627\u062c\u0639\u0629 \u0627\u0644\u0623\u0642\u0631\u0627\u0646", en:"Independent expert checking of a manuscript before publication." },
-    { t:"Preprint", ar:"\u0646\u0633\u062e\u0629 \u0623\u0648\u0644\u064a\u0629", en:"A paper shared publicly before peer review." },
-    { t:"Retraction", ar:"\u0633\u062d\u0628 \u0627\u0644\u0628\u062d\u062b", en:"Withdrawal of a published paper because its findings are unreliable." },
-    { t:"Post-publication review", ar:"\u0645\u0631\u0627\u062c\u0639\u0629 \u0628\u0639\u062f \u0627\u0644\u0646\u0634\u0631", en:"Critique and replication after a paper appears." }],
-  eqs:[{ f:"review -> filters obvious problems", note:{ ar:"\u0627\u0644\u0645\u0631\u0627\u062c\u0639\u0629 \u0628\u062a\u0641\u0644\u062a\u0631 \u0627\u0644\u0645\u0634\u0627\u0643\u0644 \u0627\u0644\u0648\u0627\u0636\u062d\u0629." } },
-    { f:"replication -> tests the claim", note:{ ar:"\u0627\u0644\u062a\u0643\u0631\u0627\u0631 \u0647\u0648 \u0627\u0644\u0644\u064a \u0628\u064a\u062e\u062a\u0628\u0631 \u0627\u0644\u0627\u062f\u0639\u0627\u0621." } }],
-  pr:[{ q:"Peer review mainly checks:", o:["whether the method and analysis are sound", "the author fame", "the writing style", "whether the topic is popular"], a:0, x:"It checks scientific soundness." },
-    { q:"A published paper is:", o:["free of bias", "never wrong", "guaranteed true", "a checked claim, not a proven fact"], a:3, x:"Publication is a filter, not proof." },
-    { q:"Retraction happens when:", o:["the author moves", "findings are shown to be unreliable", "the journal changes name", "a paper is old"], a:1, x:"Retraction follows unreliable findings." }]
-};
-
-window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
-PX.lectures['st06'] = {
-  id:'st06', n:'S6', mins:11,
-  t:{ en:"How Scientists Build Consensus", ar:"\u0643\u064a\u0641 \u064a\u0628\u0646\u064a \u0627\u0644\u0639\u0644\u0645\u0627\u0621 \u0627\u0644\u062a\u0648\u0627\u0641\u0642" },
-  yt:'https://www.youtube.com/watch?v=9wSAeV0xX0M',
-  s:{
-    en:[{ h:"Consensus is not a vote", p:"Scientific consensus is the state of evidence after many independent lines of work. It is not a show of hands, and it is not permanent: it holds until better evidence appears." },
-      { h:"How it forms", p:"Results are published, criticised, replicated and combined in reviews and meta-analyses. Consensus forms when independent researchers, using different methods, keep reaching the same conclusion." },
-      { h:"Why it is strong evidence", p:"A conclusion supported by many methods and many groups is harder to overturn than one person result. That is why consensus carries weight, and why a single dissenting study rarely overturns it." }],
-    ar:[{ h:"\u0627\u0644\u062a\u0648\u0627\u0641\u0642 \u0645\u0634 \u062a\u0635\u0648\u064a\u062a", p:"\u0627\u0644\u062a\u0648\u0627\u0641\u0642 \u0627\u0644\u0639\u0644\u0645\u064a \u0647\u0648 \u062d\u0627\u0644\u0629 \u0627\u0644\u0623\u062f\u0644\u0629 \u0628\u0639\u062f \u062e\u0637\u0648\u0637 \u0639\u0645\u0644 \u0645\u0633\u062a\u0642\u0644\u0629 \u0643\u062a\u064a\u0631. \u0648\u0647\u0648 \u0645\u0634 \u0631\u0641\u0639 \u0625\u064a\u062f\u064a\u0646\u060c \u0648\u0645\u0634 \u062f\u0627\u0626\u0645: \u0628\u064a\u0641\u0636\u0644 \u0644\u062d\u062f \u0645\u0627 \u062f\u0644\u064a\u0644 \u0623\u062d\u0633\u0646 \u064a\u0638\u0647\u0631." },
-      { h:"\u0628\u064a\u062a\u0643\u0648\u0651\u0646 \u0625\u0632\u0627\u064a", p:"\u0627\u0644\u0646\u062a\u0627\u064a\u062c \u0628\u062a\u062a\u0646\u0634\u0631 \u0648\u062a\u062a\u0646\u0642\u062f \u0648\u062a\u062a\u0643\u0631\u0631 \u0648\u062a\u062a\u062c\u0645\u0639 \u0641\u064a \u0645\u0631\u0627\u062c\u0639\u0627\u062a \u0648\u062a\u062d\u0644\u064a\u0644\u0627\u062a \u0628\u0639\u062f\u064a\u0629. \u0648\u0627\u0644\u062a\u0648\u0627\u0641\u0642 \u0628\u064a\u062a\u0643\u0648\u0651\u0646 \u0644\u0645\u0627 \u0628\u0627\u062d\u062b\u064a\u0646 \u0645\u0633\u062a\u0642\u0644\u064a\u0646 \u0628\u0637\u0631\u0642 \u0645\u062e\u062a\u0644\u0641\u0629 \u064a\u0648\u0635\u0644\u0648\u0627 \u0644\u0646\u0641\u0633 \u0627\u0644\u0646\u062a\u064a\u062c\u0629." },
-      { h:"\u0644\u064a\u0647 \u062f\u0644\u064a\u0644 \u0642\u0648\u064a", p:"\u0646\u062a\u064a\u062c\u0629 \u0645\u062f\u0639\u0648\u0645\u0629 \u0628\u0637\u0631\u0642 \u0643\u062a\u064a\u0631 \u0648\u0645\u062c\u0645\u0648\u0639\u0627\u062a \u0643\u062a\u064a\u0631 \u0623\u0635\u0639\u0628 \u0641\u064a \u0642\u0644\u0628\u0647\u0627 \u0645\u0646 \u0646\u062a\u064a\u062c\u0629 \u0634\u062e\u0635 \u0648\u0627\u062d\u062f. \u0648\u0639\u0634\u0627\u0646 \u0643\u062f\u0647 \u0627\u0644\u062a\u0648\u0627\u0641\u0642 \u0644\u0647 \u0648\u0632\u0646\u060c \u0648\u0639\u0634\u0627\u0646 \u0643\u062f\u0647 \u062f\u0631\u0627\u0633\u0629 \u0645\u0639\u0627\u0631\u0636\u0629 \u0648\u0627\u062d\u062f\u0629 \u0646\u0627\u062f\u0631\u064b\u0627 \u0645\u0627 \u0628\u062a\u0642\u0644\u0628\u0647." }]
-  },
-  defs:[{ t:"Scientific consensus", ar:"\u0627\u0644\u062a\u0648\u0627\u0641\u0642 \u0627\u0644\u0639\u0644\u0645\u064a", en:"The settled state of evidence after many independent studies." },
-    { t:"Meta-analysis", ar:"\u062a\u062d\u0644\u064a\u0644 \u0628\u0639\u062f\u064a", en:"A statistical combination of the results of many studies." },
-    { t:"Dissenting study", ar:"\u062f\u0631\u0627\u0633\u0629 \u0645\u0639\u0627\u0631\u0636\u0629", en:"A study whose results conflict with the consensus." },
-    { t:"Weight of evidence", ar:"\u0648\u0632\u0646 \u0627\u0644\u0623\u062f\u0644\u0629", en:"How much support a claim has across studies." }],
-  eqs:[{ f:"many independent methods + same conclusion -> consensus", note:{ ar:"\u0627\u0644\u062a\u0648\u0627\u0641\u0642 \u0645\u0646 \u0627\u0633\u062a\u0642\u0644\u0627\u0644 \u0627\u0644\u0637\u0631\u0642." } },
-    { f:"consensus is revisable, not permanent", note:{ ar:"\u0627\u0644\u062a\u0648\u0627\u0641\u0642 \u0642\u0627\u0628\u0644 \u0644\u0644\u0645\u0631\u0627\u062c\u0639\u0629." } }],
-  pr:[{ q:"Scientific consensus is:", o:["permanent", "a vote among scientists", "the state of evidence after many independent studies", "a single result"], a:2, x:"It reflects accumulated independent evidence." },
-    { q:"A meta-analysis combines:", o:["two experiments", "interviews", "opinions", "results of many studies"], a:3, x:"It pools study results statistically." },
-    { q:"One dissenting study usually:", o:["changes the law", "does not overturn consensus", "proves fraud", "ends the debate"], a:1, x:"Consensus needs more than one conflicting result." }]
-};
-
-window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
-PX.lectures['st07'] = {
-  id:'st07', n:'S7', mins:11,
-  t:{ en:"Evaluating Sources & Fact Checking", ar:"\u062a\u0642\u064a\u064a\u0645 \u0627\u0644\u0645\u0635\u0627\u062f\u0631 \u0648\u0627\u0644\u062a\u062d\u0642\u0642 \u0645\u0646 \u0627\u0644\u062d\u0642\u0627\u0626\u0642" },
-  yt:'https://www.youtube.com/watch?v=Fm0MpfKIs5w',
-  s:{
-    en:[{ h:"Start with the source", p:"Before judging a claim, ask who made it, what they gain, and whether they show their evidence. A claim repeated by many outlets is not more true if all of them copied one source." },
-      { h:"Trace to the original", p:"Find the primary source: the paper, the dataset, the official record. News reports often simplify or drop the caveats, and the original is where the numbers can be checked." },
-      { h:"Check the claim, not the vibe", p:"A claim can be true and badly written, or false and beautifully presented. Check the specific number or statement against the original, and record what you found so the check can be repeated." }],
-    ar:[{ h:"\u0627\u0628\u062f\u0623 \u0628\u0627\u0644\u0645\u0635\u062f\u0631", p:"\u0642\u0628\u0644 \u0645\u0627 \u062a\u062d\u0643\u0645 \u0639\u0644\u0649 \u0627\u062f\u0639\u0627\u0621\u060c \u0627\u0633\u0623\u0644 \u0645\u064a\u0646 \u0642\u0627\u0644\u0647\u060c \u0648\u0628\u064a\u0633\u062a\u0641\u064a\u062f \u0625\u064a\u0647\u060c \u0648\u0647\u0644 \u0628\u064a\u0639\u0631\u0636 \u0623\u062f\u0644\u062a\u0647. \u0648\u0627\u0644\u0627\u062f\u0639\u0627\u0621 \u0627\u0644\u0645\u0643\u0631\u0631 \u0641\u064a \u0648\u0633\u0627\u0626\u0644 \u0643\u062a\u064a\u0631 \u0645\u0634 \u0623\u0635\u062d \u0644\u0648 \u0643\u0644\u0647\u0645 \u0646\u0642\u0644\u0627\u0648\u0647 \u0645\u0646 \u0645\u0635\u062f\u0631 \u0648\u0627\u062d\u062f." },
-      { h:"\u0627\u0631\u062c\u0639 \u0644\u0644\u0623\u0635\u0644", p:"\u0644\u0627\u0642\u064a \u0627\u0644\u0645\u0635\u062f\u0631 \u0627\u0644\u0623\u0648\u0644\u064a: \u0627\u0644\u0648\u0631\u0642\u0629 \u0623\u0648 \u0627\u0644\u0628\u064a\u0627\u0646\u0627\u062a \u0623\u0648 \u0627\u0644\u0633\u062c\u0644 \u0627\u0644\u0631\u0633\u0645\u064a. \u0627\u0644\u062a\u0642\u0627\u0631\u064a\u0631 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629 \u063a\u0627\u0644\u0628\u064b\u0627 \u0628\u062a\u0628\u0633\u0651\u0637 \u0623\u0648 \u062a\u0634\u064a\u0644 \u0627\u0644\u062a\u062d\u0641\u0638\u0627\u062a\u060c \u0648\u0627\u0644\u0623\u0635\u0644 \u0647\u0648 \u0627\u0644\u0644\u064a \u062a\u062a\u0623\u0643\u062f \u0641\u064a\u0647 \u0645\u0646 \u0627\u0644\u0623\u0631\u0642\u0627\u0645." },
-      { h:"\u0627\u062a\u062d\u0642\u0642 \u0645\u0646 \u0627\u0644\u0627\u062f\u0639\u0627\u0621 \u0645\u0634 \u0645\u0646 \u0627\u0644\u0634\u0643\u0644", p:"\u0627\u0644\u0627\u062f\u0639\u0627\u0621 \u0645\u0645\u0643\u0646 \u064a\u0643\u0648\u0646 \u0635\u062d \u0648\u0645\u0643\u062a\u0648\u0628 \u0628\u0634\u0643\u0644 \u0633\u064a\u0626\u060c \u0623\u0648 \u063a\u0644\u0637 \u0648\u0645\u0642\u062f\u0645 \u0628\u0634\u0643\u0644 \u062c\u0645\u064a\u0644. \u0627\u062a\u062d\u0642\u0642 \u0645\u0646 \u0627\u0644\u0631\u0642\u0645 \u0623\u0648 \u0627\u0644\u062c\u0645\u0644\u0629 \u0628\u0627\u0644\u062a\u062d\u062f\u064a\u062f \u0645\u0646 \u0627\u0644\u0623\u0635\u0644\u060c \u0648\u0633\u062c\u0651\u0644 \u0627\u0644\u0644\u064a \u0644\u0642\u064a\u062a\u0647 \u0639\u0634\u0627\u0646 \u0627\u0644\u062a\u062d\u0642\u0642 \u064a\u062a\u0643\u0631\u0631." }]
-  },
-  defs:[{ t:"Primary source", ar:"\u0645\u0635\u062f\u0631 \u0623\u0648\u0644\u064a", en:"The original paper, dataset or record." },
-    { t:"Secondary source", ar:"\u0645\u0635\u062f\u0631 \u062b\u0627\u0646\u0648\u064a", en:"A report or summary that describes a primary source." },
-    { t:"Circular reporting", ar:"\u0646\u0642\u0644 \u062f\u0627\u0626\u0631\u064a", en:"Many outlets repeating one original claim as if independent." },
-    { t:"Fact check", ar:"\u062a\u062d\u0642\u0642 \u0645\u0646 \u0627\u0644\u062d\u0642\u0627\u0626\u0642", en:"Checking a specific claim against its original evidence." }],
-  eqs:[{ f:"claim -> primary source -> number checked", note:{ ar:"\u0645\u0633\u0627\u0631 \u0627\u0644\u062a\u062d\u0642\u0642." } },
-    { f:"many outlets copying one source != many sources", note:{ ar:"\u0627\u0644\u062a\u0643\u0631\u0627\u0631 \u0645\u0634 \u0627\u0633\u062a\u0642\u0644\u0627\u0644." } }],
-  pr:[{ q:"The best source to check a number is:", o:["a comment thread", "the primary source", "a popular video", "a summary blog"], a:1, x:"The original holds the data." },
-    { q:"Many outlets repeating one claim means:", o:["the claim is true", "the claim has one source", "the claim is false", "many independent checks exist"], a:1, x:"Repetition is not independence." },
-    { q:"A fact check should record:", o:["the author opinion", "only the conclusion", "what was checked and where", "the date of the video"], a:2, x:"Recording the check makes it repeatable." }]
-};
-
-window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
-PX.lectures['st08'] = {
-  id:'st08', n:'S8', mins:11,
-  t:{ en:"What Happens When Science Clashes with the Public?", ar:"\u0644\u0645\u0627 \u064a\u062a\u0635\u0627\u062f\u0645 \u0627\u0644\u0639\u0644\u0645 \u0645\u0639 \u0627\u0644\u062c\u0645\u0647\u0648\u0631" },
-  yt:'https://www.youtube.com/watch?v=NaMcw8_10Yg',
-  s:{
-    en:[{ h:"Why clashes happen", p:"Scientific evidence often conflicts with personal experience, values or economic interest. A person who doubts a finding is not automatically irrational; they may be weighing other things that matter to them." },
-      { h:"The deficit model fails", p:"Telling people the facts more loudly rarely changes minds. Trust, identity and the messenger matter, and a message from a distrusted source can harden the opposite view." },
-      { h:"What works better", p:"Listening first, answering the actual concern, being clear about uncertainty and admitting what is not known. Trust is built by consistency over time, not by a single convincing graph." }],
-    ar:[{ h:"\u0644\u064a\u0647 \u0627\u0644\u062a\u0635\u0627\u062f\u0645 \u0628\u064a\u062d\u0635\u0644", p:"\u0627\u0644\u0623\u062f\u0644\u0629 \u0627\u0644\u0639\u0644\u0645\u064a\u0629 \u0643\u062b\u064a\u0631 \u0628\u062a\u062a\u0635\u0627\u062f\u0645 \u0645\u0639 \u0627\u0644\u062e\u0628\u0631\u0629 \u0627\u0644\u0634\u062e\u0635\u064a\u0629 \u0623\u0648 \u0627\u0644\u0642\u064a\u0645 \u0623\u0648 \u0627\u0644\u0645\u0635\u0644\u062d\u0629 \u0627\u0644\u0627\u0642\u062a\u0635\u0627\u062f\u064a\u0629. \u0648\u0627\u0644\u0644\u064a \u0628\u064a\u0634\u0643 \u0641\u064a \u0646\u062a\u064a\u062c\u0629 \u0645\u0634 \u0628\u0627\u0644\u0636\u0631\u0648\u0631\u0629 \u063a\u064a\u0631 \u0639\u0642\u0644\u0627\u0646\u064a\u060c \u0645\u0645\u0643\u0646 \u064a\u0643\u0648\u0646 \u0628\u064a\u0648\u0632\u0646 \u062d\u0627\u062c\u0627\u062a \u062a\u0627\u0646\u064a\u0629 \u0645\u0647\u0645\u0629 \u0644\u0647." },
-      { h:"\u0646\u0645\u0648\u0630\u062c \u0627\u0644\u0646\u0642\u0635 \u0628\u064a\u0641\u0634\u0644", p:"\u0642\u0648\u0644 \u0627\u0644\u062d\u0642\u0627\u0626\u0642 \u0628\u0635\u0648\u062a \u0623\u0639\u0644\u0649 \u0646\u0627\u062f\u0631\u064b\u0627 \u0645\u0627 \u0628\u064a\u063a\u064a\u0651\u0631 \u0627\u0644\u0631\u0623\u064a. \u0627\u0644\u062b\u0642\u0629 \u0648\u0627\u0644\u0647\u0648\u064a\u0629 \u0648\u0645\u064a\u0646 \u0627\u0644\u0644\u064a \u0628\u064a\u0642\u0648\u0644 \u0645\u0647\u0645\u064a\u0646\u060c \u0648\u0627\u0644\u0631\u0633\u0627\u0644\u0629 \u0645\u0646 \u0645\u0635\u062f\u0631 \u063a\u064a\u0631 \u0645\u0648\u062b\u0648\u0642 \u0645\u0645\u0643\u0646 \u062a\u0635\u0644\u0651\u0628 \u0627\u0644\u0631\u0623\u064a \u0627\u0644\u0645\u0639\u0627\u0643\u0633." },
-      { h:"\u0625\u064a\u0647 \u0627\u0644\u0644\u064a \u0628\u064a\u0646\u0641\u0639 \u0623\u0643\u062a\u0631", p:"\u0627\u0644\u0625\u0646\u0635\u0627\u062a \u0627\u0644\u0623\u0648\u0644\u060c \u0648\u0627\u0644\u0631\u062f \u0639\u0644\u0649 \u0627\u0644\u0642\u0644\u0642 \u0627\u0644\u062d\u0642\u064a\u0642\u064a\u060c \u0648\u0627\u0644\u0648\u0636\u0648\u062d \u0639\u0646 \u0639\u062f\u0645 \u0627\u0644\u064a\u0642\u064a\u0646\u060c \u0648\u0627\u0644\u0627\u0639\u062a\u0631\u0627\u0641 \u0628\u0627\u0644\u0644\u064a \u0645\u0634 \u0645\u0639\u0631\u0648\u0641. \u0648\u0627\u0644\u062b\u0642\u0629 \u0628\u062a\u062a\u0628\u0646\u064a \u0628\u0627\u0644\u0627\u062a\u0633\u0627\u0642 \u0645\u0639 \u0627\u0644\u0648\u0642\u062a \u0645\u0634 \u0628\u0631\u0633\u0645 \u0628\u064a\u0627\u0646\u064a \u0648\u0627\u062d\u062f \u0645\u0642\u0646\u0639." }]
-  },
-  defs:[{ t:"Deficit model", ar:"\u0646\u0645\u0648\u0630\u062c \u0627\u0644\u0646\u0642\u0635", en:"The assumption that people disagree only because they lack facts." },
-    { t:"Trust", ar:"\u062b\u0642\u0629", en:"Willingness to rely on a source based on past consistency." },
-    { t:"Uncertainty", ar:"\u0639\u062f\u0645 \u064a\u0642\u064a\u0646", en:"The range within which a scientific answer is expected to lie." },
-    { t:"Framing", ar:"\u062a\u0623\u0637\u064a\u0631", en:"How a message is presented, which shapes how it is received." }],
-  eqs:[{ f:"more facts alone != more agreement", note:{ ar:"\u0627\u0644\u062d\u0642\u0627\u0626\u0642 \u0644\u0648\u062d\u062f\u0647\u0627 \u0645\u0634 \u0643\u0641\u0627\u064a\u0629." } },
-    { f:"trust + listening -> engagement", note:{ ar:"\u0627\u0644\u062b\u0642\u0629 \u0648\u0627\u0644\u0625\u0646\u0635\u0627\u062a \u0628\u064a\u0628\u0646\u0648\u0627 \u0627\u0644\u062a\u0641\u0627\u0639\u0644." } }],
-  pr:[{ q:"The deficit model assumes disagreement is caused by:", o:["bad values", "politics only", "lack of information", "poor memory"], a:2, x:"It assumes facts are missing." },
-    { q:"Repeating facts more loudly usually:", o:["creates consensus", "does not change minds", "always convinces", "ends debate"], a:1, x:"More facts alone rarely persuade." },
-    { q:"Trust in science is built by:", o:["consistency over time", "a single paper", "a loud voice", "one strong graph"], a:0, x:"Consistency builds trust." }]
-};
-
-window.PX = window.PX || {};
-PX.pdfmap = {'b01':'bio-b01.pdf',
-'b02':'bio-b02.pdf',
-'b03':'bio-b03.pdf',
-'b04':'bio-b04.pdf',
-'b05':'bio-b05.pdf',
-'b07':'bio-b07.pdf',
-'b08':'bio-b08.pdf',
-'b09':'bio-b09.pdf',
-'b10':'bio-b10.pdf',
-'b11':'bio-b11.pdf',
-'b12':'bio-b12.pdf',
-'b13':'bio-b13.pdf',
-'b14':'bio-b14.pdf',
-'b20':'bio-b20.pdf',
-'b40':'bio-b40.pdf',
-'ch01':'chem-ch01.pdf',
-'ch02':'chem-ch02.pdf',
-'ch03':'chem-ch03.pdf',
-'ch04':'chem-ch04.pdf',
-'ch05':'chem-ch05.pdf',
-'ch06':'chem-ch06.pdf',
-'ch07':'chem-ch07.pdf',
-'ch08':'chem-ch08.pdf',
-'ch09':'chem-ch09.pdf',
-'ch10':'chem-ch10.pdf',
-'ch11':'chem-ch11.pdf',
-'ch12':'chem-ch12.pdf',
-'ch13':'chem-ch13.pdf',
-'ch14':'chem-ch14.pdf',
-'ch15':'chem-ch15.pdf',
-'ch16':'chem-ch16.pdf',
-'ch17':'chem-ch17.pdf',
-'ch18':'chem-ch18.pdf',
-'ch19':'chem-ch19.pdf',
-'ch20':'chem-ch20.pdf',
-'ch21':'chem-ch21.pdf',
-'ch22':'chem-ch22.pdf',
-'ch23':'chem-ch23.pdf',
-'ch24':'chem-ch24.pdf',
-'ch25':'chem-ch25.pdf',
-'ch26':'chem-ch26.pdf',
-'ch27':'chem-ch27.pdf',
-'ch28':'chem-ch28.pdf',
-'ch29':'chem-ch29.pdf',
-'ch30':'chem-ch30.pdf',
-'ch31':'chem-ch31.pdf',
-'ch32':'chem-ch32.pdf',
-'ch33':'chem-ch33.pdf',
-'ch34':'chem-ch34.pdf',
-'ch35':'chem-ch35.pdf',
-'ch36':'chem-ch36.pdf',
-'ch37':'chem-ch37.pdf',
-'ch38':'chem-ch38.pdf',
-'ch39':'chem-ch39.pdf',
-'ch40':'chem-ch40.pdf',
-'ch41':'chem-ch41.pdf',
-'ch42':'chem-ch42.pdf',
-'ch43':'chem-ch43.pdf',
-'ch44':'chem-ch44.pdf',
-'ch45':'chem-ch45.pdf',
-'ch46':'chem-ch46.pdf',
-'cm01':'chem-cm01.pdf',
-'cm02':'chem-cm02.pdf',
-'cm03':'chem-cm03.pdf',
-'cm04':'chem-cm04.pdf',
-'cm05':'chem-cm05.pdf',
-'cm06':'chem-cm06.pdf',
-'cm07':'chem-cm07.pdf',
-'cm08':'chem-cm08.pdf',
-'cm09':'chem-cm09.pdf',
-'cm10':'chem-cm10.pdf',
-'cm11':'chem-cm11.pdf',
-'cm12':'chem-cm12.pdf',
-'cm13':'chem-cm13.pdf',
-'cm14':'chem-cm14.pdf',
-'cm15':'chem-cm15.pdf',
-'cm16':'chem-cm16.pdf',
-'cm17':'chem-cm17.pdf',
-'cm18':'chem-cm18.pdf',
-'cm19':'chem-cm19.pdf',
-'cm20':'chem-cm20.pdf',
-'cm21':'chem-cm21.pdf',
-'cm22':'chem-cm22.pdf',
-'cm23':'chem-cm23.pdf',
-'cm24':'chem-cm24.pdf',
-'l01':'math-01.pdf',
-'l02':'math-02.pdf',
-'l03':'math-03.pdf',
-'l04':'math-04.pdf',
-'l05':'math-05.pdf',
-'l06':'math-06.pdf',
-'l07':'math-07.pdf',
-'l08':'math-08.pdf',
-'l09':'math-09.pdf',
-'l10':'math-10.pdf',
-'l11':'math-11.pdf',
-'l12':'math-12.pdf',
-'l13':'math-13.pdf',
-'l14':'math-14.pdf',
-'l15':'math-15.pdf',
-'l16':'math-16.pdf',
-'l17':'math-17.pdf',
-'l18':'math-18.pdf',
-'l19':'math-19.pdf',
-'l20':'math-20.pdf',
-'l21':'math-21.pdf',
-'l22':'math-22.pdf',
-'l23':'math-23.pdf',
-'l24':'math-24.pdf',
-'m04':'math-m04.pdf',
-'m05':'math-m05.pdf',
-'p01':'phil-p01.pdf',
-'p02':'phil-p02.pdf',
-'p03':'phil-p03.pdf',
-'p04':'phil-p04.pdf',
-'p05':'phil-p05.pdf',
-'p06':'phil-p06.pdf',
-'p07':'phil-p07.pdf',
-'p08':'phil-p08.pdf',
-'p09':'phil-p09.pdf',
-'p10':'phil-p10.pdf',
-'p11':'phil-p11.pdf',
-'p12':'phil-p12.pdf',
-'sh01':'lab-sh01.pdf',
-'sh02':'lab-sh02.pdf',
-'sh03':'lab-sh03.pdf',
-'sh04':'lab-sh04.pdf',
-'sh05':'lab-sh05.pdf',
-'sh06':'lab-sh06.pdf',
-'sh07':'lab-sh07.pdf',
-'sh08':'lab-sh08.pdf',
-'sh09':'lab-sh09.pdf',
-'sh10':'lab-sh10.pdf',
-'sh11':'lab-sh11.pdf',
-'sh12':'lab-sh12.pdf',
-'sh13':'lab-sh13.pdf',
-'st01':'phil-st01.pdf',
-'st02':'phil-st02.pdf',
-'st03':'phil-st03.pdf',
-'st04':'phil-st04.pdf',
-'st05':'phil-st05.pdf',
-'st06':'phil-st06.pdf',
-'st07':'phil-st07.pdf',
-'st08':'phil-st08.pdf'};
