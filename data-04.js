@@ -1,4 +1,28 @@
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['b14'] = {
+  id:'b14', n:'B14', mins:11,
+  t:{ en:"Natural Selection", ar:"\u0627\u0644\u0627\u0646\u062a\u062e\u0627\u0628 \u0627\u0644\u0637\u0628\u064a\u0639\u064a" },
+  yt:'https://www.youtube.com/watch?v=aTftyFboC_M',
+  s:{
+    en:[{ h:"Variation is the raw material", p:"Individuals in a population differ, and much of that variation is inherited. Without variation there is nothing for selection to act on." },
+      { h:"Selection in four steps", p:"More offspring are produced than can survive, individuals vary, some variants give an advantage, and those individuals leave more offspring. Over generations the advantageous traits become more common." },
+      { h:"Evidence and misconception", p:"Evidence comes from observed change in populations, from fossils and from genetics. The common misconception is that individuals adapt on purpose; in fact populations change because some individuals already carry helpful variants." }],
+    ar:[{ h:"\u0627\u0644\u062a\u0628\u0627\u064a\u0646 \u0647\u0648 \u0627\u0644\u0645\u0627\u062f\u0629 \u0627\u0644\u062e\u0627\u0645", p:"\u0627\u0644\u0623\u0641\u0631\u0627\u062f \u0641\u064a \u0623\u064a \u0645\u062c\u062a\u0645\u0639 \u0628\u064a\u062e\u062a\u0644\u0641\u0648\u0627\u060c \u0648\u0643\u062b\u064a\u0631 \u0645\u0646 \u0627\u0644\u062a\u0628\u0627\u064a\u0646 \u062f\u0647 \u0645\u0648\u0631\u0648\u062b. \u0648\u0645\u0646 \u063a\u064a\u0631 \u062a\u0628\u0627\u064a\u0646 \u0645\u0641\u064a\u0634 \u062d\u0627\u062c\u0629 \u0644\u0644\u0627\u0646\u062a\u062e\u0627\u0628 \u064a\u0634\u062a\u063a\u0644 \u0639\u0644\u064a\u0647\u0627." },
+      { h:"\u0627\u0644\u0627\u0646\u062a\u062e\u0627\u0628 \u0641\u064a \u0623\u0631\u0628\u0639 \u062e\u0637\u0648\u0627\u062a", p:"\u0628\u064a\u062a\u0648\u0644\u062f \u0646\u0633\u0644 \u0623\u0643\u062a\u0631 \u0645\u0645\u0627 \u064a\u0642\u062f\u0631 \u064a\u0639\u064a\u0634\u060c \u0648\u0627\u0644\u0623\u0641\u0631\u0627\u062f \u0628\u064a\u062e\u062a\u0644\u0641\u0648\u0627\u060c \u0648\u0628\u0639\u0636 \u0627\u0644\u0623\u0634\u0643\u0627\u0644 \u0628\u062a\u062f\u064a \u0645\u064a\u0632\u0629\u060c \u0648\u0623\u0635\u062d\u0627\u0628\u0647\u0627 \u0628\u064a\u0633\u064a\u0628\u0648\u0627 \u0646\u0633\u0644 \u0623\u0643\u062a\u0631. \u0648\u0639\u0644\u0649 \u0645\u062f\u0649 \u0627\u0644\u0623\u062c\u064a\u0627\u0644 \u0627\u0644\u0635\u0641\u0629 \u0627\u0644\u0645\u0641\u064a\u062f\u0629 \u0628\u062a\u0632\u064a\u062f." },
+      { h:"\u0627\u0644\u0623\u062f\u0644\u0629 \u0648\u0627\u0644\u0645\u0641\u0647\u0648\u0645 \u0627\u0644\u063a\u0644\u0637", p:"\u0627\u0644\u0623\u062f\u0644\u0629 \u0628\u062a\u064a\u062c\u064a \u0645\u0646 \u062a\u063a\u064a\u0651\u0631 \u0645\u0644\u062d\u0648\u0638 \u0641\u064a \u0627\u0644\u0645\u062c\u062a\u0645\u0639\u0627\u062a \u0648\u0645\u0646 \u0627\u0644\u062d\u0641\u0631\u064a\u0627\u062a \u0648\u0627\u0644\u0648\u0631\u0627\u062b\u0629. \u0648\u0627\u0644\u0645\u0641\u0647\u0648\u0645 \u0627\u0644\u063a\u0644\u0637 \u0627\u0644\u0634\u0627\u0626\u0639 \u0625\u0646 \u0627\u0644\u0641\u0631\u062f \u0628\u064a\u062a\u0643\u064a\u0651\u0641 \u0628\u0642\u0635\u062f\u0647\u060c \u0644\u0643\u0646 \u0627\u0644\u062d\u0642\u064a\u0642\u0629 \u0625\u0646 \u0627\u0644\u0645\u062c\u062a\u0645\u0639 \u0628\u064a\u062a\u063a\u064a\u0631 \u0644\u0623\u0646 \u0628\u0639\u0636 \u0627\u0644\u0623\u0641\u0631\u0627\u062f \u0639\u0646\u062f\u0647 \u0623\u0634\u0643\u0627\u0644 \u0645\u0641\u064a\u062f\u0629 \u0623\u0635\u0644\u064b\u0627." }]
+  },
+  defs:[{ t:"Variation", ar:"\u062a\u0628\u0627\u064a\u0646", en:"Differences between individuals in a population." },
+    { t:"Adaptation", ar:"\u062a\u0643\u064a\u0651\u0641", en:"A trait that improves survival or reproduction in a given environment." },
+    { t:"Fitness", ar:"\u0627\u0644\u0644\u064a\u0627\u0642\u0629", en:"The relative number of offspring an individual leaves." },
+    { t:"Population", ar:"\u0645\u062c\u062a\u0645\u0639 \u062d\u064a\u0648\u064a", en:"A group of the same species living in one area." }],
+  eqs:[{ f:"more offspring + variation + selection -> change over generations", note:{ ar:"\u0622\u0644\u064a\u0629 \u0627\u0644\u0627\u0646\u062a\u062e\u0627\u0628 \u0627\u0644\u0637\u0628\u064a\u0639\u064a." } },
+    { f:"fitness = relative reproductive success", note:{ ar:"\u062a\u0639\u0631\u064a\u0641 \u0627\u0644\u0644\u064a\u0627\u0642\u0629." } }],
+  pr:[{ q:"Natural selection acts on:", o:["individuals deliberately adapting", "non-living things", "a single organism", "variation within a population"], a:3, x:"Selection needs inherited variation." },
+    { q:"An adaptation is a trait that:", o:["improves survival or reproduction", "appears by choice", "is always larger", "is learned"], a:0, x:"Adaptations improve fitness in a given environment." },
+    { q:"Evolution happens to:", o:["a single cell", "populations over generations", "individuals within a lifetime", "genes only"], a:1, x:"Populations evolve, not individuals." }]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
 PX.lectures['b20'] = {
   id:'b20', n:'B20', mins:11,
   t:{ en:"Evolution: It's a Thing", ar:"\u0627\u0644\u062a\u0637\u0648\u0631: \u0627\u0644\u062d\u0642\u064a\u0642\u0629" },
@@ -476,28 +500,4 @@ PX.lectures['ch18'] = {
   pr:[{ q:"A reaction with dH = -450 kJ/mol is:", o:["exothermic", "at equilibrium", "endothermic", "not a reaction"], a:0, x:"A negative enthalpy change means heat is released." },
     { q:"Hess law works because enthalpy is:", o:["a state function", "a rate", "a catalyst", "an equilibrium constant"], a:0, x:"State functions depend only on the start and end states." },
     { q:"For an exothermic reaction, the products have:", o:["no enthalpy", "the same enthalpy", "lower enthalpy than the reactants", "higher enthalpy"], a:2, x:"Energy is released, so the products sit lower in enthalpy." }]
-};
-
-window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
-PX.lectures['ch19'] = {
-  id:'ch19', n:'C19', mins:11,
-  t:{ en:"Calorimetry", ar:"\u0627\u0644\u0642\u064a\u0627\u0633 \u0627\u0644\u062d\u0631\u0627\u0631\u064a" },
-  yt:'https://www.youtube.com/watch?v=JuWtBR-rDQk',
-  s:{
-    en:[{ h:"Measuring heat with water", p:"A calorimeter measures the energy of a reaction by the temperature change of a known mass of water. If the water warms, the reaction released energy; if it cools, the reaction absorbed it." },
-      { h:"The calculation", p:"The heat gained or lost is q = m c dT, where m is the mass of water, c its specific heat capacity (4.18 J/g C) and dT the temperature change. Dividing by the moles of reactant gives the enthalpy change per mole." },
-      { h:"Sources of error", p:"Heat lost to the surroundings, an open container and a thermometer that reads slowly all make the measured change smaller than the true one. Insulation and a lid reduce the error, but the result is still an underestimate." }],
-    ar:[{ h:"\u0642\u064a\u0627\u0633 \u0627\u0644\u062d\u0631\u0627\u0631\u0629 \u0628\u0627\u0644\u0645\u0627\u0621", p:"\u0627\u0644\u0645\u0633\u0639\u0631 \u0628\u064a\u0642\u064a\u0633 \u0637\u0627\u0642\u0629 \u0627\u0644\u062a\u0641\u0627\u0639\u0644 \u0645\u0646 \u062a\u063a\u064a\u0651\u0631 \u062d\u0631\u0627\u0631\u0629 \u0643\u062a\u0644\u0629 \u0645\u0639\u0631\u0648\u0641\u0629 \u0645\u0646 \u0627\u0644\u0645\u0627\u0621. \u0644\u0648 \u0627\u0644\u0645\u0627\u0621 \u0633\u062e\u0646 \u064a\u0628\u0642\u0649 \u0627\u0644\u062a\u0641\u0627\u0639\u0644 \u0623\u0637\u0644\u0642 \u0637\u0627\u0642\u0629\u060c \u0648\u0644\u0648 \u0628\u0631\u062f \u064a\u0628\u0642\u0649 \u0627\u0644\u062a\u0641\u0627\u0639\u0644 \u0627\u0645\u062a\u0635 \u0637\u0627\u0642\u0629." },
-      { h:"\u0627\u0644\u062d\u0633\u0627\u0628", p:"\u0627\u0644\u062d\u0631\u0627\u0631\u0629 \u0627\u0644\u0645\u0645\u062a\u0635\u0629 \u0623\u0648 \u0627\u0644\u0645\u0641\u0642\u0648\u062f\u0629 q = m c dT\u060c \u062d\u064a\u062b m \u0643\u062a\u0644\u0629 \u0627\u0644\u0645\u0627\u0621 \u0648c \u062d\u0631\u0627\u0631\u062a\u0647 \u0627\u0644\u0646\u0648\u0639\u064a\u0629 (4.18 \u062c\u0648\u0644/\u062c\u0631\u0627\u0645/\u062f\u0631\u062c\u0629) \u0648dT \u0641\u0631\u0642 \u0627\u0644\u062d\u0631\u0627\u0631\u0629. \u0648\u0627\u0644\u0642\u0633\u0645\u0629 \u0639\u0644\u0649 \u0645\u0648\u0644\u0627\u062a \u0627\u0644\u0645\u062a\u0641\u0627\u0639\u0644 \u0628\u062a\u062f\u064a \u0627\u0644\u062a\u063a\u064a\u0651\u0631 \u0644\u0643\u0644 \u0645\u0648\u0644." },
-      { h:"\u0645\u0635\u0627\u062f\u0631 \u0627\u0644\u062e\u0637\u0623", p:"\u0627\u0644\u062d\u0631\u0627\u0631\u0629 \u0627\u0644\u0645\u0641\u0642\u0648\u062f\u0629 \u0644\u0644\u0648\u0633\u0637 \u0648\u0627\u0644\u0648\u0639\u0627\u0621 \u0627\u0644\u0645\u0641\u062a\u0648\u062d \u0648\u0627\u0644\u062a\u0631\u0645\u0648\u0645\u062a\u0631 \u0627\u0644\u0628\u0637\u064a\u0621 \u0643\u0644\u0647\u0627 \u0628\u062a\u062e\u0644\u064a \u0627\u0644\u0642\u064a\u0645\u0629 \u0627\u0644\u0645\u0642\u0627\u0633\u0629 \u0623\u0635\u063a\u0631 \u0645\u0646 \u0627\u0644\u062d\u0642\u064a\u0642\u064a\u0629. \u0627\u0644\u0639\u0632\u0644 \u0648\u0627\u0644\u063a\u0637\u0627\u0621 \u0628\u064a\u0642\u0644\u0644\u0648\u0627 \u0627\u0644\u062e\u0637\u0623 \u0644\u0643\u0646 \u0627\u0644\u0646\u062a\u064a\u062c\u0629 \u062a\u0641\u0636\u0644 \u0623\u0642\u0644 \u0645\u0646 \u0627\u0644\u062d\u0642\u064a\u0642\u0629." }]
-  },
-  defs:[{ t:"Calorimeter", ar:"\u0645\u0633\u0639\u0631", en:"A device that measures energy change from a temperature change." },
-    { t:"Specific heat capacity", ar:"\u0627\u0644\u062d\u0631\u0627\u0631\u0629 \u0627\u0644\u0646\u0648\u0639\u064a\u0629", en:"The energy needed to raise 1 g of a substance by 1 C." },
-    { t:"Enthalpy of combustion", ar:"\u0625\u0646\u062b\u0627\u0644\u0628\u064a\u0629 \u0627\u0644\u0627\u062d\u062a\u0631\u0627\u0642", en:"The enthalpy change when one mole of a substance burns completely." },
-    { t:"Systematic error", ar:"\u062e\u0637\u0623 \u0645\u0646\u0638\u0645", en:"An error that shifts every result in the same direction." }],
-  eqs:[{ f:"q = m x c x dT", note:{ ar:"\u0627\u0644\u062d\u0631\u0627\u0631\u0629 = \u0627\u0644\u0643\u062a\u0644\u0629 \u00d7 \u0627\u0644\u062d\u0631\u0627\u0631\u0629 \u0627\u0644\u0646\u0648\u0639\u064a\u0629 \u00d7 \u0641\u0631\u0642 \u0627\u0644\u062d\u0631\u0627\u0631\u0629." } },
-    { f:"dH = -q / n", note:{ ar:"\u0627\u0644\u0625\u0634\u0627\u0631\u0629 \u0633\u0627\u0644\u0628\u0629 \u0644\u0623\u0646 \u062d\u0631\u0627\u0631\u0629 \u0627\u0644\u0645\u0627\u0621 \u062c\u062a \u0645\u0646 \u0627\u0644\u062a\u0641\u0627\u0639\u0644." } }],
-  pr:[{ q:"A reaction warms 200 g of water by 6 C. Using c = 4.18, the heat released is:", o:["1,254 J", "501 J", "12,540 J", "5,016 J"], a:3, x:"q = 200 x 4.18 x 6 = 5,016 J." },
-    { q:"The main reason a school calorimeter underestimates the energy released is:", o:["heat lost to the surroundings", "the water is too cold", "the reaction is too fast", "the balance is inaccurate"], a:0, x:"Escaping heat is not measured, so the value comes out low." },
-    { q:"Specific heat capacity of water is about:", o:["4.18 J/g C", "41.8 J/g C", "1 J/g C", "0.418 J/g C"], a:0, x:"Water needs about 4.18 J to raise 1 g by 1 C." }]
 };
