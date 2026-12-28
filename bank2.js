@@ -4,7 +4,7 @@ PX.bank2 = {
  l17: [
   { t:'mcq', c:'LCM by prime factors', lv:'recall', m:1,
     q:'What is the least common multiple of 12 and 18?',
-    o:['36','6','216','72'], a:0,
+    o:['36', '216', '72', '6'], a:0,
     x:'12 = 2\u00b2\u00b73 and 18 = 2\u00b73\u00b2, so the LCM takes the highest power of each prime: 2\u00b2\u00b73\u00b2 = 36.' },
   { t:'short', c:'Meaning of LCM', lv:'application', m:2, cw:'Describe',
     q:'Describe what the least common multiple of two numbers is, and give one everyday situation where it is needed.',
@@ -30,7 +30,7 @@ PX.bank2 = {
  l18: [
   { t:'mcq', c:'GCF definition', lv:'recall', m:1,
     q:'What is the greatest common factor of 36 and 48?',
-    o:['12','6','4','24'], a:0,
+    o:['6', '12', '4', '24'], a:1,
     x:'36 = 2\u00b2\u00b73\u00b2 and 48 = 2\u2074\u00b73, so the shared part is 2\u00b2\u00b73 = 12.' },
   { t:'short', c:'Simplifying with the GCF', lv:'application', m:2, cw:'Explain',
     q:'Explain how the greatest common factor is used to simplify the fraction 42/56.',
@@ -57,7 +57,7 @@ PX.bank2 = {
  l19: [
   { t:'mcq', c:'Adding fractions with the same denominator', lv:'recall', m:1,
     q:'Work out 3/8 + 2/8.',
-    o:['5/8','5/16','6/8','1/8'], a:0,
+    o:['5/8', '1/8', '5/16', '6/8'], a:0,
     x:'The parts are the same size, so add the numerators only: 3 + 2 = 5, over 8.' },
   { t:'short', c:'Choosing a common denominator', lv:'application', m:2, cw:'Explain',
     q:'Explain why 1/4 + 1/6 cannot be added by adding the numerators and the denominators.',
@@ -83,7 +83,7 @@ PX.bank2 = {
  l20: [
   { t:'mcq', c:'Multiplying fractions', lv:'recall', m:1,
     q:'Work out 3/5 \u00d7 10/9 in its simplest form.',
-    o:['2/3','30/45','13/14','3/2'], a:0,
+    o:['13/14', '2/3', '3/2', '30/45'], a:1,
     x:'Cancel first: 3 with 9 and 10 with 5 gives 1/1 \u00d7 2/3 = 2/3.' },
   { t:'short', c:'Why division flips', lv:'application', m:2, cw:'Explain',
     q:'Explain why dividing by 2/5 is the same as multiplying by 5/2.',
@@ -109,7 +109,7 @@ PX.bank2 = {
  l21: [
   { t:'mcq', c:'Choosing a measure of centre', lv:'recall', m:1,
     q:'Which measure is most affected by a single extremely large value?',
-    o:['The mean','The median','The mode','None of them'], a:0,
+    o:['The mode', 'The mean', 'The median', 'None of them'], a:1,
     x:'The mean adds every value, so one extreme value moves it; the median only counts positions.' },
   { t:'short', c:'Median of an even set', lv:'application', m:2, cw:'Describe',
     q:'Describe how to find the median of a data set with an even number of values.',
@@ -135,7 +135,7 @@ PX.bank2 = {
  l22: [
   { t:'mcq', c:'Writing expressions from words', lv:'recall', m:1,
     q:'Which expression means "four less than three times a number"?',
-    o:['3x \u2212 4','4 \u2212 3x','3(x \u2212 4)','4x \u2212 3'], a:0,
+    o:['3x \u2212 4', '4 \u2212 3x', '3(x \u2212 4)', '4x \u2212 3'], a:0,
     x:'Three times a number is 3x; four less means subtract 4 from it.' },
   { t:'short', c:'Meaning of a variable', lv:'application', m:2, cw:'Explain',
     q:'Explain the difference between an expression and an equation, using an example of each.',
@@ -161,7 +161,7 @@ PX.bank2 = {
  l23: [
   { t:'mcq', c:'Properties of operations', lv:'recall', m:1,
     q:'Which operation is not commutative?',
-    o:['Subtraction','Addition','Multiplication','None of these'], a:0,
+    o:['Subtraction', 'Multiplication', 'Addition', 'None of these'], a:0,
     x:'5 \u2212 3 is not the same as 3 \u2212 5, so subtraction does not commute.' },
   { t:'short', c:'Distributive property', lv:'application', m:2, cw:'Explain',
     q:'Explain what the distributive property allows you to do, with an example.',
@@ -187,7 +187,7 @@ PX.bank2 = {
  l24: [
   { t:'mcq', c:'Solving a one-step equation', lv:'recall', m:1,
     q:'Solve x + 9 = 15.',
-    o:['6','24','-6','15'], a:0,
+    o:['15', '24', '6', '-6'], a:2,
     x:'Subtract 9 from both sides: x = 6.' },
   { t:'short', c:'Balance method', lv:'application', m:2, cw:'Describe',
     q:'Describe the balance method for solving an equation.',
@@ -213,7 +213,7 @@ PX.bank2 = {
  l01: [
   { t:'mcq', c:'Branches of mathematics', lv:'recall', m:1,
     q:'Which branch of mathematics studies change and how quantities grow or shrink?',
-    o:['Calculus','Geometry','Arithmetic','Trigonometry'], a:0,
+    o:['Geometry', 'Calculus', 'Arithmetic', 'Trigonometry'], a:1,
     x:'Calculus is the study of change; geometry studies shape, arithmetic number operations, trigonometry angle-length relations.' },
   { t:'short', c:'Why order matters', lv:'application', m:2, cw:'Explain',
     q:'Explain why mathematics is studied in a fixed order, using an example of two topics that depend on each other.',
@@ -239,7 +239,7 @@ PX.bank2 = {
  l02: [
   { t:'mcq', c:'Place value', lv:'recall', m:1,
     q:'In the number 4,708, what is the value of the digit 7?',
-    o:['700','7','70','7,000'], a:0,
+    o:['7,000', '7', '700', '70'], a:2,
     x:'The 7 sits in the hundreds place, so it is worth 7 \u00d7 100 = 700.' },
   { t:'short', c:'Reading large numbers', lv:'application', m:2, cw:'Describe',
     q:'Describe how to read the number 2,305,140 in words.',
@@ -265,7 +265,7 @@ PX.bank2 = {
  l03: [
   { t:'mcq', c:'Addition with carrying', lv:'recall', m:1,
     q:'Work out 68 + 27.',
-    o:['95','811','85','94'], a:0,
+    o:['94', '95', '811', '85'], a:1,
     x:'8 + 7 = 15, write 5 carry 1; 6 + 2 + 1 = 9, giving 95.' },
   { t:'short', c:'Subtraction by decomposition', lv:'application', m:2, cw:'Describe',
     q:'Describe how to work out 402 \u2212 178 by decomposition.',
@@ -291,7 +291,7 @@ PX.bank2 = {
  l04: [
   { t:'mcq', c:'Improper fractions', lv:'recall', m:1,
     q:'Which of these is an improper fraction?',
-    o:['9/4','2/7','5/8','4/9'], a:0,
+    o:['9/4', '5/8', '4/9', '2/7'], a:0,
     x:'An improper fraction has a numerator greater than or equal to its denominator, so 9/4 is the only one.' },
   { t:'short', c:'Mixed numbers', lv:'application', m:2, cw:'Explain',
     q:'Explain how to convert 3 2/5 into an improper fraction.',
@@ -317,7 +317,7 @@ PX.bank2 = {
  l05: [
   { t:'mcq', c:'Decimal place value', lv:'recall', m:1,
     q:'Which number is largest?',
-    o:['0.7','0.65','0.609','0.69'], a:0,
+    o:['0.7', '0.65', '0.69', '0.609'], a:0,
     x:'Compare tenths first: 0.7 has seven tenths, more than six tenths in the others.' },
   { t:'short', c:'Fraction to decimal', lv:'application', m:2, cw:'Describe',
     q:'Describe how to write 5/8 as a decimal.',
@@ -343,7 +343,7 @@ PX.bank2 = {
  l06: [
   { t:'mcq', c:'Powers of ten', lv:'recall', m:1,
     q:'What is 10\u207b\u00b3 as a decimal?',
-    o:['0.001','0.0001','0.03','-1000'], a:0,
+    o:['0.03', '0.001', '-1000', '0.0001'], a:1,
     x:'A negative power of ten gives a decimal: 10\u207b\u00b3 = 1/1000 = 0.001.' },
   { t:'short', c:'Scientific notation', lv:'application', m:2, cw:'Describe',
     q:'Describe how to write 45,000 in scientific notation.',
@@ -369,7 +369,7 @@ PX.bank2 = {
  l07: [
   { t:'mcq', c:'Percentage of an amount', lv:'recall', m:1,
     q:'What is 15% of 240?',
-    o:['36','24','15','360'], a:0,
+    o:['36', '360', '24', '15'], a:0,
     x:'10% is 24 and 5% is 12, so 15% is 36.' },
   { t:'short', c:'Percentage increase', lv:'application', m:2, cw:'Explain',
     q:'Explain how to increase a price of 80 riyals by 12.5%.',
@@ -395,7 +395,7 @@ PX.bank2 = {
  l08: [
   { t:'mcq', c:'Common conversions', lv:'recall', m:1,
     q:'Which is equal to 3/8?',
-    o:['0.375','0.38','0.83','0.3'], a:0,
+    o:['0.3', '0.83', '0.38', '0.375'], a:3,
     x:'3 \u00f7 8 = 0.375.' },
   { t:'short', c:'Fraction to percentage', lv:'application', m:2, cw:'Describe',
     q:'Describe how to convert 7/20 into a percentage.',
@@ -421,7 +421,7 @@ PX.bank2 = {
  l09: [
   { t:'mcq', c:'Adding large numbers', lv:'recall', m:1,
     q:'Work out 4,867 + 2,455.',
-    o:['7,322','7,212','6,322','7,312'], a:0,
+    o:['6,322', '7,322', '7,312', '7,212'], a:1,
     x:'Units 7+5=12 (carry 1), tens 6+5+1=12 (carry 1), hundreds 8+4+1=13 (carry 1), thousands 4+2+1=7 \u2192 7,322.' },
   { t:'short', c:'Borrowing across zeros', lv:'application', m:2, cw:'Describe',
     q:'Describe how to subtract 3,468 from 5,002.',
@@ -447,7 +447,7 @@ PX.bank2 = {
  l10: [
   { t:'mcq', c:'Distributive property', lv:'recall', m:1,
     q:'Which expression is equal to 6 \u00d7 24?',
-    o:['6 \u00d7 20 + 6 \u00d7 4','6 \u00d7 20 + 4','6 + 20 \u00d7 4','6 \u00d7 24 + 6'], a:0,
+    o:['6 \u00d7 24 + 6', '6 \u00d7 20 + 4', '6 + 20 \u00d7 4', '6 \u00d7 20 + 6 \u00d7 4'], a:3,
     x:'24 = 20 + 4, so 6 \u00d7 24 = 6 \u00d7 20 + 6 \u00d7 4 = 120 + 24 = 144.' },
   { t:'short', c:'Using the property mentally', lv:'application', m:2, cw:'Explain',
     q:'Explain how to work out 7 \u00d7 98 mentally using the distributive property.',
@@ -473,7 +473,7 @@ PX.bank2 = {
  l11: [
   { t:'mcq', c:'Long multiplication', lv:'recall', m:1,
     q:'Work out 24 \u00d7 36.',
-    o:['864','846','724','964'], a:0,
+    o:['964', '864', '724', '846'], a:1,
     x:'24 \u00d7 36 = 24 \u00d7 30 + 24 \u00d7 6 = 720 + 144 = 864.' },
   { t:'short', c:'Grid method', lv:'application', m:2, cw:'Describe',
     q:'Describe how the grid method works for 47 \u00d7 23.',
@@ -499,7 +499,7 @@ PX.bank2 = {
  l12: [
   { t:'mcq', c:'Long division', lv:'recall', m:1,
     q:'Work out 936 \u00f7 8.',
-    o:['117','116','127','108'], a:0,
+    o:['117', '127', '108', '116'], a:0,
     x:'8 into 9 is 1 remainder 1; 13 into 8 gives 1 remainder 5; 56 \u00f7 8 = 7, so 117.' },
   { t:'short', c:'Interpreting a remainder', lv:'application', m:2, cw:'Explain',
     q:'Explain what a remainder means when 47 sweets are shared between 5 children.',
@@ -525,7 +525,7 @@ PX.bank2 = {
  l13: [
   { t:'mcq', c:'Adding negatives', lv:'recall', m:1,
     q:'Work out \u22127 + 4.',
-    o:['\u22123','3','\u221211','11'], a:0,
+    o:['3', '11', '\u22123', '\u221211'], a:2,
     x:'Starting at \u22127 and moving 4 steps up gives \u22123.' },
   { t:'short', c:'Multiplying negatives', lv:'application', m:2, cw:'Explain',
     q:'Explain the rule for multiplying two negative numbers, with an example.',
@@ -551,7 +551,7 @@ PX.bank2 = {
  l14: [
   { t:'mcq', c:'Meaning of exponents', lv:'recall', m:1,
     q:'What is 2\u2075?',
-    o:['32','10','25','64'], a:0,
+    o:['32', '64', '10', '25'], a:0,
     x:'2\u2075 means 2 \u00d7 2 \u00d7 2 \u00d7 2 \u00d7 2 = 32.' },
   { t:'short', c:'Multiplying powers', lv:'application', m:2, cw:'Explain',
     q:'Explain why a\u00b3 \u00d7 a\u2074 = a\u2077.',
@@ -577,7 +577,7 @@ PX.bank2 = {
  l15: [
   { t:'mcq', c:'Order of operations', lv:'recall', m:1,
     q:'Work out 6 + 2 \u00d7 5.',
-    o:['16','40','13','30'], a:0,
+    o:['16', '13', '40', '30'], a:0,
     x:'Multiplication first: 2 \u00d7 5 = 10, then 6 + 10 = 16.' },
   { t:'short', c:'Same-rank operations', lv:'application', m:2, cw:'Describe',
     q:'Describe the rule for operations of the same rank, using 20 \u00f7 5 \u00d7 2 as an example.',
@@ -603,7 +603,7 @@ PX.bank2 = {
  l16: [
   { t:'mcq', c:'Prime numbers', lv:'recall', m:1,
     q:'Which of these is prime?',
-    o:['37','39','51','57'], a:0,
+    o:['37', '57', '51', '39'], a:0,
     x:'37 has no factors except 1 and 37; 39 = 3\u00d713, 51 = 3\u00d717 and 57 = 3\u00d719.' },
   { t:'short', c:'Divisibility by 3', lv:'application', m:2, cw:'Describe',
     q:'Describe the test for divisibility by 3 and apply it to 4,527.',
@@ -629,7 +629,7 @@ PX.bank2 = {
  m04: [
   { t:'mcq', c:'Naming a fallacy', lv:'recall', m:1,
     q:'"Everyone believes it, so it must be true" is an example of:',
-    o:['Appeal to popularity','Circular reasoning','False cause','Straw man'], a:0,
+    o:['Appeal to popularity', 'False cause', 'Circular reasoning', 'Straw man'], a:0,
     x:'The argument rests on how many people believe it, not on evidence, which is the appeal to popularity.' },
   { t:'short', c:'Spotting a false dilemma', lv:'application', m:2, cw:'Describe',
     q:'Describe what a false dilemma is and give an example.',
@@ -655,7 +655,7 @@ PX.bank2 = {
  m05: [
   { t:'mcq', c:'Misleading averages', lv:'recall', m:1,
     q:'A company reports a mean salary of 90,000 while most staff earn 30,000. Which measure best describes a typical salary?',
-    o:['The median','The mean','The range','The total'], a:0,
+    o:['The mean', 'The total', 'The median', 'The range'], a:2,
     x:'One very high salary lifts the mean; the median is not affected in the same way.' },
   { t:'short', c:'Correlation and cause', lv:'application', m:2, cw:'Explain',
     q:'Explain why a correlation between two variables does not prove that one causes the other.',
@@ -681,7 +681,7 @@ PX.bank2 = {
  sh01: [
   { t:'mcq', c:'Combustion of ethanol', lv:'recall', m:1,
     q:'Which equation shows the complete combustion of ethanol?',
-    o:['C\u2082H\u2085OH + 3 O\u2082 \u2192 2 CO\u2082 + 3 H\u2082O','C\u2082H\u2085OH \u2192 2 C + 3 H\u2082O','C\u2082H\u2085OH + O\u2082 \u2192 CO\u2082 + H\u2082O','C\u2082H\u2085OH + 3 O\u2082 \u2192 2 CO + 3 H\u2082O'], a:0,
+    o:['C\u2082H\u2085OH + O\u2082 \u2192 CO\u2082 + H\u2082O', 'C\u2082H\u2085OH \u2192 2 C + 3 H\u2082O', 'C\u2082H\u2085OH + 3 O\u2082 \u2192 2 CO\u2082 + 3 H\u2082O', 'C\u2082H\u2085OH + 3 O\u2082 \u2192 2 CO + 3 H\u2082O'], a:2,
     x:'Complete combustion gives carbon dioxide and water, and the equation balances as C\u2082H\u2085OH + 3 O\u2082 \u2192 2 CO\u2082 + 3 H\u2082O.' },
   { t:'short', c:'Why the note does not burn', lv:'application', m:2, cw:'Explain',
     q:'Explain why a banknote soaked in dilute ethanol burns without the paper catching fire.',
@@ -707,7 +707,7 @@ PX.bank2 = {
  sh02: [
   { t:'mcq', c:'Decomposition of potassium chlorate', lv:'recall', m:1,
     q:'Which equation shows the decomposition of potassium chlorate?',
-    o:['2 KClO\u2083 \u2192 2 KCl + 3 O\u2082','KClO\u2083 \u2192 KCl + O\u2082','2 KClO\u2083 \u2192 2 KClO\u2082 + O\u2082','KClO\u2083 + O\u2082 \u2192 KCl'], a:0,
+    o:['2 KClO\u2083 \u2192 2 KClO\u2082 + O\u2082', 'KClO\u2083 \u2192 KCl + O\u2082', '2 KClO\u2083 \u2192 2 KCl + 3 O\u2082', 'KClO\u2083 + O\u2082 \u2192 KCl'], a:2,
     x:'Potassium chlorate decomposes to potassium chloride and oxygen: 2 KClO\u2083 \u2192 2 KCl + 3 O\u2082.' },
   { t:'short', c:'Role of the oxidiser', lv:'application', m:2, cw:'Explain',
     q:'Explain why the gummy bear burns so violently in molten potassium chlorate.',
@@ -733,7 +733,7 @@ PX.bank2 = {
  sh03: [
   { t:'mcq', c:'Dissolving zinc in alkali', lv:'recall', m:1,
     q:'Which equation shows zinc dissolving in hot alkali?',
-    o:['Zn + 4 OH\u207b \u2192 [Zn(OH)\u2084]\u00b2\u207b + 2 e\u207b','Zn + 2 OH\u207b \u2192 [Zn(OH)\u2084]\u00b2\u207b + 2 e\u207b','Zn + 4 OH\u207b \u2192 ZnO + 2 e\u207b','Zn \u2192 Zn\u00b2\u207a + 2 e\u207b'], a:0,
+    o:['Zn + 4 OH\u207b \u2192 [Zn(OH)\u2084]\u00b2\u207b + 2 e\u207b', 'Zn \u2192 Zn\u00b2\u207a + 2 e\u207b', 'Zn + 2 OH\u207b \u2192 [Zn(OH)\u2084]\u00b2\u207b + 2 e\u207b', 'Zn + 4 OH\u207b \u2192 ZnO + 2 e\u207b'], a:0,
     x:'The balanced form uses four hydroxide ions so the charge matches on both sides.' },
   { t:'short', c:'What plating means', lv:'application', m:2, cw:'Describe',
     q:'Describe what happens to the coin when it is placed in the zinc solution.',
@@ -759,7 +759,7 @@ PX.bank2 = {
  sh04: [
   { t:'mcq', c:'The silver mirror reaction', lv:'recall', m:1,
     q:'Which change happens to silver ions in the mirror reaction?',
-    o:['They are reduced to silver metal','They are oxidised to silver metal','They stay as ions','They form silver chloride'], a:0,
+    o:['They are oxidised to silver metal', 'They form silver chloride', 'They are reduced to silver metal', 'They stay as ions'], a:2,
     x:'Silver ions gain electrons and are reduced to silver metal, which coats the glass.' },
   { t:'short', c:'Choosing the aldehyde', lv:'application', m:2, cw:'Explain',
     q:'Explain why an aldehyde is used rather than a ketone in the mirror reaction.',
@@ -785,7 +785,7 @@ PX.bank2 = {
  sh05: [
   { t:'mcq', c:'How indicators work', lv:'recall', m:1,
     q:'Which equilibrium describes a typical acid-base indicator?',
-    o:['HIn \u21cc H\u207a + In\u207b','HIn + H\u2082O \u2192 H\u2083O\u207a + In','HIn \u2192 H\u207a + In\u207a','HIn \u21cc H\u207b + In\u207a'], a:0,
+    o:['HIn \u21cc H\u207a + In\u207b', 'HIn + H\u2082O \u2192 H\u2083O\u207a + In', 'HIn \u2192 H\u207a + In\u207a', 'HIn \u21cc H\u207b + In\u207a'], a:0,
     x:'The indicator is a weak acid with two differently coloured forms in equilibrium: HIn \u21cc H\u207a + In\u207b.' },
   { t:'short', c:'Colour change', lv:'application', m:2, cw:'Explain',
     q:'Explain why an indicator changes colour when acid is added.',
@@ -811,7 +811,7 @@ PX.bank2 = {
  sh06: [
   { t:'mcq', c:'Light from a glowstick', lv:'recall', m:1,
     q:'What produces the light in a glowstick?',
-    o:['A product in an excited state relaxing and emitting a photon','Burning of a fuel','Heat from an exothermic reaction','A battery powering an LED'], a:0,
+    o:['A product in an excited state relaxing and emitting a photon', 'A battery powering an LED', 'Burning of a fuel', 'Heat from an exothermic reaction'], a:0,
     x:'The reaction forms a product in an excited state, which drops to a lower state and emits a photon: A + B \u2192 P* \u2192 P + photon.' },
   { t:'short', c:'Why it is cold', lv:'application', m:2, cw:'Explain',
     q:'Explain why a glowstick feels cold compared with a candle flame.',
@@ -837,7 +837,7 @@ PX.bank2 = {
  sh07: [
   { t:'mcq', c:'Decomposition of hydrogen peroxide', lv:'recall', m:1,
     q:'Which equation shows the decomposition of hydrogen peroxide?',
-    o:['2 H\u2082O\u2082 \u2192 2 H\u2082O + O\u2082','H\u2082O\u2082 \u2192 H\u2082 + O\u2082','2 H\u2082O\u2082 \u2192 2 H\u2082O + 2 O\u2082','H\u2082O\u2082 + O\u2082 \u2192 2 H\u2082O'], a:0,
+    o:['2 H\u2082O\u2082 \u2192 2 H\u2082O + O\u2082', 'H\u2082O\u2082 \u2192 H\u2082 + O\u2082', '2 H\u2082O\u2082 \u2192 2 H\u2082O + 2 O\u2082', 'H\u2082O\u2082 + O\u2082 \u2192 2 H\u2082O'], a:0,
     x:'Hydrogen peroxide decomposes to water and oxygen: 2 H\u2082O\u2082 \u2192 2 H\u2082O + O\u2082.' },
   { t:'short', c:'What a catalyst does', lv:'application', m:2, cw:'Explain',
     q:'Explain the role of manganese dioxide in the steaming gun demonstration.',
@@ -863,7 +863,7 @@ PX.bank2 = {
  sh08: [
   { t:'mcq', c:'Testing for unsaturation', lv:'recall', m:1,
     q:'Which reagent decolourises when it reacts with an alkene?',
-    o:['Bromine water','Limewater','Sodium chloride solution','Distilled water'], a:0,
+    o:['Distilled water', 'Bromine water', 'Limewater', 'Sodium chloride solution'], a:1,
     x:'Bromine adds across the double bond, so its colour disappears: >C=C< + Br\u2082 \u2192 >C(Br)-C(Br)<.' },
   { t:'short', c:'Saturated and unsaturated', lv:'application', m:2, cw:'Describe',
     q:'Describe the difference between a saturated and an unsaturated fat.',
@@ -889,7 +889,7 @@ PX.bank2 = {
  sh09: [
   { t:'mcq', c:'Energy of a photon', lv:'recall', m:1,
     q:'Which equation gives the energy of an emitted photon?',
-    o:['E = h \u00d7 f','E = m \u00d7 c','E = h \u00f7 f','E = f \u00f7 h'], a:0,
+    o:['E = h \u00f7 f', 'E = h \u00d7 f', 'E = f \u00f7 h', 'E = m \u00d7 c'], a:1,
     x:'The photon energy equals Planck\u2019s constant times the frequency: E = h \u00d7 f, which equals the gap between the excited and ground states.' },
   { t:'short', c:'Why colours differ', lv:'application', m:2, cw:'Explain',
     q:'Explain why different metal ions give different flame colours.',
@@ -915,7 +915,7 @@ PX.bank2 = {
  sh10: [
   { t:'mcq', c:'Superabsorbent polymers', lv:'recall', m:1,
     q:'What kind of structure lets a superabsorbent polymer hold so much water?',
-    o:['A cross-linked polymer network with charged groups','A simple straight-chain plastic','A crystalline salt','A metal lattice'], a:0,
+    o:['A metal lattice', 'A simple straight-chain plastic', 'A cross-linked polymer network with charged groups', 'A crystalline salt'], a:2,
     x:'The network is lightly cross-linked and carries charged carboxylate groups, so water is drawn in by osmosis and held in the mesh.' },
   { t:'short', c:'Why the gel holds water', lv:'application', m:2, cw:'Explain',
     q:'Explain why the powder absorbs water but does not dissolve.',
@@ -941,7 +941,7 @@ PX.bank2 = {
  sh11: [
   { t:'mcq', c:'Oscillating reactions', lv:'recall', m:1,
     q:'What is special about the Briggs-Rauscher reaction?',
-    o:['The colour changes back and forth as the reaction oscillates','It produces a single flash of light','It never reaches equilibrium','It only works in the dark'], a:0,
+    o:['It produces a single flash of light', 'It never reaches equilibrium', 'It only works in the dark', 'The colour changes back and forth as the reaction oscillates'], a:3,
     x:'The mixture switches between iodine-rich and iodine-poor states, so the colour cycles between colourless, amber and dark blue.' },
   { t:'short', c:'Why the colours alternate', lv:'application', m:2, cw:'Explain',
     q:'Explain why the colour of the mixture alternates.',
@@ -967,7 +967,7 @@ PX.bank2 = {
  sh12: [
   { t:'mcq', c:'Carbonate hydrolysis', lv:'recall', m:1,
     q:'Why is a sodium carbonate solution alkaline?',
-    o:['The carbonate ion reacts with water to produce hydroxide ions','It contains sodium hydroxide','It reacts with carbon dioxide to form an acid','It contains free hydrogen ions'], a:0,
+    o:['It reacts with carbon dioxide to form an acid', 'It contains sodium hydroxide', 'It contains free hydrogen ions', 'The carbonate ion reacts with water to produce hydroxide ions'], a:3,
     x:'CO\u2083\u00b2\u207b + H\u2082O \u21cc HCO\u2083\u207b + OH\u207b, so hydroxide ions are produced and the solution is alkaline.' },
   { t:'short', c:'The colour change', lv:'application', m:2, cw:'Explain',
     q:'Explain why adding a carbonate solution turns phenolphthalein pink, and why the colour later fades.',
@@ -993,7 +993,7 @@ PX.bank2 = {
  sh13: [
   { t:'mcq', c:'The cycle of inquiry', lv:'recall', m:1,
     q:'Which order describes scientific inquiry in this lecture?',
-    o:['question \u2192 prediction \u2192 observation \u2192 explanation','observation \u2192 question \u2192 prediction \u2192 explanation','prediction \u2192 question \u2192 explanation \u2192 observation','explanation \u2192 observation \u2192 question \u2192 prediction'], a:0,
+    o:['question \u2192 prediction \u2192 observation \u2192 explanation', 'observation \u2192 question \u2192 prediction \u2192 explanation', 'prediction \u2192 question \u2192 explanation \u2192 observation', 'explanation \u2192 observation \u2192 question \u2192 prediction'], a:0,
     x:'The cycle begins with a question, then a prediction, then an observation, and finally an explanation that can be tested again.' },
   { t:'short', c:'Why demonstrations teach', lv:'application', m:2, cw:'Explain',
     q:'Explain why a demonstration can teach more than a description of the same reaction.',
