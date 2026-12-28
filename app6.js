@@ -51,8 +51,12 @@
       if(hitAll) out.push({ it:it, score:score });
     });
     out.sort(function(a,b){ return b.score-a.score; });
-    var seen={}, uniq=[];
-    out.forEach(function(x){ var key=x.it.k+'|'+x.it.id+'|'+x.it.label; if(seen[key]) return; seen[key]=1; uniq.push(x.it); });
+    var seen={}, seenId={}, uniq=[];
+    out.forEach(function(x){
+      var it=x.it;
+      if(it.k==='lecture'||it.k==='think'||it.k==='unit'){ if(seenId[it.id]) return; seenId[it.id]=1; }
+      var key=it.k+'|'+it.id+'|'+it.label; if(seen[key]) return; seen[key]=1; uniq.push(it);
+    });
     return uniq.slice(0,40);
   }
 
