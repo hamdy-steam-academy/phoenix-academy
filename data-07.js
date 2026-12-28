@@ -1,4 +1,28 @@
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['cm12'] = {
+  id:'cm12', n:'M12', mins:11,
+  t:{ en:"MIT 5.111: Ionic Bonds", ar:"MIT 5.111: \u0627\u0644\u0631\u0648\u0627\u0628\u0637 \u0627\u0644\u0634\u0627\u0631\u062f\u064a\u0629" },
+  yt:'https://www.youtube.com/watch?v=e75Vi6ZXHrg',
+  s:{
+    en:[{ h:"Transfer rather than sharing", p:"When the electronegativity difference is large, an electron moves from one atom to another. The result is a positive and a negative ion held together by electrostatic attraction." },
+      { h:"Lattices, not molecules", p:"Ionic compounds form extended lattices in which each ion is surrounded by ions of the opposite charge. There is no single molecule to point at, which is why their formulas give ratios rather than molecule sizes." },
+      { h:"Why they behave as they do", p:"The strong lattice makes ionic solids hard and high melting, and it is why they do not conduct as solids. Once melted or dissolved, the ions are free to move and the material conducts." }],
+    ar:[{ h:"\u0646\u0642\u0644 \u0628\u062f\u0644 \u0645\u0634\u0627\u0631\u0643\u0629", p:"\u0644\u0645\u0627 \u0641\u0631\u0642 \u0627\u0644\u0643\u0647\u0631\u0648\u0633\u0644\u0628\u064a\u0629 \u064a\u0628\u0642\u0649 \u0643\u0628\u064a\u0631\u060c \u0625\u0644\u0643\u062a\u0631\u0648\u0646 \u0628\u064a\u0646\u062a\u0642\u0644 \u0645\u0646 \u0630\u0631\u0629 \u0644\u0630\u0631\u0629. \u0648\u0627\u0644\u0646\u062a\u064a\u062c\u0629 \u0623\u064a\u0648\u0646 \u0645\u0648\u062c\u0628 \u0648\u0623\u064a\u0648\u0646 \u0633\u0627\u0644\u0628 \u0645\u062a\u0645\u0633\u0643\u064a\u0646 \u0628\u062c\u0630\u0628 \u0643\u0647\u0631\u0648\u0633\u062a\u0627\u062a\u064a\u0643\u064a." },
+      { h:"\u0634\u0628\u0643\u0627\u062a \u0645\u0634 \u062c\u0632\u064a\u0626\u0627\u062a", p:"\u0627\u0644\u0645\u0631\u0643\u0628\u0627\u062a \u0627\u0644\u0623\u064a\u0648\u0646\u064a\u0629 \u0628\u062a\u0643\u0648\u0651\u0646 \u0634\u0628\u0643\u0627\u062a \u0645\u0645\u062a\u062f\u0629 \u0643\u0644 \u0623\u064a\u0648\u0646 \u0641\u064a\u0647\u0627 \u0645\u062d\u0627\u0637 \u0628\u0623\u064a\u0648\u0646\u0627\u062a \u0628\u0627\u0644\u0634\u062d\u0646\u0629 \u0627\u0644\u0645\u0639\u0627\u0643\u0633\u0629. \u0648\u0645\u0641\u064a\u0634 \u062c\u0632\u064a\u0621 \u0648\u0627\u062d\u062f \u0646\u0642\u062f\u0631 \u0646\u0634\u0627\u0648\u0631 \u0639\u0644\u064a\u0647\u060c \u0648\u0639\u0634\u0627\u0646 \u0643\u062f\u0647 \u0635\u064a\u063a\u062a\u0647\u0627 \u0628\u062a\u062f\u064a \u0646\u0633\u0628 \u0645\u0634 \u0623\u062d\u062c\u0627\u0645 \u062c\u0632\u064a\u0626\u0627\u062a." },
+      { h:"\u0644\u064a\u0647 \u0628\u062a\u062a\u0635\u0631\u0641 \u0643\u062f\u0647", p:"\u0627\u0644\u0634\u0628\u0643\u0629 \u0627\u0644\u0642\u0648\u064a\u0629 \u0628\u062a\u062e\u0644\u064a \u0627\u0644\u0623\u064a\u0648\u0646\u064a \u0635\u0644\u0628 \u0648\u0627\u0646\u0635\u0647\u0627\u0631\u0647 \u0639\u0627\u0644\u064a\u060c \u0648\u0639\u0634\u0627\u0646 \u0643\u062f\u0647 \u0645\u0634 \u0628\u064a\u0648\u0635\u0644 \u0627\u0644\u0643\u0647\u0631\u0628\u0627\u0621 \u0648\u0647\u0648 \u0635\u0644\u0628. \u0648\u0628\u0645\u062c\u0631\u062f \u0645\u0627 \u064a\u0646\u0635\u0647\u0631 \u0623\u0648 \u064a\u062f\u0648\u0628\u060c \u0627\u0644\u0623\u064a\u0648\u0646\u0627\u062a \u0628\u062a\u0628\u0642\u0649 \u062d\u0631\u0629 \u0627\u0644\u062d\u0631\u0643\u0629 \u0648\u0627\u0644\u0645\u0627\u062f\u0629 \u0628\u062a\u0648\u0635\u0644." }]
+  },
+  defs:[{ t:"Ionic bond", ar:"\u0631\u0627\u0628\u0637\u0629 \u0634\u0627\u0631\u062f\u064a\u0629", en:"Electrostatic attraction between oppositely charged ions." },
+    { t:"Lattice energy", ar:"\u0637\u0627\u0642\u0629 \u0627\u0644\u0634\u0628\u0643\u0629", en:"Energy released when ions form a lattice from the gas phase." },
+    { t:"Formula unit", ar:"\u0648\u062d\u062f\u0629 \u0635\u064a\u063a\u0629", en:"The simplest ratio of ions in an ionic compound." },
+    { t:"Electrolyte", ar:"\u0643\u0647\u0631\u0644", en:"A substance whose melt or solution conducts because of free ions." }],
+  eqs:[{ f:"large electronegativity difference -> ionic", note:{ ar:"\u0641\u0631\u0642 \u0643\u0647\u0631\u0648\u0633\u0644\u0628\u064a\u0629 \u0643\u0628\u064a\u0631 = \u0631\u0627\u0628\u0637\u0629 \u0634\u0627\u0631\u062f\u064a\u0629." } },
+    { f:"lattice energy up -> melting point up", note:{ ar:"\u0637\u0627\u0642\u0629 \u0634\u0628\u0643\u0629 \u0623\u0639\u0644\u0649 = \u0627\u0646\u0635\u0647\u0627\u0631 \u0623\u0639\u0644\u0649." } }],
+  pr:[{ q:"An ionic bond forms when:", o:["electrons are transferred between atoms", "electrons are shared equally", "nuclei fuse", "nothing happens"], a:0, x:"Transfer of electrons." },
+    { q:"Ionic solids do not conduct because:", o:["ions are fixed in the lattice", "they have no charge", "they are metals", "they contain no electrons"], a:0, x:"Ions cannot move." },
+    { q:"The formula of an ionic compound gives:", o:["the ratio of ions", "the size of one molecule", "the number of protons", "the colour"], a:0, x:"A ratio, not a molecule." }]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
 PX.lectures['cm13'] = {
   id:'cm13', n:'M13', mins:11,
   t:{ en:"MIT 5.111: Polar Covalent Bonds and VSEPR", ar:"MIT 5.111: \u0627\u0644\u0631\u0648\u0627\u0628\u0637 \u0627\u0644\u0642\u0637\u0628\u064a\u0629 \u0648\u0646\u0638\u0631\u064a\u0629 VSEPR" },
@@ -476,28 +500,4 @@ PX.lectures['cm32'] = {
   pr:[{ q:"A nuclear reaction changes:", o:["the nucleus", "only electrons", "only bonds", "nothing"], a:0, x:"It changes the nucleus." },
     { q:"You may read a rate law from the equation only for:", o:["an elementary step", "any reaction", "catalysed reactions", "reversible reactions"], a:0, x:"Only elementary steps." },
     { q:"Radioactive decay is:", o:["first order", "zero order", "second order", "not a reaction"], a:0, x:"First order decay." }]
-};
-
-window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
-PX.lectures['cm33'] = {
-  id:'cm33', n:'M33', mins:11,
-  t:{ en:"MIT 5.111: Reaction Mechanisms", ar:"MIT 5.111: \u0622\u0644\u064a\u0629 \u0627\u0644\u062a\u0641\u0627\u0639\u0644" },
-  yt:'https://www.youtube.com/watch?v=OTDLE9uxQZI',
-  s:{
-    en:[{ h:"Evidence for a mechanism", p:"A proposed mechanism has to account for the observed rate law, the products formed and any intermediates detected. If a mechanism predicts a rate law the data contradict, the mechanism is wrong however plausible it sounds." },
-      { h:"Catalysis in a mechanism", p:"A catalyst opens a new path with a lower barrier. It appears in the mechanism, is regenerated at the end, and does not change the equilibrium position, only how fast it is reached." },
-      { h:"Chain reactions", p:"Some mechanisms propagate through radicals: an initiation step creates them, propagation steps consume and recreate them, and termination steps remove them. The overall rate can depend sharply on trace amounts, which is why inhibitors matter." }],
-    ar:[{ h:"\u0627\u0644\u0623\u062f\u0644\u0629 \u0639\u0644\u0649 \u0627\u0644\u0622\u0644\u064a\u0629", p:"\u0627\u0644\u0622\u0644\u064a\u0629 \u0627\u0644\u0645\u0642\u062a\u0631\u062d\u0629 \u0644\u0627\u0632\u0645 \u062a\u0641\u0633\u0651\u0631 \u0642\u0627\u0646\u0648\u0646 \u0627\u0644\u0633\u0631\u0639\u0629 \u0627\u0644\u0645\u0644\u0627\u062d\u0638 \u0648\u0627\u0644\u0646\u0648\u0627\u062a\u062c \u0648\u0623\u064a \u0648\u0633\u0627\u0626\u0637 \u0627\u062a\u0643\u0634\u0641\u062a. \u0648\u0644\u0648 \u0622\u0644\u064a\u0629 \u0628\u062a\u062a\u0648\u0642\u0639 \u0642\u0627\u0646\u0648\u0646 \u0633\u0631\u0639\u0629 \u0627\u0644\u0628\u064a\u0627\u0646\u0627\u062a \u0628\u062a\u062e\u0627\u0644\u0641\u0647\u060c \u0641\u0627\u0644\u0622\u0644\u064a\u0629 \u063a\u0644\u0637 \u0645\u0647\u0645\u0627 \u0643\u0627\u0646\u062a \u0645\u0639\u0642\u0648\u0644\u0629." },
-      { h:"\u0627\u0644\u062d\u0641\u0632 \u0641\u064a \u0627\u0644\u0622\u0644\u064a\u0629", p:"\u0627\u0644\u062d\u0641\u0627\u0632 \u0628\u064a\u0641\u062a\u062d \u0645\u0633\u0627\u0631 \u062c\u062f\u064a\u062f \u0628\u062d\u0627\u062c\u0632 \u0623\u0642\u0644. \u0628\u064a\u0638\u0647\u0631 \u0641\u064a \u0627\u0644\u0622\u0644\u064a\u0629\u060c \u0648\u0628\u064a\u062a\u0631\u062c\u0639 \u0641\u064a \u0627\u0644\u0622\u062e\u0631\u060c \u0648\u0645\u0634 \u0628\u064a\u063a\u064a\u0651\u0631 \u0645\u0648\u0636\u0639 \u0627\u0644\u062a\u0648\u0627\u0632\u0646\u060c \u0628\u0633 \u0627\u0644\u0633\u0631\u0639\u0629 \u0627\u0644\u0644\u064a \u0628\u0646\u0648\u0635\u0644 \u0628\u064a\u0647\u0627 \u0644\u064a\u0647." },
-      { h:"\u062a\u0641\u0627\u0639\u0644\u0627\u062a \u0627\u0644\u0633\u0644\u0633\u0644\u0629", p:"\u0628\u0639\u0636 \u0627\u0644\u0622\u0644\u064a\u0627\u062a \u0628\u062a\u0646\u062a\u0634\u0631 \u0628\u0627\u0644\u062c\u0630\u0648\u0631: \u062e\u0637\u0648\u0629 \u0628\u062f\u0621 \u0628\u062a\u0643\u0648\u0651\u0646\u0647\u0627\u060c \u0648\u062e\u0637\u0648\u0627\u062a \u0627\u0646\u062a\u0634\u0627\u0631 \u0628\u062a\u0633\u062a\u0647\u0644\u0643\u0647\u0627 \u0648\u062a\u0631\u062c\u0639 \u062a\u0643\u0648\u0651\u0646\u0647\u0627\u060c \u0648\u062e\u0637\u0648\u0627\u062a \u0625\u0646\u0647\u0627\u0621 \u0628\u062a\u0634\u064a\u0644\u0647\u0627. \u0648\u0627\u0644\u0633\u0631\u0639\u0629 \u0627\u0644\u0643\u0644\u064a\u0629 \u0645\u0645\u0643\u0646 \u062a\u0639\u062a\u0645\u062f \u0628\u0634\u062f\u0629 \u0639\u0644\u0649 \u0643\u0645\u064a\u0627\u062a \u0636\u0626\u064a\u0644\u0629\u060c \u0648\u0639\u0634\u0627\u0646 \u0643\u062f\u0647 \u0627\u0644\u0645\u062b\u0628\u0637\u0627\u062a \u0645\u0647\u0645\u0629." }]
-  },
-  defs:[{ t:"Mechanism", ar:"\u0622\u0644\u064a\u0629", en:"A sequence of elementary steps consistent with the rate law and products." },
-    { t:"Chain reaction", ar:"\u062a\u0641\u0627\u0639\u0644 \u0633\u0644\u0633\u0644\u0629", en:"A mechanism propagated by radicals through initiation, propagation and termination." },
-    { t:"Inhibitor", ar:"\u0645\u062b\u0628\u0637", en:"A species that slows a reaction, often by removing radicals." },
-    { t:"Catalyst", ar:"\u062d\u0641\u0627\u0632", en:"A species that opens a lower-barrier path and is regenerated." }],
-  eqs:[{ f:"mechanism must predict the observed rate law", note:{ ar:"\u0627\u0644\u0622\u0644\u064a\u0629 \u0644\u0627\u0632\u0645 \u062a\u062a\u0648\u0642\u0639 \u0642\u0627\u0646\u0648\u0646 \u0627\u0644\u0633\u0631\u0639\u0629 \u0627\u0644\u0645\u0644\u0627\u062d\u0638." } },
-    { f:"catalyst lowers barrier, not equilibrium position", note:{ ar:"\u0627\u0644\u062d\u0641\u0627\u0632 \u0628\u064a\u0642\u0644\u0644 \u0627\u0644\u062d\u0627\u062c\u0632 \u0645\u0634 \u0628\u064a\u063a\u064a\u0651\u0631 \u0645\u0648\u0636\u0639 \u0627\u0644\u062a\u0648\u0627\u0632\u0646." } }],
-  pr:[{ q:"A proposed mechanism must be consistent with:", o:["the observed rate law and products", "only the overall equation", "the colour of the mixture", "the container size"], a:0, x:"Rate law and products." },
-    { q:"A catalyst changes:", o:["the rate, not the equilibrium position", "the equilibrium position only", "the enthalpy", "the mass"], a:0, x:"Rate only." },
-    { q:"An inhibitor usually works by:", o:["removing radicals", "raising temperature", "adding product", "changing volume"], a:0, x:"It removes chain carriers." }]
 };
