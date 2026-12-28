@@ -137,7 +137,7 @@
       var started=dn>0;
       h+='<section class="card subcard accent-'+esc(s.id)+(s.soon?' soon':'')+'">';
       var si=(P.subjectImgs&&P.subjectImgs[s.id])||null, sc=si&&P.imgcredits?P.imgcredits[si]:null;
-      if(si&&sc){ h+='<figure class="subphoto"><img src="img/'+esc(si)+'.webp" width="'+sc.w+'" height="'+sc.h+'" loading="lazy" alt=""><figcaption>'+esc(sc.title)+' \u00b7 '+esc(sc.author)+' \u00b7 '+esc(sc.license)+'</figcaption></figure>'; }
+      if(si&&sc){ h+='<figure class="subphoto"><img src="img/'+esc(si)+'.webp" width="'+sc.w+'" height="'+sc.h+'" loading="lazy" alt="" title="'+esc(sc.title+' \u00b7 '+sc.author+' \u00b7 '+sc.license)+'"><span class="pcred" title="'+esc(sc.author+' \u00b7 '+sc.license)+'">\u24d8</span></figure>'; }
       h+='<div class="row"><div class="glyph">'+s.glyph+'</div><div class="grow"><div class="ltr sname">'+esc(s.name.en)+'</div><div class="small muted">'+esc(s.name.ar)+' \u00b7 '+n+' \u0645\u062d\u0627\u0636\u0631\u0629</div></div>';
       h+='<div class="pill">'+pc+'%</div></div>';
       h+='<p class="small muted clamp2">'+esc(s.desc.ar)+'</p>';
