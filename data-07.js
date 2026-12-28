@@ -1,4 +1,28 @@
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['cm29'] = {
+  id:'cm29', n:'M29', mins:11,
+  t:{ en:"MIT 5.111: Metals in Biology", ar:"MIT 5.111: \u0627\u0644\u0645\u0639\u0627\u062f\u0646 \u0641\u064a \u0627\u0644\u0628\u064a\u0648\u0644\u0648\u062c\u064a\u0627" },
+  yt:'https://www.youtube.com/watch?v=baMnHrkpSB0',
+  s:{
+    en:[{ h:"Why biology needs metals", p:"Metal ions carry charge, hold and release electrons, and bind molecules in precise orientations. That makes them useful where a protein needs to do something an organic group cannot, such as split water or carry oxygen." },
+      { h:"Two common roles", p:"Iron in haemoglobin binds oxygen reversibly because the metal can change oxidation state slightly without falling apart. Zinc in many enzymes does not change oxidation state at all; it polarises a bond and makes a reaction easier." },
+      { h:"Control matters", p:"Free metal ions are dangerous because they catalyse unwanted reactions. Cells therefore keep them bound to proteins and regulate uptake tightly, which is why metal deficiency and metal overload are both harmful." }],
+    ar:[{ h:"\u0644\u064a\u0647 \u0627\u0644\u0628\u064a\u0648\u0644\u0648\u062c\u064a\u0627 \u0645\u062d\u062a\u0627\u062c\u0629 \u0645\u0639\u0627\u062f\u0646", p:"\u0623\u064a\u0648\u0646\u0627\u062a \u0627\u0644\u0645\u0639\u0627\u062f\u0646 \u0628\u062a\u062d\u0645\u0644 \u0634\u062d\u0646\u0629\u060c \u0648\u0628\u062a\u0627\u062e\u062f \u0648\u062a\u0633\u064a\u0628 \u0625\u0644\u0643\u062a\u0631\u0648\u0646\u0627\u062a\u060c \u0648\u0628\u062a\u0631\u0628\u0637 \u062c\u0632\u064a\u0626\u0627\u062a \u0628\u0627\u062a\u062c\u0627\u0647\u0627\u062a \u062f\u0642\u064a\u0642\u0629. \u0648\u062f\u0647 \u0628\u064a\u062e\u0644\u064a\u0647\u0627 \u0645\u0641\u064a\u062f\u0629 \u0644\u0645\u0627 \u0628\u0631\u0648\u062a\u064a\u0646 \u0645\u062d\u062a\u0627\u062c \u064a\u0639\u0645\u0644 \u062d\u0627\u062c\u0629 \u0645\u062c\u0645\u0648\u0639\u0629 \u0639\u0636\u0648\u064a\u0629 \u0645\u0634 \u0642\u0627\u062f\u0631\u0629 \u0639\u0644\u064a\u0647\u0627\u060c \u0632\u064a \u062a\u0641\u0643\u064a\u0643 \u0627\u0644\u0645\u0627\u0621 \u0623\u0648 \u062d\u0645\u0644 \u0627\u0644\u0623\u0643\u0633\u062c\u064a\u0646." },
+      { h:"\u062f\u0648\u0631\u064a\u0646 \u0634\u0627\u0626\u0639\u064a\u0646", p:"\u0627\u0644\u062d\u062f\u064a\u062f \u0641\u064a \u0627\u0644\u0647\u064a\u0645\u0648\u062c\u0644\u0648\u0628\u064a\u0646 \u0628\u064a\u0631\u0628\u0637 \u0627\u0644\u0623\u0643\u0633\u062c\u064a\u0646 \u0628\u0634\u0643\u0644 \u0639\u0643\u0633\u064a \u0644\u0623\u0646 \u0627\u0644\u0645\u0639\u062f\u0646 \u064a\u0642\u062f\u0631 \u064a\u063a\u064a\u0651\u0631 \u0631\u0642\u0645 \u0623\u0643\u0633\u062f\u062a\u0647 \u0634\u0648\u064a\u0629 \u0645\u0646 \u063a\u064a\u0631 \u0645\u0627 \u064a\u062a\u0641\u0643\u0643. \u0648\u0627\u0644\u0632\u0646\u0643 \u0641\u064a \u0625\u0646\u0632\u064a\u0645\u0627\u062a \u0643\u062a\u064a\u0631 \u0645\u0634 \u0628\u064a\u063a\u064a\u0651\u0631 \u0631\u0642\u0645 \u0623\u0643\u0633\u062f\u062a\u0647 \u062e\u0627\u0644\u0635\u061b \u0647\u0648 \u0628\u064a\u0633\u062a\u0642\u0637\u0628 \u0631\u0627\u0628\u0637\u0629 \u0648\u064a\u0633\u0647\u0651\u0644 \u0627\u0644\u062a\u0641\u0627\u0639\u0644." },
+      { h:"\u0627\u0644\u062a\u062d\u0643\u0645 \u0645\u0647\u0645", p:"\u0623\u064a\u0648\u0646\u0627\u062a \u0627\u0644\u0645\u0639\u0627\u062f\u0646 \u0627\u0644\u062d\u0631\u0629 \u062e\u0637\u064a\u0631\u0629 \u0644\u0623\u0646\u0647\u0627 \u0628\u062a\u062d\u0641\u0651\u0632 \u062a\u0641\u0627\u0639\u0644\u0627\u062a \u063a\u064a\u0631 \u0645\u0631\u063a\u0648\u0628\u0629. \u0639\u0634\u0627\u0646 \u0643\u062f\u0647 \u0627\u0644\u062e\u0644\u0627\u064a\u0627 \u0628\u062a\u062d\u062a\u0641\u0638 \u0628\u064a\u0647\u0627 \u0645\u0631\u062a\u0628\u0637\u0629 \u0628\u0627\u0644\u0628\u0631\u0648\u062a\u064a\u0646\u0627\u062a \u0648\u0628\u062a\u0646\u0638\u0651\u0645 \u0627\u0645\u062a\u0635\u0627\u0635\u0647\u0627 \u0628\u062f\u0642\u0629\u060c \u0648\u0639\u0634\u0627\u0646 \u0643\u062f\u0647 \u0646\u0642\u0635 \u0627\u0644\u0645\u0639\u062f\u0646 \u0648\u0632\u064a\u0627\u062f\u062a\u0647 \u0627\u0644\u0627\u062a\u0646\u064a\u0646 \u0645\u0636\u0631\u064a\u0646." }]
+  },
+  defs:[{ t:"Metalloprotein", ar:"\u0628\u0631\u0648\u062a\u064a\u0646 \u0645\u0639\u062f\u0646\u064a", en:"A protein containing a bound metal ion essential to its function." },
+    { t:"Cofactor", ar:"\u0639\u0627\u0645\u0644 \u0645\u0633\u0627\u0639\u062f", en:"A non-protein species a protein needs to work." },
+    { t:"Haem", ar:"\u0647\u064a\u0645", en:"The iron-containing group that binds oxygen in haemoglobin." },
+    { t:"Metal homeostasis", ar:"\u0627\u062a\u0632\u0627\u0646 \u0627\u0644\u0645\u0639\u0627\u062f\u0646", en:"The control that keeps metal ion concentrations in a safe range." }],
+  eqs:[{ f:"metal centre -> electron transfer or polarisation", note:{ ar:"\u0645\u0631\u0643\u0632 \u0645\u0639\u062f\u0646\u064a = \u0646\u0642\u0644 \u0625\u0644\u0643\u062a\u0631\u0648\u0646\u0627\u062a \u0623\u0648 \u0627\u0633\u062a\u0642\u0637\u0627\u0628." } },
+    { f:"free metal ions -> unwanted catalysis", note:{ ar:"\u0623\u064a\u0648\u0646\u0627\u062a \u062d\u0631\u0629 = \u062d\u0641\u0632 \u063a\u064a\u0631 \u0645\u0631\u063a\u0648\u0628." } }],
+  pr:[{ q:"Iron in haemoglobin works because it can:", o:["bind oxygen reversibly", "dissolve in water", "form ionic bonds with water", "change colour only"], a:0, x:"Reversible oxygen binding." },
+    { q:"Zinc in enzymes usually:", o:["polarises a bond without changing oxidation state", "carries oxygen", "absorbs light", "stores energy"], a:0, x:"Zinc acts as a Lewis acid." },
+    { q:"Cells keep metal ions bound because free ions:", o:["catalyse unwanted reactions", "are too small", "cannot dissolve", "are neutral"], a:0, x:"Free ions are dangerous." }]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
 PX.lectures['cm30'] = {
   id:'cm30', n:'M30', mins:11,
   t:{ en:"MIT 5.111: Mechanism and Stoichiometry", ar:"MIT 5.111: \u0627\u0644\u0622\u0644\u064a\u0629 \u0648\u0627\u0644\u0646\u0633\u0628 \u0627\u0644\u062a\u0641\u0627\u0639\u0644\u064a\u0629" },
@@ -451,47 +475,5 @@ PX.lectures['l03'] = {
     { q:'Which division is impossible?', o:['0 \u00f7 5','5 \u00f7 0','0 \u00f7 0.5','5 \u00f7 1'], a:1, x:'Division by zero is undefined; 0 \u00f7 5 is simply 0.' },
     { q:'A box holds 12 pens. How many boxes for 80 pens?', o:['6 boxes with 8 left','7 boxes with 4 left','7 boxes with 8 left','8 boxes'], a:1, x:'80 = 12 \u00d7 6 + 8, so 6 full boxes and 8 left over, needing a 7th box: 7 boxes with 4 spare places.' },
     { q:'What is 9 \u00d7 0 + 4?', o:['4','0','13','36'], a:0, x:'9 \u00d7 0 = 0, then 0 + 4 = 4. Multiplication happens before addition.' }
-  ]
-};
-
-window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
-PX.lectures['l04'] = {
-  id:'l04', n:4, mins:13,
-  t:{ en:'Understanding Fractions: Proper, Improper and Mixed', ar:'\u0641\u0647\u0645 \u0627\u0644\u0643\u0633\u0648\u0631: \u0627\u0644\u0635\u062d\u064a\u062d\u0629 \u0648\u063a\u064a\u0631 \u0627\u0644\u0635\u062d\u064a\u062d\u0629 \u0648\u0627\u0644\u0645\u062e\u062a\u0644\u0637\u0629' },
-  yt:'https://www.youtube.com/watch?v=qyW2mWvvtZ8',
-  s:{
-    en:[
-      { h:'A fraction is a division and a part', p:'3/4 means three of four equal parts, and it also means 3 \u00f7 4 = 0.75. The bottom number (denominator) says how many equal parts the whole is cut into; the top number (numerator) says how many you have.' },
-      { h:'Proper, improper, mixed', p:'In a proper fraction the numerator is smaller than the denominator, so the value is less than 1: 3/4. In an improper fraction the numerator is larger than or equal to the denominator: 7/4 or 4/4, so the value is one whole or more. A mixed number writes that as a whole plus a fraction: 1\u00be.' },
-      { h:'Converting between them', p:'To turn 2\u2157 into a fraction, multiply the whole by the denominator and add the numerator: (2 \u00d7 5 + 3)/5 = 13/5. To go back, divide: 13 \u00f7 5 = 2 remainder 3, so 2\u2157.' },
-      { h:'Equivalent fractions', p:'Multiplying or dividing top and bottom by the same number does not change the value: 3/4 = 6/8 = 9/12. That is why you can simplify 6/8 to 3/4 and why fractions with different denominators can be compared once they share one.' }
-    ],
-    ar:[
-      { h:'\u0627\u0644\u0643\u0633\u0631 \u0642\u0633\u0645\u0629 \u0648\u062c\u0632\u0621', p:'\u0663/\u0664 \u0645\u0639\u0646\u0627\u0647\u0627 \u062b\u0644\u0627\u062b\u0629 \u0645\u0646 \u0623\u0631\u0628\u0639\u0629 \u0623\u062c\u0632\u0627\u0621 \u0645\u062a\u0633\u0627\u0648\u064a\u0629\u060c \u0648\u0645\u0639\u0646\u0627\u0647\u0627 \u0643\u0645\u0627\u0646 \u0663 \u00f7 \u0664 = \u0660\u066b\u0667\u0665. \u0627\u0644\u0631\u0642\u0645 \u0627\u0644\u0644\u064a \u062a\u062d\u062a (\u0627\u0644\u0645\u0642\u0627\u0645) \u0628\u064a\u0642\u0648\u0644 \u0627\u0644\u0643\u0644 \u0627\u062a\u0642\u0633\u0645 \u0644\u0643\u0627\u0645 \u062c\u0632\u0621\u060c \u0648\u0627\u0644\u0644\u064a \u0641\u0648\u0642 (\u0627\u0644\u0628\u0633\u0637) \u0628\u064a\u0642\u0648\u0644 \u0639\u0646\u062f\u0643 \u0643\u0627\u0645 \u062c\u0632\u0621.' },
-      { h:'\u0635\u062d\u064a\u062d\u060c \u063a\u064a\u0631 \u062d\u0642\u064a\u0642\u064a\u060c \u0645\u062e\u062a\u0644\u0637', p:'\u0641\u064a \u0627\u0644\u0643\u0633\u0631 \u0627\u0644\u0635\u062d\u064a\u062d \u0627\u0644\u0628\u0633\u0637 \u0623\u0635\u063a\u0631 \u0645\u0646 \u0627\u0644\u0645\u0642\u0627\u0645\u060c \u0641\u0627\u0644\u0642\u064a\u0645\u0629 \u0623\u0642\u0644 \u0645\u0646 \u0661: \u0663/\u0664. \u0641\u064a \u063a\u064a\u0631 \u0627\u0644\u0635\u062d\u064a\u062d \u0627\u0644\u0628\u0633\u0637 \u0623\u0643\u0628\u0631: \u0667/\u0664\u060c \u0648\u0647\u064a \u0623\u0643\u0628\u0631 \u0645\u0646 \u0648\u0627\u062d\u062f \u0635\u062d\u064a\u062d. \u0648\u0627\u0644\u0639\u062f\u062f \u0627\u0644\u0645\u062e\u062a\u0644\u0637 \u0628\u064a\u0643\u062a\u0628\u0647\u0627 \u0643\u0648\u062d\u062f\u0629 \u0635\u062d\u064a\u062d\u0629 + \u0643\u0633\u0631: \u0661\u00be.' },
-      { h:'\u0627\u0644\u062a\u062d\u0648\u064a\u0644 \u0628\u064a\u0646\u0647\u0645', p:'\u0644\u062a\u062d\u0648\u064a\u0644 \u0662\u2157 \u0644\u0643\u0633\u0631: \u0627\u0636\u0631\u0628 \u0627\u0644\u0635\u062d\u064a\u062d \u0641\u064a \u0627\u0644\u0645\u0642\u0627\u0645 \u0648\u0627\u062c\u0645\u0639 \u0627\u0644\u0628\u0633\u0637: (\u0662 \u00d7 \u0665 + \u0663)/\u0665 = \u0661\u0663/\u0665. \u0648\u0644\u0644\u0631\u062c\u0648\u0639\u060c \u0627\u0642\u0633\u0645: \u0661\u0663 \u00f7 \u0665 = \u0662 \u0648\u0627\u0644\u0628\u0627\u0642\u064a \u0663\u060c \u0641\u064a\u0628\u0642\u0649 \u0662\u2157.' },
-      { h:'\u0627\u0644\u0643\u0633\u0648\u0631 \u0627\u0644\u0645\u062a\u0643\u0627\u0641\u0626\u0629', p:'\u0636\u0631\u0628 \u0623\u0648 \u0642\u0633\u0645\u0629 \u0627\u0644\u0628\u0633\u0637 \u0648\u0627\u0644\u0645\u0642\u0627\u0645 \u0639\u0644\u0649 \u0646\u0641\u0633 \u0627\u0644\u0639\u062f\u062f \u0645\u0628\u064a\u063a\u064a\u0651\u0631\u0634 \u0627\u0644\u0642\u064a\u0645\u0629: \u0663/\u0664 = \u0666/\u0668 = \u0669/\u0661\u0662. \u0648\u0639\u0634\u0627\u0646 \u0643\u062f\u0647 \u062a\u0642\u062f\u0631 \u062a\u0628\u0633\u0651\u0637 \u0666/\u0668 \u0644\u0640 \u0663/\u0664\u060c \u0648\u062a\u0642\u0627\u0631\u0646 \u0643\u0633\u0648\u0631 \u0628\u0645\u0642\u0627\u0645\u0627\u062a \u0645\u062e\u062a\u0644\u0641\u0629 \u0628\u0639\u062f \u0645\u0627 \u062a\u0648\u062d\u0651\u062f\u0647\u0627.' }
-    ]
-  },
-  defs:[
-    { t:'Numerator', en:'The top number: how many parts you have.', ar:'\u0627\u0644\u0628\u0633\u0637: \u0639\u062f\u062f \u0627\u0644\u0623\u062c\u0632\u0627\u0621 \u0627\u0644\u0644\u064a \u0639\u0646\u062f\u0643.' },
-    { t:'Denominator', en:'The bottom number: how many equal parts the whole is divided into.', ar:'\u0627\u0644\u0645\u0642\u0627\u0645: \u0639\u062f\u062f \u0627\u0644\u0623\u062c\u0632\u0627\u0621 \u0627\u0644\u0645\u062a\u0633\u0627\u0648\u064a\u0629 \u0627\u0644\u0644\u064a \u0627\u062a\u0642\u0633\u0645 \u0644\u064a\u0647\u0627 \u0627\u0644\u0643\u0644.' },
-    { t:'Proper fraction', en:'Numerator smaller than denominator; value below 1.', ar:'\u0627\u0644\u0628\u0633\u0637 \u0623\u0635\u063a\u0631 \u0645\u0646 \u0627\u0644\u0645\u0642\u0627\u0645\u060c \u0648\u0627\u0644\u0642\u064a\u0645\u0629 \u0623\u0642\u0644 \u0645\u0646 \u0661.' },
-    { t:'Improper fraction', en:'Numerator larger than or equal to the denominator; value is 1 or more.', ar:'\u0627\u0644\u0628\u0633\u0637 \u0623\u0643\u0628\u0631 \u0645\u0646 \u0627\u0644\u0645\u0642\u0627\u0645\u060c \u0648\u0627\u0644\u0642\u064a\u0645\u0629 \u0623\u0643\u0628\u0631 \u0645\u0646 \u0661.' },
-    { t:'Mixed number', en:'A whole number plus a fraction, such as 2\u2157.', ar:'\u0639\u062f\u062f \u0635\u062d\u064a\u062d \u0645\u0639 \u0643\u0633\u0631.' },
-    { t:'Equivalent fractions', en:'Fractions with the same value, such as 3/4 and 6/8.', ar:'\u0643\u0633\u0648\u0631 \u0644\u0647\u0627 \u0646\u0641\u0633 \u0627\u0644\u0642\u064a\u0645\u0629.' }
-  ],
-  eqs:[
-    { f:'a/b = (a \u00d7 k)/(b \u00d7 k)', note:{ en:'Multiplying top and bottom by the same number keeps the value.', ar:'\u0636\u0631\u0628 \u0627\u0644\u0628\u0633\u0637 \u0648\u0627\u0644\u0645\u0642\u0627\u0645 \u0641\u064a \u0646\u0641\u0633 \u0627\u0644\u0639\u062f\u062f \u064a\u062d\u0641\u0638 \u0627\u0644\u0642\u064a\u0645\u0629.' } },
-    { f:'2\u2157 = (2 \u00d7 5 + 3)/5 = 13/5', note:{ en:'Mixed to improper.', ar:'\u0645\u0646 \u0645\u062e\u062a\u0644\u0637 \u0625\u0644\u0649 \u063a\u064a\u0631 \u062d\u0642\u064a\u0642\u064a.' } },
-    { f:'13/5 = 2 remainder 3 = 2\u2157', note:{ en:'Improper to mixed.', ar:'\u0645\u0646 \u063a\u064a\u0631 \u062d\u0642\u064a\u0642\u064a \u0625\u0644\u0649 \u0645\u062e\u062a\u0644\u0637.' } },
-    { f:'3/4 = 3 \u00f7 4 = 0.75', note:{ en:'Every fraction is a division.', ar:'\u0643\u0644 \u0643\u0633\u0631 \u0647\u0648 \u0642\u0633\u0645\u0629.' } }
-  ],
-  pr:[
-    { q:'Which fraction is improper?', o:['2/7','5/8','9/4','4/9'], a:2, x:'9/4 is the only one whose numerator is larger than its denominator, so its value is more than one whole.' },
-    { q:'Write 3\u2156 as an improper fraction.', o:['17/5','11/5','15/5','32/5'], a:0, x:'(3 \u00d7 5 + 2)/5 = 17/5.' },
-    { q:'Write 23/6 as a mixed number.', o:['3\u215a','4\u2159','3\u2159','6\u00be'], a:0, x:'23 \u00f7 6 = 3 remainder 5, so 3\u215a.' },
-    { q:'Which fraction equals 2/3?', o:['3/4','4/6','6/8','5/7'], a:1, x:'Multiply top and bottom of 2/3 by 2: 4/6.' },
-    { q:'A recipe needs \u00be cup of milk for one batch. How much for two batches?', o:['1\u00bd cups','1\u00bc cups','\u00be cup','2\u00be cups'], a:0, x:'\u00be + \u00be = 6/4 = 1\u00bd cups.' }
   ]
 };
