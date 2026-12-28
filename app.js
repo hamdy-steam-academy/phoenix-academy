@@ -163,17 +163,50 @@
     h+='</section>';
     if(!us.length){ h+='<div class="card"><p class="muted">\u0627\u0644\u0645\u062d\u062a\u0648\u0649 \u0628\u064a\u062a\u0636\u0627\u0641 \u0642\u0631\u064a\u0628\u064b\u0627.</p></div>'; return h; }
     if(s.srcNote){ h+='<section class="card tight"><div class="small muted" style="line-height:1.75">'+esc(s.srcNote.ar)+'</div></section>'; }
-    h+='<section class="card"><ul class="list">';
+    var TR={
+      'CrashCourse Chemistry':{id:'cc',ar:'CrashCourse Chemistry',en:'from zero',desc:'\u0627\u0644\u0623\u0633\u0627\u0633 \u0645\u0646 \u0627\u0644\u0635\u0641\u0631: \u0664\u0666 \u062d\u0644\u0642\u0629 \u0642\u0635\u064a\u0631\u0629'},
+      'MIT OpenCourseWare \u00b7 5.111':{id:'mit5111',ar:'MIT 5.111 \u0628\u0627\u0644\u0639\u0631\u0628\u064a',en:'advanced',desc:'\u0645\u0633\u0627\u0631 \u0645\u062a\u0642\u062f\u0645 \u2014 \u0663\u0666 \u0645\u062d\u0627\u0636\u0631\u0629'},
+      'MIT \u00b7 Chemistry Behind the Magic':{id:'magic',ar:'Chemistry Behind the Magic \u2014 \u0634\u0627\u062e\u0627\u0634\u064a\u0631\u064a',en:'experiments',desc:'\u062a\u062c\u0627\u0631\u0628 \u0645\u0639\u0645\u0644\u064a\u0629 \u0645\u0634\u0631\u0648\u062d\u0629 \u2014 \u0645\u0634\u0627\u0647\u062f\u0629 \u0641\u0642\u0637',badge:'\u062a\u062c\u0627\u0631\u0628',warn:true},
+      'Feynman \u00b7 Messenger Lectures at Cornell':{id:'feyn',ar:'\u0641\u0627\u064a\u0646\u0645\u0627\u0646 \u2014 \u0645\u062d\u0627\u0636\u0631\u0627\u062a \u0643\u0648\u0631\u0646\u064a\u0644',en:'classics',desc:'\u0667 \u0645\u062d\u0627\u0636\u0631\u0627\u062a \u0643\u0644\u0627\u0633\u064a\u0643\u064a\u0629'},
+      'MIT 22.01':{id:'mit2201',ar:'MIT 22.01 \u2014 \u0627\u0644\u0625\u0634\u0639\u0627\u0639 \u0648\u0627\u0644\u0646\u0648\u0648\u064a',en:'advanced',desc:'\u0645\u0633\u0627\u0631 \u0645\u062a\u0642\u062f\u0645 \u2014 \u0663\u0664 \u0645\u062d\u0627\u0636\u0631\u0629'},
+      'CrashCourse Scientific Thinking':{id:'sci',ar:'Scientific Thinking',en:'start here',desc:'\u0668 \u062d\u0644\u0642\u0627\u062a \u0639\u0646 \u0627\u0644\u062a\u0641\u0643\u064a\u0631 \u0627\u0644\u0639\u0644\u0645\u064a'},
+      'Rotman Institute \u00b7 University of Toronto':{id:'rotman',ar:'\u0645\u0639\u0647\u062f \u0631\u0648\u062a\u0645\u0627\u0646',en:'lectures',desc:'\u0661\u0662 \u0645\u062d\u0627\u0636\u0631\u0629 \u0645\u062a\u062e\u0635\u0635\u0629'},
+      'CrashCourse History of Science':{id:'hs',ar:'History of Science',en:'from the presocratics',desc:'\u0664\u0667 \u062d\u0644\u0642\u0629 \u0641\u064a \u062a\u0627\u0631\u064a\u062e \u0627\u0644\u0639\u0644\u0645'},
+      'Professor Dave Explains':{id:'pd',ar:'Professor Dave',en:'core',desc:'\u0627\u0644\u0623\u0633\u0627\u0633 \u0633\u0647\u0644 \u2192 \u0635\u0639\u0628'},
+      'Stanford \u00b7 Mathematical Thinking':{id:'stan',ar:'Stanford \u2014 Mathematical Thinking',en:'in parallel',desc:'\u0628\u0627\u0644\u062a\u0648\u0627\u0632\u064a \u0645\u0639 \u0627\u0644\u0623\u0633\u0627\u0633'},
+      'Oxford Public Lectures':{id:'ox',ar:'\u0645\u062d\u0627\u0636\u0631\u0627\u062a \u0623\u0648\u0643\u0633\u0641\u0648\u0631\u062f',en:'monthly',desc:'\u0645\u062d\u0627\u0636\u0631\u0629 \u0634\u0647\u0631\u064a\u0629 \u0644\u0644\u0639\u0627\u0645\u0629'}
+    };
+    var groups=[], order=[];
     us.forEach(function(u){
-      var dn=!!S.done[u.id], lk=isLocked(u), L=lec(u.id);
-      h+='<li class="'+(dn?'done':'')+'"><span class="num">'+(dn?'\u2713':esc(u.n))+'</span><div class="grow">';
-      h+='<div class="ltitle">'+esc(title(u).ar)+'</div>';
-      h+='<div class="lsub ltr">'+esc(title(u).en)+'</div>';
-      if(u.src){ h+='<div class="tiny muted">'+esc(u.src.series||'')+(u.src.ep?' \u00b7 #'+esc(u.src.ep):'')+'</div>'; }
-      if(u.pre){ var p=byId(u.pre); if(p) h+='<div class="tiny muted">\u0642\u0628\u0644\u0647\u0627: '+esc(title(p).en)+(S.done[u.pre]?' \u2713':'')+'</div>'; }
-      h+='</div><a class="btn small ghost" href="#/lecture/'+u.id+'">'+(lk?'\u0645\u0639\u0627\u064a\u0646\u0629':'\u0641\u062a\u062d')+'</a></li>';
+      var key=(u.src&&u.src.series)||'\u0623\u062e\u0631\u0649';
+      if(!groups[key]){ groups[key]=[]; order.push(key); }
+      groups[key].push(u);
     });
-    h+='</ul></section>';
+    if(order.length>1){
+      h+='<section class="card tight"><div class="small muted" style="margin-bottom:6px">\u0645\u0633\u0627\u0631\u0627\u062a \u0627\u0644\u0645\u0627\u062f\u0629</div><div class="chips">';
+      order.forEach(function(k){
+        var t=TR[k]||{id:'x',ar:k};
+        h+='<a class="chip" href="#track-'+esc(t.id)+'">'+esc(t.ar)+' <b>'+groups[k].length+'</b>'+(t.badge?' <i class="badge">'+esc(t.badge)+'</i>':'')+'</a>';
+      });
+      h+='</div></section>';
+    }
+    order.forEach(function(k){
+      var t=TR[k]||{id:'x',ar:k,desc:''};
+      h+='<section class="card track" id="track-'+esc(t.id)+'">';
+      h+='<div class="trackhead"><div class="grow"><div class="kicker">'+esc(t.en||'')+'</div><h2 class="trackname">'+esc(t.ar)+'</h2><div class="small muted">'+esc(t.desc||'')+' \u00b7 '+groups[k].length+' \u0648\u062d\u062f\u0629</div></div>'+(t.badge?'<span class="badge big">'+esc(t.badge)+'</span>':'')+'</div>';
+      if(t.warn){ h+='<div class="trackwarn">\u26a0 \u062a\u062d\u0630\u064a\u0631: \u062a\u062c\u0627\u0631\u0628 \u0645\u0639\u0645\u0644\u064a\u0629 \u0628\u0645\u0648\u0627\u062f \u062e\u0637\u0631\u0629 \u2014 \u0645\u0634\u0627\u0647\u062f\u0629 \u0641\u0642\u0637\u060c \u0648\u0645\u0645\u0646\u0648\u0639 \u0627\u0644\u062a\u0646\u0641\u064a\u0630 \u0641\u064a \u0627\u0644\u0628\u064a\u062a \u0623\u0648 \u0627\u0644\u0645\u062f\u0631\u0633\u0629 \u0645\u0646 \u063a\u064a\u0631 \u0625\u0634\u0631\u0627\u0641 \u0648\u0645\u0639\u062f\u0627\u062a \u0633\u0644\u0627\u0645\u0629.</div>'; }
+      h+='<ul class="list">';
+      groups[k].forEach(function(u){
+        var dn=!!S.done[u.id], L=lec(u.id);
+        h+='<li class="'+(dn?'done':'')+'"><span class="num">'+(dn?'\u2713':esc(u.n))+'</span><div class="grow">';
+        h+='<div class="ltitle">'+esc(title(u).ar)+'</div>';
+        h+='<div class="lsub ltr">'+esc(title(u).en)+'</div>';
+        if(u.src){ h+='<div class="tiny muted">'+esc(u.src.series||'')+(u.src.ep?' \u00b7 #'+esc(u.src.ep):'')+'</div>'; }
+        if(u.pre){ var p=byId(u.pre); if(p) h+='<div class="tiny muted">\u0642\u0628\u0644\u0647\u0627: '+esc(title(p).ar)+(S.done[u.pre]?' \u2713':'')+'</div>'; }
+        h+='</div><a class="btn small ghost" href="#/lecture/'+u.id+'">'+(L?'\u0641\u062a\u062d':'\u0645\u0639\u0627\u064a\u0646\u0629')+'</a></li>';
+      });
+      h+='</ul></section>';
+    });
     return h;
   }
 
