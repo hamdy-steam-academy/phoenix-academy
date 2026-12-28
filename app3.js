@@ -52,7 +52,7 @@
     var e=EXAMS[id]; if(!e) return '<div class="card">\u0627\u0645\u062a\u062d\u0627\u0646 \u063a\u064a\u0631 \u0645\u0648\u062c\u0648\u062f</div>';
     if(live && live.id===id) return renderExam();
     var src=null;
-    if(retryMode===id){ src=((S.exams[id]||{}).lastWrong)||[]; retryMode=null; }
+    if(retryMode===id){ src=((S.exams[id]||{}).lastWrong)||[]; }
     var qs=pick(id, (src && src.length)? src : null);
     var h='<a class="backlink" href="#/exams">\u2192 \u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a</a>';
     h+='<section class="card"><div class="kicker">'+esc(e.title.en)+'</div><h1 class="title">'+esc(e.title.ar)+'</h1><p class="small muted">'+esc(e.desc.ar)+'</p>';
@@ -76,7 +76,9 @@
   P.bindExam=function(id){
     var st=document.getElementById('startExam');
     if(st) st.addEventListener('click', function(){
-      live={ id:id, qs:pick(id), ans:{}, ends:Date.now()+EXAMS[id].mins*60000 };
+      var rw=(retryMode===id)? (((S.exams[id]||{}).lastWrong)||[]) : null;
+      live={ id:id, qs:pick(id, (rw&&rw.length)?rw:null), ans:{}, ends:Date.now()+EXAMS[id].mins*60000 };
+      retryMode=null;
       P.route(); startClock();
     });
     if(live && live.id===id){
