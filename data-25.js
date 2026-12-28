@@ -1,4 +1,33 @@
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['sh03'] = {
+  id:'sh03', n:'S3', mins:11, yt:'https://www.youtube.com/watch?v=Y9y3Xb5ocp8',
+  t:{ en:"Midas' Magic", ar:'\u0633\u062d\u0631 \u0645\u064a\u062f\u0627\u0633: \u062a\u062d\u0648\u064a\u0644 \u0627\u0644\u0639\u0645\u0644\u0629' },
+  warn:{ en:'Demonstration only. It uses hot alkali and a zinc source. Both are corrosive: eye protection, gloves and ventilation are required, and it must not be repeated at home.',
+         ar:'\u0645\u0634\u0627\u0647\u062f\u0629 \u0641\u0642\u0637. \u0627\u0644\u062a\u062c\u0631\u0628\u0629 \u0641\u064a\u0647\u0627 \u0642\u0644\u0648\u064a \u0633\u0627\u062e\u0646 \u0648\u0645\u0635\u062f\u0631 \u0632\u0646\u0643\u060c \u0648\u0627\u0644\u0627\u062a\u0646\u064a\u0646 \u0643\u0627\u0648\u064a\u064a\u0646: \u0644\u0627\u0632\u0645 \u0648\u0627\u0642\u064a \u0639\u064a\u0646 \u0648\u0642\u0641\u0627\u0632\u0627\u062a \u0648\u062a\u0647\u0648\u064a\u0629\u060c \u0648\u0645\u0645\u0646\u0648\u0639 \u062a\u0643\u0631\u0627\u0631\u0647\u0627 \u0641\u064a \u0627\u0644\u0628\u064a\u062a.' },
+  s:{ en:[
+    { h:'What you see', p:'A copper coin turns silver, then gold, without any gold being used.' },
+    { h:'Why it works', p:'The coin is boiled in a solution that deposits a thin layer of zinc on its surface: the coin looks silver. Heating it then lets the zinc and copper diffuse into each other at the surface, forming brass, which is yellow. The colour change is an alloy, not a new element.' },
+    { h:'The chemistry to take away', p:'Colour in metals comes from their electron structure, and changing the mixture changes that structure. Alloying is the oldest materials technology there is: bronze and brass are copper with a second metal added.' }
+  ], ar:[
+    { h:'\u0627\u0644\u0644\u064a \u0628\u062a\u0634\u0648\u0641\u0647', p:'\u0639\u0645\u0644\u0629 \u0646\u062d\u0627\u0633\u064a\u0629 \u0628\u062a\u062a\u062d\u0648\u0644 \u0644\u0641\u0636\u064a\u0629 \u0648\u0628\u0639\u062f\u064a\u0646 \u0644\u0630\u0647\u0628\u064a\u0629\u060c \u0645\u0646 \u063a\u064a\u0631 \u0623\u064a \u0630\u0647\u0628.' },
+    { h:'\u0644\u064a\u0647 \u0628\u064a\u0634\u062a\u063a\u0644', p:'\u0627\u0644\u0639\u0645\u0644\u0629 \u0628\u062a\u062a\u063a\u0644\u064a \u0641\u064a \u0645\u062d\u0644\u0648\u0644 \u0628\u064a\u062a\u0631\u0633\u0651\u0628 \u0637\u0628\u0642\u0629 \u0631\u0642\u064a\u0642\u0629 \u0645\u0646 \u0627\u0644\u0632\u0646\u0643 \u0639\u0644\u0649 \u0633\u0637\u062d\u0647\u0627\u060c \u0641\u062a\u0628\u0627\u0646 \u0641\u0636\u064a\u0629. \u0628\u0639\u062f \u0643\u062f\u0647 \u0627\u0644\u062a\u0633\u062e\u064a\u0646 \u0628\u064a\u062e\u0644\u064a \u0627\u0644\u0632\u0646\u0643 \u0648\u0627\u0644\u0646\u062d\u0627\u0633 \u064a\u062a\u062f\u0627\u062e\u0644\u0648\u0627 \u0639\u0644\u0649 \u0627\u0644\u0633\u0637\u062d \u0648\u064a\u0643\u0648\u0651\u0646\u0648\u0627 \u0646\u062d\u0627\u0633 \u0623\u0635\u0641\u0631 (\u0628\u0631\u0627\u0633)\u060c \u0648\u0644\u0648\u0646\u0647 \u062f\u0647\u0628\u064a. \u062a\u063a\u064a\u0651\u0631 \u0627\u0644\u0644\u0648\u0646 \u0633\u0628\u064a\u0643\u0629\u060c \u0645\u0634 \u0639\u0646\u0635\u0631 \u062c\u062f\u064a\u062f.' },
+    { h:'\u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0621 \u0627\u0644\u0644\u064a \u062a\u0627\u062e\u062f\u0647\u0627 \u0645\u0639\u0627\u0643', p:'\u0644\u0648\u0646 \u0627\u0644\u0645\u0639\u0627\u062f\u0646 \u062c\u0627\u064a \u0645\u0646 \u062a\u0631\u0643\u064a\u0628 \u0625\u0644\u0643\u062a\u0631\u0648\u0646\u0627\u062a\u0647\u0627\u060c \u0648\u062a\u063a\u064a\u064a\u0631 \u0627\u0644\u062e\u0644\u064a\u0637 \u0628\u064a\u063a\u064a\u0651\u0631 \u0627\u0644\u062a\u0631\u0643\u064a\u0628 \u062f\u0647. \u0627\u0644\u0633\u0628\u0627\u0626\u0643 \u0623\u0642\u062f\u0645 \u062a\u0642\u0646\u064a\u0629 \u0645\u0648\u0627\u062f: \u0627\u0644\u0628\u0631\u0648\u0646\u0632 \u0648\u0627\u0644\u0646\u062d\u0627\u0633 \u0627\u0644\u0623\u0635\u0641\u0631 \u0647\u0645\u0627 \u0646\u062d\u0627\u0633 \u0645\u0636\u0627\u0641 \u0644\u0647 \u0645\u0639\u062f\u0646 \u062a\u0627\u0646\u064a.' }
+  ]},
+  defs:[
+    { t:'Alloy', ar:'\u0633\u0628\u064a\u0643\u0629', en:'A mixture of a metal with one or more other elements, made to change its properties.' },
+    { t:'Brass', ar:'\u0646\u062d\u0627\u0633 \u0623\u0635\u0641\u0631', en:'An alloy of copper and zinc; its colour depends on the zinc fraction.' },
+    { t:'Electroplating', ar:'\u0637\u0644\u0627\u0621 \u0643\u0647\u0631\u0628\u0627\u0626\u064a', en:'Depositing a thin metal layer on a surface using an electric current.' },
+    { t:'Diffusion', ar:'\u0627\u0646\u062a\u0634\u0627\u0631', en:'The slow mixing of atoms inside a solid when it is heated.' }
+  ],
+  eqs:[{ f:'Zn(s) + 4 OH- -> [Zn(OH)4]2- + 2 e-   (zinc dissolves in hot alkali)', note:{ en:'The dissolved zinc is what later plates onto the coin.', ar:'\u0627\u0644\u0632\u0646\u0643 \u0627\u0644\u0645\u0630\u0627\u0628 \u0647\u0648 \u0627\u0644\u0644\u064a \u0628\u064a\u062a\u0631\u0633\u0651\u0628 \u0628\u0639\u062f\u0647\u0627 \u0639\u0644\u0649 \u0627\u0644\u0639\u0645\u0644\u0629.' } }],
+  pr:[
+    { q:'Where does the gold colour come from?', o:['A thin layer of gold','Brass formed at the surface','Paint','Oxidation of copper only'], a:1, x:'Zinc diffuses into copper and forms brass, which looks gold.' },
+    { q:'The first step makes the coin look:', o:['Silver','Black','Green','Gold'], a:0, x:'A thin zinc layer is silver-grey.' },
+    { q:'The demonstration is best described as:', o:['Transmutation of elements','Formation of an alloy','A precipitation only','A combustion'], a:1, x:'No element changes; the surface becomes an alloy of copper and zinc.' }
+  ]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
 PX.lectures['sh04'] = {
   id:'sh04', n:'S4', mins:12, yt:'https://www.youtube.com/watch?v=PY-R-7tkjSc',
   t:{ en:'Mirror Mirror', ar:'\u0645\u0631\u0622\u0629 \u0645\u0631\u0622\u0629: \u0627\u0644\u0641\u0636\u0629 \u0639\u0644\u0649 \u0627\u0644\u0632\u062c\u0627\u062c' },
@@ -111,34 +140,5 @@ PX.lectures['sh07'] = {
     { q:'What gas pushes the foam out of the bottle?', o:['Hydrogen','Oxygen','Carbon dioxide','Nitrogen'], a:1, x:'Peroxide decomposition releases O2; the rapid gas release drives the foam.' },
     { q:'The role of manganese dioxide is to:', o:['Add oxygen','Speed up the decomposition','Cool the mixture','Change the products'], a:1, x:'It is a catalyst: it lowers the activation barrier and is recovered unchanged.' },
     { q:'Why is the foam hot?', o:['The catalyst is hot','The reaction is exothermic','The bottle was heated','Water condenses'], a:1, x:'Decomposition of peroxide releases energy as heat.' }
-  ]
-};
-
-window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
-PX.lectures['sh08'] = {
-  id:'sh08', n:'S8', mins:12, yt:'https://www.youtube.com/watch?v=3NlEuo_baRY',
-  t:{ en:"Bringin' Home the Bacon", ar:'\u0627\u062e\u062a\u0628\u0627\u0631 \u0627\u0644\u0631\u0648\u0627\u0628\u0637 \u0627\u0644\u0645\u0632\u062f\u0648\u062c\u0629 \u0628\u0627\u0644\u0628\u064a\u0643\u0648\u0646' },
-  warn:{ en:'Demonstration only. Bromine is corrosive and its vapour is toxic: this must never be done outside a fume hood with a trained demonstrator.',
-         ar:'\u0645\u0634\u0627\u0647\u062f\u0629 \u0641\u0642\u0637. \u0627\u0644\u0628\u0631\u0648\u0645 \u0643\u0627\u0648\u064a \u0648\u0628\u062e\u0627\u0631\u0647 \u0633\u0627\u0645: \u0645\u0645\u0646\u0648\u0639 \u062a\u0646\u0641\u064a\u0630\u0647\u0627 \u062e\u0627\u0631\u062c \u062f\u0648\u0644\u0627\u0628 \u0634\u0641\u0637 \u0648\u0645\u0639 \u0645\u064f\u062d\u0627\u0636\u0631 \u0645\u062f\u0631\u064e\u0651\u0628.' },
-  s:{ en:[
-    { h:'What you see', p:'A red-orange solution of bromine loses its colour when a piece of heated bacon fat is shaken with it.' },
-    { h:'Why it works', p:'Bromine adds across carbon-carbon double bonds, and the coloured Br2 molecule is used up, so the colour fades. Bacon fat contains unsaturated fats with double bonds, and cooking also makes acrolein, which has a double bond too. A fully saturated fat has no double bonds, so it would leave the colour almost unchanged.' },
-    { h:'The chemistry to take away', p:'The bromine test is a quick way to see whether a molecule is unsaturated. The same idea explains why unsaturated fats go rancid faster: their double bonds react with oxygen in the air.' }
-  ], ar:[
-    { h:'\u0627\u0644\u0644\u064a \u0628\u062a\u0634\u0648\u0641\u0647', p:'\u0645\u062d\u0644\u0648\u0644 \u0628\u0631\u0648\u0645 \u0644\u0648\u0646\u0647 \u0623\u062d\u0645\u0631 \u0628\u0631\u062a\u0642\u0627\u0644\u064a \u0628\u064a\u0641\u0642\u062f \u0644\u0648\u0646\u0647 \u0644\u0645\u0627 \u062a\u062a\u0634\u0637\u0641 \u0645\u0639\u0627\u0647 \u0642\u0637\u0639\u0629 \u062f\u0647\u0646 \u0628\u064a\u0643\u0648\u0646 \u0645\u0633\u062e\u0651\u0646\u0629.' },
-    { h:'\u0644\u064a\u0647 \u0628\u064a\u0634\u062a\u063a\u0644', p:'\u0627\u0644\u0628\u0631\u0648\u0645 \u0628\u064a\u062a\u0636\u0627\u0641 \u0639\u0644\u0649 \u0627\u0644\u0631\u0648\u0627\u0628\u0637 \u0627\u0644\u0645\u0632\u062f\u0648\u062c\u0629 \u0628\u064a\u0646 \u0630\u0631\u062a\u064a \u0627\u0644\u0643\u0631\u0628\u0648\u0646\u060c \u0648\u062c\u0632\u064a\u0621 \u0627\u0644\u0628\u0631\u0648\u0645 \u0627\u0644\u0645\u0644\u0648\u0651\u0646 \u0628\u064a\u064f\u0633\u062a\u0647\u0644\u0643 \u0641\u064a\u062e\u062a\u0641\u064a \u0627\u0644\u0644\u0648\u0646. \u062f\u0647\u0646 \u0627\u0644\u0628\u064a\u0643\u0648\u0646 \u0641\u064a\u0647 \u062f\u0647\u0648\u0646 \u063a\u064a\u0631 \u0645\u0634\u0628\u0639\u0629 \u0641\u064a\u0647\u0627 \u0631\u0648\u0627\u0628\u0637 \u0645\u0632\u062f\u0648\u062c\u0629\u060c \u0648\u0627\u0644\u0637\u0647\u064a \u0628\u064a\u0643\u0648\u0651\u0646 \u0623\u0643\u0631\u064a\u0644\u064a\u0646 \u0641\u064a\u0647 \u0631\u0627\u0628\u0637\u0629 \u0645\u0632\u062f\u0648\u062c\u0629 \u0643\u0645\u0627\u0646. \u0627\u0644\u062f\u0647\u0646 \u0627\u0644\u0645\u0634\u0628\u0639 \u0628\u0627\u0644\u0643\u0627\u0645\u0644 \u0645\u0641\u064a\u0634 \u0641\u064a\u0647 \u0631\u0648\u0627\u0628\u0637 \u0645\u0632\u062f\u0648\u062c\u0629\u060c \u0641\u0643\u0627\u0646 \u0647\u064a\u063a\u064a\u0651\u0631 \u0627\u0644\u0644\u0648\u0646 \u0628\u0627\u0644\u0643\u0627\u062f.' },
-    { h:'\u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0621 \u0627\u0644\u0644\u064a \u062a\u0627\u062e\u062f\u0647\u0627 \u0645\u0639\u0627\u0643', p:'\u0627\u062e\u062a\u0628\u0627\u0631 \u0627\u0644\u0628\u0631\u0648\u0645 \u0637\u0631\u064a\u0642\u0629 \u0633\u0631\u064a\u0639\u0629 \u062a\u0639\u0631\u0641 \u0628\u064a\u0647\u0627 \u0625\u0646 \u0627\u0644\u062c\u0632\u064a\u0621 \u063a\u064a\u0631 \u0645\u0634\u0628\u0639. \u0648\u0646\u0641\u0633 \u0627\u0644\u0641\u0643\u0631\u0629 \u0628\u062a\u0641\u0633\u0631 \u0644\u064a\u0647 \u0627\u0644\u062f\u0647\u0648\u0646 \u063a\u064a\u0631 \u0627\u0644\u0645\u0634\u0628\u0639\u0629 \u0628\u062a\u0632\u0646\u062e \u0623\u0633\u0631\u0639: \u0631\u0648\u0627\u0628\u0637\u0647\u0627 \u0627\u0644\u0645\u0632\u062f\u0648\u062c\u0629 \u0628\u062a\u062a\u0641\u0627\u0639\u0644 \u0645\u0639 \u0623\u0643\u0633\u062c\u064a\u0646 \u0627\u0644\u0647\u0648\u0627.' }
-  ]},
-  defs:[
-    { t:'Unsaturated', ar:'\u063a\u064a\u0631 \u0645\u0634\u0628\u0639', en:'A molecule containing at least one carbon-carbon double or triple bond.' },
-    { t:'Addition reaction', ar:'\u062a\u0641\u0627\u0639\u0644 \u0625\u0636\u0627\u0641\u0629', en:'Two atoms add across a double bond, turning it into a single bond.' },
-    { t:'Acrolein', ar:'\u0623\u0643\u0631\u064a\u0644\u064a\u0646', en:'A small aldehyde with a C=C bond, formed when fat is overheated.' },
-    { t:'Saturated fat', ar:'\u062f\u0647\u0646 \u0645\u0634\u0628\u0639', en:'A fat whose carbon chains have only single bonds.' }
-  ],
-  eqs:[{ f:'>C=C< + Br2 -> >C(Br)-C(Br)<', note:{ en:'The red-brown bromine colour disappears as the double bond is used up.', ar:'\u0644\u0648\u0646 \u0627\u0644\u0628\u0631\u0648\u0645 \u0627\u0644\u0623\u062d\u0645\u0631 \u0627\u0644\u0628\u0646\u064a \u0628\u064a\u062e\u062a\u0641\u064a \u0645\u0639 \u0627\u0633\u062a\u0647\u0644\u0627\u0643 \u0627\u0644\u0631\u0627\u0628\u0637\u0629 \u0627\u0644\u0645\u0632\u062f\u0648\u062c\u0629.' } }],
-  pr:[
-    { q:'What makes the bromine colour fade?', o:['Heating','Bromine adding across double bonds','Water dilution','The bacon absorbing it'], a:1, x:'Bromine is consumed in an addition reaction with C=C bonds.' },
-    { q:'A fat that leaves the colour unchanged is most likely:', o:['Unsaturated','Saturated','Rancid','An acid'], a:1, x:'With no double bonds there is nothing for bromine to add to.' },
-    { q:'Unsaturated fats spoil faster because:', o:['They melt faster','Their double bonds react with oxygen','They contain water','They are darker'], a:1, x:'Double bonds are sites of reaction with oxygen, which is oxidation and rancidity.' }
   ]
 };
