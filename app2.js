@@ -1,4 +1,4 @@
-/* Phoenix Academy LMS — lecture page + problem sets */
+/* Phoenix Academy LMS \u2014 lecture page + problem sets */
 (function(){
   'use strict';
   var P=window.PX, S=P.S, esc=P.esc;
@@ -8,44 +8,44 @@
   P.viewLecture=function(id){
     var u=P.plan.units.filter(function(x){return x.id===id;})[0];
     var L=P.lectures[id];
-    if(!u) return '<div class="card">المحاضرة غير موجودة. <a href="#/course">ارجع للخطة</a></div>';
+    if(!u) return '<div class="card">\u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629 \u063a\u064a\u0631 \u0645\u0648\u062c\u0648\u062f\u0629. <a href="#/course">\u0627\u0631\u062c\u0639 \u0644\u0644\u062e\u0637\u0629</a></div>';
     if(!L){
-      return '<a class="backlink" href="#/course">→ الخطة</a>'+
+      return '<a class="backlink" href="#/course">\u2192 \u0627\u0644\u062e\u0637\u0629</a>'+
         '<section class="card"><div class="kicker">Lecture '+u.n+'</div><h1 class="title ltr">'+esc(u.t.en)+'<span class="ar">'+esc(u.t.ar)+'</span></h1>'+
-        '<p class="muted">الملخص والتدريبات لسه بتتضاف. المحاضرة متاحة الآن على يوتيوب:</p>'+
-        '<a class="btn primary" target="_blank" rel="noopener" href="'+esc(u.yt)+'">▶ احضر المحاضرة</a></section>';
+        '<p class="muted">\u0627\u0644\u0645\u0644\u062e\u0635 \u0648\u0627\u0644\u062a\u062f\u0631\u064a\u0628\u0627\u062a \u0644\u0633\u0647 \u0628\u062a\u062a\u0636\u0627\u0641. \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629 \u0645\u062a\u0627\u062d\u0629 \u0627\u0644\u0622\u0646 \u0639\u0644\u0649 \u064a\u0648\u062a\u064a\u0648\u0628:</p>'+
+        '<a class="btn primary" target="_blank" rel="noopener" href="'+esc(u.yt)+'">\u25b6 \u0627\u062d\u0636\u0631 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629</a></section>';
     }
     var done=!!S.done[id], th=(P.think&&P.think[id])||null, tr=(P.try&&P.try[id])||null;
-    var h='<a class="backlink" href="#/course">→ الخطة</a>';
+    var h='<a class="backlink" href="#/course">\u2192 \u0627\u0644\u062e\u0637\u0629</a>';
     h+='<section class="card hero">';
-    h+='<div class="kicker">Lecture '+L.n+' · Mathematics</div>';
+    h+='<div class="kicker">Lecture '+L.n+' \u00b7 Mathematics</div>';
     h+='<h1 class="title ltr">'+esc(L.t.en)+'<span class="ar">'+esc(L.t.ar)+'</span></h1>';
-    h+='<div class="meta"><span class="tag">'+L.mins+' دقيقة</span><span class="tag">'+(done?'خلصتها ✓':'لسه')+'</span></div>';
-    h+='<a class="btn primary" target="_blank" rel="noopener" href="'+esc(L.yt)+'">'+P.ico('play')+' احضر المحاضرة على يوتيوب</a>';
+    h+='<div class="meta"><span class="tag">'+L.mins+' \u062f\u0642\u064a\u0642\u0629</span><span class="tag">'+(done?'\u062e\u0644\u0635\u062a\u0647\u0627 \u2713':'\u0644\u0633\u0647')+'</span></div>';
+    h+='<a class="btn primary" target="_blank" rel="noopener" href="'+esc(L.yt)+'">'+P.ico('play')+' \u0627\u062d\u0636\u0631 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629 \u0639\u0644\u0649 \u064a\u0648\u062a\u064a\u0648\u0628</a>';
     var pdfp=(P.pdfmap&&P.pdfmap[id])||null;
-    h+='<div class="btnrow">'+(pdfp? '<a class="btn" href="'+esc(pdfp)+'" download>'+P.ico('dl')+' تحميل ملخص PDF</a>' : '<button class="btn" onclick="window.print()">'+P.ico('dl')+' حفظ ملخص PDF</button>')+'<button class="btn ghost" onclick="window.print()">'+P.ico('print')+' نسخة طباعة</button></div>';
+    h+='<div class="btnrow">'+(pdfp? '<a class="btn" href="'+esc(pdfp)+'" download>'+P.ico('dl')+' \u062a\u062d\u0645\u064a\u0644 \u0645\u0644\u062e\u0635 PDF</a>' : '<button class="btn" onclick="window.print()">'+P.ico('dl')+' \u062d\u0641\u0638 \u0645\u0644\u062e\u0635 PDF</button>')+'<button class="btn ghost" onclick="window.print()">'+P.ico('print')+' \u0646\u0633\u062e\u0629 \u0637\u0628\u0627\u0639\u0629</button></div>';
     h+='</section>';
 
     /* real photographs */
     var IMG=(P.imgs&&P.imgs[id])||null;
     if(IMG){
       h+='<section class="card photos">';
-      h+='<figure class="hero-photo"><img src="'+esc(IMG.hero)+'" width="1200" height="900" alt=""><figcaption>'+esc(P.imgcredits.hall.title)+' · '+esc(P.imgcredits.hall.author)+' · '+esc(P.imgcredits.hall.license)+'</figcaption></figure>';
-      h+='<div class="sechead"><span class="bar"></span><div><h2>صور حقيقية</h2><div class="en">one real photograph per idea</div></div></div>';
+      h+='<figure class="hero-photo"><img src="'+esc(IMG.hero)+'" width="1200" height="900" alt=""><figcaption>'+esc(P.imgcredits.hall.title)+' \u00b7 '+esc(P.imgcredits.hall.author)+' \u00b7 '+esc(P.imgcredits.hall.license)+'</figcaption></figure>';
+      h+='<div class="sechead"><span class="bar"></span><div><h2>\u0635\u0648\u0631 \u062d\u0642\u064a\u0642\u064a\u0629</h2><div class="en">one real photograph per idea</div></div></div>';
       h+='<div class="photostrip">';
       IMG.photos.forEach(function(ph){ h+='<figure class="ph"><img src="'+esc(ph.src)+'" width="'+ph.w+'" height="'+ph.h+'" loading="lazy" alt=""><figcaption>'+esc(ph.cap.ar)+'</figcaption></figure>'; });
       h+='</div>';
-      h+='<div class="imgcredits"><b>مصادر الصور</b>';
-      IMG.photos.forEach(function(ph){ var c=P.imgcredits[ph.k]; h+='<div class="cr-row"><span class="ltr">'+esc(c.title)+'</span> — '+esc(c.author)+' · '+esc(c.license)+' · <a class="ltr" target="_blank" rel="noopener" href="'+esc(c.source)+'">'+esc(c.source.replace('https://',''))+'</a></div>'; });
+      h+='<div class="imgcredits"><b>\u0645\u0635\u0627\u062f\u0631 \u0627\u0644\u0635\u0648\u0631</b>';
+      IMG.photos.forEach(function(ph){ var c=P.imgcredits[ph.k]; h+='<div class="cr-row"><span class="ltr">'+esc(c.title)+'</span> \u2014 '+esc(c.author)+' \u00b7 '+esc(c.license)+' \u00b7 <a class="ltr" target="_blank" rel="noopener" href="'+esc(c.source)+'">'+esc(c.source.replace('https://',''))+'</a></div>'; });
       h+='</div></section>';
     }
 
     /* prerequisites chain */
     var uu=u, pre=uu.pre?P.byId(uu.pre):null, us=P.subUnits(uu.sub), idx=us.map(function(x){return x.id;}).indexOf(uu.id), nxt=us[idx+1]||null;
     if(pre||nxt){
-      h+='<section class="card tight"><div class="small muted" style="margin-bottom:6px">سلسلة المتطلبات</div>';
-      if(pre) h+='<a class="linkbox" href="#/lecture/'+pre.id+'"><b>قبلها · '+esc(pre.t.en)+'</b><span>'+esc(pre.t.ar)+(S.done[pre.id]?' · خلصتها ✓':' · لسه')+'</span></a>';
-      if(nxt) h+='<a class="linkbox" href="#/lecture/'+nxt.id+'"><b>بعدها · '+esc(nxt.t.en)+'</b><span>'+esc(nxt.t.ar)+'</span></a>';
+      h+='<section class="card tight"><div class="small muted" style="margin-bottom:6px">\u0633\u0644\u0633\u0644\u0629 \u0627\u0644\u0645\u062a\u0637\u0644\u0628\u0627\u062a</div>';
+      if(pre) h+='<a class="linkbox" href="#/lecture/'+pre.id+'"><b>\u0642\u0628\u0644\u0647\u0627 \u00b7 '+esc(pre.t.en)+'</b><span>'+esc(pre.t.ar)+(S.done[pre.id]?' \u00b7 \u062e\u0644\u0635\u062a\u0647\u0627 \u2713':' \u00b7 \u0644\u0633\u0647')+'</span></a>';
+      if(nxt) h+='<a class="linkbox" href="#/lecture/'+nxt.id+'"><b>\u0628\u0639\u062f\u0647\u0627 \u00b7 '+esc(nxt.t.en)+'</b><span>'+esc(nxt.t.ar)+'</span></a>';
       h+='</div></section>';
     }
 
@@ -57,22 +57,22 @@
     h+='</section>';
 
     /* summary AR */
-    h+='<section class="card"><div class="sechead"><span class="bar"></span><div><h2>الملخص بالعربي</h2><div class="en">شرح مبسّط، مش ترجمة</div></div></div>';
+    h+='<section class="card"><div class="sechead"><span class="bar"></span><div><h2>\u0627\u0644\u0645\u0644\u062e\u0635 \u0628\u0627\u0644\u0639\u0631\u0628\u064a</h2><div class="en">\u0634\u0631\u062d \u0645\u0628\u0633\u0651\u0637\u060c \u0645\u0634 \u062a\u0631\u062c\u0645\u0629</div></div></div>';
     L.s.ar.forEach(function(b){ h+='<div class="sumh">'+esc(b.h)+'</div><p>'+esc(b.p)+'</p>'; });
     h+='</section>';
 
     /* definitions */
-    h+='<section class="card"><div class="sechead"><span class="bar"></span><div><h2>Key definitions</h2><div class="en">أهم التعريفات</div></div></div><table class="deftab">';
+    h+='<section class="card"><div class="sechead"><span class="bar"></span><div><h2>Key definitions</h2><div class="en">\u0623\u0647\u0645 \u0627\u0644\u062a\u0639\u0631\u064a\u0641\u0627\u062a</div></div></div><table class="deftab">';
     L.defs.forEach(function(d){ h+='<tr><td>'+esc(d.t)+'<span class="ar">'+esc(d.ar)+'</span></td><td class="ltr">'+esc(d.en)+'</td></tr>'; });
     h+='</table></section>';
 
     /* equations */
-    h+='<section class="card"><div class="sechead"><span class="bar"></span><div><h2>Equations to know</h2><div class="en">المعادلات</div></div></div>';
+    h+='<section class="card"><div class="sechead"><span class="bar"></span><div><h2>Equations to know</h2><div class="en">\u0627\u0644\u0645\u0639\u0627\u062f\u0644\u0627\u062a</div></div></div>';
     L.eqs.forEach(function(e){ h+='<div class="eq">'+esc(e.f)+'<span class="note">'+esc(e.note.ar)+'</span></div>'; });
     h+='</section>';
 
     /* practice */
-    h+='<section class="card" id="practice"><div class="sechead"><span class="bar"></span><div><h2>Practice</h2><div class="en">تدريبات بتصحيح فوري</div></div></div>';
+    h+='<section class="card" id="practice"><div class="sechead"><span class="bar"></span><div><h2>Practice</h2><div class="en">\u062a\u062f\u0631\u064a\u0628\u0627\u062a \u0628\u062a\u0635\u062d\u064a\u062d \u0641\u0648\u0631\u064a</div></div></div>';
     L.pr.forEach(function(q,i){
       h+='<div class="q" data-q="'+i+'"><div class="qt">'+(i+1)+'. '+esc(q.q)+'</div>';
       q.o.forEach(function(o,j){ h+='<button class="opt" data-i="'+i+'" data-j="'+j+'">'+String.fromCharCode(65+j)+'. '+esc(o)+'</button>'; });
@@ -82,27 +82,27 @@
 
     /* think */
     if(th){
-      h+='<section class="card"><div class="sechead"><span class="bar"></span><div><h2>Think</h2><div class="en">سؤال مفتوح للتفكير</div></div></div>';
+      h+='<section class="card"><div class="sechead"><span class="bar"></span><div><h2>Think</h2><div class="en">\u0633\u0624\u0627\u0644 \u0645\u0641\u062a\u0648\u062d \u0644\u0644\u062a\u0641\u0643\u064a\u0631</div></div></div>';
       h+='<p class="ltr">'+esc(th.en)+'</p><p class="small muted">'+esc(th.ar)+'</p>';
-      h+='<textarea id="think" rows="5" placeholder="اكتب إجابتك هنا... (بتتحفظ على جهازك)">'+esc(S.think[id]||'')+'</textarea>';
-      h+='<button class="btn small" id="saveThink" style="margin-top:8px">حفظ الإجابة</button>';
+      h+='<textarea id="think" rows="5" placeholder="\u0627\u0643\u062a\u0628 \u0625\u062c\u0627\u0628\u062a\u0643 \u0647\u0646\u0627... (\u0628\u062a\u062a\u062d\u0641\u0638 \u0639\u0644\u0649 \u062c\u0647\u0627\u0632\u0643)">'+esc(S.think[id]||'')+'</textarea>';
+      h+='<button class="btn small" id="saveThink" style="margin-top:8px">\u062d\u0641\u0638 \u0627\u0644\u0625\u062c\u0627\u0628\u0629</button>';
       h+='</section>';
     }
 
     /* try it yourself */
     if(tr){
-      h+='<section class="card"><div class="sechead"><span class="bar"></span><div><h2>Try it yourself</h2><div class="en">جرّب بإيدك — مجاني وبدون تسجيل</div></div></div>';
+      h+='<section class="card"><div class="sechead"><span class="bar"></span><div><h2>Try it yourself</h2><div class="en">\u062c\u0631\u0651\u0628 \u0628\u0625\u064a\u062f\u0643 \u2014 \u0645\u062c\u0627\u0646\u064a \u0648\u0628\u062f\u0648\u0646 \u062a\u0633\u062c\u064a\u0644</div></div></div>';
       tr.links.forEach(function(l){
         var r=P.res[l.r];
-        h+='<a class="linkbox" target="_blank" rel="noopener" href="'+esc(r.url)+'"><b>'+esc(r.name)+' ↗</b><span>'+esc(l.task.ar)+'</span></a>';
+        h+='<a class="linkbox" target="_blank" rel="noopener" href="'+esc(r.url)+'"><b>'+esc(r.name)+' \u2197</b><span>'+esc(l.task.ar)+'</span></a>';
       });
-      h+='<div class="checkline"><input type="checkbox" id="todayTask" '+(S.today[id]?'checked':'')+'><label for="todayTask"><b>تمرين النهاردة</b> — '+esc(tr.today.ar)+'</label></div>';
+      h+='<div class="checkline"><input type="checkbox" id="todayTask" '+(S.today[id]?'checked':'')+'><label for="todayTask"><b>\u062a\u0645\u0631\u064a\u0646 \u0627\u0644\u0646\u0647\u0627\u0631\u062f\u0629</b> \u2014 '+esc(tr.today.ar)+'</label></div>';
       h+='</section>';
     }
 
     /* complete */
-    h+='<section class="card"><div class="row"><div class="grow"><b>'+(done?'محاضرة مكتملة':'خلصت المحاضرة؟')+'</b><div class="small muted">'+(done?'مسجّلة بتاريخ '+esc(P.fmtDate(S.done[id])):'سجّلها عشان تتحسب في التقدم والـstreak')+'</div></div>'+
-       '<button class="btn '+(done?'ghost':'primary')+' small" id="markDone" data-id="'+id+'">'+(done?'إلغاء':'✓ خلّصت')+'</button></div></section>';
+    h+='<section class="card"><div class="row"><div class="grow"><b>'+(done?'\u0645\u062d\u0627\u0636\u0631\u0629 \u0645\u0643\u062a\u0645\u0644\u0629':'\u062e\u0644\u0635\u062a \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629\u061f')+'</b><div class="small muted">'+(done?'\u0645\u0633\u062c\u0651\u0644\u0629 \u0628\u062a\u0627\u0631\u064a\u062e '+esc(P.fmtDate(S.done[id])):'\u0633\u062c\u0651\u0644\u0647\u0627 \u0639\u0634\u0627\u0646 \u062a\u062a\u062d\u0633\u0628 \u0641\u064a \u0627\u0644\u062a\u0642\u062f\u0645 \u0648\u0627\u0644\u0640streak')+'</div></div>'+
+       '<button class="btn '+(done?'ghost':'primary')+' small" id="markDone" data-id="'+id+'">'+(done?'\u0625\u0644\u063a\u0627\u0621':'\u2713 \u062e\u0644\u0651\u0635\u062a')+'</button></div></section>';
     return h;
   };
 
@@ -120,7 +120,7 @@
             b.classList.add(ok?'correct':'wrong');
             if(!ok) box.querySelectorAll('.opt')[q.a].classList.add('correct');
             fb.className='fb show '+(ok?'ok':'no');
-            fb.innerHTML='<b>'+(ok?'صح ✓':'مش صح')+'</b> — '+esc(q.x);
+            fb.innerHTML='<b>'+(ok?'\u0635\u062d \u2713':'\u0645\u0634 \u0635\u062d')+'</b> \u2014 '+esc(q.x);
             if(ok) P.touchStreak();
           });
         });
@@ -128,14 +128,14 @@
       var md=document.getElementById('markDone');
       if(md) md.addEventListener('click', function(){
         var k=md.getAttribute('data-id');
-        if(S.done[k]){ delete S.done[k]; P.toast('اتشالت من المكتمل'); }
-        else { S.done[k]=new Date().toISOString(); P.touchStreak(); P.toast('تمام! اتسجلت ✓'); }
+        if(S.done[k]){ delete S.done[k]; P.toast('\u0627\u062a\u0634\u0627\u0644\u062a \u0645\u0646 \u0627\u0644\u0645\u0643\u062a\u0645\u0644'); }
+        else { S.done[k]=new Date().toISOString(); P.touchStreak(); P.toast('\u062a\u0645\u0627\u0645! \u0627\u062a\u0633\u062c\u0644\u062a \u2713'); }
         P.save(); P.route();
       });
       var st=document.getElementById('saveThink');
-      if(st) st.addEventListener('click', function(){ S.think[id]=document.getElementById('think').value; P.save(); P.toast('الإجابة اتحفظت'); });
+      if(st) st.addEventListener('click', function(){ S.think[id]=document.getElementById('think').value; P.save(); P.toast('\u0627\u0644\u0625\u062c\u0627\u0628\u0629 \u0627\u062a\u062d\u0641\u0638\u062a'); });
       var tt=document.getElementById('todayTask');
-      if(tt) tt.addEventListener('change', function(){ S.today[id]=tt.checked; P.save(); if(tt.checked){P.touchStreak(); P.toast('تمرين النهاردة ✓');} });
+      if(tt) tt.addEventListener('change', function(){ S.today[id]=tt.checked; P.save(); if(tt.checked){P.touchStreak(); P.toast('\u062a\u0645\u0631\u064a\u0646 \u0627\u0644\u0646\u0647\u0627\u0631\u062f\u0629 \u2713');} });
     }
     if(parts[0]==='set') bindSet(parts[1]);
     if(parts[0]==='exam') P.bindExam&&P.bindExam(parts[1]);
@@ -144,16 +144,16 @@
   function pad2(n){ return (n<10?'0':'')+n; }
 
   /* ---------- problem sets ---------- */
-  var ARD='٠١٢٣٤٥٦٧٨٩', FAD='۰۱۲۳۴۵۶۷۸۹';
-  function ar2en(t){ return String(t||'').replace(/[٠-٩]/g,function(d){return ARD.indexOf(d);}).replace(/[۰-۹]/g,function(d){return FAD.indexOf(d);}); }
+  var ARD='\u0660\u0661\u0662\u0663\u0664\u0665\u0666\u0667\u0668\u0669', FAD='\u06f0\u06f1\u06f2\u06f3\u06f4\u06f5\u06f6\u06f7\u06f8\u06f9';
+  function ar2en(t){ return String(t||'').replace(/[\u0660-\u0669]/g,function(d){return ARD.indexOf(d);}).replace(/[\u06f0-\u06f9]/g,function(d){return FAD.indexOf(d);}); }
   function gcd(a,b){ while(b){ var t=b; b=a%b; a=t; } return a||1; }
-  function norm(s){ return ar2en(s).toLowerCase().replace(/[×∗]/g,'*').replace(/²/g,'^2').replace(/³/g,'^3').replace(/[−–—]/g,'-').replace(/٫/g,'.').replace(/٬/g,'').replace(/\s+/g,''); }
-  /* Value form: makes 17/6, 3 5/6 and 3 و5/6 compare equal, and normalises remainders. */
+  function norm(s){ return ar2en(s).toLowerCase().replace(/[\u00d7\u2217]/g,'*').replace(/\u00b2/g,'^2').replace(/\u00b3/g,'^3').replace(/[\u2212\u2013\u2014]/g,'-').replace(/\u066b/g,'.').replace(/\u066c/g,'').replace(/\s+/g,''); }
+  /* Value form: makes 17/6, 3 5/6 and 3 \u06485/6 compare equal, and normalises remainders. */
   function val(s){
-    var t=ar2en(s).trim().replace(/[−–—]/g,'-').replace(/٫/g,'.').replace(/٬/g,'').replace(/\s+/g,' ');
-    var m=t.match(/^(-?\d+)\s*(?:r|باقي|remainder)\s*(-?\d+)$/i);
+    var t=ar2en(s).trim().replace(/[\u2212\u2013\u2014]/g,'-').replace(/\u066b/g,'.').replace(/\u066c/g,'').replace(/\s+/g,' ');
+    var m=t.match(/^(-?\d+)\s*(?:r|\u0628\u0627\u0642\u064a|remainder)\s*(-?\d+)$/i);
     if(m) return 'q'+m[1]+'/'+m[2];
-    m=t.match(/^(-?\d+)\s*(?:و|and)?\s*(\d+)\s*\/\s*(\d+)$/);
+    m=t.match(/^(-?\d+)\s*(?:\u0648|and)?\s*(\d+)\s*\/\s*(\d+)$/);
     if(m){ var w=+m[1], n=+m[2], d=+m[3]; if(d){ var g=gcd(Math.abs(w*d+n),Math.abs(d)); return 'f'+((w*d+n)/g)+'/'+(d/g); } }
     m=t.match(/^(-?\d+)\s*\/\s*(-?\d+)$/);
     if(m){ var a=+m[1], b=+m[2]; if(b){ var sg=b<0?-1:1, g2=gcd(Math.abs(a),Math.abs(b)); return 'f'+((sg*a)/g2)+'/'+(sg*b/g2); } }
@@ -163,37 +163,37 @@
   }
 
   P.viewSets=function(){
-    var h='<div class="kicker">Problem Sets</div><h1 class="title">مجموعات المسائل<span class="ar">سؤال تسليم + نموذج إجابة + درجة</span></h1>';
+    var h='<div class="kicker">Problem Sets</div><h1 class="title">\u0645\u062c\u0645\u0648\u0639\u0627\u062a \u0627\u0644\u0645\u0633\u0627\u0626\u0644<span class="ar">\u0633\u0624\u0627\u0644 \u062a\u0633\u0644\u064a\u0645 + \u0646\u0645\u0648\u0630\u062c \u0625\u062c\u0627\u0628\u0629 + \u062f\u0631\u062c\u0629</span></h1>';
     P.sets.forEach(function(s){
       var r=S.ps[s.id];
       h+='<section class="card"><div class="row"><div class="grow"><div class="kicker">Week '+s.week+'</div><b>'+esc(s.title.ar)+'</b><div class="small muted">'+esc(s.title.en)+'</div>'+
-        '<div class="small" style="margin-top:6px">'+(r? 'درجتك: <b>'+r.score+'/'+r.total+'</b> ('+Math.round(100*r.score/r.total)+'%)' : s.qs.length+' أسئلة · درجة من '+s.qs.length)+'</div></div>'+
-        '<a class="btn small" href="#/set/'+s.id+'">'+(r?'راجع':'ابدأ')+'</a></div></section>';
+        '<div class="small" style="margin-top:6px">'+(r? '\u062f\u0631\u062c\u062a\u0643: <b>'+r.score+'/'+r.total+'</b> ('+Math.round(100*r.score/r.total)+'%)' : s.qs.length+' \u0623\u0633\u0626\u0644\u0629 \u00b7 \u062f\u0631\u062c\u0629 \u0645\u0646 '+s.qs.length)+'</div></div>'+
+        '<a class="btn small" href="#/set/'+s.id+'">'+(r?'\u0631\u0627\u062c\u0639':'\u0627\u0628\u062f\u0623')+'</a></div></section>';
     });
     return h;
   };
 
   P.viewSet=function(id){
     var s=P.sets.filter(function(x){return x.id===id;})[0];
-    if(!s) return '<div class="card">مجموعة غير موجودة</div>';
+    if(!s) return '<div class="card">\u0645\u062c\u0645\u0648\u0639\u0629 \u063a\u064a\u0631 \u0645\u0648\u062c\u0648\u062f\u0629</div>';
     var r=S.ps[id];
-    var h='<a class="backlink" href="#/sets">→ كل المجموعات</a>';
-    h+='<section class="card"><div class="kicker">Problem Set · Week '+s.week+'</div><h1 class="title">'+esc(s.title.ar)+'<span class="ar ltr">'+esc(s.title.en)+'</span></h1><p class="small muted">'+esc(s.intro.ar)+'</p>';
-    if(r) h+='<div class="meta"><span class="tag">الدرجة '+r.score+'/'+r.total+'</span><span class="tag">'+Math.round(100*r.score/r.total)+'%</span><span class="tag">'+esc(P.fmtDate(r.at))+'</span></div>';
+    var h='<a class="backlink" href="#/sets">\u2192 \u0643\u0644 \u0627\u0644\u0645\u062c\u0645\u0648\u0639\u0627\u062a</a>';
+    h+='<section class="card"><div class="kicker">Problem Set \u00b7 Week '+s.week+'</div><h1 class="title">'+esc(s.title.ar)+'<span class="ar ltr">'+esc(s.title.en)+'</span></h1><p class="small muted">'+esc(s.intro.ar)+'</p>';
+    if(r) h+='<div class="meta"><span class="tag">\u0627\u0644\u062f\u0631\u062c\u0629 '+r.score+'/'+r.total+'</span><span class="tag">'+Math.round(100*r.score/r.total)+'%</span><span class="tag">'+esc(P.fmtDate(r.at))+'</span></div>';
     h+='</section>';
     s.qs.forEach(function(q,i){
       var res=r? r.detail[i] : null;
       h+='<section class="card q"><div class="qt">'+(i+1)+'. '+esc(q.q)+'</div>';
       if(!r){
-        h+='<input type="text" id="a'+i+'" placeholder="إجابتك...">';
+        h+='<input type="text" id="a'+i+'" placeholder="\u0625\u062c\u0627\u0628\u062a\u0643...">';
       } else {
-        h+='<div class="small ltr">إجابتك: <code>'+esc(r.answers[i]||'—')+'</code> '+(res?'<span class="pill">✓</span>':'<span class="pill gray">✗</span>')+'</div>';
-        h+='<div class="fb show '+(res?'ok':'no')+'"><b>نموذج الإجابة:</b> '+esc(q.model)+'</div>';
+        h+='<div class="small ltr">\u0625\u062c\u0627\u0628\u062a\u0643: <code>'+esc(r.answers[i]||'\u2014')+'</code> '+(res?'<span class="pill">\u2713</span>':'<span class="pill gray">\u2717</span>')+'</div>';
+        h+='<div class="fb show '+(res?'ok':'no')+'"><b>\u0646\u0645\u0648\u0630\u062c \u0627\u0644\u0625\u062c\u0627\u0628\u0629:</b> '+esc(q.model)+'</div>';
       }
       h+='</section>';
     });
-    if(!r) h+='<button class="btn primary" id="submitSet" data-id="'+id+'">سلّم واحسب الدرجة</button>';
-    else h+='<button class="btn ghost" id="redoSet" data-id="'+id+'">حل تاني</button>';
+    if(!r) h+='<button class="btn primary" id="submitSet" data-id="'+id+'">\u0633\u0644\u0651\u0645 \u0648\u0627\u062d\u0633\u0628 \u0627\u0644\u062f\u0631\u062c\u0629</button>';
+    else h+='<button class="btn ghost" id="redoSet" data-id="'+id+'">\u062d\u0644 \u062a\u0627\u0646\u064a</button>';
     return h;
   };
 
@@ -210,7 +210,7 @@
         detail.push(ok);
       });
       S.ps[id]={ score:score, total:s.qs.length, at:new Date().toISOString(), answers:answers, detail:detail };
-      P.touchStreak(); P.save(); P.toast('تم التصحيح: '+score+'/'+s.qs.length); P.route();
+      P.touchStreak(); P.save(); P.toast('\u062a\u0645 \u0627\u0644\u062a\u0635\u062d\u064a\u062d: '+score+'/'+s.qs.length); P.route();
     });
     var re=document.getElementById('redoSet');
     if(re) re.addEventListener('click', function(){ delete S.ps[id]; P.save(); P.route(); });
