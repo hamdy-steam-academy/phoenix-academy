@@ -1,3 +1,65 @@
+/* Real photographs used on the site. Author, licence and source for every image. */
+window.PX = window.PX || {};
+PX.imgcredits = {
+  sunflower:{ author:"Macdon", license:"CC0 1.0", source:"https://commons.wikimedia.org/wiki/File:%27ProCut_Plum%27_sunflower_IMG_4911.jpg", title:"Sunflower, Fibonacci spirals in the seed head", w:1200, h:1200 },
+  abacus:{ author:"Syced", license:"CC0 1.0", source:"https://commons.wikimedia.org/wiki/File:Abacus_actually_in_use_at_kimono_shop_in_Otaru.jpg", title:"Abacus in daily use, Otaru, Japan", w:1200, h:900 },
+  hall:{ author:"Anonymous (Wikimedia Commons)", license:"Public domain", source:"https://commons.wikimedia.org/wiki/File:Auditorium_-_amphith%C3%A9%C3%A2tres_de_l%27europe_ULg.JPG", title:"University lecture hall", w:1200, h:900 },
+  chalk:{ author:"simpleinsomnia (Flickr)", license:"CC BY 2.0", source:"https://www.flickr.com/photos/95329455@N02/11125348744", title:"Students working an equation on a chalkboard", w:1023, h:748 },
+  compass:{ author:"chimpwithcan (Flickr)", license:"CC BY 2.0", source:"https://www.flickr.com/photos/188454520@N02/49906792107", title:"Drawing a circle with a pair of compasses", w:799, h:558 },
+  galaxy:{ author:"NASA Goddard Photo and Video (Flickr)", license:"CC BY 2.0", source:"https://live.staticflickr.com/7582/15618006994_03c516ff37_b.jpg", title:"Hubble panoramic view of a galaxy", w:1023, h:317 },
+  chem:{ author:"Horia Varlan (Flickr)", license:"CC BY 2.0", source:"https://live.staticflickr.com/2777/4273968004_4a7b1490c0_b.jpg", title:"Test tubes and glassware in a chemistry lab", w:683, h:1024 },
+  bio:{ author:"nimrlondon (Flickr)", license:"CC BY 2.0", source:"https://live.staticflickr.com/456/18705201343_c6c42b4482_b.jpg", title:"Histology slide under the microscope", w:975, h:1023 },
+  gsci:{ author:"quinet (Flickr)", license:"CC BY 2.0", source:"https://live.staticflickr.com/4693/39127140021_ef69a2368b_b.jpg", title:"Antique scientific instrument", w:1024, h:683 },
+  ai:{ author:"BotheredByBees (Flickr)", license:"CC BY 2.0", source:"https://live.staticflickr.com/2411/2389301860_8f9e7cb9e0_b.jpg", title:"Circuit board", w:1024, h:768 },
+  flame:{ author:"Elisabeth Kac (Wikimedia Commons)", license:"CC BY 4.0", source:"https://commons.wikimedia.org/wiki/File:Blue_Flame.jpg", title:"Bunsen burner flame", w:1200, h:974 }
+};
+PX.imgs = {
+  l01: {
+    hero:'img/hall.webp',
+    photos:[
+      { k:'sunflower', src:'img/sunflower.webp', w:1200, h:1200, cap:{ en:'Sunflower seed head: two spiral families, 34 and 55.', ar:'\u0631\u0623\u0633 \u0639\u0628\u0651\u0627\u062f \u0627\u0644\u0634\u0645\u0633: \u0639\u0627\u0626\u0644\u062a\u0627\u0646 \u0645\u0646 \u0627\u0644\u062d\u0644\u0632\u0648\u0646\u0627\u062a\u060c \u0663\u0664 \u0648\u0665\u0665.' } },
+      { k:'abacus', src:'img/abacus.webp', w:1200, h:900, cap:{ en:'Abacus in daily use, Otaru, Japan.', ar:'\u0645\u0639\u062f\u0627\u062f \u0645\u0633\u062a\u062e\u062f\u0645 \u0641\u0639\u0644\u064a\u064b\u0627 \u0641\u064a \u0645\u062d\u0644 \u0628\u0623\u0648\u062a\u0627\u0631\u0648\u060c \u0627\u0644\u064a\u0627\u0628\u0627\u0646.' } },
+      { k:'chalk', src:'img/chalk.webp', w:1023, h:748, cap:{ en:'An equation worked through on a chalkboard.', ar:'\u0645\u0639\u0627\u062f\u0644\u0629 \u0628\u062a\u062a\u062d\u0644 \u0639\u0644\u0649 \u0627\u0644\u0633\u0628\u0648\u0631\u0629 \u062e\u0637\u0648\u0629 \u0628\u062e\u0637\u0648\u0629.' } },
+      { k:'compass', src:'img/compass.webp', w:799, h:558, cap:{ en:'Compasses drawing a circle you can repeat exactly.', ar:'\u0641\u0631\u062c\u0627\u0631 \u0628\u064a\u0631\u0633\u0645 \u062f\u0627\u064a\u0631\u0629 \u062a\u0642\u062f\u0631 \u062a\u0643\u0631\u0631\u0647\u0627 \u0628\u0627\u0644\u0638\u0628\u0637.' } }
+    ]
+  }
+};
+
+window.PX = window.PX || {};
+PX.subjectImgs = {"math": "chalk", "phys": "galaxy", "chem": "chem", "bio": "bio", "phil": "hall", "gsci": "gsci", "ai": "ai", "lab": "flame"};
+
+window.PX = window.PX || {};
+PX.sets = [
+  {
+    id:'ps1', week:1, title:{ en:'Problem Set 1 \u2014 Number sense: the four operations', ar:'\u0645\u062c\u0645\u0648\u0639\u0629 \u0645\u0633\u0627\u0626\u0644 \u0661 \u2014 \u0627\u0644\u062d\u0633 \u0627\u0644\u0639\u062f\u062f\u064a: \u0627\u0644\u0639\u0645\u0644\u064a\u0627\u062a \u0627\u0644\u0623\u0631\u0628\u0639' },
+    covers:['l01','l02','l03','l04','l05'],
+    intro:{ en:'Six questions, 1 mark each. Write only the answer in the box. The model answer appears after you submit.',
+            ar:'\u0633\u062a \u0623\u0633\u0626\u0644\u0629\u060c \u062f\u0631\u062c\u0629 \u0644\u0643\u0644 \u0633\u0624\u0627\u0644. \u0627\u0643\u062a\u0628 \u0627\u0644\u0625\u062c\u0627\u0628\u0629 \u0628\u0633 \u0641\u064a \u0627\u0644\u0635\u0646\u062f\u0648\u0642\u060c \u0648\u0646\u0645\u0648\u0630\u062c \u0627\u0644\u0625\u062c\u0627\u0628\u0629 \u0628\u064a\u0638\u0647\u0631 \u0628\u0639\u062f \u0627\u0644\u062a\u0633\u0644\u064a\u0645.' },
+    qs:[
+      { q:'Compute 68 + 27.', accept:['95'], model:'8 + 7 = 15, write 5 carry 1; 6 + 2 + 1 = 9, so 95.' },
+      { q:'Compute 84 \u2212 57.', accept:['27'], model:'Borrow: 14 \u2212 7 = 7; 7 \u2212 5 = 2, giving 27. Check 27 + 57 = 84.' },
+      { q:'Compute 45 \u00f7 6. Give quotient and remainder as "q r".', accept:['7 r 3','7r3','7 remainder 3'], model:'6 \u00d7 7 = 42 and 45 \u2212 42 = 3, so 7 remainder 3.' },
+      { q:'Write 23/6 as a mixed number (form: a b/c).', accept:['3 5/6','3 5/6'], model:'23 \u00f7 6 = 3 remainder 5, so 3 5/6.' },
+      { q:'Round 8,647 to the nearest hundred.', accept:['8600','8,600'], model:'The tens digit is 4, so round down: 8,600.' },
+      { q:'Write 0.6 as a fraction in simplest form.', accept:['3/5'], model:'0.6 = 6/10 = 3/5.' }
+    ]
+  },
+  {
+    id:'ps2', week:2, title:{ en:'Problem Set 2 \u2014 Percentages, conversions and the distributive property', ar:'\u0645\u062c\u0645\u0648\u0639\u0629 \u0645\u0633\u0627\u0626\u0644 \u0662 \u2014 \u0627\u0644\u0646\u0633\u0628 \u0648\u0627\u0644\u062a\u062d\u0648\u064a\u0644\u0627\u062a \u0648\u0627\u0644\u062a\u0648\u0632\u064a\u0639' },
+    covers:['l06','l07','l08','l09','l10'],
+    intro:{ en:'Six questions, 1 mark each. Simplify where you can.',
+            ar:'\u0633\u062a \u0623\u0633\u0626\u0644\u0629\u060c \u062f\u0631\u062c\u0629 \u0644\u0643\u0644 \u0633\u0624\u0627\u0644. \u0628\u0633\u0651\u0637 \u0625\u062c\u0627\u0628\u062a\u0643 \u0644\u0648 \u062a\u0642\u062f\u0631.' },
+    qs:[
+      { q:'Compute 0.6 \u00d7 0.5.', accept:['0.3','.3','0.30'], model:'6 \u00d7 5 = 30 with two decimal places: 0.30 = 0.3.' },
+      { q:'Compute 7.2 \u00f7 10.', accept:['0.72','.72'], model:'Dividing by 10 moves the decimal point one place left: 0.72.' },
+      { q:'What is 20% of 150?', accept:['30'], model:'0.20 \u00d7 150 = 30.' },
+      { q:'A price falls from 80 to 60. Give the percentage decrease (number only).', accept:['25','25%'], model:'(80 \u2212 60)/80 = 0.25 = 25%.' },
+      { q:'Compute 5,000 \u2212 2,736.', accept:['2264','2,264'], model:'Borrowing through the zeros gives 2,264. Check 2,264 + 2,736 = 5,000.' },
+      { q:'Use the distributive property: 8 \u00d7 99.', accept:['792'], model:'8 \u00d7 100 \u2212 8 = 800 \u2212 8 = 792.' }
+    ]
+  }
+];
+
 window.PX = window.PX || {};
 PX.project = {
   id:'proj1',
@@ -512,52 +574,4 @@ PX.lectures['ch04'] = {
   pr:[{ q:"Elements in the same group have the same:", o:["number of neutrons", "mass number", "number of outer electrons", "atomic radius"], a:2, x:"The outer electron count repeats down a group, which is why the chemistry repeats." },
     { q:"Which element is a non-metal?", o:["Calcium", "Sodium", "Sulfur", "Iron"], a:2, x:"Sulfur sits on the right of the table with the non-metals." },
     { q:"Going down group 1 the elements become:", o:["more reactive", "less reactive", "non-metals", "unchanged"], a:0, x:"The outer electron is lost more easily as the atom grows, so reactivity increases." }]
-};
-
-window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
-PX.lectures['ch05'] = {
-  id:'ch05', n:'C5', mins:11,
-  t:{ en:"The Electron", ar:"\u0627\u0644\u0625\u0644\u0643\u062a\u0631\u0648\u0646" },
-  yt:'https://www.youtube.com/watch?v=rcKilE9CdaA',
-  s:{
-    en:[{ h:"The particle that makes chemistry", p:"Chemical behaviour is decided by electrons, not by the nucleus. Their arrangement in shells explains bonding, ionisation and the shape of the periodic table." },
-      { h:"Energy levels and orbitals", p:"Electrons occupy shells and, inside them, orbitals with fixed shapes: s, p, d and f. Each orbital holds two electrons with opposite spin. The filling order explains the structure of the table and anomalies such as chromium and copper." },
-      { h:"Evidence for shells", p:"The evidence is measurement, not a picture: ionisation energies jump sharply when an electron is taken from a new inner shell, and atomic radii shrink across a period. Emission spectra show only certain energies are allowed, so energy in an atom is quantised." }],
-    ar:[{ h:"\u0627\u0644\u062c\u0632\u064a\u0621 \u0627\u0644\u0644\u064a \u0628\u064a\u0639\u0645\u0644 \u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0621", p:"\u0627\u0644\u0633\u0644\u0648\u0643 \u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0626\u064a \u0628\u064a\u062a\u062d\u062f\u062f \u0628\u0627\u0644\u0625\u0644\u0643\u062a\u0631\u0648\u0646\u0627\u062a \u0645\u0634 \u0628\u0627\u0644\u0646\u0648\u0627\u0629. \u062a\u0631\u062a\u064a\u0628\u0647\u0627 \u0641\u064a \u0627\u0644\u0645\u0633\u062a\u0648\u064a\u0627\u062a \u0647\u0648 \u0627\u0644\u0644\u064a \u0628\u064a\u0641\u0633\u0651\u0631 \u0627\u0644\u0631\u0648\u0627\u0628\u0637 \u0648\u0627\u0644\u062a\u0623\u064a\u0646 \u0648\u0634\u0643\u0644 \u0627\u0644\u062c\u062f\u0648\u0644 \u0627\u0644\u062f\u0648\u0631\u064a." },
-      { h:"\u0645\u0633\u062a\u0648\u064a\u0627\u062a \u0627\u0644\u0637\u0627\u0642\u0629 \u0648\u0627\u0644\u0623\u0648\u0631\u0628\u064a\u062a\u0627\u0644\u0627\u062a", p:"\u0627\u0644\u0625\u0644\u0643\u062a\u0631\u0648\u0646\u0627\u062a \u0628\u062a\u0634\u063a\u0644 \u0645\u0633\u062a\u0648\u064a\u0627\u062a \u0648\u062c\u0648\u0627\u0647\u0627 \u0623\u0648\u0631\u0628\u064a\u062a\u0627\u0644\u0627\u062a \u0628\u0623\u0634\u0643\u0627\u0644 \u062b\u0627\u0628\u062a\u0629: s \u0648p \u0648d \u0648f. \u0643\u0644 \u0623\u0648\u0631\u0628\u064a\u062a\u0627\u0644 \u0628\u064a\u0627\u062e\u062f \u0625\u0644\u0643\u062a\u0631\u0648\u0646\u064a\u0646 \u0628\u0639\u0632\u0645 \u0645\u062a\u0636\u0627\u062f. \u062a\u0631\u062a\u064a\u0628 \u0627\u0644\u0627\u0645\u062a\u0644\u0627\u0621 \u0628\u064a\u0641\u0633\u0651\u0631 \u0628\u0646\u0627\u0621 \u0627\u0644\u062c\u062f\u0648\u0644 \u0648\u0634\u0630\u0648\u0630 \u0632\u064a \u0627\u0644\u0643\u0631\u0648\u0645 \u0648\u0627\u0644\u0646\u062d\u0627\u0633." },
-      { h:"\u0627\u0644\u062f\u0644\u064a\u0644 \u0639\u0644\u0649 \u0627\u0644\u0645\u0633\u062a\u0648\u064a\u0627\u062a", p:"\u0627\u0644\u062f\u0644\u064a\u0644 \u0642\u064a\u0627\u0633\u0627\u062a \u0645\u0634 \u0635\u0648\u0631\u0629: \u0637\u0627\u0642\u0627\u062a \u0627\u0644\u062a\u0623\u064a\u0646 \u0628\u062a\u0642\u0641\u0632 \u0644\u0645\u0627 \u0625\u0644\u0643\u062a\u0631\u0648\u0646 \u064a\u062a\u0634\u0627\u0644 \u0645\u0646 \u0645\u0633\u062a\u0648\u0649 \u062f\u0627\u062e\u0644\u064a \u062c\u062f\u064a\u062f\u060c \u0648\u0646\u0635\u0641 \u0627\u0644\u0642\u0637\u0631 \u0628\u064a\u0635\u063a\u0631 \u0639\u0628\u0631 \u0627\u0644\u062f\u0648\u0631\u0629. \u0648\u0623\u0637\u064a\u0627\u0641 \u0627\u0644\u0627\u0646\u0628\u0639\u0627\u062b \u0628\u062a\u0628\u064a\u0651\u0646 \u0625\u0646 \u0641\u064a\u0647 \u0637\u0627\u0642\u0627\u062a \u0645\u0633\u0645\u0648\u062d\u0629 \u0628\u0633\u060c \u064a\u0639\u0646\u064a \u0627\u0644\u0637\u0627\u0642\u0629 \u0645\u064f\u0643\u0645\u0651\u0627\u0629." }]
-  },
-  defs:[{ t:"Orbital", ar:"\u0623\u0648\u0631\u0628\u064a\u062a\u0627\u0644", en:"A region where an electron is likely to be found; it holds up to two electrons." },
-    { t:"Quantised energy", ar:"\u0637\u0627\u0642\u0629 \u0645\u064f\u0643\u0645\u0651\u0627\u0629", en:"Energy that can take only certain allowed values." },
-    { t:"Emission spectrum", ar:"\u0637\u064a\u0641 \u0627\u0644\u0627\u0646\u0628\u0639\u0627\u062b", en:"The wavelengths emitted when excited electrons fall to lower levels." },
-    { t:"Aufbau principle", ar:"\u0645\u0628\u062f\u0623 \u0627\u0644\u0628\u0646\u0627\u0621", en:"Electrons fill the lowest available energy level first." }],
-  eqs:[{ f:"1s 2s 2p 3s 3p 4s 3d", note:{ ar:"\u062a\u0631\u062a\u064a\u0628 \u0627\u0644\u0627\u0645\u062a\u0644\u0627\u0621 \u062d\u0633\u0628 \u0627\u0644\u0637\u0627\u0642\u0629." } },
-    { f:"E = h x f", note:{ ar:"\u0637\u0627\u0642\u0629 \u0627\u0644\u0641\u0648\u062a\u0648\u0646 \u0628\u062a\u0633\u0627\u0648\u064a \u0641\u0631\u0642 \u0627\u0644\u0637\u0627\u0642\u0629 \u0628\u064a\u0646 \u0627\u0644\u0645\u0633\u062a\u0648\u064a\u064a\u0646." } }],
-  pr:[{ q:"How many electrons can one orbital hold?", o:["2", "8", "6", "1"], a:0, x:"An orbital holds at most two electrons with opposite spins." },
-    { q:"An emission spectrum shows:", o:["only certain wavelengths", "only red light", "all wavelengths", "no pattern"], a:0, x:"Only certain wavelengths appear, evidence that energy levels are quantised." },
-    { q:"Which subshell fills after 3p?", o:["4s", "4p", "3d", "3s"], a:0, x:"4s lies lower in energy than 3d, so it fills first." }]
-};
-
-window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
-PX.lectures['ch06'] = {
-  id:'ch06', n:'C6', mins:11,
-  t:{ en:"Stoichiometry - Chemistry for Massive Creatures", ar:"\u0627\u0644\u062d\u0633\u0627\u0628\u0627\u062a \u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0626\u064a\u0629 (\u0633\u062a\u0648\u064a\u0643\u064a\u0648\u0645\u062a\u0631\u064a)" },
-  yt:'https://www.youtube.com/watch?v=UL1jmJaUkaQ',
-  s:{
-    en:[{ h:"The mole as a counting unit", p:"A mole is 6.022 x 10^23 particles, chosen so that one mole of a substance has a mass in grams equal to its relative formula mass. It lets chemists count particles by weighing them." },
-      { h:"The three steps", p:"Almost every calculation follows one path: mass to moles, moles to moles using the balanced equation, then moles back to mass or volume. The balanced equation supplies the ratio; without it the numbers mean nothing." },
-      { h:"Limiting reagent and yield", p:"The limiting reagent runs out first and decides how much product forms. Real yields fall below the theoretical maximum through side reactions and losses, so percentage yield compares what you obtained with what the equation allows." }],
-    ar:[{ h:"\u0627\u0644\u0645\u0648\u0644 \u0643\u0648\u062d\u062f\u0629 \u0639\u062f", p:"\u0627\u0644\u0645\u0648\u0644 \u0647\u0648 \u0666\u066b\u0660\u0662\u0662 \u00d7 \u0661\u0660\u00b2\u00b3 \u062c\u0632\u064a\u0621\u060c \u0648\u0627\u062a\u062e\u062a\u0627\u0631 \u0639\u0634\u0627\u0646 \u0645\u0648\u0644 \u0645\u0646 \u0645\u0627\u062f\u0629 \u0643\u062a\u0644\u062a\u0647 \u0628\u0627\u0644\u062c\u0631\u0627\u0645 \u062a\u0633\u0627\u0648\u064a \u0643\u062a\u0644\u062a\u0647 \u0627\u0644\u0635\u064a\u063a\u064a\u0629 \u0627\u0644\u0646\u0633\u0628\u064a\u0629. \u0643\u062f\u0647 \u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0626\u064a \u064a\u0639\u062f\u0651 \u0627\u0644\u062c\u0632\u064a\u0626\u0627\u062a \u0628\u0627\u0644\u0648\u0632\u0646." },
-      { h:"\u0627\u0644\u062a\u0644\u0627\u062a \u062e\u0637\u0648\u0627\u062a", p:"\u062a\u0642\u0631\u064a\u0628\u064b\u0627 \u0643\u0644 \u062d\u0633\u0627\u0628 \u0628\u064a\u0645\u0634\u064a \u0628\u0646\u0641\u0633 \u0627\u0644\u0637\u0631\u064a\u0642: \u0643\u062a\u0644\u0629 \u0625\u0644\u0649 \u0645\u0648\u0644\u0627\u062a\u060c \u0648\u0645\u0648\u0644\u0627\u062a \u0625\u0644\u0649 \u0645\u0648\u0644\u0627\u062a \u0628\u0627\u0644\u0645\u0639\u0627\u062f\u0644\u0629 \u0627\u0644\u0645\u0648\u0632\u0648\u0646\u0629\u060c \u0648\u0628\u0639\u062f\u0647\u0627 \u0645\u0648\u0644\u0627\u062a \u0625\u0644\u0649 \u0643\u062a\u0644\u0629 \u0623\u0648 \u062d\u062c\u0645. \u0627\u0644\u0645\u0639\u0627\u062f\u0644\u0629 \u0627\u0644\u0645\u0648\u0632\u0648\u0646\u0629 \u0647\u064a \u0627\u0644\u0644\u064a \u0628\u062a\u062f\u064a \u0627\u0644\u0646\u0633\u0628\u0629." },
-      { h:"\u0627\u0644\u0645\u062a\u0641\u0627\u0639\u0644 \u0627\u0644\u0645\u062d\u062f\u062f \u0648\u0627\u0644\u0645\u0631\u062f\u0648\u062f", p:"\u0627\u0644\u0645\u062a\u0641\u0627\u0639\u0644 \u0627\u0644\u0645\u062d\u062f\u062f \u0628\u064a\u062e\u0644\u0635 \u0627\u0644\u0623\u0648\u0644 \u0648\u0647\u0648 \u0627\u0644\u0644\u064a \u0628\u064a\u062d\u062f\u062f \u0643\u0645\u064a\u0629 \u0627\u0644\u0646\u0627\u062a\u062c. \u0627\u0644\u0645\u0631\u062f\u0648\u062f \u0627\u0644\u062d\u0642\u064a\u0642\u064a \u0623\u0642\u0644 \u0645\u0646 \u0627\u0644\u0646\u0638\u0631\u064a \u0628\u0633\u0628\u0628 \u062a\u0641\u0627\u0639\u0644\u0627\u062a \u062c\u0627\u0646\u0628\u064a\u0629 \u0648\u0641\u0642\u062f\u060c \u0648\u0627\u0644\u0646\u0633\u0628\u0629 \u0627\u0644\u0645\u0626\u0648\u064a\u0629 \u0628\u062a\u0642\u0627\u0631\u0646 \u0627\u0644\u0644\u064a \u062d\u0635\u0644\u062a\u0647 \u0628\u0627\u0644\u0644\u064a \u0627\u0644\u0645\u0639\u0627\u062f\u0644\u0629 \u0628\u062a\u0633\u0645\u062d \u0628\u064a\u0647." }]
-  },
-  defs:[{ t:"Mole", ar:"\u0645\u0648\u0644", en:"The amount containing 6.022 x 10^23 particles." },
-    { t:"Molar mass", ar:"\u0627\u0644\u0643\u062a\u0644\u0629 \u0627\u0644\u0645\u0648\u0644\u064a\u0629", en:"The mass of one mole of a substance in g/mol." },
-    { t:"Limiting reagent", ar:"\u0627\u0644\u0645\u062a\u0641\u0627\u0639\u0644 \u0627\u0644\u0645\u062d\u062f\u062f", en:"The reactant used up first, which limits the product." },
-    { t:"Percentage yield", ar:"\u0627\u0644\u0646\u0633\u0628\u0629 \u0627\u0644\u0645\u0626\u0648\u064a\u0629 \u0644\u0644\u0645\u0631\u062f\u0648\u062f", en:"Actual yield divided by theoretical yield, times 100." }],
-  eqs:[{ f:"n = m / M", note:{ ar:"\u0627\u0644\u0645\u0648\u0644\u0627\u062a = \u0627\u0644\u0643\u062a\u0644\u0629 \u00f7 \u0627\u0644\u0643\u062a\u0644\u0629 \u0627\u0644\u0645\u0648\u0644\u064a\u0629." } },
-    { f:"% yield = (actual / theoretical) x 100", note:{ ar:"\u0645\u0642\u0627\u0631\u0646\u0629 \u0627\u0644\u0646\u0627\u062a\u062c \u0627\u0644\u062d\u0642\u064a\u0642\u064a \u0628\u0627\u0644\u0646\u0638\u0631\u064a." } }],
-  pr:[{ q:"How many moles are in 36 g of water? (M = 18 g/mol)", o:["0.5", "36", "2", "18"], a:2, x:"n = m/M = 36/18 = 2 mol." },
-    { q:"2 H2 + O2 -> 2 H2O. How many moles of water form from 3 mol of H2?", o:["2", "3", "6", "1.5"], a:1, x:"The ratio is 2:2, so 3 mol H2 gives 3 mol water." },
-    { q:"A reaction should give 10 g but gives 8 g. The percentage yield is:", o:["8%", "80%", "20%", "125%"], a:1, x:"8/10 x 100 = 80%." }]
 };
