@@ -17,9 +17,9 @@ PX.lectures['l21'] = {
     { t:"Range", ar:"\u0627\u0644\u0645\u062f\u0649", en:"The largest value minus the smallest value." }],
   eqs:[{ f:"mean = (x\u2081 + x\u2082 + ... + x\u2099) / n", note:{ ar:"\u0645\u062c\u0645\u0648\u0639 \u0627\u0644\u0642\u064a\u0645 \u0639\u0644\u0649 \u0639\u062f\u062f\u0647\u0627." } },
     { f:"range = max \u2212 min", note:{ ar:"\u0627\u0644\u0645\u062f\u0649 \u0628\u064a\u0642\u064a\u0633 \u062a\u0628\u0627\u0639\u062f \u0627\u0644\u0628\u064a\u0627\u0646\u0627\u062a." } }],
-  pr:[{ q:"Find the mean of 4, 6, 8, 10.", o:["7", "6", "8", "28"] },
-    { q:"Find the median of 3, 9, 5, 7, 11.", o:["7", "5", "9", "6"] },
-    { q:"Which measure is most affected by one extremely large value?", o:["Mean", "Median", "Mode", "Range of the middle half"] }]
+  pr:[{ q:"Find the mean of 4, 6, 8, 10.", o:["6", "8", "28", "7"], a:3, x:"(4+6+8+10)/4 = 28/4 = 7." },
+    { q:"Find the median of 3, 9, 5, 7, 11.", o:["7", "5", "9", "6"], a:0, x:"Ordered: 3, 5, 7, 9, 11 \u2014 the middle value is 7." },
+    { q:"Which measure is most affected by one extremely large value?", o:["Median", "Mean", "Mode", "Range of the middle half"], a:1, x:"One extreme value pulls the mean, while the median barely moves." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -41,9 +41,9 @@ PX.lectures['l22'] = {
     { t:"Substitution", ar:"\u0627\u0644\u062a\u0639\u0648\u064a\u0636", en:"Replacing a variable with a number and calculating." }],
   eqs:[{ f:"a\u00b7x means a times x", note:{ ar:"\u0627\u0644\u0643\u062a\u0627\u0628\u0629 \u0627\u0644\u0645\u0644\u0627\u0635\u0642\u0629 \u0645\u0639\u0646\u0627\u0647\u0627 \u0636\u0631\u0628." } },
     { f:"3x + 2 at x = 4 \u2192 3(4) + 2 = 14", note:{ ar:"\u0639\u0648\u0651\u0636 \u062b\u0645 \u0627\u062d\u0633\u0628 \u0628\u062a\u0631\u062a\u064a\u0628 \u0627\u0644\u0639\u0645\u0644\u064a\u0627\u062a." } }],
-  pr:[{ q:"\"7 more than 3 times a number\" is written as:", o:["3x + 7", "7x + 3", "3(x + 7)", "7 \u2212 3x"] },
-    { q:"Evaluate 5x \u2212 4 when x = 3.", o:["11", "19", "15", "4"] },
-    { q:"In 8y, the coefficient is:", o:["8", "y", "8y", "1"] }]
+  pr:[{ q:"\"7 more than 3 times a number\" is written as:", o:["3x + 7", "7x + 3", "3(x + 7)", "7 \u2212 3x"], a:0, x:"\"3 times a number\" is 3x, and 7 more gives 3x + 7." },
+    { q:"Evaluate 5x \u2212 4 when x = 3.", o:["19", "15", "4", "11"], a:3, x:"5(3) \u2212 4 = 15 \u2212 4 = 11." },
+    { q:"In 8y, the coefficient is:", o:["8", "y", "8y", "1"], a:0, x:"The coefficient is the number multiplying the variable: 8." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -65,9 +65,9 @@ PX.lectures['l23'] = {
     { t:"Additive inverse", ar:"\u0627\u0644\u0645\u0639\u0643\u0648\u0633 \u0627\u0644\u062c\u0645\u0639\u064a", en:"The number that adds to a given number to give 0." }],
   eqs:[{ f:"a(b + c) = ab + ac", note:{ ar:"\u062a\u0648\u0632\u064a\u0639 \u0627\u0644\u0636\u0631\u0628 \u0639\u0644\u0649 \u0627\u0644\u062c\u0645\u0639." } },
     { f:"a + (\u2212a) = 0 and a \u00b7 (1/a) = 1", note:{ ar:"\u0627\u0644\u0645\u0639\u0643\u0648\u0633 \u0627\u0644\u062c\u0645\u0639\u064a \u0648\u0627\u0644\u0636\u0631\u0628\u064a." } }],
-  pr:[{ q:"Which operation is NOT commutative?", o:["Subtraction", "Addition", "Multiplication", "None of them"] },
-    { q:"Expand 4(x + 5).", o:["4x + 20", "4x + 5", "x + 20", "4x + 9"] },
-    { q:"Which property is used in 7 + 0 = 7?", o:["Identity", "Distributive", "Associative", "Inverse"] }]
+  pr:[{ q:"Which operation is NOT commutative?", o:["Subtraction", "Addition", "Multiplication", "None of them"], a:0, x:"5 \u2212 3 is not the same as 3 \u2212 5, so subtraction is not commutative." },
+    { q:"Expand 4(x + 5).", o:["4x + 5", "4x + 20", "x + 20", "4x + 9"], a:1, x:"4(x + 5) = 4x + 20 by the distributive property." },
+    { q:"Which property is used in 7 + 0 = 7?", o:["Identity", "Distributive", "Associative", "Inverse"], a:0, x:"Adding 0 leaves the number unchanged, which is the identity property." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -89,9 +89,9 @@ PX.lectures['l24'] = {
     { t:"Balance method", ar:"\u0637\u0631\u064a\u0642\u0629 \u0627\u0644\u0645\u064a\u0632\u0627\u0646", en:"Doing the same operation to both sides to keep the equation true." }],
   eqs:[{ f:"3x + 4 = 19 \u2192 3x = 15 \u2192 x = 5", note:{ ar:"\u0627\u0637\u0631\u062d \u0664 \u0645\u0646 \u0627\u0644\u0637\u0631\u0641\u064a\u0646 \u062b\u0645 \u0627\u0642\u0633\u0645 \u0639\u0644\u0649 \u0663." } },
     { f:"ax + b = c \u2192 x = (c \u2212 b)/a", note:{ ar:"\u0627\u0644\u0635\u064a\u063a\u0629 \u0627\u0644\u0639\u0627\u0645\u0629 \u0644\u062d\u0644 \u0645\u0639\u0627\u062f\u0644\u0629 \u0645\u0646 \u062e\u0637\u0648\u0629 \u0648\u0627\u062d\u062f\u0629 \u0628\u0639\u062f \u0627\u0644\u062a\u0631\u062a\u064a\u0628." } }],
-  pr:[{ q:"Solve x + 9 = 15.", o:["6", "24", "-6", "9"] },
-    { q:"Solve 4x = 28.", o:["7", "24", "32", "4"] },
-    { q:"Solve 2x \u2212 3 = 11.", o:["7", "4", "14", "8"] }]
+  pr:[{ q:"Solve x + 9 = 15.", o:["24", "-6", "9", "6"], a:3, x:"Subtract 9 from both sides: x = 6." },
+    { q:"Solve 4x = 28.", o:["7", "24", "32", "4"], a:0, x:"Divide both sides by 4: x = 7." },
+    { q:"Solve 2x \u2212 3 = 11.", o:["4", "7", "14", "8"], a:1, x:"Add 3 to both sides: 2x = 14, then x = 7." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
