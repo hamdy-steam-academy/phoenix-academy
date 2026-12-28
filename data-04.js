@@ -1,4 +1,28 @@
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['b11'] = {
+  id:'b11', n:'B11', mins:11,
+  t:{ en:"DNA, Hot Pockets, & The Longest Word Ever", ar:"\u0645\u0646 DNA \u0625\u0644\u0649 \u0627\u0644\u0628\u0631\u0648\u062a\u064a\u0646" },
+  yt:'https://www.youtube.com/watch?v=itsb2SqR-R0',
+  s:{
+    en:[{ h:"Two steps", p:"Transcription copies a gene from DNA into messenger RNA in the nucleus. Translation reads that message at the ribosome and builds a chain of amino acids." },
+      { h:"The genetic code", p:"Three bases, called a codon, code for one amino acid. The code is redundant but not ambiguous: several codons can mean the same amino acid, but no codon means two different ones." },
+      { h:"From chain to protein", p:"The amino acid chain folds into a shape, and that shape is the protein function. A single wrong base can change one amino acid and alter the shape, which is how some inherited diseases arise." }],
+    ar:[{ h:"\u062e\u0637\u0648\u062a\u0627\u0646", p:"\u0627\u0644\u0646\u0633\u062e \u0628\u064a\u0646\u0642\u0644 \u0627\u0644\u062c\u064a\u0646 \u0645\u0646 DNA \u0625\u0644\u0649 RNA \u0631\u0633\u0648\u0644 \u0641\u064a \u0627\u0644\u0646\u0648\u0627\u0629. \u0648\u0627\u0644\u062a\u0631\u062c\u0645\u0629 \u0628\u062a\u0642\u0631\u0627 \u0627\u0644\u0631\u0633\u0627\u0644\u0629 \u0639\u0646\u062f \u0627\u0644\u0631\u064a\u0628\u0648\u0633\u0648\u0645 \u0648\u062a\u0628\u0646\u064a \u0633\u0644\u0633\u0644\u0629 \u0623\u062d\u0645\u0627\u0636 \u0623\u0645\u064a\u0646\u064a\u0629." },
+      { h:"\u0627\u0644\u0634\u064a\u0641\u0631\u0629 \u0627\u0644\u0648\u0631\u0627\u062b\u064a\u0629", p:"\u062b\u0644\u0627\u062b \u0642\u0648\u0627\u0639\u062f\u060c \u0648\u062a\u0633\u0645\u0649 \u0643\u0648\u062f\u0648\u0646\u060c \u0628\u062a\u0634\u0641\u0651\u0631 \u062d\u0645\u0636\u064b\u0627 \u0623\u0645\u064a\u0646\u064a\u064b\u0627 \u0648\u0627\u062d\u062f\u064b\u0627. \u0648\u0627\u0644\u0634\u064a\u0641\u0631\u0629 \u0641\u064a\u0647\u0627 \u062a\u0643\u0631\u0627\u0631 \u0644\u0643\u0646\u0647\u0627 \u063a\u064a\u0631 \u0645\u0644\u062a\u0628\u0633\u0629: \u0623\u0643\u062a\u0631 \u0645\u0646 \u0643\u0648\u062f\u0648\u0646 \u0645\u0645\u0643\u0646 \u064a\u0639\u0646\u064a \u0646\u0641\u0633 \u0627\u0644\u062d\u0645\u0636\u060c \u0644\u0643\u0646 \u0645\u0641\u064a\u0634 \u0643\u0648\u062f\u0648\u0646 \u064a\u0639\u0646\u064a \u062d\u0645\u0636\u064a\u0646." },
+      { h:"\u0645\u0646 \u0627\u0644\u0633\u0644\u0633\u0644\u0629 \u0644\u0644\u0628\u0631\u0648\u062a\u064a\u0646", p:"\u0633\u0644\u0633\u0644\u0629 \u0627\u0644\u0623\u062d\u0645\u0627\u0636 \u0628\u062a\u062a\u0637\u0628\u0642 \u0644\u0634\u0643\u0644\u060c \u0648\u0627\u0644\u0634\u0643\u0644 \u062f\u0647 \u0647\u0648 \u0648\u0638\u064a\u0641\u0629 \u0627\u0644\u0628\u0631\u0648\u062a\u064a\u0646. \u0648\u0642\u0627\u0639\u062f\u0629 \u0648\u0627\u062d\u062f\u0629 \u063a\u0644\u0637 \u0645\u0645\u0643\u0646 \u062a\u063a\u064a\u0651\u0631 \u062d\u0645\u0636\u064b\u0627 \u0623\u0645\u064a\u0646\u064a\u064b\u0627 \u0648\u062a\u063a\u064a\u0651\u0631 \u0627\u0644\u0634\u0643\u0644\u060c \u0648\u062f\u0647 \u0623\u0635\u0644 \u0628\u0639\u0636 \u0627\u0644\u0623\u0645\u0631\u0627\u0636 \u0627\u0644\u0648\u0631\u0627\u062b\u064a\u0629." }]
+  },
+  defs:[{ t:"Transcription", ar:"\u0627\u0644\u0646\u0633\u062e", en:"Copying a gene from DNA into messenger RNA." },
+    { t:"Translation", ar:"\u0627\u0644\u062a\u0631\u062c\u0645\u0629", en:"Building a protein from mRNA at the ribosome." },
+    { t:"Codon", ar:"\u0643\u0648\u062f\u0648\u0646", en:"Three mRNA bases that code for one amino acid." },
+    { t:"Mutation", ar:"\u0637\u0641\u0631\u0629", en:"A change in the DNA base sequence." }],
+  eqs:[{ f:"DNA -> mRNA (transcription)", note:{ ar:"\u0627\u0644\u0646\u0633\u062e \u0641\u064a \u0627\u0644\u0646\u0648\u0627\u0629." } },
+    { f:"codon (3 bases) -> 1 amino acid", note:{ ar:"\u0642\u0627\u0639\u062f\u0629 \u0627\u0644\u0634\u064a\u0641\u0631\u0629 \u0627\u0644\u0648\u0631\u0627\u062b\u064a\u0629." } }],
+  pr:[{ q:"Transcription produces:", o:["mRNA", "a lipid", "a new DNA strand", "a protein"], a:0, x:"mRNA carries the message out of the nucleus." },
+    { q:"A codon is made of how many bases?", o:["4", "2", "1", "3"], a:3, x:"Three bases code for one amino acid." },
+    { q:"Translation happens at the:", o:["nucleus", "ribosome", "membrane", "mitochondrion"], a:1, x:"Ribosomes build the protein chain." }]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
 PX.lectures['b12'] = {
   id:'b12', n:'B12', mins:11,
   t:{ en:"Mitosis: Splitting Up is Complicated", ar:"\u0627\u0644\u0627\u0646\u0642\u0633\u0627\u0645 \u0627\u0644\u0645\u064a\u062a\u0648\u0632\u064a" },
@@ -476,28 +500,4 @@ PX.lectures['ch15'] = {
   pr:[{ q:"A mixture has 0.2 mol of A and 0.8 mol of B at 1.0 atm. The partial pressure of A is:", o:["0.8 atm", "0.5 atm", "1.0 atm", "0.2 atm"], a:3, x:"Mole fraction of A is 0.2, so its partial pressure is 0.2 atm." },
     { q:"Vapour pressure of a liquid rises when:", o:["the liquid is stirred faster", "the container is opened", "the volume doubles", "temperature rises"], a:3, x:"Higher temperature gives more molecules enough energy to escape." },
     { q:"A liquid boils when its vapour pressure:", o:["equals the external pressure", "is double the external pressure", "is half the external pressure", "is zero"], a:0, x:"Boiling happens when vapour pressure matches the pressure above the liquid." }]
-};
-
-window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
-PX.lectures['ch16'] = {
-  id:'ch16', n:'C16', mins:11,
-  t:{ en:"Passing Gases: Effusion, Diffusion, and the Velocity of a Gas", ar:"\u0627\u0646\u062a\u0634\u0627\u0631 \u0627\u0644\u063a\u0627\u0632\u0627\u062a \u0648\u0633\u0631\u0639\u062a\u0647\u0627" },
-  yt:'https://www.youtube.com/watch?v=TLRZAFU_9Kg',
-  s:{
-    en:[{ h:"Diffusion and effusion", p:"Diffusion is a gas spreading through another substance because its particles move randomly. Effusion is a gas escaping through a tiny hole into a vacuum. Both depend on how fast the particles move." },
-      { h:"Speed depends on mass", p:"At the same temperature all gases have the same average kinetic energy, so lighter molecules must move faster. That is why a light gas escapes through a small hole faster than a heavy one." },
-      { h:"Graham law", p:"The rate of effusion is inversely proportional to the square root of the molar mass. Doubling the mass does not halve the rate: it divides it by the square root of two." }],
-    ar:[{ h:"\u0627\u0644\u0627\u0646\u062a\u0634\u0627\u0631 \u0648\u0627\u0644\u0627\u0646\u0628\u062b\u0627\u0642", p:"\u0627\u0644\u0627\u0646\u062a\u0634\u0627\u0631 \u0647\u0648 \u0627\u0646\u062a\u0634\u0627\u0631 \u063a\u0627\u0632 \u0641\u064a \u0645\u0627\u062f\u0629 \u062a\u0627\u0646\u064a\u0629 \u0644\u0623\u0646 \u062c\u0632\u064a\u0626\u0627\u062a\u0647 \u0628\u062a\u062a\u062d\u0631\u0643 \u0639\u0634\u0648\u0627\u0626\u064a\u064b\u0627. \u0648\u0627\u0644\u0627\u0646\u0628\u062b\u0627\u0642 \u0647\u0648 \u062e\u0631\u0648\u062c \u063a\u0627\u0632 \u0645\u0646 \u062b\u0642\u0628 \u0635\u063a\u064a\u0631 \u0644\u0641\u0631\u0627\u063a. \u0648\u0627\u0644\u0627\u062a\u0646\u064a\u0646 \u0628\u064a\u0639\u062a\u0645\u062f\u0627 \u0639\u0644\u0649 \u0633\u0631\u0639\u0629 \u0627\u0644\u062c\u0632\u064a\u0626\u0627\u062a." },
-      { h:"\u0627\u0644\u0633\u0631\u0639\u0629 \u0628\u062a\u0639\u062a\u0645\u062f \u0639\u0644\u0649 \u0627\u0644\u0643\u062a\u0644\u0629", p:"\u0639\u0646\u062f \u0646\u0641\u0633 \u0627\u0644\u062d\u0631\u0627\u0631\u0629 \u0643\u0644 \u0627\u0644\u063a\u0627\u0632\u0627\u062a \u0644\u0647\u0627 \u0646\u0641\u0633 \u0645\u062a\u0648\u0633\u0637 \u0627\u0644\u0637\u0627\u0642\u0629 \u0627\u0644\u062d\u0631\u0643\u064a\u0629\u060c \u0641\u0627\u0644\u062c\u0632\u064a\u0626\u0627\u062a \u0627\u0644\u0623\u062e\u0641 \u0644\u0627\u0632\u0645 \u062a\u062a\u062d\u0631\u0643 \u0623\u0633\u0631\u0639. \u0648\u0639\u0634\u0627\u0646 \u0643\u062f\u0647 \u0627\u0644\u063a\u0627\u0632 \u0627\u0644\u062e\u0641\u064a\u0641 \u0628\u064a\u0646\u0628\u062b\u0642 \u0645\u0646 \u062b\u0642\u0628 \u0635\u063a\u064a\u0631 \u0623\u0633\u0631\u0639 \u0645\u0646 \u0627\u0644\u062b\u0642\u064a\u0644." },
-      { h:"\u0642\u0627\u0646\u0648\u0646 \u062c\u0631\u0627\u0647\u0627\u0645", p:"\u0645\u0639\u062f\u0644 \u0627\u0644\u0627\u0646\u0628\u062b\u0627\u0642 \u064a\u062a\u0646\u0627\u0633\u0628 \u0639\u0643\u0633\u064a\u064b\u0627 \u0645\u0639 \u0627\u0644\u062c\u0630\u0631 \u0627\u0644\u062a\u0631\u0628\u064a\u0639\u064a \u0644\u0644\u0643\u062a\u0644\u0629 \u0627\u0644\u0645\u0648\u0644\u064a\u0629. \u0645\u0636\u0627\u0639\u0641\u0629 \u0627\u0644\u0643\u062a\u0644\u0629 \u0645\u0634 \u0628\u062a\u0646\u0635\u0651\u0641 \u0627\u0644\u0645\u0639\u062f\u0644\u060c \u0644\u0643\u0646 \u0628\u062a\u0642\u0633\u0645\u0647 \u0639\u0644\u0649 \u062c\u0630\u0631 \u0662." }]
-  },
-  defs:[{ t:"Diffusion", ar:"\u0627\u0646\u062a\u0634\u0627\u0631", en:"A gas spreading through another substance by random motion." },
-    { t:"Effusion", ar:"\u0627\u0646\u0628\u062b\u0627\u0642", en:"A gas escaping through a small hole into a vacuum." },
-    { t:"RMS speed", ar:"\u0633\u0631\u0639\u0629 \u0627\u0644\u062c\u0630\u0631 \u0627\u0644\u062a\u0631\u0628\u064a\u0639\u064a \u0644\u0644\u0645\u062a\u0648\u0633\u0637", en:"A measure of the typical speed of gas particles." },
-    { t:"Graham law", ar:"\u0642\u0627\u0646\u0648\u0646 \u062c\u0631\u0627\u0647\u0627\u0645", en:"Effusion rate is inversely proportional to the square root of molar mass." }],
-  eqs:[{ f:"rate1 / rate2 = sqrt(M2 / M1)", note:{ ar:"\u0642\u0627\u0646\u0648\u0646 \u062c\u0631\u0627\u0647\u0627\u0645 \u0644\u0644\u0627\u0646\u0628\u062b\u0627\u0642." } },
-    { f:"KE(avg) = 3/2 k T", note:{ ar:"\u0646\u0641\u0633 \u0645\u062a\u0648\u0633\u0637 \u0627\u0644\u0637\u0627\u0642\u0629 \u0627\u0644\u062d\u0631\u0643\u064a\u0629 \u0639\u0646\u062f \u0646\u0641\u0633 \u0627\u0644\u062d\u0631\u0627\u0631\u0629." } }],
-  pr:[{ q:"Which gas effuses fastest at the same temperature?", o:["N2", "H2", "CO2", "O2"], a:1, x:"The lightest gas moves fastest, and H2 has the smallest molar mass." },
-    { q:"If the molar mass is quadrupled, the effusion rate becomes:", o:["unchanged", "one quarter", "half", "double"], a:2, x:"Rate goes as 1/sqrt(M), and sqrt(4) = 2, so the rate halves." },
-    { q:"At the same temperature, lighter molecules have:", o:["no motion", "higher average speed", "lower average speed", "the same speed"], a:1, x:"Equal kinetic energy with smaller mass means greater speed." }]
 };
