@@ -25,6 +25,15 @@
     h+='<div class="btnrow"><button class="btn" onclick="window.print()">'+P.ico('dl')+' حفظ ملخص PDF</button><button class="btn ghost" onclick="window.print()">'+P.ico('print')+' نسخة طباعة</button></div>';
     h+='</section>';
 
+    /* prerequisites chain */
+    var uu=u, pre=uu.pre?P.byId(uu.pre):null, us=P.subUnits(uu.sub), idx=us.map(function(x){return x.id;}).indexOf(uu.id), nxt=us[idx+1]||null;
+    if(pre||nxt){
+      h+='<section class="card tight"><div class="small muted" style="margin-bottom:6px">سلسلة المتطلبات</div>';
+      if(pre) h+='<a class="linkbox" href="#/lecture/'+pre.id+'"><b>قبلها · '+esc(pre.t.en)+'</b><span>'+esc(pre.t.ar)+(S.done[pre.id]?' · خلصتها ✓':' · لسه')+'</span></a>';
+      if(nxt) h+='<a class="linkbox" href="#/lecture/'+nxt.id+'"><b>بعدها · '+esc(nxt.t.en)+'</b><span>'+esc(nxt.t.ar)+'</span></a>';
+      h+='</div></section>';
+    }
+
     /* summary EN */
     h+='<section class="card"><div class="sechead"><span class="bar"></span><div><h2>Summary</h2><div class="en">English first</div></div></div>';
     h+='<div class="enblock">';
