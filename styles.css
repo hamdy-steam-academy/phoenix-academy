@@ -359,6 +359,7 @@ html{scrollbar-gutter:stable}
 .msbox{margin-top:10px;padding:10px 12px;border-radius:10px;border:1px solid rgba(255,255,255,.10);background:rgba(255,255,255,.03)}
 .msline{display:block;margin:6px 0;font-size:13.5px;line-height:1.6;cursor:pointer}
 .msline input{margin-inline-end:8px}
-.lvrow{display:grid;grid-template-columns:auto 1fr;gap:6px 10px;align-items:center;margin-top:8px}
-.lvrow .progbar{margin:0}
+.lvrow{display:flex;align-items:center;gap:10px;margin-top:8px}
+.lvrow .progbar{flex:1;margin:0;min-width:60px}
+.lvrow .small{white-space:nowrap}
 .qb .meta{margin-bottom:6px}
