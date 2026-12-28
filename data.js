@@ -16,6 +16,8 @@ PX.subjects = [
     desc:{ en:'Shakhashiri experiments, atomic structure and reactions.', ar:'تجارب شاخاشيري والتركيب الذري والتفاعلات.' } },
   { id:'ai', name:{ en:'Artificial Intelligence', ar:'الذكاء الاصطناعي' }, glyph:'◈', soon:true,
     desc:{ en:'How models learn, and how to build with them.', ar:'إزاي الموديلات بتتعلم وإزاي تبني بيها.' } },
+  { id:'phil', name:{ en:'Philosophy of Science', ar:'فلسفة العلم' }, glyph:'Φ',
+    desc:{ en:'What science is, how theories work, and the values inside them — Rotman Institute, University of Toronto.', ar:'إيه هو العلم، وإزاي بتشتغل النظريات، والقيم اللي جواه — معهد روتمان، جامعة تورونتو.' } },
   { id:'ev3', name:{ en:'Robotics · LEGO EV3', ar:'الروبوتات · LEGO EV3' }, glyph:'⬢', soon:true,
     desc:{ en:'Building and block-programming with EV3 Mindstorms.', ar:'البناء والبرمجة بالبلوكات مع EV3.' } }
 ];
@@ -64,7 +66,6 @@ PX.plan = {
     { id:'b03', n:'B3', sub:'bio', pre:'b02', mins:11, yt:'https://www.youtube.com/watch?v=H8WJ2KENlK0', t:{ en:"Biological Molecules - You Are What You Eat: Crash Course Biology #3", ar:"الجزيئات الحيوية" } },
     { id:'b04', n:'B4', sub:'bio', pre:'b03', mins:11, yt:'https://www.youtube.com/watch?v=cj8dDTHGJBY', t:{ en:"Eukaryopolis - The City of Animal Cells: Crash Course Biology #4", ar:"الخلية الحيوانية" } },
     { id:'b05', n:'B5', sub:'bio', pre:'b04', mins:11, yt:'https://www.youtube.com/watch?v=dPKvHrD1eS4', t:{ en:"In Da Club - Membranes & Transport: Crash Course Biology #5", ar:"الأغشية والنقل" } },
-    { id:'b06', n:'B6', sub:'bio', pre:'b05', mins:11, yt:'https://www.youtube.com/watch?v=9UvlqAVCoqY', t:{ en:"Plant Cells: Crash Course Biology #6", ar:"الخلية النباتية" } },
     { id:'b07', n:'B7', sub:'bio', pre:'b06', mins:11, yt:'https://www.youtube.com/watch?v=00jbG_cfGuQ', t:{ en:"ATP & Respiration: Crash Course Biology #7", ar:"ATP والتنفس الخلوي" } },
     { id:'b08', n:'B8', sub:'bio', pre:'b07', mins:11, yt:'https://www.youtube.com/watch?v=sQK3Yr4Sc_k', t:{ en:"Photosynthesis: Crash Course Biology #8", ar:"البناء الضوئي" } },
     { id:'b09', n:'B9', sub:'bio', pre:'b08', mins:11, yt:'https://www.youtube.com/watch?v=CBezq1fFUEA', t:{ en:"Heredity: Crash Course Biology #9", ar:"الوراثة" } },
@@ -73,35 +74,30 @@ PX.plan = {
     { id:'b12', n:'B12', sub:'bio', pre:'b11', mins:11, yt:'https://www.youtube.com/watch?v=L0k-enzoeOM', t:{ en:"Mitosis: Splitting Up is Complicated - Crash Course Biology #12", ar:"الانقسام الميتوزي" } },
     { id:'b13', n:'B13', sub:'bio', pre:'b12', mins:11, yt:'https://www.youtube.com/watch?v=qCLmR9-YY7o', t:{ en:"Meiosis: Where the Sex Starts - Crash Course Biology #13", ar:"الانقسام الميوزي" } },
     { id:'b14', n:'B14', sub:'bio', pre:'b13', mins:11, yt:'https://www.youtube.com/watch?v=aTftyFboC_M', t:{ en:"Natural Selection - Crash Course Biology #14", ar:"الانتخاب الطبيعي" } },
-    { id:'b15', n:'B15', sub:'bio', pre:'b14', mins:11, yt:'https://www.youtube.com/watch?v=2oKlKmrbLoU', t:{ en:"Speciation: Of Ligers & Men - Crash Course Biology #15", ar:"الانتواع" } },
-    { id:'b16', n:'B16', sub:'bio', pre:'b15', mins:11, yt:'https://www.youtube.com/watch?v=k_9MTZgAhv0', t:{ en:"Animal Development: We're Just Tubes - Crash Course Biology #16", ar:"تطور الأجنة" } },
-    { id:'b17', n:'B17', sub:'bio', pre:'b16', mins:11, yt:'https://www.youtube.com/watch?v=9sjwlxQ_6LI', t:{ en:"Evolutionary Development: Chicken Teeth - Crash Course Biology #17", ar:"التطور والجينات" } },
-    { id:'b18', n:'B18', sub:'bio', pre:'b17', mins:11, yt:'https://www.youtube.com/watch?v=WhFKPaRnTdQ', t:{ en:"Population Genetics: When Darwin Met Mendel - Crash Course Biology #18", ar:"جينات المجتمعات" } },
-    { id:'b19', n:'B19', sub:'bio', pre:'b18', mins:11, yt:'https://www.youtube.com/watch?v=F38BmgPcZ_I', t:{ en:"Taxonomy: Life's Filing System - Crash Course Biology #19", ar:"التصنيف" } },
     { id:'b20', n:'B20', sub:'bio', pre:'b19', mins:11, yt:'https://www.youtube.com/watch?v=P3GagfbA2vo', t:{ en:"Evolution: It's a Thing - Crash Course Biology #20", ar:"التطور: الحقيقة" } },
-    { id:'b21', n:'B21', sub:'bio', pre:'b20', mins:11, yt:'https://www.youtube.com/watch?v=7ABSjKS0hic', t:{ en:"Comparative Anatomy: What Makes Us Animals - Crash Course Biology #21", ar:"التشريح المقارن" } },
-    { id:'b22', n:'B22', sub:'bio', pre:'b21', mins:11, yt:'https://www.youtube.com/watch?v=tIfsHPpkSPs', t:{ en:"Simple Animals: Sponges, Jellies, & Octopuses - Crash Course Biology #22", ar:"الحيوانات البسيطة" } },
-    { id:'b23', n:'B23', sub:'bio', pre:'b22', mins:11, yt:'https://www.youtube.com/watch?v=YQb7Xq0enTI', t:{ en:"Complex Animals: Annelids & Arthropods - CrashCourse Biology #23", ar:"الحيوانات المعقدة" } },
-    { id:'b24', n:'B24', sub:'bio', pre:'b23', mins:11, yt:'https://www.youtube.com/watch?v=kgZRZmEc9j4', t:{ en:"Chordates - CrashCourse Biology #24", ar:"الحبليات" } },
-    { id:'b25', n:'B25', sub:'bio', pre:'b24', mins:11, yt:'https://www.youtube.com/watch?v=EyyDq19Mi3A', t:{ en:"Animal Behavior - CrashCourse Biology #25", ar:"سلوك الحيوان" } },
-    { id:'b26', n:'B26', sub:'bio', pre:'b25', mins:11, yt:'https://www.youtube.com/watch?v=x4PPZCLnVkA', t:{ en:"The Nervous System - CrashCourse Biology #26", ar:"الجهاز العصبي" } },
-    { id:'b27', n:'B27', sub:'bio', pre:'b26', mins:11, yt:'https://www.youtube.com/watch?v=9fxm85Fy4sQ', t:{ en:"Circulatory & Respiratory Systems - CrashCourse Biology #27", ar:"الدوران والتنفس" } },
-    { id:'b28', n:'B28', sub:'bio', pre:'b27', mins:11, yt:'https://www.youtube.com/watch?v=s06XzaKqELk', t:{ en:"The Digestive System: CrashCourse Biology #28", ar:"الجهاز الهضمي" } },
-    { id:'b29', n:'B29', sub:'bio', pre:'b28', mins:11, yt:'https://www.youtube.com/watch?v=WtrYotjYvtU', t:{ en:"The Excretory System: From Your Heart to the Toilet - CrashCourse Biology #29", ar:"الجهاز الإخراجي" } },
-    { id:'b30', n:'B30', sub:'bio', pre:'b29', mins:11, yt:'https://www.youtube.com/watch?v=RW46rQKWa-g', t:{ en:"The Skeletal System: It's ALIVE! - CrashCourse Biology #30", ar:"الجهاز الهيكلي" } },
-    { id:'b31', n:'B31', sub:'bio', pre:'b30', mins:11, yt:'https://www.youtube.com/watch?v=jqy0i1KXUO4', t:{ en:"Big Guns: The Muscular System - CrashCourse Biology #31", ar:"الجهاز العضلي" } },
-    { id:'b32', n:'B32', sub:'bio', pre:'b31', mins:11, yt:'https://www.youtube.com/watch?v=CeVtPDjJBPU', t:{ en:"Your Immune System: Natural Born Killer - Crash Course Biology #32", ar:"المناعة" } },
-    { id:'b33', n:'B33', sub:'bio', pre:'b32', mins:11, yt:'https://www.youtube.com/watch?v=WVrlHH14q3o', t:{ en:"Great Glands - Your Endocrine System: CrashCourse Biology #33", ar:"الغدد الصماء" } },
-    { id:'b34', n:'B34', sub:'bio', pre:'b33', mins:11, yt:'https://www.youtube.com/watch?v=_7rsH2loIY8', t:{ en:"The Reproductive System: How Gonads Go - CrashCourse Biology #34", ar:"الجهاز التناسلي" } },
-    { id:'b35', n:'B35', sub:'bio', pre:'b34', mins:11, yt:'https://www.youtube.com/watch?v=vAR47-g6tlA', t:{ en:"Old & Odd: Archaea, Bacteria & Protists - CrashCourse Biology #35", ar:"البدائيات والبكتيريا والطلائعيات" } },
-    { id:'b36', n:'B36', sub:'bio', pre:'b35', mins:11, yt:'https://www.youtube.com/watch?v=iWaX97p6y9U', t:{ en:"The Reproductive Lives of Nonvascular Plants: Alternation of Generations - Crash Course Biology #36", ar:"تكاثر النباتات اللازهرية" } },
-    { id:'b37', n:'B37', sub:'bio', pre:'b36', mins:11, yt:'https://www.youtube.com/watch?v=h9oDTMXM7M8', t:{ en:"Vascular Plants = Winning! - Crash Course Biology #37", ar:"النباتات الوعائية" } },
-    { id:'b38', n:'B38', sub:'bio', pre:'b37', mins:11, yt:'https://www.youtube.com/watch?v=ExaQ8shhkw8', t:{ en:"The Plants & The Bees: Plant Reproduction - CrashCourse Biology #38", ar:"تكاثر النباتات والملقحات" } },
-    { id:'b39', n:'B39', sub:'bio', pre:'b38', mins:11, yt:'https://www.youtube.com/watch?v=m4DUZhnNo4s', t:{ en:"Fungi: Death Becomes Them - CrashCourse Biology #39", ar:"الفطريات" } },
-    { id:'b40', n:'B40', sub:'bio', pre:'b39', mins:11, yt:'https://www.youtube.com/watch?v=izRvPaAWgyw', t:{ en:"Ecology - Rules for Living on Earth: Crash Course Biology #40", ar:"البيئة: قواعد الحياة" } }
+    { id:'b40', n:'B40', sub:'bio', pre:'b39', mins:11, yt:'https://www.youtube.com/watch?v=izRvPaAWgyw', t:{ en:"Ecology - Rules for Living on Earth: Crash Course Biology #40", ar:"البيئة: قواعد الحياة" } },
+    { id:'f01', n:'F1', sub:'phys', extra:true, pre:'', mins:60, yt:'https://www.youtube.com/watch?v=-kFOXP026eE', t:{ en:"Feynman — Part 1 The Law of Gravitation", ar:"فاينمان — الجاذبية" } },
+    { id:'f02', n:'F2', sub:'phys', extra:true, pre:'f01', mins:60, yt:'https://www.youtube.com/watch?v=zesyeIvbjLQ', t:{ en:"Feynman — Part 2 The Relation of Mathematics to Physics", ar:"فاينمان — علاقة الرياضيات بالفيزياء" } },
+    { id:'f03', n:'F3', sub:'phys', extra:true, pre:'f02', mins:60, yt:'https://www.youtube.com/watch?v=ZDI7D6H0N7U', t:{ en:"Feynman — 3 The Great Conservation Principles", ar:"فاينمان — مبادئ الحفظ العظمى" } },
+    { id:'f04', n:'F4', sub:'phys', extra:true, pre:'f03', mins:60, yt:'https://www.youtube.com/watch?v=tGsYbK-Chkg', t:{ en:"Feynman — Part 4 Symmetry in Physical Law", ar:"فاينمان — التماثل في القوانين الفيزيائية" } },
+    { id:'f05', n:'F5', sub:'phys', extra:true, pre:'f04', mins:60, yt:'https://www.youtube.com/watch?v=Ozjb6kQvBpc', t:{ en:"Feynman — Part 5 The Distinction of Past and Future", ar:"فاينمان — التمييز بين الماضي والمستقبل" } },
+    { id:'f06', n:'F6', sub:'phys', extra:true, pre:'f05', mins:60, yt:'https://www.youtube.com/watch?v=Ja0HSFj8Imc', t:{ en:"Feynman — Part 6 Probability and Uncertainty", ar:"فاينمان — الاحتمال وعدم اليقين" } },
+    { id:'f07', n:'F7', sub:'phys', extra:true, pre:'f06', mins:60, yt:'https://www.youtube.com/watch?v=-2NnquxdWFk', t:{ en:"Feynman — Part 7 Seeking New Laws", ar:"فاينمان — البحث عن قوانين جديدة" } }
+,
+    { id:'p01', n:'P1', sub:'phil', pre:'', mins:60, yt:'https://www.youtube.com/watch?v=4ajX47HfaZ8', t:{ en:"Peter Achinstein — Who Needs Proof? Maxwell on Scientific Method", ar:"أكينستين — مين محتاج برهان؟ منهج ماكسويل" } },
+    { id:'p02', n:'P2', sub:'phil', pre:'p01', mins:60, yt:'https://www.youtube.com/watch?v=6oM7-Wa_tAs', t:{ en:"Bas van Fraassen — The Semantic Approach to Science", ar:"فان فراسين — المقاربة الدلالية للعلم" } },
+    { id:'p03', n:'P3', sub:'phil', pre:'p02', mins:60, yt:'https://www.youtube.com/watch?v=VjtqGGaHQeU', t:{ en:"Michela Massimi — Perspectival Realism", ar:"ماسيمي — الواقعية المنظورية" } },
+    { id:'p04', n:'P4', sub:'phil', pre:'p03', mins:60, yt:'https://www.youtube.com/watch?v=631gObE7ctA', t:{ en:"Helen Longino — Perspectives and Pluralities", ar:"لانجينو — المنظورات والتعددية" } },
+    { id:'p05', n:'P5', sub:'phil', pre:'p04', mins:60, yt:'https://www.youtube.com/watch?v=XSTY-xQSzpQ', t:{ en:"John Worrall — Structural Realism", ar:"وورال — الواقعية البنيوية" } },
+    { id:'p06', n:'P6', sub:'phil', pre:'p05', mins:60, yt:'https://www.youtube.com/watch?v=Ssfobphv7zA', t:{ en:"Stathis Psillos — From Natures to Laws of Nature", ar:"بسيلوس — من الطبائع إلى قوانين الطبيعة" } },
+    { id:'p07', n:'P7', sub:'phil', pre:'p06', mins:60, yt:'https://www.youtube.com/watch?v=fjDT0CSkapo', t:{ en:"Anjan Chakravartty — Scientific Ontology", ar:"تشاكرافارتي — الأنطولوجيا العلمية" } },
+    { id:'p08', n:'P8', sub:'phil', pre:'p07', mins:60, yt:'https://www.youtube.com/watch?v=NhZYvzrSMJA', t:{ en:"Susan Haack — Six Signs of Scientism", ar:"هاك — ست علامات للعلموية" } },
+    { id:'p09', n:'P9', sub:'phil', pre:'p08', mins:60, yt:'https://www.youtube.com/watch?v=rfIRwXkVo-0', t:{ en:"Jim Woodward — Pragmatism and the Philosophy of Science", ar:"وودوارد — البراجماتية وفلسفة العلم" } },
+    { id:'p10', n:'P10', sub:'phil', pre:'p09', mins:60, yt:'https://www.youtube.com/watch?v=FyEBmnbXsOc', t:{ en:"Craig Callender — Lost in Space: is the quantum state It or Bit?", ar:"كالمندر — الحالة الكمومية" } },
+    { id:'p11', n:'P11', sub:'phil', pre:'p10', mins:60, yt:'https://www.youtube.com/watch?v=rfIRwXkVo-0', t:{ en:"Carlo Rovelli — Pragmatism and the Philosophy of Science", ar:"روفيللي — البراجماتية وفلسفة العلم" } },
+    { id:'p12', n:'P12', sub:'phil', pre:'p11', mins:60, yt:'https://www.youtube.com/watch?v=Y93n_DKOXRo', t:{ en:"Katherine Brading — Unity, Change and What There Is", ar:"برادينج — الوحدة والتغيّر" } }
   ]
 };
-
 /* ---- think.js ---- */
 window.PX = window.PX || {};
 PX.think = {
