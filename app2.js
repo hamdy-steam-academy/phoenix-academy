@@ -162,9 +162,9 @@
         Array.prototype.forEach.call(document.querySelectorAll('[data-hint]'), function(b){
           b.addEventListener('click', function(){
             var i=+b.getAttribute('data-hint'), q=L.pr[i], el=document.getElementById('hint'+i);
-            var first=String(q.x||'').split(/\.\s/)[0];
             el.className='hint show';
-            el.textContent=(q.h||('\u062a\u0644\u0645\u064a\u062d: '+first+'.'));
+            el.textContent=q.h ? ('\u062a\u0644\u0645\u064a\u062d: \u0634\u0648\u0641 \u0642\u0633\u0645 \u00ab'+q.h+'\u00bb \u0641\u064a \u0627\u0644\u0645\u0644\u062e\u0635 \u0641\u0648\u0642\u060c \u0648\u0642\u0627\u0631\u0646\u0647 \u0628\u0627\u0644\u0633\u0624\u0627\u0644.')
+              : ('\u062a\u0644\u0645\u064a\u062d: \u0627\u0642\u0631\u0623 \u0627\u0644\u0634\u0631\u0637 \u0641\u064a \u0627\u0644\u0633\u0624\u0627\u0644 \u062a\u0627\u0646\u064a\u060c \u0648\u0627\u0633\u062a\u0628\u0639\u062f \u0643\u0644 \u062e\u064a\u0627\u0631 \u0628\u064a\u062e\u0627\u0644\u0641\u0647 \u0642\u0628\u0644 \u0645\u0627 \u062a\u062e\u062a\u0627\u0631. \u0627\u0644\u062d\u0644 \u0627\u0644\u0643\u0627\u0645\u0644 \u062a\u062d\u062a \u0632\u0631\u0627\u0631 \u00ab\u0627\u0639\u0631\u0636 \u0627\u0644\u062d\u0644\u00bb.');
           });
         });
         Array.prototype.forEach.call(document.querySelectorAll('[data-sol]'), function(b){
