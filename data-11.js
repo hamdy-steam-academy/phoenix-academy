@@ -1,4 +1,42 @@
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['l15'] = {
+  id:'l15', n:15, mins:12,
+  t:{ en:'Order of Arithmetic Operations: PEMDAS', ar:'\u062a\u0631\u062a\u064a\u0628 \u0627\u0644\u0639\u0645\u0644\u064a\u0627\u062a: PEMDAS' },
+  yt:'https://www.youtube.com/watch?v=y_f7c3ztFrI',
+  s:{
+    en:[
+      { h:'Why an order is needed', p:'The expression 2 + 3 \u00d7 4 has one correct value, 14, only because we agree that multiplication happens before addition. Without a fixed order the same symbols would give 20 or 14 depending on who reads them. The order is a convention that makes arithmetic unambiguous, not a law of nature.' },
+      { h:'The order', p:'Parentheses first, innermost outward. Then exponents. Then multiplication and division, left to right, as equals. Then addition and subtraction, left to right, as equals. The key detail is that multiplication does not outrank division: 8 \u00f7 4 \u00d7 2 is 4, not 1, because you work left to right.' },
+      { h:'Left to right is part of the rule', p:'Among operations of the same rank you must move left to right. 10 \u2212 4 + 3 is 9, not 3. 20 \u00f7 5 \u00d7 2 is 8, not 2. This is where most calculator-versus-paper disagreements come from, and it is the most common exam trap in the topic.' },
+      { h:'Parentheses are a tool, not decoration', p:'Adding brackets changes the value by changing what is computed first: (2 + 3) \u00d7 4 = 20 while 2 + 3 \u00d7 4 = 14. When you write an expression for someone else, brackets remove doubt. When you read one, work from the inside out and write each step on its own line so an error is visible.' }
+    ],
+    ar:[
+      { h:'\u0644\u064a\u0647 \u0645\u062d\u062a\u0627\u062c\u064a\u0646 \u062a\u0631\u062a\u064a\u0628', p:'\u0627\u0644\u062a\u0639\u0628\u064a\u0631 \u0662 + \u0663 \u00d7 \u0664 \u0644\u0647 \u0642\u064a\u0645\u0629 \u0648\u0627\u062d\u062f\u0629 \u0635\u062d \u0647\u064a \u0661\u0664\u060c \u0628\u0633 \u0644\u0623\u0646\u0646\u0627 \u0645\u062a\u0641\u0642\u064a\u0646 \u0625\u0646 \u0627\u0644\u0636\u0631\u0628 \u0628\u064a\u062d\u0635\u0644 \u0642\u0628\u0644 \u0627\u0644\u062c\u0645\u0639. \u0645\u0646 \u063a\u064a\u0631 \u062a\u0631\u062a\u064a\u0628 \u062b\u0627\u0628\u062a \u0646\u0641\u0633 \u0627\u0644\u0631\u0645\u0648\u0632 \u0647\u062a\u062f\u064a \u0662\u0660 \u0623\u0648 \u0661\u0664 \u062d\u0633\u0628 \u0627\u0644\u0644\u064a \u0628\u064a\u0642\u0631\u0623. \u0627\u0644\u062a\u0631\u062a\u064a\u0628 \u0627\u062a\u0641\u0627\u0642 \u0628\u064a\u062e\u0644\u064a \u0627\u0644\u062d\u0633\u0627\u0628 \u0648\u0627\u0636\u062d\u060c \u0645\u0634 \u0642\u0627\u0646\u0648\u0646 \u0637\u0628\u064a\u0639\u0629.' },
+      { h:'\u0627\u0644\u062a\u0631\u062a\u064a\u0628', p:'\u0627\u0644\u0623\u0642\u0648\u0627\u0633 \u0627\u0644\u0623\u0648\u0644\u060c \u0645\u0646 \u0627\u0644\u062f\u0627\u062e\u0644 \u0644\u0644\u062e\u0627\u0631\u062c. \u0628\u0639\u062f\u0647\u0627 \u0627\u0644\u0623\u0633\u0633. \u0628\u0639\u062f\u0647\u0627 \u0627\u0644\u0636\u0631\u0628 \u0648\u0627\u0644\u0642\u0633\u0645\u0629\u060c \u0645\u0646 \u0627\u0644\u0634\u0645\u0627\u0644 \u0644\u0644\u064a\u0645\u064a\u0646\u060c \u0628\u0646\u0641\u0633 \u0627\u0644\u0631\u062a\u0628\u0629. \u0628\u0639\u062f\u0647\u0627 \u0627\u0644\u062c\u0645\u0639 \u0648\u0627\u0644\u0637\u0631\u062d\u060c \u0645\u0646 \u0627\u0644\u0634\u0645\u0627\u0644 \u0644\u0644\u064a\u0645\u064a\u0646\u060c \u0628\u0646\u0641\u0633 \u0627\u0644\u0631\u062a\u0628\u0629. \u0627\u0644\u062a\u0641\u0635\u064a\u0644\u0629 \u0627\u0644\u0645\u0647\u0645\u0629 \u0625\u0646 \u0627\u0644\u0636\u0631\u0628 \u0645\u0634 \u0623\u0639\u0644\u0649 \u0645\u0646 \u0627\u0644\u0642\u0633\u0645\u0629: \u0668 \u00f7 \u0664 \u00d7 \u0662 = \u0664\u060c \u0645\u0634 \u0661\u060c \u0644\u0623\u0646\u0643 \u0628\u062a\u0645\u0634\u064a \u0645\u0646 \u0627\u0644\u0634\u0645\u0627\u0644 \u0644\u0644\u064a\u0645\u064a\u0646.' },
+      { h:'\u0627\u0644\u0634\u0645\u0627\u0644 \u0644\u0644\u064a\u0645\u064a\u0646 \u062c\u0632\u0621 \u0645\u0646 \u0627\u0644\u0642\u0627\u0639\u062f\u0629', p:'\u0628\u064a\u0646 \u0627\u0644\u0639\u0645\u0644\u064a\u0627\u062a \u0627\u0644\u0644\u064a \u0645\u0646 \u0646\u0641\u0633 \u0627\u0644\u0631\u062a\u0628\u0629 \u0644\u0627\u0632\u0645 \u062a\u0645\u0634\u064a \u0645\u0646 \u0627\u0644\u0634\u0645\u0627\u0644 \u0644\u0644\u064a\u0645\u064a\u0646. \u0661\u0660 \u2212 \u0664 + \u0663 = \u0669\u060c \u0645\u0634 \u0663. \u0648\u0662\u0660 \u00f7 \u0665 \u00d7 \u0662 = \u0668\u060c \u0645\u0634 \u0662. \u0645\u0646 \u0647\u0646\u0627 \u0628\u062a\u064a\u062c\u064a \u0623\u063a\u0644\u0628 \u0627\u0644\u0627\u062e\u062a\u0644\u0627\u0641\u0627\u062a \u0628\u064a\u0646 \u0627\u0644\u0622\u0644\u0629 \u0648\u0627\u0644\u0648\u0631\u0642\u0629\u060c \u0648\u0647\u0648 \u0623\u0634\u0647\u0631 \u0641\u062e \u0641\u064a \u0627\u0644\u0645\u0648\u0636\u0648\u0639 \u062f\u0647.' },
+      { h:'\u0627\u0644\u0623\u0642\u0648\u0627\u0633 \u0623\u062f\u0627\u0629 \u0645\u0634 \u0632\u064a\u0646\u0629', p:'\u0625\u0636\u0627\u0641\u0629 \u0642\u0648\u0633\u064a\u0646 \u0628\u062a\u063a\u064a\u0651\u0631 \u0627\u0644\u0642\u064a\u0645\u0629 \u0644\u0623\u0646\u0647\u0627 \u0628\u062a\u063a\u064a\u0651\u0631 \u0627\u0644\u0644\u064a \u0628\u064a\u062a\u062d\u0633\u0628 \u0627\u0644\u0623\u0648\u0644: (\u0662 + \u0663) \u00d7 \u0664 = \u0662\u0660 \u0628\u064a\u0646\u0645\u0627 \u0662 + \u0663 \u00d7 \u0664 = \u0661\u0664. \u0644\u0645\u0627 \u062a\u0643\u062a\u0628 \u062a\u0639\u0628\u064a\u0631 \u0644\u062d\u062f \u062a\u0627\u0646\u064a\u060c \u0627\u0644\u0623\u0642\u0648\u0627\u0633 \u0628\u062a\u0634\u064a\u0644 \u0627\u0644\u0634\u0643. \u0648\u0644\u0645\u0627 \u062a\u0642\u0631\u0623 \u062a\u0639\u0628\u064a\u0631\u060c \u0627\u0634\u062a\u063a\u0644 \u0645\u0646 \u0627\u0644\u062f\u0627\u062e\u0644 \u0644\u0644\u062e\u0627\u0631\u062c \u0648\u0627\u0643\u062a\u0628 \u0643\u0644 \u062e\u0637\u0648\u0629 \u0641\u064a \u0633\u0637\u0631 \u0644\u0648\u062d\u062f\u0647\u0627 \u0639\u0634\u0627\u0646 \u0627\u0644\u063a\u0644\u0637\u0629 \u062a\u0628\u0627\u0646.' }
+    ]
+  },
+  defs:[
+    { t:'Operation', ar:'\u0639\u0645\u0644\u064a\u0629', en:'An action on numbers such as addition, subtraction, multiplication, division or exponentiation.' },
+    { t:'Expression', ar:'\u062a\u0639\u0628\u064a\u0631', en:'A combination of numbers, operations and brackets with no equals sign.' },
+    { t:'Parentheses', ar:'\u0623\u0642\u0648\u0627\u0633', en:'Brackets that force the enclosed part to be computed first.' },
+    { t:'Rank (precedence)', ar:'\u0631\u062a\u0628\u0629 \u0627\u0644\u0639\u0645\u0644\u064a\u0629', en:'The level of an operation in the agreed order; multiplication and division share one rank.' }
+  ],
+  eqs:[
+    { f:'2 + 3 \u00d7 4 = 2 + 12 = 14        (2 + 3) \u00d7 4 = 5 \u00d7 4 = 20', note:{ en:'Brackets change what is computed first, and therefore the value.', ar:'\u0627\u0644\u0623\u0642\u0648\u0627\u0633 \u0628\u062a\u063a\u064a\u0651\u0631 \u0627\u0644\u0644\u064a \u0628\u064a\u062a\u062d\u0633\u0628 \u0627\u0644\u0623\u0648\u0644\u060c \u0648\u0628\u0627\u0644\u062a\u0627\u0644\u064a \u0627\u0644\u0642\u064a\u0645\u0629.' } },
+    { f:'20 \u00f7 5 \u00d7 2 = 4 \u00d7 2 = 8', note:{ en:'Same-rank operations run left to right; division does not come first.', ar:'\u0627\u0644\u0639\u0645\u0644\u064a\u0627\u062a \u0645\u0646 \u0646\u0641\u0633 \u0627\u0644\u0631\u062a\u0628\u0629 \u0628\u062a\u0645\u0634\u064a \u0645\u0646 \u0627\u0644\u0634\u0645\u0627\u0644 \u0644\u0644\u064a\u0645\u064a\u0646\u061b \u0627\u0644\u0642\u0633\u0645\u0629 \u0645\u0634 \u0627\u0644\u0623\u0648\u0644.' } }
+  ],
+  pr:[
+    { q:'Compute 6 + 2 \u00d7 5.', o:['40','16','13','30'], a:1, x:'Multiplication first: 2 \u00d7 5 = 10, then 6 + 10 = 16.' },
+    { q:'Compute 18 \u00f7 3 \u00d7 2.', o:['3','12','1','27'], a:1, x:'Same rank, left to right: 18 \u00f7 3 = 6, then 6 \u00d7 2 = 12.' },
+    { q:'Compute 3 + 4\u00b2 \u2212 5.', o:['14','20','11','26'], a:0, x:'Exponent first: 4\u00b2 = 16, then 3 + 16 \u2212 5 = 14.' },
+    { q:'Compute 2 \u00d7 (7 \u2212 3)\u00b2.', o:['8','32','64','16'], a:1, x:'Brackets: 4. Exponent: 16. Then 2 \u00d7 16 = 32.' },
+    { q:'Which expression equals 20?', o:['10 \u2212 4 + 3','4 + 3 \u00d7 4','(4 + 1) \u00d7 4','2 + 3 \u00d7 5'], a:2, x:'(4 + 1) \u00d7 4 = 5 \u00d7 4 = 20. The others are 9, 16 and 17.' }
+  ]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
 PX.lectures['l16'] = {
   id:'l16', n:16, mins:15,
   t:{ en:'Divisibility, Prime Numbers and Prime Factorization', ar:'\u0627\u0644\u0642\u0627\u0628\u0644\u064a\u0629 \u0644\u0644\u0642\u0633\u0645\u0629 \u0648\u0627\u0644\u0623\u0639\u062f\u0627\u062f \u0627\u0644\u0623\u0648\u0644\u064a\u0629 \u0648\u0627\u0644\u062a\u062d\u0644\u064a\u0644' },
@@ -82,52 +120,4 @@ PX.lectures['l18'] = {
   pr:[{ q:"Find the GCF of 18 and 24.", o:["6", "3", "12", "2"], a:0, x:"18 = 2\u00b73\u00b2 and 24 = 2\u00b3\u00b73, so the shared part is 2\u00b73 = 6." },
     { q:"Simplify 42/56 completely.", o:["3/4", "6/8", "21/28", "7/8"], a:0, x:"Dividing both parts by 14 gives 3/4." },
     { q:"36 pencils and 48 erasers are split into identical packs with nothing left over. What is the largest number of packs?", o:["12", "6", "24", "48"], a:0, x:"12 is the GCF of 36 and 48, so 12 identical packs is the maximum." }]
-};
-
-window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
-PX.lectures['l19'] = {
-  id:'l19', n:19, mins:12,
-  t:{ en:"Addition and Subtraction of Fractions", ar:"\u062c\u0645\u0639 \u0648\u0637\u0631\u062d \u0627\u0644\u0643\u0633\u0648\u0631" },
-  yt:'https://www.youtube.com/watch?v=-ijpdtjDNZw',
-  s:{
-    en:[{ h:"Same denominator", p:"When the denominators match, the parts are the same size, so you add or subtract only the numerators: 3/8 + 2/8 = 5/8. The denominator stays as the name of the part." },
-      { h:"Different denominators", p:"You cannot add parts of different sizes. Rewrite both fractions with the least common denominator, then add: 1/4 + 1/6 becomes 3/12 + 2/12 = 5/12." },
-      { h:"Mixed numbers and signs", p:"Add whole parts and fraction parts separately, or turn the mixed number into an improper fraction first: 2\u2153 + 1\u2154 = 7/3 + 5/3 = 12/3 = 4. When subtracting, keep the sign with the fraction that follows it." }],
-    ar:[{ h:"\u0646\u0641\u0633 \u0627\u0644\u0645\u0642\u0627\u0645", p:"\u0644\u0648 \u0627\u0644\u0645\u0642\u0627\u0645\u0627\u062a \u0645\u062a\u0633\u0627\u0648\u064a\u0629 \u064a\u0628\u0642\u0649 \u0627\u0644\u0623\u062c\u0632\u0627\u0621 \u0628\u0646\u0641\u0633 \u0627\u0644\u062d\u062c\u0645\u060c \u0641\u062a\u062c\u0645\u0639 \u0623\u0648 \u062a\u0637\u0631\u062d \u0627\u0644\u0628\u0633\u0637 \u0628\u0633: \u0663/\u0668 + \u0662/\u0668 = \u0665/\u0668. \u0627\u0644\u0645\u0642\u0627\u0645 \u0628\u064a\u0641\u0636\u0644 \u0632\u064a \u0645\u0627 \u0647\u0648 \u0644\u0623\u0646\u0647 \u0627\u0633\u0645 \u0627\u0644\u062c\u0632\u0621." },
-      { h:"\u0645\u0642\u0627\u0645\u0627\u062a \u0645\u062e\u062a\u0644\u0641\u0629", p:"\u0645\u064a\u0646\u0641\u0639\u0634 \u062a\u062c\u0645\u0639 \u0623\u062c\u0632\u0627\u0621 \u0628\u0623\u062d\u062c\u0627\u0645 \u0645\u062e\u062a\u0644\u0641\u0629. \u062d\u0648\u0651\u0644 \u0627\u0644\u0643\u0633\u0631\u064a\u0646 \u0644\u0645\u0642\u0627\u0645 \u0645\u0634\u062a\u0631\u0643 \u0623\u0635\u063a\u0631 \u0648\u0628\u0639\u062f\u064a\u0646 \u0627\u062c\u0645\u0639: \u0661/\u0664 + \u0661/\u0666 \u062a\u0628\u0642\u0649 \u0663/\u0661\u0662 + \u0662/\u0661\u0662 = \u0665/\u0661\u0662." },
-      { h:"\u0627\u0644\u0623\u0639\u062f\u0627\u062f \u0627\u0644\u0643\u0633\u0631\u064a\u0629 \u0648\u0627\u0644\u0625\u0634\u0627\u0631\u0627\u062a", p:"\u0627\u062c\u0645\u0639 \u0627\u0644\u0623\u0639\u062f\u0627\u062f \u0627\u0644\u0635\u062d\u064a\u062d\u0629 \u0648\u0627\u0644\u0643\u0633\u0648\u0631 \u0643\u0644 \u0648\u0627\u062d\u062f \u0644\u0648\u062d\u062f\u0647\u060c \u0623\u0648 \u062d\u0648\u0651\u0644 \u0627\u0644\u0639\u062f\u062f \u0627\u0644\u0643\u0633\u0631\u064a \u0644\u0643\u0633\u0631 \u063a\u064a\u0631 \u062d\u0642\u064a\u0642\u064a \u0627\u0644\u0623\u0648\u0644: \u0662\u2153 + \u0661\u2154 = \u0667/\u0663 + \u0665/\u0663 = \u0661\u0662/\u0663 = \u0664. \u0648\u0641\u064a \u0627\u0644\u0637\u0631\u062d \u062e\u0644\u0651\u064a \u0627\u0644\u0625\u0634\u0627\u0631\u0629 \u0645\u0639 \u0627\u0644\u0643\u0633\u0631 \u0627\u0644\u0644\u064a \u0628\u0639\u062f\u0647\u0627." }]
-  },
-  defs:[{ t:"Numerator", ar:"\u0627\u0644\u0628\u0633\u0637", en:"The top number of a fraction; it counts how many parts you have." },
-    { t:"Least common denominator", ar:"\u0627\u0644\u0645\u0642\u0627\u0645 \u0627\u0644\u0645\u0634\u062a\u0631\u0643 \u0627\u0644\u0623\u0635\u063a\u0631", en:"The LCM of the denominators, used to make parts the same size." },
-    { t:"Equivalent fractions", ar:"\u0643\u0633\u0648\u0631 \u0645\u0643\u0627\u0641\u0626\u0629", en:"Fractions with the same value, written with different numbers." },
-    { t:"Improper fraction", ar:"\u0643\u0633\u0631 \u063a\u064a\u0631 \u062d\u0642\u064a\u0642\u064a", en:"A fraction whose numerator is larger than or equal to its denominator." }],
-  eqs:[{ f:"a/c + b/c = (a + b)/c", note:{ ar:"\u0646\u0641\u0633 \u0627\u0644\u0645\u0642\u0627\u0645: \u0627\u062c\u0645\u0639 \u0627\u0644\u0628\u0633\u0637 \u0641\u0642\u0637." } },
-    { f:"a/b + c/d = (a\u00b7d + c\u00b7b)/(b\u00b7d)", note:{ ar:"\u0645\u0642\u0627\u0645\u0627\u062a \u0645\u062e\u062a\u0644\u0641\u0629: \u0648\u062d\u0651\u062f \u0627\u0644\u0645\u0642\u0627\u0645\u0627\u062a \u062b\u0645 \u0627\u062c\u0645\u0639." } }],
-  pr:[{ q:"1/5 + 3/5 = ?", o:["4/10", "2/5", "4/5", "3/25"], a:2, x:"The denominators match, so add the numerators: 4/5." },
-    { q:"2/3 \u2212 1/4 = ?", o:["5/12", "1/1", "1/12", "8/3"], a:0, x:"Use 12 as the common denominator: 8/12 \u2212 3/12 = 5/12." },
-    { q:"3\u00bd + 2\u00bc = ?", o:["5\u00bd", "5\u00be", "6\u00bc", "5\u2153"], a:1, x:"7/2 + 9/4 = 14/4 + 9/4 = 23/4 = 5\u00be." }]
-};
-
-window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
-PX.lectures['l20'] = {
-  id:'l20', n:20, mins:12,
-  t:{ en:"Multiplication and Division of Fractions", ar:"\u0636\u0631\u0628 \u0648\u0642\u0633\u0645\u0629 \u0627\u0644\u0643\u0633\u0648\u0631" },
-  yt:'https://www.youtube.com/watch?v=Q9MCRjrrd6E',
-  s:{
-    en:[{ h:"Multiplication is straight across", p:"To multiply fractions, multiply numerator by numerator and denominator by denominator: 2/3 \u00d7 4/5 = 8/15. No common denominator is needed, because you are taking a part of a part." },
-      { h:"Cancelling first", p:"Cancel common factors before multiplying to keep numbers small: 6/7 \u00d7 7/9 cancels the 7 and the 6 with 9 to give 2/3." },
-      { h:"Division is multiplication by the reciprocal", p:"Dividing by a fraction is the same as multiplying by its reciprocal: 3/4 \u00f7 2/5 = 3/4 \u00d7 5/2 = 15/8. Ask how many 2/5 fit in 3/4 and the rule makes sense." }],
-    ar:[{ h:"\u0627\u0644\u0636\u0631\u0628 \u0639\u0644\u0649 \u0637\u0648\u0644", p:"\u0644\u0636\u0631\u0628 \u0627\u0644\u0643\u0633\u0648\u0631 \u0627\u0636\u0631\u0628 \u0627\u0644\u0628\u0633\u0637 \u0641\u064a \u0627\u0644\u0628\u0633\u0637 \u0648\u0627\u0644\u0645\u0642\u0627\u0645 \u0641\u064a \u0627\u0644\u0645\u0642\u0627\u0645: \u0662/\u0663 \u00d7 \u0664/\u0665 = \u0668/\u0661\u0665. \u0645\u0634 \u0645\u062d\u062a\u0627\u062c \u0645\u0642\u0627\u0645 \u0645\u0634\u062a\u0631\u0643\u060c \u0644\u0623\u0646\u0643 \u0628\u062a\u0627\u062e\u062f \u062c\u0632\u0621 \u0645\u0646 \u062c\u0632\u0621." },
-      { h:"\u0627\u0644\u0627\u062e\u062a\u0635\u0627\u0631 \u0642\u0628\u0644 \u0627\u0644\u0636\u0631\u0628", p:"\u0627\u062e\u062a\u0635\u0627\u0631 \u0627\u0644\u0639\u0648\u0627\u0645\u0644 \u0627\u0644\u0645\u0634\u062a\u0631\u0643\u0629 \u0642\u0628\u0644 \u0627\u0644\u0636\u0631\u0628 \u0628\u064a\u062e\u0644\u064a \u0627\u0644\u0623\u0631\u0642\u0627\u0645 \u0635\u063a\u064a\u0631\u0629: \u0666/\u0667 \u00d7 \u0667/\u0669 \u0628\u062a\u062e\u062a\u0635\u0631 \u0667 \u0648\u0666 \u0645\u0639 \u0669 \u0648\u062a\u0637\u0644\u0639 \u0662/\u0663." },
-      { h:"\u0627\u0644\u0642\u0633\u0645\u0629 \u0636\u0631\u0628 \u0641\u064a \u0627\u0644\u0645\u0642\u0644\u0648\u0628", p:"\u0627\u0644\u0642\u0633\u0645\u0629 \u0639\u0644\u0649 \u0643\u0633\u0631 \u0632\u064a \u0627\u0644\u0636\u0631\u0628 \u0641\u064a \u0645\u0642\u0644\u0648\u0628\u0647: \u0663/\u0664 \u00f7 \u0662/\u0665 = \u0663/\u0664 \u00d7 \u0665/\u0662 = \u0661\u0665/\u0668. \u0627\u0633\u0623\u0644 \u0646\u0641\u0633\u0643 \u0643\u0627\u0645 \u0645\u0631\u0629 \u064a\u062f\u062e\u0644 \u0662/\u0665 \u0641\u064a \u0663/\u0664 \u0648\u0647\u062a\u0644\u0627\u0642\u064a \u0627\u0644\u0642\u0627\u0639\u062f\u0629 \u0645\u0646\u0637\u0642\u064a\u0629." }]
-  },
-  defs:[{ t:"Reciprocal", ar:"\u0627\u0644\u0645\u0642\u0644\u0648\u0628", en:"The fraction flipped upside down; its product with the original is 1." },
-    { t:"Cancelling", ar:"\u0627\u0644\u0627\u062e\u062a\u0635\u0627\u0631", en:"Dividing a numerator and a denominator by a common factor before multiplying." },
-    { t:"Product", ar:"\u0646\u0627\u062a\u062c \u0627\u0644\u0636\u0631\u0628", en:"The result of a multiplication." },
-    { t:"Quotient", ar:"\u0646\u0627\u062a\u062c \u0627\u0644\u0642\u0633\u0645\u0629", en:"The result of a division." }],
-  eqs:[{ f:"a/b \u00d7 c/d = (a\u00b7c)/(b\u00b7d)", note:{ ar:"\u0627\u0636\u0631\u0628 \u0627\u0644\u0628\u0633\u0637 \u0641\u064a \u0627\u0644\u0628\u0633\u0637 \u0648\u0627\u0644\u0645\u0642\u0627\u0645 \u0641\u064a \u0627\u0644\u0645\u0642\u0627\u0645." } },
-    { f:"a/b \u00f7 c/d = a/b \u00d7 d/c", note:{ ar:"\u0627\u0642\u0644\u0628 \u0627\u0644\u0643\u0633\u0631 \u0627\u0644\u062b\u0627\u0646\u064a \u0648\u0627\u0636\u0631\u0628." } }],
-  pr:[{ q:"2/5 \u00d7 3/7 = ?", o:["6/35", "5/12", "6/12", "10/21"], a:0, x:"Multiply straight across: 2\u00b73 over 5\u00b77 = 6/35." },
-    { q:"3/8 \u00f7 3/4 = ?", o:["1/2", "9/32", "4/8", "2"], a:0, x:"3/8 \u00f7 3/4 = 3/8 \u00d7 4/3 = 12/24 = 1/2." },
-    { q:"A recipe needs 2/3 cup of oil per cake. How much oil for 3/4 of a batch?", o:["5/7 cup", "8/9 cup", "6/7 cup", "1/2 cup"], a:3, x:"2/3 \u00d7 3/4 = 6/12 = 1/2 cup." }]
 };
