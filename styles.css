@@ -242,3 +242,8 @@ img,svg{max-width:100%}
 .qitem .opt.ok{background:#1f3d2a;border-color:#3f8f5a}
 .qitem .opt.no{background:#3d1f24;border-color:#8f3f4a}
 .qitem .fb{font-size:12px;margin-top:6px}
+
+/* safety warning (experiment track) */
+.card.warn{background:#2a1a12;border:1px solid #c8792a;color:#f7e8d6}
+.card.warn .warnhead{color:#ffb765;font-weight:700;margin-bottom:6px;font-size:13px;letter-spacing:.02em}
+.card.warn .small{margin-bottom:4px}
