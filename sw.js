@@ -1,10 +1,10 @@
 /* Phoenix Academy service worker - build-scoped cache, network-first for HTML and data. */
-var BUILD = 'v125';
+var BUILD = 'v126';
 var CACHE = 'phoenix-' + BUILD;
 var SHELL = ['./','./index.html','./styles.css','./app.js','./app2.js','./app3.js','./app4.js',
   './manifest.webmanifest','./img/icon-192.png','./img/icon-512.png','./img/chem.webp','./img/flame.webp',
   './img/chalk.webp','./img/galaxy.webp','./img/bio.webp','./img/hall.webp','./img/gsci.webp','./img/ai.webp'];
-for (var i = 1; i <= 17; i++) SHELL.push('./data-' + ('0' + i).slice(-2) + '.js');
+for (var i = 1; i <= 18; i++) SHELL.push('./data-' + ('0' + i).slice(-2) + '.js');
 
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) {
