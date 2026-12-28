@@ -223,6 +223,74 @@ Object.assign(PX.try, {
     today:{ en:'Take one percentage claim from a news story and convert it to absolute numbers.', ar:'خد نسبة مئوية من خبر وحوّلها لأرقام مطلقة.' } }
 });
 
+/* Think questions + Try-it tasks for every unit that did not have them yet. */
+window.PX = window.PX || {};
+PX.think = PX.think || {}; PX.try = PX.try || {};
+Object.assign(PX.think, {
+  l17:{ en:'Find the LCM of 12 and 18 two ways: by listing multiples and by prime factorization. Which is faster, and why do both give the same number?',
+        ar:'لاقي المضاعف المشترك الأصغر لـ١٢ و١٨ بطريقتين: بسرد المضاعفات وبالتحليل لعوامل أولية. أنهي أسرع، وليه الاتنين بيدّوا نفس الرقم؟' },
+  l18:{ en:'Why does dividing by the GCF turn a fraction into its simplest form in one step?',
+        ar:'ليه القسمة على العامل المشترك الأكبر بتحوّل الكسر لأبسط صورة في خطوة واحدة؟' },
+  l19:{ en:'Explain why 1/2 + 1/3 is not 2/5, using a drawing or a story about slices of bread.',
+        ar:'اشرح ليه ١/٢ + ١/٣ مش ٢/٥، برسمة أو حكاية عن شرائح العيش.' },
+  l20:{ en:'Why is dividing by 1/2 the same as multiplying by 2? Give a real example with quantities.',
+        ar:'ليه القسمة على ١/٢ زي الضرب في ٢؟ ادّي مثال حقيقي بكميات.' },
+  l21:{ en:'Give a data set of five numbers where the mean is much larger than the median, and explain what makes them differ.',
+        ar:'ادّي خمسة أرقام المتوسط فيها أكبر بكتير من الوسيط، واشرح إيه اللي بيخليهم يختلفوا.' },
+  l22:{ en:'A taxi charges 5 plus 3 per kilometre. Write the cost for k kilometres as an expression, and say what the 5 and the 3 mean.',
+        ar:'تاكسي بياخد ٥ زائد ٣ لكل كيلومتر. اكتب التكلفة لـ k كيلومتر كتعبير، وقول الـ٥ والـ٣ معناهم إيه.' },
+  l23:{ en:'Which number property lets you compute 4 × 27 × 25 quickly? Write the steps you used.',
+        ar:'أنهي خاصية أعداد بتخليك تحسب ٤ × ٢٧ × ٢٥ بسرعة؟ اكتب الخطوات اللي استخدمتها.' },
+  l24:{ en:'Solve 3x + 7 = 25 and explain why each step keeps the two sides equal.',
+        ar:'حل 3x + 7 = 25 واشرح ليه كل خطوة بتحافظ على تساوي الطرفين.' },
+  m01:{ en:'Take one argument you read today and rewrite it in the form "premises therefore conclusion". Is it valid?',
+        ar:'خد حجة قريتها النهاردة واكتبها على شكل «مقدمات إذن نتيجة». هل هي صحيحة صوريًا؟' },
+  m02:{ en:'Write the negation of "all students passed" and of "if it rains, the ground is wet".',
+        ar:'اكتب نفي «كل الطلبة نجحوا» ونفي «لو مطرت الأرض تبتل».' },
+  m03:{ en:'Turn "some birds cannot fly" into a statement about all birds, and check the two forms say the same thing.',
+        ar:'حوّل «بعض الطيور مش بتطير» لجملة عن كل الطيور، وتأكد إن الصيغتين بيقولوا نفس الحاجة.' },
+  m06:{ en:'Find a graph in a news story this week and say what its axes are, whether it starts at zero, and what it wants you to feel.',
+        ar:'لاقي رسم بياني في خبر الأسبوع ده وقول محاوره إيه، وهل بيبدأ من صفر، وعايز يخليك تحس بإيه.' },
+  o01:{ en:'Alain Goriely argues mathematics changed when machines entered it. Write one thing that stays human in mathematics, and defend it.',
+        ar:'ألان جوريللي بيقول إن الرياضيات اتغيرت لما دخلتها الآلات. اكتب حاجة واحدة بتفضل إنسانية في الرياضيات، ودافع عنها.' },
+  o02:{ en:'Name one place where mathematics appears in biology, and describe the pattern it describes.',
+        ar:'سمّي موضع واحد بتظهر فيه الرياضيات في الأحياء، ووصف النمط اللي بتوصفه.' },
+  o03:{ en:'Riemann hypothesis: state in one sentence what it claims, and why a proof would matter outside mathematics.',
+        ar:'فرضية ريمان: اكتب في جملة واحدة بتقول إيه، وليه إثباتها مهم بره الرياضيات.' }
+});
+Object.assign(PX.try, {
+  l17:{ links:[{r:'wolfram',task:{en:'Type: lcm 12, 18 and compare with your two methods.',ar:'اكتب lcm 12, 18 وقارن بطريقتيك.'}}],
+        today:{ en:'Find two events in your week that repeat on different cycles and work out when they next coincide.', ar:'لاقي حدثين في أسبوعك بيتكرروا بدورات مختلفة واحسب إمتى هيتقابلوا تاني.' } },
+  l18:{ links:[{r:'wolfram',task:{en:'Type: gcd 84, 120 and simplify 84/120 with it.',ar:'اكتب gcd 84, 120 وبسّط 84/120 بيه.'}}],
+        today:{ en:'Simplify three fractions you meet today (a price, a recipe, a discount) by hand.', ar:'بسّط تلات كسور تقابلها النهاردة (سعر، وصفة، خصم) بإيدك.' } },
+  l19:{ links:[{r:'geogebra',task:{en:'Draw 1/2 and 1/3 as bars and add them visually.',ar:'ارسم ١/٢ و١/٣ كأعمدة واجمعهم بصريًا.'}}],
+        today:{ en:'Add two fractions from a recipe by hand and check the total with a calculator.', ar:'اجمع كسرين من وصفة بإيدك وراجع المجموع بالحاسبة.' } },
+  l20:{ links:[{r:'wolfram',task:{en:'Type: (3/4)/(1/2) and explain the result with a picture.',ar:'اكتب (3/4)/(1/2) واشرح الناتج برسمة.'}}],
+        today:{ en:'Halve a recipe that uses 3/4 cup, and write the new amount as a fraction.', ar:'نصّف وصفة فيها ٣/٤ كوب، واكتب الكمية الجديدة ككسر.' } },
+  l21:{ links:[{r:'wolfram',task:{en:'Enter five numbers and compare mean, median and mode.',ar:'أدخل خمسة أرقام وقارن المتوسط والوسيط والمنوال.'}}],
+        today:{ en:'Take one average you saw in the news and ask whether the median would tell a different story.', ar:'خد متوسط شفته في الأخبار واسأل هل الوسيط هيحكي حكاية مختلفة.' } },
+  l22:{ links:[{r:'geogebra',task:{en:'Plot y = 5 + 3x and read the cost at 10 km from the graph.',ar:'ارسم y = 5 + 3x واقرأ التكلفة عند ١٠ كم من الرسم.'}}],
+        today:{ en:'Write one daily cost as an expression with a fixed part and a per-unit part.', ar:'اكتب تكلفة يومية كتعبير فيه جزء ثابت وجزء لكل وحدة.' } },
+  l23:{ links:[{r:'wolfram',task:{en:'Type: 4*27*25 and then 4*25*27 to see the same answer.',ar:'اكتب 4*27*25 وبعدين 4*25*27 تشوف نفس الناتج.'}}],
+        today:{ en:'Use one property to compute a shopping total in your head, then check it.', ar:'استخدم خاصية واحدة لتحسب مجموع مشترياتات في دماغك، وبعدين راجعه.' } },
+  l24:{ links:[{r:'wolfram',task:{en:'Type: solve 3x+7=25 and compare with your steps.',ar:'اكتب solve 3x+7=25 وقارن بخطواتك.'}},{r:'geogebra',task:{en:'Plot both sides of the equation and find where they cross.',ar:'ارسم طرفي المعادلة ولاقي نقطة تقاطعهم.'}}],
+        today:{ en:'Write one situation from your day as an equation with an unknown, then solve it.', ar:'اكتب موقف من يومك كمعادلة فيها مجهول، وبعدين حلها.' } },
+  m01:{ links:[{r:'wolfram',task:{en:'Test a conditional and its converse on a simple example.',ar:'اختبر جملة شرطية وعكسها على مثال بسيط.'}}],
+        today:{ en:'Write down one claim you accepted today and the premise it actually rested on.', ar:'اكتب ادعاء قبلته النهاردة والمقدمة اللي كان قايم عليها فعلاً.' } },
+  m02:{ links:[{r:'wolfram',task:{en:'Check De Morgan with a truth table by hand, then verify one case.',ar:'تحقق من دي مورجان بجدول صواب بإيدك، وبعدين راجع حالة واحدة.'}}],
+        today:{ en:'Rewrite one instruction you gave someone so it cannot be misread.', ar:'أعد كتابة تعليمة ادّيتها لحد بحيث مينفعش تتفهم غلط.' } },
+  m03:{ links:[{r:'wolfram',task:{en:'Negate a "for all" sentence and a "there exists" sentence.',ar:'انفي جملة «لكل» وجملة «يوجد».'}}],
+        today:{ en:'Find one "always" claim in an advert and write its negation precisely.', ar:'لاقي جملة «دايمًا» في إعلان واكتب نفيها بدقة.' } },
+  m06:{ links:[{r:'geogebra',task:{en:'Rebuild one news chart with a zero axis and compare the impression.',ar:'أعد بناء رسم بياني من الأخبار بمحور من الصفر وقارن الانطباع.'}}],
+        today:{ en:'Sketch one chart from your own data (sleep, study, steps) and label the axes honestly.', ar:'ارسم رسم بياني من بياناتك (نوم، مذاكرة، خطوات) وسمّي المحاور بصدق.' } },
+  o01:{ links:[{r:'wolfram',task:{en:'Ask the engine to prove a simple identity and read what it returns.',ar:'اطلب من المحرك يثبت متطابقة بسيطة واقرا اللي بيرجعه.'}}],
+        today:{ en:'Write three sentences on what you want mathematics to do for you this year.', ar:'اكتب تلات جمل عن اللي عايز الرياضيات تعمله ليك السنة دي.' } },
+  o02:{ links:[{r:'wolfram',task:{en:'Look up the Fibonacci numbers and find where they appear in a plant.',ar:'شوف أرقام فيبوناتشي ولاقي فين بتظهر في نبات.'}}],
+        today:{ en:'Count a real pattern in a plant or a shell and write the numbers you found.', ar:'عدّ نمط حقيقي في نبات أو صدفة واكتب الأرقام اللي لقيتها.' } },
+  o03:{ links:[{r:'wolfram',task:{en:'Type: first 10 zeros of the Riemann zeta function.',ar:'اكتب: first 10 zeros of the Riemann zeta function.'}}],
+        today:{ en:'Write one open question you would like answered in mathematics.', ar:'اكتب سؤال مفتوح واحد نفسك يتجاوب في الرياضيات.' } }
+});
+
 /* Real photographs used on the site. Every entry carries author + licence + source. */
 window.PX = window.PX || {};
 PX.imgcredits = {
