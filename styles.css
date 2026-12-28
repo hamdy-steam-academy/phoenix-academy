@@ -400,3 +400,13 @@ html[data-theme="light"] .kicker{color:#8a6d16}
 .card.hero .btn.ghost:hover{background:rgba(255,255,255,.12)}
 .card.hero .kicker,.card.hero .meta .tag{color:var(--gold2)}
 .card.hero h1,.card.hero .title,.card.hero .ar,.card.hero .small{color:#f4efe2}
+@media(max-width:430px){
+  .tabbar{overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+  .tabbar::-webkit-scrollbar{display:none}
+  .tabbar a{flex:0 0 56px;font-size:9.5px;white-space:nowrap;padding:8px 0 7px}
+  .tabbar a span{font-size:13px}
+  .brandtext b{font-size:11px;letter-spacing:.09em;white-space:nowrap}
+  .brandtext i{font-size:9px;letter-spacing:.09em;white-space:nowrap}
+  .topbar{padding:8px 10px;gap:6px}
+  .chip{font-size:11px;padding:4px 7px}
+}
