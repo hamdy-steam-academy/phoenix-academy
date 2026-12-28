@@ -1,7 +1,7 @@
 {
   "name": "Phoenix Academy LMS",
   "short_name": "Phoenix",
-  "description": "منصة تعلم شخصية: رياضيات، أحياء، فيزياء، كيمياء، فلسفة العلم، ذكاء اصطناعي وروبوتات.",
+  "description": "\u0645\u0646\u0635\u0629 \u062a\u0639\u0644\u0645 \u0634\u062e\u0635\u064a\u0629: \u0631\u064a\u0627\u0636\u064a\u0627\u062a\u060c \u0623\u062d\u064a\u0627\u0621\u060c \u0641\u064a\u0632\u064a\u0627\u0621\u060c \u0643\u064a\u0645\u064a\u0627\u0621\u060c \u0641\u0644\u0633\u0641\u0629 \u0627\u0644\u0639\u0644\u0645\u060c \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a \u0648\u0631\u0648\u0628\u0648\u062a\u0627\u062a.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
@@ -10,7 +10,15 @@
   "lang": "ar",
   "dir": "rtl",
   "icons": [
-    { "src": "img/icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "img/icon-512.png", "sizes": "512x512", "type": "image/png" }
+    {
+      "src": "img/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "img/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
   ]
 }
