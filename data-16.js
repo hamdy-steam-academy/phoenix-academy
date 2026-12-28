@@ -1,4 +1,265 @@
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['sh02'] = {
+  id:'sh02', n:'S2', mins:12, yt:'https://www.youtube.com/watch?v=iSVu2XHH_NY',
+  t:{ en:'Death of a Gummy Bear', ar:'\u0645\u0648\u062a \u062f\u0628\u062f\u0648\u0628 \u0627\u0644\u062c\u064a\u0644\u064a' },
+  warn:{ en:'Demonstration only. Molten potassium chlorate is a powerful oxidiser: it reacts violently with sugar and with anything organic. Never attempt this outside a controlled laboratory with a blast shield.',
+         ar:'\u0645\u0634\u0627\u0647\u062f\u0629 \u0641\u0642\u0637. \u0643\u0644\u0648\u0631\u0627\u062a \u0627\u0644\u0628\u0648\u062a\u0627\u0633\u064a\u0648\u0645 \u0627\u0644\u0645\u0635\u0647\u0648\u0631\u0629 \u0645\u0624\u0643\u0633\u062f \u0642\u0648\u064a \u062c\u062f\u064b\u0627: \u0628\u062a\u062a\u0641\u0627\u0639\u0644 \u0628\u0639\u0646\u0641 \u0645\u0639 \u0627\u0644\u0633\u0643\u0631 \u0648\u0645\u0639 \u0623\u064a \u0645\u0627\u062f\u0629 \u0639\u0636\u0648\u064a\u0629. \u0645\u0645\u0646\u0648\u0639 \u062a\u0646\u0641\u064a\u0630\u0647\u0627 \u062e\u0627\u0631\u062c \u0645\u0639\u0645\u0644 \u0645\u0646\u0636\u0628\u0637 \u0648\u0628\u062d\u0627\u062c\u0632 \u0648\u0627\u0642\u064d.' },
+  s:{ en:[
+    { h:'What you see', p:'A gummy bear dropped into molten potassium chlorate disappears in a flash of flame and a cloud of smoke.' },
+    { h:'Why it works', p:'Potassium chlorate releases oxygen easily when heated. The sugar in the sweet is fuel, and the molten salt supplies oxygen in intimate contact with it, so the reaction runs almost instantly instead of slowly. It is combustion with the oxidiser built in.' },
+    { h:'The chemistry to take away', p:'A reaction that normally needs air can be made violent by supplying oxygen from inside the mixture. This is the same principle as a solid rocket propellant, and the reason oxidisers are stored apart from fuels.' }
+  ], ar:[
+    { h:'\u0627\u0644\u0644\u064a \u0628\u062a\u0634\u0648\u0641\u0647', p:'\u062f\u0628\u062f\u0648\u0628 \u062c\u064a\u0644\u064a \u0628\u064a\u062a\u062d\u0637 \u0641\u064a \u0643\u0644\u0648\u0631\u0627\u062a \u0628\u0648\u062a\u0627\u0633\u064a\u0648\u0645 \u0645\u0635\u0647\u0648\u0631\u0629\u060c \u0641\u064a\u062e\u062a\u0641\u064a \u0641\u064a \u0648\u0645\u0636\u0629 \u0644\u0647\u0628 \u0648\u0633\u062d\u0627\u0628\u0629 \u062f\u062e\u0627\u0646.' },
+    { h:'\u0644\u064a\u0647 \u0628\u064a\u0634\u062a\u063a\u0644', p:'\u0643\u0644\u0648\u0631\u0627\u062a \u0627\u0644\u0628\u0648\u062a\u0627\u0633\u064a\u0648\u0645 \u0628\u062a\u0633\u064a\u0628 \u0623\u0643\u0633\u062c\u064a\u0646 \u0628\u0633\u0647\u0648\u0644\u0629 \u0644\u0645\u0627 \u062a\u062a\u0633\u062e\u0651\u0646. \u0627\u0644\u0633\u0643\u0631 \u0641\u064a \u0627\u0644\u062d\u0644\u0648\u0649 \u0648\u0642\u0648\u062f\u060c \u0648\u0627\u0644\u0645\u0644\u062d \u0627\u0644\u0645\u0635\u0647\u0648\u0631 \u0628\u064a\u0648\u0641\u0651\u0631 \u0627\u0644\u0623\u0643\u0633\u062c\u064a\u0646 \u0645\u0644\u0627\u0635\u0642 \u0644\u0644\u0648\u0642\u0648\u062f\u060c \u0641\u0627\u0644\u062a\u0641\u0627\u0639\u0644 \u0628\u064a\u062c\u0631\u064a \u0641\u064a \u0644\u062d\u0638\u0629 \u0628\u062f\u0644 \u0645\u0627 \u064a\u0627\u062e\u062f \u0648\u0642\u062a. \u062f\u0647 \u0627\u062d\u062a\u0631\u0627\u0642 \u0648\u0627\u0644\u0623\u0643\u0633\u062c\u064a\u0646 \u062c\u0648\u0627\u0647.' },
+    { h:'\u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0621 \u0627\u0644\u0644\u064a \u062a\u0627\u062e\u062f\u0647\u0627 \u0645\u0639\u0627\u0643', p:'\u062a\u0641\u0627\u0639\u0644 \u0645\u062d\u062a\u0627\u062c \u0647\u0648\u0627 \u0639\u0627\u062f\u064a \u0645\u0645\u0643\u0646 \u064a\u0628\u0642\u0649 \u0639\u0646\u064a\u0641 \u0644\u0648 \u0648\u0641\u0651\u0631\u062a \u0627\u0644\u0623\u0643\u0633\u062c\u064a\u0646 \u0645\u0646 \u062f\u0627\u062e\u0644 \u0627\u0644\u062e\u0644\u064a\u0637. \u062f\u0647 \u0646\u0641\u0633 \u0645\u0628\u062f\u0623 \u0648\u0642\u0648\u062f \u0627\u0644\u0635\u0648\u0627\u0631\u064a\u062e \u0627\u0644\u0635\u0644\u0628\u060c \u0648\u0633\u0628\u0628 \u062a\u062e\u0632\u064a\u0646 \u0627\u0644\u0645\u0624\u0643\u0633\u062f\u0627\u062a \u0628\u0639\u064a\u062f \u0639\u0646 \u0627\u0644\u0648\u0642\u0648\u062f.' }
+  ]},
+  defs:[
+    { t:'Oxidiser', ar:'\u0645\u0624\u0643\u0633\u062f', en:'A substance that supplies oxygen or removes electrons from another substance.' },
+    { t:'Potassium chlorate', ar:'\u0643\u0644\u0648\u0631\u0627\u062a \u0627\u0644\u0628\u0648\u062a\u0627\u0633\u064a\u0648\u0645', en:'KClO3, a strong solid oxidiser that decomposes on heating to release oxygen.' },
+    { t:'Exothermic', ar:'\u0637\u0627\u0631\u062f \u0644\u0644\u062d\u0631\u0627\u0631\u0629', en:'A reaction that releases energy, usually as heat and light.' },
+    { t:'Activation energy', ar:'\u0637\u0627\u0642\u0629 \u0627\u0644\u062a\u0646\u0634\u064a\u0637', en:'The energy needed to start a reaction; heat supplies it here.' }
+  ],
+  eqs:[{ f:'2 KClO3(s) -> 2 KCl(s) + 3 O2(g)', note:{ en:'Heating the chlorate releases oxygen; the sugar burns in that oxygen.', ar:'\u062a\u0633\u062e\u064a\u0646 \u0627\u0644\u0643\u0644\u0648\u0631\u0627\u062a \u0628\u064a\u062d\u0631\u0631 \u0623\u0643\u0633\u062c\u064a\u0646\u061b \u0648\u0627\u0644\u0633\u0643\u0631 \u0628\u064a\u062d\u062a\u0631\u0642 \u0641\u064a \u0627\u0644\u0623\u0643\u0633\u062c\u064a\u0646 \u062f\u0647.' } }],
+  pr:[
+    { q:'What role does potassium chlorate play?', o:['Fuel','Oxidiser','Catalyst','Solvent'], a:1, x:'It supplies oxygen, so the sugar burns extremely fast.' },
+    { q:'Why does the reaction look almost instant?', o:['The sweet is cold','Fuel and oxidiser are in direct contact','Water is added','The salt is a catalyst'], a:1, x:'Because the oxygen comes from inside the mixture, there is no waiting for air to reach the fuel.' },
+    { q:'Which safety rule follows from this demo?', o:['Store oxidisers next to fuels','Keep oxidisers separate from fuels','Heat chlorate in a paper cup','Use sugar as an extinguisher'], a:1, x:'Oxidisers and fuels are stored apart because their contact can start a violent reaction.' }
+  ]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['sh03'] = {
+  id:'sh03', n:'S3', mins:11, yt:'https://www.youtube.com/watch?v=Y9y3Xb5ocp8',
+  t:{ en:"Midas' Magic", ar:'\u0633\u062d\u0631 \u0645\u064a\u062f\u0627\u0633: \u062a\u062d\u0648\u064a\u0644 \u0627\u0644\u0639\u0645\u0644\u0629' },
+  warn:{ en:'Demonstration only. It uses hot alkali and a zinc source. Both are corrosive: eye protection, gloves and ventilation are required, and it must not be repeated at home.',
+         ar:'\u0645\u0634\u0627\u0647\u062f\u0629 \u0641\u0642\u0637. \u0627\u0644\u062a\u062c\u0631\u0628\u0629 \u0641\u064a\u0647\u0627 \u0642\u0644\u0648\u064a \u0633\u0627\u062e\u0646 \u0648\u0645\u0635\u062f\u0631 \u0632\u0646\u0643\u060c \u0648\u0627\u0644\u0627\u062a\u0646\u064a\u0646 \u0643\u0627\u0648\u064a\u064a\u0646: \u0644\u0627\u0632\u0645 \u0648\u0627\u0642\u064a \u0639\u064a\u0646 \u0648\u0642\u0641\u0627\u0632\u0627\u062a \u0648\u062a\u0647\u0648\u064a\u0629\u060c \u0648\u0645\u0645\u0646\u0648\u0639 \u062a\u0643\u0631\u0627\u0631\u0647\u0627 \u0641\u064a \u0627\u0644\u0628\u064a\u062a.' },
+  s:{ en:[
+    { h:'What you see', p:'A copper coin turns silver, then gold, without any gold being used.' },
+    { h:'Why it works', p:'The coin is boiled in a solution that deposits a thin layer of zinc on its surface: the coin looks silver. Heating it then lets the zinc and copper diffuse into each other at the surface, forming brass, which is yellow. The colour change is an alloy, not a new element.' },
+    { h:'The chemistry to take away', p:'Colour in metals comes from their electron structure, and changing the mixture changes that structure. Alloying is the oldest materials technology there is: bronze and brass are copper with a second metal added.' }
+  ], ar:[
+    { h:'\u0627\u0644\u0644\u064a \u0628\u062a\u0634\u0648\u0641\u0647', p:'\u0639\u0645\u0644\u0629 \u0646\u062d\u0627\u0633\u064a\u0629 \u0628\u062a\u062a\u062d\u0648\u0644 \u0644\u0641\u0636\u064a\u0629 \u0648\u0628\u0639\u062f\u064a\u0646 \u0644\u0630\u0647\u0628\u064a\u0629\u060c \u0645\u0646 \u063a\u064a\u0631 \u0623\u064a \u0630\u0647\u0628.' },
+    { h:'\u0644\u064a\u0647 \u0628\u064a\u0634\u062a\u063a\u0644', p:'\u0627\u0644\u0639\u0645\u0644\u0629 \u0628\u062a\u062a\u063a\u0644\u064a \u0641\u064a \u0645\u062d\u0644\u0648\u0644 \u0628\u064a\u062a\u0631\u0633\u0651\u0628 \u0637\u0628\u0642\u0629 \u0631\u0642\u064a\u0642\u0629 \u0645\u0646 \u0627\u0644\u0632\u0646\u0643 \u0639\u0644\u0649 \u0633\u0637\u062d\u0647\u0627\u060c \u0641\u062a\u0628\u0627\u0646 \u0641\u0636\u064a\u0629. \u0628\u0639\u062f \u0643\u062f\u0647 \u0627\u0644\u062a\u0633\u062e\u064a\u0646 \u0628\u064a\u062e\u0644\u064a \u0627\u0644\u0632\u0646\u0643 \u0648\u0627\u0644\u0646\u062d\u0627\u0633 \u064a\u062a\u062f\u0627\u062e\u0644\u0648\u0627 \u0639\u0644\u0649 \u0627\u0644\u0633\u0637\u062d \u0648\u064a\u0643\u0648\u0651\u0646\u0648\u0627 \u0646\u062d\u0627\u0633 \u0623\u0635\u0641\u0631 (\u0628\u0631\u0627\u0633)\u060c \u0648\u0644\u0648\u0646\u0647 \u062f\u0647\u0628\u064a. \u062a\u063a\u064a\u0651\u0631 \u0627\u0644\u0644\u0648\u0646 \u0633\u0628\u064a\u0643\u0629\u060c \u0645\u0634 \u0639\u0646\u0635\u0631 \u062c\u062f\u064a\u062f.' },
+    { h:'\u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0621 \u0627\u0644\u0644\u064a \u062a\u0627\u062e\u062f\u0647\u0627 \u0645\u0639\u0627\u0643', p:'\u0644\u0648\u0646 \u0627\u0644\u0645\u0639\u0627\u062f\u0646 \u062c\u0627\u064a \u0645\u0646 \u062a\u0631\u0643\u064a\u0628 \u0625\u0644\u0643\u062a\u0631\u0648\u0646\u0627\u062a\u0647\u0627\u060c \u0648\u062a\u063a\u064a\u064a\u0631 \u0627\u0644\u062e\u0644\u064a\u0637 \u0628\u064a\u063a\u064a\u0651\u0631 \u0627\u0644\u062a\u0631\u0643\u064a\u0628 \u062f\u0647. \u0627\u0644\u0633\u0628\u0627\u0626\u0643 \u0623\u0642\u062f\u0645 \u062a\u0642\u0646\u064a\u0629 \u0645\u0648\u0627\u062f: \u0627\u0644\u0628\u0631\u0648\u0646\u0632 \u0648\u0627\u0644\u0646\u062d\u0627\u0633 \u0627\u0644\u0623\u0635\u0641\u0631 \u0647\u0645\u0627 \u0646\u062d\u0627\u0633 \u0645\u0636\u0627\u0641 \u0644\u0647 \u0645\u0639\u062f\u0646 \u062a\u0627\u0646\u064a.' }
+  ]},
+  defs:[
+    { t:'Alloy', ar:'\u0633\u0628\u064a\u0643\u0629', en:'A mixture of a metal with one or more other elements, made to change its properties.' },
+    { t:'Brass', ar:'\u0646\u062d\u0627\u0633 \u0623\u0635\u0641\u0631', en:'An alloy of copper and zinc; its colour depends on the zinc fraction.' },
+    { t:'Electroplating', ar:'\u0637\u0644\u0627\u0621 \u0643\u0647\u0631\u0628\u0627\u0626\u064a', en:'Depositing a thin metal layer on a surface using an electric current.' },
+    { t:'Diffusion', ar:'\u0627\u0646\u062a\u0634\u0627\u0631', en:'The slow mixing of atoms inside a solid when it is heated.' }
+  ],
+  eqs:[{ f:'Zn(s) + 4 OH- -> [Zn(OH)4]2- + 2 e-   (zinc dissolves in hot alkali)', note:{ en:'The dissolved zinc is what later plates onto the coin.', ar:'\u0627\u0644\u0632\u0646\u0643 \u0627\u0644\u0645\u0630\u0627\u0628 \u0647\u0648 \u0627\u0644\u0644\u064a \u0628\u064a\u062a\u0631\u0633\u0651\u0628 \u0628\u0639\u062f\u0647\u0627 \u0639\u0644\u0649 \u0627\u0644\u0639\u0645\u0644\u0629.' } }],
+  pr:[
+    { q:'Where does the gold colour come from?', o:['A thin layer of gold','Brass formed at the surface','Paint','Oxidation of copper only'], a:1, x:'Zinc diffuses into copper and forms brass, which looks gold.' },
+    { q:'The first step makes the coin look:', o:['Silver','Black','Green','Gold'], a:0, x:'A thin zinc layer is silver-grey.' },
+    { q:'The demonstration is best described as:', o:['Transmutation of elements','Formation of an alloy','A precipitation only','A combustion'], a:1, x:'No element changes; the surface becomes an alloy of copper and zinc.' }
+  ]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['sh04'] = {
+  id:'sh04', n:'S4', mins:12, yt:'https://www.youtube.com/watch?v=PY-R-7tkjSc',
+  t:{ en:'Mirror Mirror', ar:'\u0645\u0631\u0622\u0629 \u0645\u0631\u0622\u0629: \u0627\u0644\u0641\u0636\u0629 \u0639\u0644\u0649 \u0627\u0644\u0632\u062c\u0627\u062c' },
+  warn:{ en:'Demonstration only. The silvering solution contains ammonia and silver salts; mixing it with strong alkali can form a contact explosive. It is a laboratory procedure with trained supervision only.',
+         ar:'\u0645\u0634\u0627\u0647\u062f\u0629 \u0641\u0642\u0637. \u0645\u062d\u0644\u0648\u0644 \u0627\u0644\u0641\u0636\u0629 \u0641\u064a\u0647 \u0623\u0645\u0648\u0646\u064a\u0627 \u0648\u0623\u0645\u0644\u0627\u062d \u0641\u0636\u0629\u061b \u062e\u0644\u0637\u0647 \u0628\u0642\u0644\u0648\u064a \u0642\u0648\u064a \u0645\u0645\u0643\u0646 \u064a\u0643\u0648\u0651\u0646 \u0645\u0627\u062f\u0629 \u0645\u062a\u0641\u062c\u0631\u0629 \u0628\u0627\u0644\u0627\u062d\u062a\u0643\u0627\u0643. \u062f\u064a \u062e\u0637\u0648\u0629 \u0645\u0639\u0645\u0644\u064a\u0629 \u062a\u062d\u062a \u0625\u0634\u0631\u0627\u0641 \u0645\u062f\u0631\u064e\u0651\u0628 \u0628\u0633.' },
+  s:{ en:[
+    { h:'What you see', p:'A clear solution in a clean glass vessel slowly coats the inside with a bright silver mirror.' },
+    { h:'Why it works', p:'A soluble silver complex is reduced by a mild reducing agent, and silver metal forms. Silver atoms prefer to deposit on the glass surface rather than staying in solution, so the layer grows there and reflects light like a mirror.' },
+    { h:'The chemistry to take away', p:'This is a redox reaction: the aldehyde is oxidised, the silver ion is reduced from +1 to 0. The same reaction is the old test for aldehydes, and the reason good mirrors were once made by chemistry, not by polishing metal.' }
+  ], ar:[
+    { h:'\u0627\u0644\u0644\u064a \u0628\u062a\u0634\u0648\u0641\u0647', p:'\u0645\u062d\u0644\u0648\u0644 \u0634\u0641\u0627\u0641 \u062f\u0627\u062e\u0644 \u0625\u0646\u0627\u0621 \u0632\u062c\u0627\u062c\u064a \u0646\u0636\u064a\u0641 \u0628\u064a\u063a\u0637\u064a \u0627\u0644\u0633\u0637\u062d \u0627\u0644\u062f\u0627\u062e\u0644\u064a \u0628\u0627\u0644\u062a\u062f\u0631\u064a\u062c \u0628\u0637\u0628\u0642\u0629 \u0641\u0636\u0629 \u0644\u0627\u0645\u0639\u0629 \u0632\u064a \u0627\u0644\u0645\u0631\u0622\u0629.' },
+    { h:'\u0644\u064a\u0647 \u0628\u064a\u0634\u062a\u063a\u0644', p:'\u0645\u0631\u0643\u0651\u0628 \u0641\u0636\u0629 \u0642\u0627\u0628\u0644 \u0644\u0644\u0630\u0648\u0628\u0627\u0646 \u0628\u064a\u062e\u062a\u0632\u0644 \u0628\u0648\u0627\u0633\u0637\u0629 \u0639\u0627\u0645\u0644 \u0627\u062e\u062a\u0632\u0627\u0644 \u062e\u0641\u064a\u0641\u060c \u0648\u0627\u0644\u0641\u0636\u0629 \u0627\u0644\u0645\u0639\u062f\u0646\u064a\u0629 \u0628\u062a\u062a\u0643\u0648\u0651\u0646. \u0630\u0631\u0627\u062a \u0627\u0644\u0641\u0636\u0629 \u0628\u062a\u0641\u0636\u0651\u0644 \u062a\u062a\u0631\u0633\u0651\u0628 \u0639\u0644\u0649 \u0633\u0637\u062d \u0627\u0644\u0632\u062c\u0627\u062c \u0628\u062f\u0644 \u0645\u0627 \u062a\u0641\u0636\u0644 \u0641\u064a \u0627\u0644\u0645\u062d\u0644\u0648\u0644\u060c \u0641\u0627\u0644\u0637\u0628\u0642\u0629 \u0628\u062a\u0643\u0628\u0631 \u0647\u0646\u0627\u0643 \u0648\u0628\u062a\u0639\u0643\u0633 \u0627\u0644\u0636\u0648\u0621 \u0632\u064a \u0627\u0644\u0645\u0631\u0622\u0629.' },
+    { h:'\u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0621 \u0627\u0644\u0644\u064a \u062a\u0627\u062e\u062f\u0647\u0627 \u0645\u0639\u0627\u0643', p:'\u062f\u0647 \u062a\u0641\u0627\u0639\u0644 \u0623\u0643\u0633\u062f\u0629 \u0648\u0627\u062e\u062a\u0632\u0627\u0644: \u0627\u0644\u0623\u0644\u062f\u0647\u064a\u062f \u0628\u064a\u062a\u0623\u0643\u0633\u062f\u060c \u0648\u0623\u064a\u0648\u0646 \u0627\u0644\u0641\u0636\u0629 \u0628\u064a\u062a\u062e\u062a\u0632\u0644 \u0645\u0646 +\u0661 \u0625\u0644\u0649 \u0635\u0641\u0631. \u0646\u0641\u0633 \u0627\u0644\u062a\u0641\u0627\u0639\u0644 \u0643\u0627\u0646 \u0627\u062e\u062a\u0628\u0627\u0631 \u0627\u0644\u0623\u0644\u062f\u0647\u064a\u062f\u0627\u062a\u060c \u0648\u0647\u0648 \u0633\u0628\u0628 \u0625\u0646 \u0627\u0644\u0645\u0631\u0627\u064a\u0627 \u0627\u0644\u0643\u0648\u064a\u0633\u0629 \u0632\u0645\u0627\u0646 \u0643\u0627\u0646\u062a \u0628\u062a\u062a\u0635\u0646\u0639 \u0628\u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0621 \u0645\u0634 \u0628\u062a\u0644\u0645\u064a\u0639 \u0645\u0639\u062f\u0646.' }
+  ]},
+  defs:[
+    { t:'Reduction', ar:'\u0627\u062e\u062a\u0632\u0627\u0644', en:'Gain of electrons; here silver +1 becomes silver metal.' },
+    { t:'Aldehyde', ar:'\u0623\u0644\u062f\u0647\u064a\u062f', en:'A compound that is easily oxidised and can reduce silver ions.' },
+    { t:'Complex ion', ar:'\u0623\u064a\u0648\u0646 \u0645\u0639\u0642\u0651\u062f', en:'A metal ion surrounded by molecules or ions, such as the silver ammonia complex.' },
+    { t:'Mirror reaction', ar:'\u062a\u0641\u0627\u0639\u0644 \u0627\u0644\u0645\u0631\u0622\u0629', en:'Deposition of a thin metal film on glass from solution.' }
+  ],
+  eqs:[{ f:'2 Ag+ + RCHO + H2O -> 2 Ag(s) + RCOOH + 2 H+', note:{ en:'Silver ions are reduced to metal while the aldehyde is oxidised.', ar:'\u0623\u064a\u0648\u0646\u0627\u062a \u0627\u0644\u0641\u0636\u0629 \u0628\u062a\u062a\u062e\u062a\u0632\u0644 \u0644\u0645\u0639\u062f\u0646 \u0628\u064a\u0646\u0645\u0627 \u0627\u0644\u0623\u0644\u062f\u0647\u064a\u062f \u0628\u064a\u062a\u0623\u0643\u0633\u062f.' } }],
+  pr:[
+    { q:'What happens to the silver ion in this reaction?', o:['It is oxidised','It is reduced to metal','It evaporates','It becomes an acid'], a:1, x:'Ag+ gains an electron and becomes Ag(0), the mirror.' },
+    { q:'The glass must be very clean because:', o:['Dirt adds silver','Dust gives nucleation points that spoil the film','Glass absorbs water','Ammonia needs dirt'], a:1, x:'Particles cause uneven deposition, so the mirror looks patchy.' },
+    { q:'This reaction is a classic test for:', o:['Ketones','Aldehydes','Alkenes','Alcohols'], a:1, x:'Aldehydes reduce silver ions; ketones do not, which is how the two are told apart.' }
+  ]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['sh05'] = {
+  id:'sh05', n:'S5', mins:11, yt:'https://www.youtube.com/watch?v=nAhIrh9vM4A',
+  t:{ en:'Colorful Indicators', ar:'\u0627\u0644\u0643\u0648\u0627\u0634\u0641 \u0627\u0644\u0645\u0644\u0648\u0651\u0646\u0629' },
+  warn:{ en:'Demonstration only. Strong acids and bases are corrosive. Any repeat needs goggles, gloves and supervision.',
+         ar:'\u0645\u0634\u0627\u0647\u062f\u0629 \u0641\u0642\u0637. \u0627\u0644\u0623\u062d\u0645\u0627\u0636 \u0648\u0627\u0644\u0642\u0648\u0627\u0639\u062f \u0627\u0644\u0642\u0648\u064a\u0629 \u0643\u0627\u0648\u064a\u0629. \u0623\u064a \u062a\u0643\u0631\u0627\u0631 \u0645\u062d\u062a\u0627\u062c \u0648\u0627\u0642\u064a \u0639\u064a\u0646 \u0648\u0642\u0641\u0627\u0632\u0627\u062a \u0648\u0625\u0634\u0631\u0627\u0641.' },
+  s:{ en:[
+    { h:'What you see', p:'One colourless liquid changes colour as it is poured between vessels, and the colours run through a whole range.' },
+    { h:'Why it works', p:'An indicator is a weak acid whose two forms have different colours. Add acid and the equilibrium shifts to one form; add base and it shifts to the other. The colour is a visible readout of the pH, not a chemical change in the liquid itself.' },
+    { h:'The chemistry to take away', p:'Le Chatelier principle in one glass. The same logic runs pH meters, blood buffers and the colour of hydrangeas, which change with soil acidity.' }
+  ], ar:[
+    { h:'\u0627\u0644\u0644\u064a \u0628\u062a\u0634\u0648\u0641\u0647', p:'\u0633\u0627\u0626\u0644 \u0639\u062f\u064a\u0645 \u0627\u0644\u0644\u0648\u0646 \u0628\u064a\u062a\u063a\u064a\u0651\u0631 \u0644\u0648\u0646\u0647 \u0648\u0647\u0648 \u0628\u064a\u062a\u0646\u0642\u0644 \u0628\u064a\u0646 \u0623\u0648\u0627\u0646\u064a\u060c \u0648\u0627\u0644\u0623\u0644\u0648\u0627\u0646 \u0628\u062a\u0644\u0641 \u0645\u062f\u0649 \u0643\u0627\u0645\u0644.' },
+    { h:'\u0644\u064a\u0647 \u0628\u064a\u0634\u062a\u063a\u0644', p:'\u0627\u0644\u0643\u0627\u0634\u0641 \u062d\u0645\u0636 \u0636\u0639\u064a\u0641\u060c \u0648\u0634\u0643\u0644\u0647 \u0627\u0644\u0645\u0624\u064a\u0646 \u0648\u0634\u0643\u0644\u0647 \u063a\u064a\u0631 \u0627\u0644\u0645\u0624\u064a\u0646 \u0644\u0648\u0646\u0647\u0645 \u0645\u062e\u062a\u0644\u0641. \u0636\u064a\u0641 \u062d\u0645\u0636 \u0641\u0627\u0644\u0627\u062a\u0632\u0627\u0646 \u0628\u064a\u062a\u0632\u062d \u0646\u0627\u062d\u064a\u0629 \u0634\u0643\u0644\u060c \u0648\u0636\u064a\u0641 \u0642\u0627\u0639\u062f\u0629 \u0641\u0628\u064a\u062a\u0632\u062d \u0644\u0644\u062a\u0627\u0646\u064a. \u0627\u0644\u0644\u0648\u0646 \u0642\u0631\u0627\u0621\u0629 \u0645\u0631\u0626\u064a\u0629 \u0644\u0644\u0623\u0633 \u0627\u0644\u0647\u064a\u062f\u0631\u0648\u062c\u064a\u0646\u064a\u060c \u0645\u0634 \u062a\u063a\u064a\u0651\u0631 \u0643\u064a\u0645\u064a\u0627\u0626\u064a \u0641\u064a \u0627\u0644\u0633\u0627\u0626\u0644 \u0646\u0641\u0633\u0647.' },
+    { h:'\u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0621 \u0627\u0644\u0644\u064a \u062a\u0627\u062e\u062f\u0647\u0627 \u0645\u0639\u0627\u0643', p:'\u0645\u0628\u062f\u0623 \u0644\u0648\u0634\u0627\u062a\u0644\u064a\u064a\u0647 \u0641\u064a \u0643\u0648\u0628\u0627\u064a\u0629. \u0646\u0641\u0633 \u0627\u0644\u0645\u0646\u0637\u0642 \u0628\u064a\u0634\u063a\u0651\u0644 \u0623\u062c\u0647\u0632\u0629 \u0642\u064a\u0627\u0633 pH \u0648\u0645\u0646\u0638\u0645\u0627\u062a \u0627\u0644\u062f\u0645\u060c \u0648\u0644\u0648\u0646 \u0632\u0647\u0631\u0629 \u0627\u0644\u0647\u064a\u062f\u0631\u0627\u0646\u062c\u064a\u0627 \u0627\u0644\u0644\u064a \u0644\u0648\u0646\u0647\u0627 \u0628\u064a\u062a\u063a\u064a\u0631 \u0645\u0639 \u062d\u0645\u0648\u0636\u0629 \u0627\u0644\u062a\u0631\u0628\u0629.' }
+  ]},
+  defs:[
+    { t:'Indicator', ar:'\u0643\u0627\u0634\u0641', en:'A weak acid or base whose colour differs between its two forms.' },
+    { t:'pH', ar:'\u0627\u0644\u0623\u0633 \u0627\u0644\u0647\u064a\u062f\u0631\u0648\u062c\u064a\u0646\u064a', en:'A scale of acidity: pH = -log[H+].' },
+    { t:'Equilibrium shift', ar:'\u0625\u0632\u0627\u062d\u0629 \u0627\u0644\u0627\u062a\u0632\u0627\u0646', en:'The movement of a reversible reaction when a condition changes.' },
+    { t:'Buffer', ar:'\u0645\u0646\u0638\u0651\u0645', en:'A solution that resists pH change when acid or base is added.' }
+  ],
+  eqs:[{ f:'HIn <=> H+ + In-      (colour A)  (colour B)', note:{ en:'Acid shifts the equilibrium left, base shifts it right.', ar:'\u0627\u0644\u062d\u0645\u0636 \u0628\u064a\u0632\u062d \u0627\u0644\u0627\u062a\u0632\u0627\u0646 \u0634\u0645\u0627\u0644\u060c \u0648\u0627\u0644\u0642\u0627\u0639\u062f\u0629 \u0628\u062a\u0632\u062d\u0647 \u064a\u0645\u064a\u0646.' } }],
+  pr:[
+    { q:'Adding acid to an indicator solution mostly:', o:['Creates new atoms','Shifts an equilibrium between two coloured forms','Removes water','Raises the pH'], a:1, x:'The same indicator molecules switch form, so the colour changes.' },
+    { q:'pH = 3 is:', o:['Basic','Neutral','Acidic','Impossible'], a:2, x:'Below 7 is acidic; pH 3 means [H+] = 10^-3 mol/L.' },
+    { q:'Why does a buffer matter in blood?', o:['It adds oxygen','It keeps pH nearly constant','It makes blood red','It removes salt'], a:1, x:'Enzymes work in a narrow pH window, so buffers hold it steady.' }
+  ]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['sh06'] = {
+  id:'sh06', n:'S6', mins:12, yt:'https://www.youtube.com/watch?v=qSKhcFEpHcE',
+  t:{ en:'Anatomy of a Glowstick', ar:'\u062a\u0634\u0631\u064a\u062d \u0627\u0644\u0639\u0635\u0627 \u0627\u0644\u0645\u0636\u064a\u0626\u0629' },
+  warn:{ en:'Demonstration only. The chemicals inside a glowstick are irritants and must never be opened, tasted or poured out.',
+         ar:'\u0645\u0634\u0627\u0647\u062f\u0629 \u0641\u0642\u0637. \u0627\u0644\u0643\u064a\u0645\u0627\u0648\u064a\u0627\u062a \u062c\u0648\u0647 \u0627\u0644\u0639\u0635\u0627 \u0627\u0644\u0645\u0636\u064a\u0626\u0629 \u0645\u0647\u064a\u0651\u062c\u0629\u060c \u0648\u0645\u0645\u0646\u0648\u0639 \u0641\u062a\u062d\u0647\u0627 \u0623\u0648 \u062a\u0630\u0648\u0642\u0647\u0627 \u0623\u0648 \u0633\u0643\u0628\u0647\u0627.' },
+  s:{ en:[
+    { h:'What you see', p:'Bending a plastic stick breaks an inner tube; the liquid mixes with a second solution and the stick glows cold.' },
+    { h:'Why it works', p:'The reaction produces a product in an excited electronic state. When the molecule relaxes, it releases the energy as light instead of heat: chemiluminescence. Almost no heat is produced, which is why a glowstick stays cool.' },
+    { h:'The chemistry to take away', p:'Light from a chemical reaction does not need a filament or a flame. Fireflies use the same trick with a different molecule, and the same principle lights emergency markers and some lab assays.' }
+  ], ar:[
+    { h:'\u0627\u0644\u0644\u064a \u0628\u062a\u0634\u0648\u0641\u0647', p:'\u0644\u0648\u064a \u0627\u0644\u0639\u0635\u0627\u064a\u0629 \u0627\u0644\u0628\u0644\u0627\u0633\u062a\u064a\u0643 \u0628\u064a\u0643\u0633\u0631 \u0623\u0646\u0628\u0648\u0628\u0629 \u062f\u0627\u062e\u0644\u064a\u0629\u061b \u0627\u0644\u0633\u0627\u0626\u0644 \u0628\u064a\u062e\u062a\u0644\u0637 \u0628\u0645\u062d\u0644\u0648\u0644 \u062a\u0627\u0646\u064a \u0648\u0627\u0644\u0639\u0635\u0627\u064a\u0629 \u0628\u062a\u0646\u0648\u0651\u0631 \u0645\u0646 \u063a\u064a\u0631 \u062d\u0631\u0627\u0631\u0629.' },
+    { h:'\u0644\u064a\u0647 \u0628\u064a\u0634\u062a\u063a\u0644', p:'\u0627\u0644\u062a\u0641\u0627\u0639\u0644 \u0628\u064a\u0646\u062a\u062c \u062c\u0632\u064a\u0621 \u0641\u064a \u062d\u0627\u0644\u0629 \u0625\u0644\u0643\u062a\u0631\u0648\u0646\u064a\u0629 \u0645\u062b\u0627\u0631\u0629. \u0644\u0645\u0627 \u0627\u0644\u062c\u0632\u064a\u0621 \u064a\u0631\u062c\u0639 \u0644\u062d\u0627\u0644\u062a\u0647 \u0627\u0644\u0623\u0631\u0636\u064a\u0629 \u0628\u064a\u0637\u0644\u0642 \u0627\u0644\u0637\u0627\u0642\u0629 \u0641\u064a \u0635\u0648\u0631\u0629 \u0636\u0648\u0621 \u0645\u0634 \u062d\u0631\u0627\u0631\u0629: \u062f\u0647 \u0627\u0644\u0625\u0636\u0627\u0621\u0629 \u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0626\u064a\u0629. \u0627\u0644\u062d\u0631\u0627\u0631\u0629 \u0627\u0644\u0646\u0627\u062a\u062c\u0629 \u0634\u0628\u0647 \u0645\u0639\u062f\u0648\u0645\u0629\u060c \u0648\u0639\u0634\u0627\u0646 \u0643\u062f\u0647 \u0627\u0644\u0639\u0635\u0627\u064a\u0629 \u0628\u062a\u0641\u0636\u0644 \u0628\u0627\u0631\u062f\u0629.' },
+    { h:'\u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0621 \u0627\u0644\u0644\u064a \u062a\u0627\u062e\u062f\u0647\u0627 \u0645\u0639\u0627\u0643', p:'\u0627\u0644\u0636\u0648\u0621 \u0645\u0646 \u062a\u0641\u0627\u0639\u0644 \u0643\u064a\u0645\u064a\u0627\u0626\u064a \u0645\u0634 \u0645\u062d\u062a\u0627\u062c \u0633\u0644\u0643 \u0648\u0644\u0627 \u0644\u0647\u0628. \u0627\u0644\u064a\u0631\u0627\u0639\u0627\u062a \u0628\u062a\u0633\u062a\u062e\u062f\u0645 \u0646\u0641\u0633 \u0627\u0644\u062d\u064a\u0644\u0629 \u0628\u062c\u0632\u064a\u0621 \u0645\u062e\u062a\u0644\u0641\u060c \u0648\u0646\u0641\u0633 \u0627\u0644\u0645\u0628\u062f\u0623 \u0628\u064a\u0636\u064a\u0621 \u0639\u0644\u0627\u0645\u0627\u062a \u0627\u0644\u0637\u0648\u0627\u0631\u0626 \u0648\u0628\u0639\u0636 \u0627\u062e\u062a\u0628\u0627\u0631\u0627\u062a \u0627\u0644\u0645\u0639\u0645\u0644.' }
+  ]},
+  defs:[
+    { t:'Chemiluminescence', ar:'\u0625\u0636\u0627\u0621\u0629 \u0643\u064a\u0645\u064a\u0627\u0626\u064a\u0629', en:'Light produced by a chemical reaction without significant heat.' },
+    { t:'Excited state', ar:'\u062d\u0627\u0644\u0629 \u0645\u062b\u0627\u0631\u0629', en:'An electron configuration with more energy than the ground state.' },
+    { t:'Photon', ar:'\u0641\u0648\u062a\u0648\u0646', en:'A particle of light; its energy sets the colour.' },
+    { t:'Activation', ar:'\u062a\u0646\u0634\u064a\u0637', en:'Mixing or breaking the inner tube starts the reaction.' }
+  ],
+  eqs:[{ f:'A + B -> P* -> P + photon', note:{ en:'P* is the excited product; the photon energy determines the colour.', ar:'P* \u0647\u0648 \u0627\u0644\u0646\u0627\u062a\u062c \u0627\u0644\u0645\u062b\u0627\u0631\u061b \u0648\u0637\u0627\u0642\u0629 \u0627\u0644\u0641\u0648\u062a\u0648\u0646 \u0628\u062a\u062d\u062f\u062f \u0627\u0644\u0644\u0648\u0646.' } }],
+  pr:[
+    { q:'Why does a glowstick feel cold?', o:['The reaction absorbs heat','Energy leaves as light, not heat','It contains ice','The plastic insulates it'], a:1, x:'Chemiluminescence converts most of the energy into photons.' },
+    { q:'What sets the colour?', o:['The plastic colour','The energy gap of the emitting molecule','The room temperature','The amount of liquid'], a:1, x:'The photon energy equals the gap between excited and ground states.' },
+    { q:'Breaking the inner tube is needed because:', o:['It adds oxygen','It mixes the two reactants','It cools the liquid','It charges a battery'], a:1, x:'The reaction starts only when the two solutions meet.' }
+  ]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['sh07'] = {
+  id:'sh07', n:'S7', mins:12, yt:'https://www.youtube.com/watch?v=slSy_ZDeWEg',
+  t:{ en:'Steaming Gun', ar:'\u0627\u0644\u0645\u0633\u062f\u0633 \u0627\u0644\u0628\u062e\u0627\u0631\u064a' },
+  warn:{ en:'Demonstration only. Concentrated hydrogen peroxide is a strong oxidiser that burns skin and eyes and can decompose violently. The classroom version uses dilute peroxide with supervision, goggles and gloves only.',
+         ar:'\u0645\u0634\u0627\u0647\u062f\u0629 \u0641\u0642\u0637. \u0641\u0648\u0642 \u0623\u0643\u0633\u064a\u062f \u0627\u0644\u0647\u064a\u062f\u0631\u0648\u062c\u064a\u0646 \u0627\u0644\u0645\u0631\u0643\u0651\u0632 \u0645\u0624\u0643\u0633\u062f \u0642\u0648\u064a \u0628\u064a\u062d\u0631\u0642 \u0627\u0644\u062c\u0644\u062f \u0648\u0627\u0644\u0639\u064a\u0646 \u0648\u0645\u0645\u0643\u0646 \u064a\u062a\u062d\u0644\u0644 \u0628\u0639\u0646\u0641. \u0627\u0644\u0646\u0633\u062e\u0629 \u0627\u0644\u0645\u062f\u0631\u0633\u064a\u0629 \u0628\u062a\u0633\u062a\u062e\u062f\u0645 \u062a\u0631\u0643\u064a\u0632 \u0645\u062e\u0641\u0641 \u062a\u062d\u062a \u0625\u0634\u0631\u0627\u0641\u060c \u0645\u0639 \u0648\u0627\u0642\u064a \u0639\u064a\u0646 \u0648\u0642\u0641\u0627\u0632\u0627\u062a \u0628\u0633.' },
+  s:{ en:[
+    { h:'What you see', p:'A catalyst is dropped into a bottle of hydrogen peroxide and a jet of hot foam and steam shoots out of the neck.' },
+    { h:'Why it works', p:'Hydrogen peroxide decomposes into water and oxygen: 2 H2O2 \u2192 2 H2O + O2. At room temperature that is very slow, but manganese dioxide speeds it up thousands of times without being used up. The reaction releases heat, the water boils into vapour, and the escaping oxygen pushes the foam out of the bottle.' },
+    { h:'The chemistry to take away', p:'A catalyst lowers the barrier for a reaction that already wants to happen; it does not change the products. The same decomposition, run slowly, is why a bottle of peroxide in a cupboard eventually loses its strength.' }
+  ], ar:[
+    { h:'\u0627\u0644\u0644\u064a \u0628\u062a\u0634\u0648\u0641\u0647', p:'\u0643\u0627\u062a\u0627\u0644\u064a\u0632 \u0628\u064a\u062a\u0631\u0645\u064a \u0641\u064a \u0632\u062c\u0627\u062c\u0629 \u0641\u0648\u0642 \u0623\u0643\u0633\u064a\u062f \u0647\u064a\u062f\u0631\u0648\u062c\u064a\u0646\u060c \u0641\u064a\u0637\u0644\u0639 \u0645\u0646 \u0641\u0648\u0647\u062a\u0647\u0627 \u0646\u0627\u0641\u0648\u0631\u0629 \u0645\u0646 \u0627\u0644\u0631\u063a\u0648\u0629 \u0648\u0627\u0644\u0628\u062e\u0627\u0631 \u0627\u0644\u0633\u062e\u0646.' },
+    { h:'\u0644\u064a\u0647 \u0628\u064a\u0634\u062a\u063a\u0644', p:'\u0641\u0648\u0642 \u0623\u0643\u0633\u064a\u062f \u0627\u0644\u0647\u064a\u062f\u0631\u0648\u062c\u064a\u0646 \u0628\u064a\u062a\u062d\u0644\u0644 \u0644\u0645\u0627\u0621 \u0648\u0623\u0643\u0633\u062c\u064a\u0646: 2 H2O2 \u2192 2 H2O + O2. \u0641\u064a \u062d\u0631\u0627\u0631\u0629 \u0627\u0644\u063a\u0631\u0641\u0629 \u062f\u0647 \u0628\u0637\u064a\u0621 \u062c\u062f\u064b\u0627\u060c \u0644\u0643\u0646 \u062b\u0627\u0646\u064a \u0623\u0643\u0633\u064a\u062f \u0627\u0644\u0645\u0646\u062c\u0646\u064a\u0632 \u0628\u064a\u0633\u0631\u0651\u0639\u0647 \u0622\u0644\u0627\u0641 \u0627\u0644\u0645\u0631\u0627\u062a \u0645\u0646 \u063a\u064a\u0631 \u0645\u0627 \u064a\u064f\u0633\u062a\u0647\u0644\u0643. \u0627\u0644\u062a\u0641\u0627\u0639\u0644 \u0628\u064a\u0637\u0644\u0642 \u062d\u0631\u0627\u0631\u0629\u060c \u0648\u0627\u0644\u0645\u0627\u0621 \u0628\u064a\u063a\u0644\u064a \u0644\u0628\u062e\u0627\u0631\u060c \u0648\u0627\u0644\u0623\u0643\u0633\u062c\u064a\u0646 \u0627\u0644\u062e\u0627\u0631\u062c \u0628\u064a\u0632\u0642 \u0627\u0644\u0631\u063a\u0648\u0629 \u0628\u0631\u0629 \u0627\u0644\u0632\u062c\u0627\u062c\u0629.' },
+    { h:'\u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0621 \u0627\u0644\u0644\u064a \u062a\u0627\u062e\u062f\u0647\u0627 \u0645\u0639\u0627\u0643', p:'\u0627\u0644\u0643\u0627\u062a\u0627\u0644\u064a\u0632 \u0628\u064a\u0642\u0644\u0644 \u0627\u0644\u062d\u0627\u062c\u0632 \u0644\u062a\u0641\u0627\u0639\u0644 \u0639\u0627\u064a\u0632 \u064a\u062d\u0635\u0644 \u0623\u0635\u0644\u064b\u0627\u061b \u0645\u0634 \u0628\u064a\u063a\u064a\u0651\u0631 \u0627\u0644\u0646\u0648\u0627\u062a\u062c. \u0648\u0646\u0641\u0633 \u0627\u0644\u062a\u062d\u0644\u0644\u060c \u0644\u0648 \u062d\u0635\u0644 \u0628\u0628\u0637\u0621\u060c \u0647\u0648 \u0633\u0628\u0628 \u0625\u0646 \u0632\u062c\u0627\u062c\u0629 \u0641\u0648\u0642 \u0623\u0643\u0633\u064a\u062f \u0627\u0644\u0647\u064a\u062f\u0631\u0648\u062c\u064a\u0646 \u0641\u064a \u0627\u0644\u062f\u0648\u0644\u0627\u0628 \u0628\u062a\u0636\u0639\u0641 \u0645\u0639 \u0627\u0644\u0648\u0642\u062a.' }
+  ]},
+  defs:[
+    { t:'Catalyst', ar:'\u0639\u0627\u0645\u0644 \u062d\u0641\u0627\u0632', en:'A substance that speeds a reaction without being consumed by it.' },
+    { t:'Decomposition', ar:'\u062a\u062d\u0644\u0644', en:'One compound breaking into simpler substances.' },
+    { t:'Manganese dioxide', ar:'\u062b\u0627\u0646\u064a \u0623\u0643\u0633\u064a\u062f \u0627\u0644\u0645\u0646\u062c\u0646\u064a\u0632', en:'MnO2, the catalyst used here.' },
+    { t:'Exothermic', ar:'\u0637\u0627\u0631\u062f \u0644\u0644\u062d\u0631\u0627\u0631\u0629', en:'Releases heat; the heat is what turns water into the visible steam.' }
+  ],
+  eqs:[{ f:'2 H2O2 (aq) --MnO2--> 2 H2O (l) + O2 (g)', note:{ en:'The catalyst is written above the arrow because it is not consumed.', ar:'\u0627\u0644\u0643\u0627\u062a\u0627\u0644\u064a\u0632 \u0645\u0643\u062a\u0648\u0628 \u0641\u0648\u0642 \u0627\u0644\u0633\u0647\u0645 \u0644\u0623\u0646\u0647 \u0645\u0634 \u0628\u064a\u064f\u0633\u062a\u0647\u0644\u0643.' } }],
+  pr:[
+    { q:'What gas pushes the foam out of the bottle?', o:['Hydrogen','Oxygen','Carbon dioxide','Nitrogen'], a:1, x:'Peroxide decomposition releases O2; the rapid gas release drives the foam.' },
+    { q:'The role of manganese dioxide is to:', o:['Add oxygen','Speed up the decomposition','Cool the mixture','Change the products'], a:1, x:'It is a catalyst: it lowers the activation barrier and is recovered unchanged.' },
+    { q:'Why is the foam hot?', o:['The catalyst is hot','The reaction is exothermic','The bottle was heated','Water condenses'], a:1, x:'Decomposition of peroxide releases energy as heat.' }
+  ]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['sh08'] = {
+  id:'sh08', n:'S8', mins:12, yt:'https://www.youtube.com/watch?v=3NlEuo_baRY',
+  t:{ en:"Bringin' Home the Bacon", ar:'\u0627\u062e\u062a\u0628\u0627\u0631 \u0627\u0644\u0631\u0648\u0627\u0628\u0637 \u0627\u0644\u0645\u0632\u062f\u0648\u062c\u0629 \u0628\u0627\u0644\u0628\u064a\u0643\u0648\u0646' },
+  warn:{ en:'Demonstration only. Bromine is corrosive and its vapour is toxic: this must never be done outside a fume hood with a trained demonstrator.',
+         ar:'\u0645\u0634\u0627\u0647\u062f\u0629 \u0641\u0642\u0637. \u0627\u0644\u0628\u0631\u0648\u0645 \u0643\u0627\u0648\u064a \u0648\u0628\u062e\u0627\u0631\u0647 \u0633\u0627\u0645: \u0645\u0645\u0646\u0648\u0639 \u062a\u0646\u0641\u064a\u0630\u0647\u0627 \u062e\u0627\u0631\u062c \u062f\u0648\u0644\u0627\u0628 \u0634\u0641\u0637 \u0648\u0645\u0639 \u0645\u064f\u062d\u0627\u0636\u0631 \u0645\u062f\u0631\u064e\u0651\u0628.' },
+  s:{ en:[
+    { h:'What you see', p:'A red-orange solution of bromine loses its colour when a piece of heated bacon fat is shaken with it.' },
+    { h:'Why it works', p:'Bromine adds across carbon-carbon double bonds, and the coloured Br2 molecule is used up, so the colour fades. Bacon fat contains unsaturated fats with double bonds, and cooking also makes acrolein, which has a double bond too. A fully saturated fat has no double bonds, so it would leave the colour almost unchanged.' },
+    { h:'The chemistry to take away', p:'The bromine test is a quick way to see whether a molecule is unsaturated. The same idea explains why unsaturated fats go rancid faster: their double bonds react with oxygen in the air.' }
+  ], ar:[
+    { h:'\u0627\u0644\u0644\u064a \u0628\u062a\u0634\u0648\u0641\u0647', p:'\u0645\u062d\u0644\u0648\u0644 \u0628\u0631\u0648\u0645 \u0644\u0648\u0646\u0647 \u0623\u062d\u0645\u0631 \u0628\u0631\u062a\u0642\u0627\u0644\u064a \u0628\u064a\u0641\u0642\u062f \u0644\u0648\u0646\u0647 \u0644\u0645\u0627 \u062a\u062a\u0634\u0637\u0641 \u0645\u0639\u0627\u0647 \u0642\u0637\u0639\u0629 \u062f\u0647\u0646 \u0628\u064a\u0643\u0648\u0646 \u0645\u0633\u062e\u0651\u0646\u0629.' },
+    { h:'\u0644\u064a\u0647 \u0628\u064a\u0634\u062a\u063a\u0644', p:'\u0627\u0644\u0628\u0631\u0648\u0645 \u0628\u064a\u062a\u0636\u0627\u0641 \u0639\u0644\u0649 \u0627\u0644\u0631\u0648\u0627\u0628\u0637 \u0627\u0644\u0645\u0632\u062f\u0648\u062c\u0629 \u0628\u064a\u0646 \u0630\u0631\u062a\u064a \u0627\u0644\u0643\u0631\u0628\u0648\u0646\u060c \u0648\u062c\u0632\u064a\u0621 \u0627\u0644\u0628\u0631\u0648\u0645 \u0627\u0644\u0645\u0644\u0648\u0651\u0646 \u0628\u064a\u064f\u0633\u062a\u0647\u0644\u0643 \u0641\u064a\u062e\u062a\u0641\u064a \u0627\u0644\u0644\u0648\u0646. \u062f\u0647\u0646 \u0627\u0644\u0628\u064a\u0643\u0648\u0646 \u0641\u064a\u0647 \u062f\u0647\u0648\u0646 \u063a\u064a\u0631 \u0645\u0634\u0628\u0639\u0629 \u0641\u064a\u0647\u0627 \u0631\u0648\u0627\u0628\u0637 \u0645\u0632\u062f\u0648\u062c\u0629\u060c \u0648\u0627\u0644\u0637\u0647\u064a \u0628\u064a\u0643\u0648\u0651\u0646 \u0623\u0643\u0631\u064a\u0644\u064a\u0646 \u0641\u064a\u0647 \u0631\u0627\u0628\u0637\u0629 \u0645\u0632\u062f\u0648\u062c\u0629 \u0643\u0645\u0627\u0646. \u0627\u0644\u062f\u0647\u0646 \u0627\u0644\u0645\u0634\u0628\u0639 \u0628\u0627\u0644\u0643\u0627\u0645\u0644 \u0645\u0641\u064a\u0634 \u0641\u064a\u0647 \u0631\u0648\u0627\u0628\u0637 \u0645\u0632\u062f\u0648\u062c\u0629\u060c \u0641\u0643\u0627\u0646 \u0647\u064a\u063a\u064a\u0651\u0631 \u0627\u0644\u0644\u0648\u0646 \u0628\u0627\u0644\u0643\u0627\u062f.' },
+    { h:'\u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0621 \u0627\u0644\u0644\u064a \u062a\u0627\u062e\u062f\u0647\u0627 \u0645\u0639\u0627\u0643', p:'\u0627\u062e\u062a\u0628\u0627\u0631 \u0627\u0644\u0628\u0631\u0648\u0645 \u0637\u0631\u064a\u0642\u0629 \u0633\u0631\u064a\u0639\u0629 \u062a\u0639\u0631\u0641 \u0628\u064a\u0647\u0627 \u0625\u0646 \u0627\u0644\u062c\u0632\u064a\u0621 \u063a\u064a\u0631 \u0645\u0634\u0628\u0639. \u0648\u0646\u0641\u0633 \u0627\u0644\u0641\u0643\u0631\u0629 \u0628\u062a\u0641\u0633\u0631 \u0644\u064a\u0647 \u0627\u0644\u062f\u0647\u0648\u0646 \u063a\u064a\u0631 \u0627\u0644\u0645\u0634\u0628\u0639\u0629 \u0628\u062a\u0632\u0646\u062e \u0623\u0633\u0631\u0639: \u0631\u0648\u0627\u0628\u0637\u0647\u0627 \u0627\u0644\u0645\u0632\u062f\u0648\u062c\u0629 \u0628\u062a\u062a\u0641\u0627\u0639\u0644 \u0645\u0639 \u0623\u0643\u0633\u062c\u064a\u0646 \u0627\u0644\u0647\u0648\u0627.' }
+  ]},
+  defs:[
+    { t:'Unsaturated', ar:'\u063a\u064a\u0631 \u0645\u0634\u0628\u0639', en:'A molecule containing at least one carbon-carbon double or triple bond.' },
+    { t:'Addition reaction', ar:'\u062a\u0641\u0627\u0639\u0644 \u0625\u0636\u0627\u0641\u0629', en:'Two atoms add across a double bond, turning it into a single bond.' },
+    { t:'Acrolein', ar:'\u0623\u0643\u0631\u064a\u0644\u064a\u0646', en:'A small aldehyde with a C=C bond, formed when fat is overheated.' },
+    { t:'Saturated fat', ar:'\u062f\u0647\u0646 \u0645\u0634\u0628\u0639', en:'A fat whose carbon chains have only single bonds.' }
+  ],
+  eqs:[{ f:'>C=C< + Br2 -> >C(Br)-C(Br)<', note:{ en:'The red-brown bromine colour disappears as the double bond is used up.', ar:'\u0644\u0648\u0646 \u0627\u0644\u0628\u0631\u0648\u0645 \u0627\u0644\u0623\u062d\u0645\u0631 \u0627\u0644\u0628\u0646\u064a \u0628\u064a\u062e\u062a\u0641\u064a \u0645\u0639 \u0627\u0633\u062a\u0647\u0644\u0627\u0643 \u0627\u0644\u0631\u0627\u0628\u0637\u0629 \u0627\u0644\u0645\u0632\u062f\u0648\u062c\u0629.' } }],
+  pr:[
+    { q:'What makes the bromine colour fade?', o:['Heating','Bromine adding across double bonds','Water dilution','The bacon absorbing it'], a:1, x:'Bromine is consumed in an addition reaction with C=C bonds.' },
+    { q:'A fat that leaves the colour unchanged is most likely:', o:['Unsaturated','Saturated','Rancid','An acid'], a:1, x:'With no double bonds there is nothing for bromine to add to.' },
+    { q:'Unsaturated fats spoil faster because:', o:['They melt faster','Their double bonds react with oxygen','They contain water','They are darker'], a:1, x:'Double bonds are sites of reaction with oxygen, which is oxidation and rancidity.' }
+  ]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['sh09'] = {
+  id:'sh09', n:'S9', mins:11, yt:'https://www.youtube.com/watch?v=_erP4SBOXRI',
+  t:{ en:'Elements on Fire', ar:'\u0627\u0644\u0639\u0646\u0627\u0635\u0631 \u0645\u0634\u062a\u0639\u0644\u0629: \u0623\u0644\u0648\u0627\u0646 \u0627\u0644\u0644\u0647\u0628' },
+  warn:{ en:'Demonstration only. Burning metal salts needs a high-temperature flame, a heat-proof surface and eye protection. Methanol flames are almost invisible, which makes them dangerous.',
+         ar:'\u0645\u0634\u0627\u0647\u062f\u0629 \u0641\u0642\u0637. \u062d\u0631\u0642 \u0623\u0645\u0644\u0627\u062d \u0627\u0644\u0645\u0639\u0627\u062f\u0646 \u0645\u062d\u062a\u0627\u062c \u0644\u0647\u0628 \u0639\u0627\u0644\u064a \u0627\u0644\u062d\u0631\u0627\u0631\u0629 \u0648\u0633\u0637\u062d \u0645\u0642\u0627\u0648\u0645 \u0644\u0644\u062d\u0631\u0627\u0631\u0629 \u0648\u0648\u0627\u0642\u064a \u0639\u064a\u0646. \u0644\u0647\u0628 \u0627\u0644\u0645\u064a\u062b\u0627\u0646\u0648\u0644 \u0634\u0628\u0647 \u063a\u064a\u0631 \u0645\u0631\u0626\u064a\u060c \u0648\u062f\u0647 \u0627\u0644\u0644\u064a \u0628\u064a\u062e\u0644\u064a\u0647 \u062e\u0637\u064a\u0631.' },
+  s:{ en:[
+    { h:'What you see', p:'Different metal salts are put into a flame and each one burns with its own colour: lithium crimson, sodium yellow, potassium lilac, strontium red, boron green.' },
+    { h:'Why it works', p:'Heat excites electrons in the metal atoms to higher energy levels. When they fall back, each element emits light at its own set of wavelengths, so the colour is a fingerprint of the element. Sodium is so bright that it can hide the others in a mixed flame.' },
+    { h:'The chemistry to take away', p:'This is the same principle as fireworks colours and as flame tests in analysis. It is also why street lamps had a sodium-orange glow, and why astronomers read the composition of stars from their spectra.' }
+  ], ar:[
+    { h:'\u0627\u0644\u0644\u064a \u0628\u062a\u0634\u0648\u0641\u0647', p:'\u0623\u0645\u0644\u0627\u062d \u0645\u0639\u0627\u062f\u0646 \u0645\u062e\u062a\u0644\u0641\u0629 \u0628\u062a\u062a\u062d\u0637 \u0641\u064a \u0644\u0647\u0628\u060c \u0648\u0643\u0644 \u0648\u0627\u062d\u062f \u0628\u064a\u062d\u062a\u0631\u0642 \u0628\u0644\u0648\u0646\u0647: \u0627\u0644\u0644\u064a\u062b\u064a\u0648\u0645 \u0642\u0631\u0645\u0632\u064a\u060c \u0627\u0644\u0635\u0648\u062f\u064a\u0648\u0645 \u0623\u0635\u0641\u0631\u060c \u0627\u0644\u0628\u0648\u062a\u0627\u0633\u064a\u0648\u0645 \u0628\u0646\u0641\u0633\u062c\u064a \u0641\u0627\u062a\u062d\u060c \u0627\u0644\u0633\u062a\u0631\u0648\u0646\u0634\u064a\u0648\u0645 \u0623\u062d\u0645\u0631\u060c \u0627\u0644\u0628\u0648\u0631\u0648\u0646 \u0623\u062e\u0636\u0631.' },
+    { h:'\u0644\u064a\u0647 \u0628\u064a\u0634\u062a\u063a\u0644', p:'\u0627\u0644\u062d\u0631\u0627\u0631\u0629 \u0628\u062a\u062d\u0641\u0651\u0632 \u0625\u0644\u0643\u062a\u0631\u0648\u0646\u0627\u062a \u0630\u0631\u0627\u062a \u0627\u0644\u0645\u0639\u062f\u0646 \u0644\u0645\u0633\u062a\u0648\u064a\u0627\u062a \u0637\u0627\u0642\u0629 \u0623\u0639\u0644\u0649. \u0648\u0644\u0645\u0627 \u062a\u0631\u062c\u0639 \u0644\u0645\u0643\u0627\u0646\u0647\u0627\u060c \u0643\u0644 \u0639\u0646\u0635\u0631 \u0628\u064a\u0637\u0644\u0642 \u0636\u0648\u0621 \u0628\u0623\u0637\u0648\u0627\u0644 \u0645\u0648\u062c\u064a\u0629 \u062e\u0627\u0635\u0629 \u0628\u064a\u0647\u060c \u0641\u0627\u0644\u0644\u0648\u0646 \u0628\u0635\u0645\u0629 \u0644\u0644\u0639\u0646\u0635\u0631. \u0648\u0627\u0644\u0635\u0648\u062f\u064a\u0648\u0645 \u0644\u0627\u0645\u0639 \u0644\u062f\u0631\u062c\u0629 \u0625\u0646\u0647 \u0628\u064a\u063a\u0637\u064a \u0639\u0644\u0649 \u0627\u0644\u0628\u0627\u0642\u064a \u0641\u064a \u0644\u0647\u0628 \u0645\u062e\u062a\u0644\u0637.' },
+    { h:'\u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0621 \u0627\u0644\u0644\u064a \u062a\u0627\u062e\u062f\u0647\u0627 \u0645\u0639\u0627\u0643', p:'\u0646\u0641\u0633 \u0627\u0644\u0645\u0628\u062f\u0623 \u0641\u064a \u0623\u0644\u0648\u0627\u0646 \u0627\u0644\u0623\u0644\u0639\u0627\u0628 \u0627\u0644\u0646\u0627\u0631\u064a\u0629 \u0648\u0641\u064a \u0627\u062e\u062a\u0628\u0627\u0631\u0627\u062a \u0627\u0644\u0644\u0647\u0628 \u0641\u064a \u0627\u0644\u062a\u062d\u0644\u064a\u0644. \u0648\u0647\u0648 \u0643\u0645\u0627\u0646 \u0633\u0628\u0628 \u0644\u0648\u0646 \u0645\u0635\u0627\u0628\u064a\u062d \u0627\u0644\u0634\u0648\u0627\u0631\u0639 \u0627\u0644\u0628\u0631\u062a\u0642\u0627\u0644\u064a (\u0627\u0644\u0635\u0648\u062f\u064a\u0648\u0645)\u060c \u0648\u0633\u0628\u0628 \u0642\u0631\u0627\u0621\u0629 \u0627\u0644\u0641\u0644\u0643\u064a\u064a\u0646 \u0644\u062a\u0631\u0643\u064a\u0628 \u0627\u0644\u0646\u062c\u0648\u0645 \u0645\u0646 \u0623\u0637\u064a\u0627\u0641\u0647\u0627.' }
+  ]},
+  defs:[
+    { t:'Flame test', ar:'\u0627\u062e\u062a\u0628\u0627\u0631 \u0627\u0644\u0644\u0647\u0628', en:'Identifying a metal from the colour it gives in a flame.' },
+    { t:'Excited state', ar:'\u062d\u0627\u0644\u0629 \u0645\u062b\u0627\u0631\u0629', en:'An electron raised to a higher energy level by heat or light.' },
+    { t:'Emission spectrum', ar:'\u0637\u064a\u0641 \u0627\u0644\u0627\u0646\u0628\u0639\u0627\u062b', en:'The set of wavelengths an element emits; each element has a unique one.' },
+    { t:'Quantised energy', ar:'\u0637\u0627\u0642\u0629 \u0645\u064f\u0643\u0645\u0651\u0645\u0629', en:'Electrons can only sit at particular energy levels, not in between.' }
+  ],
+  eqs:[{ f:'E(photon) = h * f = E(excited) - E(ground)', note:{ en:'The energy gap fixes the colour you see.', ar:'\u0641\u0631\u0642 \u0627\u0644\u0637\u0627\u0642\u0629 \u0647\u0648 \u0627\u0644\u0644\u064a \u0628\u064a\u062d\u062f\u062f \u0627\u0644\u0644\u0648\u0646 \u0627\u0644\u0644\u064a \u0628\u062a\u0634\u0648\u0641\u0647.' } }],
+  pr:[
+    { q:'The colour in a flame test comes from:', o:['The salt melting','Electrons falling back to lower levels','The fuel burning','Oxidation of the metal'], a:1, x:'Light is emitted when excited electrons relax.' },
+    { q:'Why is sodium a poor choice in a mixed flame test?', o:['It burns too slowly','Its yellow light is very intense and hides other colours','It is radioactive','It does not dissolve'], a:1, x:'Strong sodium emission swamps weaker lines; a cobalt glass filter is used to block it.' },
+    { q:'Flame colours and star spectra are related because both:', o:['Use the same fuel','Depend on element-specific electron energy gaps','Need oxygen','Use lenses'], a:1, x:'Both read the quantised energy levels of the elements present.' }
+  ]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['sh10'] = {
+  id:'sh10', n:'S10', mins:11, yt:'https://www.youtube.com/watch?v=UjHXiTpQGpg',
+  t:{ en:'Let It Snow', ar:'\u062f\u0639\u0647\u0627 \u062a\u062b\u0644\u062c: \u0627\u0644\u0628\u0648\u0644\u064a\u0645\u0631\u0627\u062a \u0641\u0627\u0626\u0642\u0629 \u0627\u0644\u0627\u0645\u062a\u0635\u0627\u0635' },
+  warn:{ en:'Demonstration only, but the safest demo in this series. The polymer is the same one used in disposable nappies: never eat it and keep it away from drains, because it swells and blocks them.',
+         ar:'\u0645\u0634\u0627\u0647\u062f\u0629 \u0641\u0642\u0637\u060c \u0644\u0643\u0646\u0647\u0627 \u0623\u0623\u0645\u0646 \u062a\u062c\u0631\u0628\u0629 \u0641\u064a \u0627\u0644\u0633\u0644\u0633\u0644\u0629. \u0627\u0644\u0628\u0648\u0644\u064a\u0645\u0631 \u0647\u0648 \u0646\u0641\u0633\u0647 \u0627\u0644\u0645\u0633\u062a\u062e\u062f\u0645 \u0641\u064a \u0627\u0644\u062d\u0641\u0627\u0636\u0627\u062a: \u0645\u0645\u0646\u0648\u0639 \u0623\u0643\u0644\u0647 \u0648\u0628\u0639\u064a\u062f \u0639\u0646 \u0627\u0644\u0628\u0627\u0644\u0648\u0639\u0627\u062a \u0644\u0623\u0646\u0647 \u0628\u064a\u0646\u062a\u0641\u062e \u0648\u064a\u0633\u062f\u0651\u0647\u0627.' },
+  s:{ en:[
+    { h:'What you see', p:'A spoonful of white powder turns a beaker of water into a heap of cold, dry-looking snow that can be held upside down.' },
+    { h:'Why it works', p:'The powder is sodium polyacrylate, a polymer chain carrying sodium carboxylate groups. Water rushes in, pulls the sodium ions away, and the negative carboxylate groups repel each other. The chain unwinds and swells to hundreds of times its own mass, while cross-links stop it dissolving.' },
+    { h:'The chemistry to take away', p:'Superabsorbents are why a nappy holds liquid under pressure. The swelling is not a chemical reaction that makes new substances: it is a physical change driven by ions and osmosis, which is why the water can be driven off again by heating.' }
+  ], ar:[
+    { h:'\u0627\u0644\u0644\u064a \u0628\u062a\u0634\u0648\u0641\u0647', p:'\u0645\u0639\u0644\u0642\u0629 \u0645\u0646 \u0645\u0633\u062d\u0648\u0642 \u0623\u0628\u064a\u0636 \u0628\u062a\u062d\u0648\u0651\u0644 \u0643\u0648\u0628\u0627\u064a\u0629 \u0645\u064a\u0629 \u0644\u0643\u0648\u0645\u0629 \u00ab\u062a\u0644\u062c\u00bb \u0628\u0627\u0631\u062f \u0648\u0645\u0644\u0645\u0633\u0647 \u0646\u0627\u0634\u0641\u060c \u0648\u064a\u0646\u0641\u0639 \u062a\u0642\u0644\u0628\u0647 \u0645\u0646 \u063a\u064a\u0631 \u0645\u0627 \u064a\u0642\u0639.' },
+    { h:'\u0644\u064a\u0647 \u0628\u064a\u0634\u062a\u063a\u0644', p:'\u0627\u0644\u0645\u0633\u062d\u0648\u0642 \u0647\u0648 \u0628\u0648\u0644\u064a \u0623\u0643\u0631\u064a\u0644\u0627\u062a \u0627\u0644\u0635\u0648\u062f\u064a\u0648\u0645: \u0633\u0644\u0633\u0644\u0629 \u0628\u0648\u0644\u064a\u0645\u0631 \u0634\u0627\u064a\u0644\u0629 \u0645\u062c\u0645\u0648\u0639\u0627\u062a \u0643\u0631\u0628\u0648\u0643\u0633\u064a\u0644\u0627\u062a \u0635\u0648\u062f\u064a\u0648\u0645. \u0627\u0644\u0645\u0627\u0621 \u0628\u064a\u062f\u062e\u0644 \u0628\u0633\u0631\u0639\u0629 \u0648\u0628\u064a\u0634\u064a\u0644 \u0623\u064a\u0648\u0646\u0627\u062a \u0627\u0644\u0635\u0648\u062f\u064a\u0648\u0645\u060c \u0648\u0645\u062c\u0645\u0648\u0639\u0627\u062a \u0627\u0644\u0643\u0631\u0628\u0648\u0643\u0633\u064a\u0644\u0627\u062a \u0627\u0644\u0633\u0627\u0644\u0628\u0629 \u0628\u062a\u062a\u0646\u0627\u0641\u0631. \u0627\u0644\u0633\u0644\u0633\u0644\u0629 \u0628\u062a\u062a\u0641\u0643 \u0648\u062a\u0646\u062a\u0641\u062e \u0644\u0645\u0626\u0627\u062a \u0623\u0645\u062b\u0627\u0644 \u0648\u0632\u0646\u0647\u0627\u060c \u0648\u0627\u0644\u0631\u0648\u0627\u0628\u0637 \u0627\u0644\u0645\u062a\u0635\u0627\u062d\u0628\u0629 \u0628\u062a\u0645\u0646\u0639\u0647\u0627 \u0645\u0646 \u0627\u0644\u0630\u0648\u0628\u0627\u0646.' },
+    { h:'\u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0621 \u0627\u0644\u0644\u064a \u062a\u0627\u062e\u062f\u0647\u0627 \u0645\u0639\u0627\u0643', p:'\u0627\u0644\u0645\u0648\u0627\u062f \u0641\u0627\u0626\u0642\u0629 \u0627\u0644\u0627\u0645\u062a\u0635\u0627\u0635 \u0647\u064a \u0633\u0628\u0628 \u0625\u0646 \u0627\u0644\u062d\u0641\u0627\u0636\u0629 \u0628\u062a\u0634\u064a\u0644 \u0633\u0627\u0626\u0644 \u062a\u062d\u062a \u0636\u063a\u0637. \u0627\u0644\u0627\u0646\u062a\u0641\u0627\u062e \u0645\u0634 \u062a\u0641\u0627\u0639\u0644 \u0643\u064a\u0645\u064a\u0627\u0626\u064a \u0628\u064a\u0643\u0648\u0651\u0646 \u0645\u0648\u0627\u062f \u062c\u062f\u064a\u062f\u0629: \u062f\u0647 \u062a\u063a\u064a\u0651\u0631 \u0641\u064a\u0632\u064a\u0627\u0626\u064a \u0645\u062f\u0641\u0648\u0639 \u0628\u0627\u0644\u0623\u064a\u0648\u0646\u0627\u062a \u0648\u0627\u0644\u0627\u0633\u0645\u0648\u0632\u064a\u0629\u060c \u0648\u0639\u0634\u0627\u0646 \u0643\u062f\u0647 \u064a\u0646\u0641\u0639 \u0646\u0634\u064a\u0644 \u0627\u0644\u0645\u0627\u0621 \u0628\u0627\u0644\u062a\u0633\u062e\u064a\u0646 \u062a\u0627\u0646\u064a.' }
+  ]},
+  defs:[
+    { t:'Polymer', ar:'\u0628\u0648\u0644\u064a\u0645\u0631', en:'A long molecule made of repeating units.' },
+    { t:'Cross-link', ar:'\u0631\u0627\u0628\u0637\u0629 \u062a\u0635\u0627\u0644\u0628\u064a\u0629', en:'A bond joining two polymer chains, which stops them sliding apart.' },
+    { t:'Superabsorbent', ar:'\u0641\u0627\u0626\u0642 \u0627\u0644\u0627\u0645\u062a\u0635\u0627\u0635', en:'A polymer that can hold hundreds of times its mass in water.' },
+    { t:'Osmosis', ar:'\u0627\u0633\u0645\u0648\u0632\u064a\u0629', en:'Movement of water across a boundary toward higher solute concentration.' }
+  ],
+  eqs:[{ f:'[-CH2-CH(COO- Na+)-]n + water -> swollen gel', note:{ en:'Water enters, sodium ions leave the chain, the charged chain repels itself and swells.', ar:'\u0627\u0644\u0645\u0627\u0621 \u0628\u064a\u062f\u062e\u0644\u060c \u0627\u0644\u0635\u0648\u062f\u064a\u0648\u0645 \u0628\u064a\u0633\u064a\u0628 \u0627\u0644\u0633\u0644\u0633\u0644\u0629\u060c \u0648\u0627\u0644\u0633\u0644\u0633\u0644\u0629 \u0627\u0644\u0645\u0634\u062d\u0648\u0646\u0629 \u0628\u062a\u062a\u0646\u0627\u0641\u0631 \u0648\u062a\u0646\u062a\u0641\u062e.' } }],
+  pr:[
+    { q:'The white powder is:', o:['Salt','Sodium polyacrylate','Sugar','Calcium carbonate'], a:1, x:'A superabsorbent polymer, the same class used in nappies.' },
+    { q:'The swelling happens because:', o:['The polymer melts','Charged groups repel and water enters','Gas is produced','The powder dissolves fully'], a:1, x:'Repulsion between carboxylate groups unwinds the chain and water fills the space.' },
+    { q:'Which statement is true?', o:['A new compound is formed','It is a physical change that can be reversed by drying','It releases heat as light','The polymer disappears'], a:1, x:'The water can be evaporated off and the polymer reused.' }
+  ]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
 PX.lectures['sh11'] = {
   id:'sh11', n:'S11', mins:12, yt:'https://www.youtube.com/watch?v=IggngxY3riU',
   t:{ en:'Briggs-Rauscher Reaction', ar:'\u062a\u0641\u0627\u0639\u0644 \u0628\u0631\u064a\u062c\u0632-\u0631\u0627\u0648\u0634\u0631 \u0627\u0644\u0645\u062a\u0630\u0628\u0630\u0628' },
@@ -276,312 +537,3 @@ PX.lectures['st08'] = {
     { q:"Repeating facts more loudly usually:", o:["creates consensus", "does not change minds", "always convinces", "ends debate"], a:1, x:"More facts alone rarely persuade." },
     { q:"Trust in science is built by:", o:["consistency over time", "a single paper", "a loud voice", "one strong graph"], a:0, x:"Consistency builds trust." }]
 };
-
-window.PX = window.PX || {};
-PX.pdfmap = {'b01':'bio-b01.pdf',
-'b02':'bio-b02.pdf',
-'b03':'bio-b03.pdf',
-'b04':'bio-b04.pdf',
-'b05':'bio-b05.pdf',
-'b07':'bio-b07.pdf',
-'b08':'bio-b08.pdf',
-'b09':'bio-b09.pdf',
-'b10':'bio-b10.pdf',
-'b11':'bio-b11.pdf',
-'b12':'bio-b12.pdf',
-'b13':'bio-b13.pdf',
-'b14':'bio-b14.pdf',
-'b20':'bio-b20.pdf',
-'b40':'bio-b40.pdf',
-'ch01':'chem-ch01.pdf',
-'ch02':'chem-ch02.pdf',
-'ch03':'chem-ch03.pdf',
-'ch04':'chem-ch04.pdf',
-'ch05':'chem-ch05.pdf',
-'ch06':'chem-ch06.pdf',
-'ch07':'chem-ch07.pdf',
-'ch08':'chem-ch08.pdf',
-'ch09':'chem-ch09.pdf',
-'ch10':'chem-ch10.pdf',
-'ch11':'chem-ch11.pdf',
-'ch12':'chem-ch12.pdf',
-'ch13':'chem-ch13.pdf',
-'ch14':'chem-ch14.pdf',
-'ch15':'chem-ch15.pdf',
-'ch16':'chem-ch16.pdf',
-'ch17':'chem-ch17.pdf',
-'ch18':'chem-ch18.pdf',
-'ch19':'chem-ch19.pdf',
-'ch20':'chem-ch20.pdf',
-'ch21':'chem-ch21.pdf',
-'ch22':'chem-ch22.pdf',
-'ch23':'chem-ch23.pdf',
-'ch24':'chem-ch24.pdf',
-'ch25':'chem-ch25.pdf',
-'ch26':'chem-ch26.pdf',
-'ch27':'chem-ch27.pdf',
-'ch28':'chem-ch28.pdf',
-'ch29':'chem-ch29.pdf',
-'ch30':'chem-ch30.pdf',
-'ch31':'chem-ch31.pdf',
-'ch32':'chem-ch32.pdf',
-'ch33':'chem-ch33.pdf',
-'ch34':'chem-ch34.pdf',
-'ch35':'chem-ch35.pdf',
-'ch36':'chem-ch36.pdf',
-'ch37':'chem-ch37.pdf',
-'ch38':'chem-ch38.pdf',
-'ch39':'chem-ch39.pdf',
-'ch40':'chem-ch40.pdf',
-'ch41':'chem-ch41.pdf',
-'ch42':'chem-ch42.pdf',
-'ch43':'chem-ch43.pdf',
-'ch44':'chem-ch44.pdf',
-'ch45':'chem-ch45.pdf',
-'ch46':'chem-ch46.pdf',
-'cm01':'chem-cm01.pdf',
-'cm02':'chem-cm02.pdf',
-'cm03':'chem-cm03.pdf',
-'cm04':'chem-cm04.pdf',
-'cm05':'chem-cm05.pdf',
-'cm06':'chem-cm06.pdf',
-'cm07':'chem-cm07.pdf',
-'cm08':'chem-cm08.pdf',
-'cm09':'chem-cm09.pdf',
-'cm10':'chem-cm10.pdf',
-'cm11':'chem-cm11.pdf',
-'cm12':'chem-cm12.pdf',
-'cm13':'chem-cm13.pdf',
-'cm14':'chem-cm14.pdf',
-'cm15':'chem-cm15.pdf',
-'cm16':'chem-cm16.pdf',
-'cm17':'chem-cm17.pdf',
-'cm18':'chem-cm18.pdf',
-'cm19':'chem-cm19.pdf',
-'cm20':'chem-cm20.pdf',
-'cm21':'chem-cm21.pdf',
-'cm22':'chem-cm22.pdf',
-'cm23':'chem-cm23.pdf',
-'cm24':'chem-cm24.pdf',
-'cm25':'chem-cm25.pdf',
-'cm26':'chem-cm26.pdf',
-'cm27':'chem-cm27.pdf',
-'cm28':'chem-cm28.pdf',
-'cm29':'chem-cm29.pdf',
-'cm30':'chem-cm30.pdf',
-'cm31':'chem-cm31.pdf',
-'cm32':'chem-cm32.pdf',
-'cm33':'chem-cm33.pdf',
-'cm34':'chem-cm34.pdf',
-'cm35':'chem-cm35.pdf',
-'cm36':'chem-cm36.pdf',
-'f01':'phys-f01.pdf',
-'f02':'phys-f02.pdf',
-'f03':'phys-f03.pdf',
-'f04':'phys-f04.pdf',
-'f05':'phys-f05.pdf',
-'f06':'phys-f06.pdf',
-'f07':'phys-f07.pdf',
-'hs01':'gsci-hs01.pdf',
-'hs02':'gsci-hs02.pdf',
-'hs03':'gsci-hs03.pdf',
-'hs04':'gsci-hs04.pdf',
-'hs05':'gsci-hs05.pdf',
-'hs06':'gsci-hs06.pdf',
-'hs07':'gsci-hs07.pdf',
-'hs08':'gsci-hs08.pdf',
-'hs09':'gsci-hs09.pdf',
-'hs10':'gsci-hs10.pdf',
-'hs11':'gsci-hs11.pdf',
-'hs12':'gsci-hs12.pdf',
-'hs13':'gsci-hs13.pdf',
-'hs14':'gsci-hs14.pdf',
-'hs15':'gsci-hs15.pdf',
-'hs16':'gsci-hs16.pdf',
-'hs17':'gsci-hs17.pdf',
-'hs18':'gsci-hs18.pdf',
-'hs19':'gsci-hs19.pdf',
-'hs20':'gsci-hs20.pdf',
-'hs21':'gsci-hs21.pdf',
-'hs22':'gsci-hs22.pdf',
-'hs23':'gsci-hs23.pdf',
-'hs24':'gsci-hs24.pdf',
-'hs25':'gsci-hs25.pdf',
-'hs26':'gsci-hs26.pdf',
-'hs27':'gsci-hs27.pdf',
-'hs28':'gsci-hs28.pdf',
-'hs29':'gsci-hs29.pdf',
-'hs30':'gsci-hs30.pdf',
-'l01':'math-01.pdf',
-'l02':'math-02.pdf',
-'l03':'math-03.pdf',
-'l04':'math-04.pdf',
-'l05':'math-05.pdf',
-'l06':'math-06.pdf',
-'l07':'math-07.pdf',
-'l08':'math-08.pdf',
-'l09':'math-09.pdf',
-'l10':'math-10.pdf',
-'l11':'math-11.pdf',
-'l12':'math-12.pdf',
-'l13':'math-13.pdf',
-'l14':'math-14.pdf',
-'l15':'math-15.pdf',
-'l16':'math-16.pdf',
-'l17':'math-17.pdf',
-'l18':'math-18.pdf',
-'l19':'math-19.pdf',
-'l20':'math-20.pdf',
-'l21':'math-21.pdf',
-'l22':'math-22.pdf',
-'l23':'math-23.pdf',
-'l24':'math-24.pdf',
-'m01':'math-m01.pdf',
-'m02':'math-m02.pdf',
-'m03':'math-m03.pdf',
-'m04':'math-m04.pdf',
-'m05':'math-m05.pdf',
-'m06':'math-m06.pdf',
-'nu01':'phys-nu01.pdf',
-'nu02':'phys-nu02.pdf',
-'nu03':'phys-nu03.pdf',
-'nu04':'phys-nu04.pdf',
-'nu05':'phys-nu05.pdf',
-'nu06':'phys-nu06.pdf',
-'nu07':'phys-nu07.pdf',
-'nu08':'phys-nu08.pdf',
-'nu10':'phys-nu10.pdf',
-'nu11':'phys-nu11.pdf',
-'nu12':'phys-nu12.pdf',
-'nu13':'phys-nu13.pdf',
-'nu14':'phys-nu14.pdf',
-'nu15':'phys-nu15.pdf',
-'nu16':'phys-nu16.pdf',
-'nu17':'phys-nu17.pdf',
-'nu18':'phys-nu18.pdf',
-'nu19':'phys-nu19.pdf',
-'nu20':'phys-nu20.pdf',
-'nu21':'phys-nu21.pdf',
-'nu22':'phys-nu22.pdf',
-'nu23':'phys-nu23.pdf',
-'nu24':'phys-nu24.pdf',
-'nu25':'phys-nu25.pdf',
-'nu26':'phys-nu26.pdf',
-'nu27':'phys-nu27.pdf',
-'nu28':'phys-nu28.pdf',
-'nu29':'phys-nu29.pdf',
-'nu30':'phys-nu30.pdf',
-'nu31':'phys-nu31.pdf',
-'nu32':'phys-nu32.pdf',
-'nu33':'phys-nu33.pdf',
-'nu34':'phys-nu34.pdf',
-'nu35':'phys-nu35.pdf',
-'o01':'math-o01.pdf',
-'o02':'math-o02.pdf',
-'o03':'math-o03.pdf',
-'p01':'phil-p01.pdf',
-'p02':'phil-p02.pdf',
-'p03':'phil-p03.pdf',
-'p04':'phil-p04.pdf',
-'p05':'phil-p05.pdf',
-'p06':'phil-p06.pdf',
-'p07':'phil-p07.pdf',
-'p08':'phil-p08.pdf',
-'p09':'phil-p09.pdf',
-'p10':'phil-p10.pdf',
-'p11':'phil-p11.pdf',
-'p12':'phil-p12.pdf',
-'sh01':'lab-sh01.pdf',
-'sh02':'lab-sh02.pdf',
-'sh03':'lab-sh03.pdf',
-'sh04':'lab-sh04.pdf',
-'sh05':'lab-sh05.pdf',
-'sh06':'lab-sh06.pdf',
-'sh07':'lab-sh07.pdf',
-'sh08':'lab-sh08.pdf',
-'sh09':'lab-sh09.pdf',
-'sh10':'lab-sh10.pdf',
-'sh11':'lab-sh11.pdf',
-'sh12':'lab-sh12.pdf',
-'sh13':'lab-sh13.pdf',
-'st01':'phil-st01.pdf',
-'st02':'phil-st02.pdf',
-'st03':'phil-st03.pdf',
-'st04':'phil-st04.pdf',
-'st05':'phil-st05.pdf',
-'st06':'phil-st06.pdf',
-'st07':'phil-st07.pdf',
-'st08':'phil-st08.pdf'};
-
-/* Think + Try-it sections for units that had none (part 1/6). Resources are free, no signup. */
-window.PX = window.PX || {}; PX.res = PX.res || {}; PX.think = PX.think || {}; PX.try = PX.try || {};
-Object.assign(PX.res, {
-  phetChem: { name:"PhET - Chemistry simulations", url:'https://phet.colorado.edu/en/simulations/filter?subjects=chemistry' },
-  phetPhys: { name:"PhET - Physics simulations", url:'https://phet.colorado.edu/en/simulations/filter?subjects=physics' },
-  phetBio: { name:"PhET - Biology simulations", url:'https://phet.colorado.edu/en/simulations/filter?subjects=biology' },
-  phetEarth: { name:"PhET - Earth science simulations", url:'https://phet.colorado.edu/en/simulations/filter?subjects=earth-science' }
-});
-Object.assign(PX.think, {
-  b01: { en: "Before the lecture, write your current explanation of \u201cCarbon... SO SIMPLE\u201d in two sentences. After it, rewrite the same explanation and mark exactly what you changed. Then answer: what evidence would convince you that your new explanation is wrong?",
-            ar: "\u0642\u0628\u0644 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629: \u0627\u0643\u062a\u0628 \u062a\u0641\u0633\u064a\u0631\u0643 \u0627\u0644\u062d\u0627\u0644\u064a \u0644\u0640\u00abCarbon... SO SIMPLE\u00bb \u0641\u064a \u062c\u0645\u0644\u062a\u064a\u0646. \u0628\u0639\u062f\u0647\u0627 \u0623\u0639\u062f \u0643\u062a\u0627\u0628\u0629 \u0646\u0641\u0633 \u0627\u0644\u062a\u0641\u0633\u064a\u0631 \u0648\u062d\u062f\u062f \u0628\u0627\u0644\u0638\u0628\u0637 \u0625\u064a\u0647 \u0627\u0644\u0644\u064a \u063a\u064a\u0651\u0631\u062a\u0647. \u0648\u0628\u0639\u062f\u064a\u0646 \u062c\u0627\u0648\u0628: \u0625\u064a\u0647 \u0627\u0644\u062f\u0644\u064a\u0644 \u0627\u0644\u0644\u064a \u0644\u0648 \u0634\u0641\u062a\u0647 \u0647\u064a\u062e\u0644\u064a\u0643 \u062a\u0642\u062a\u0646\u0639 \u0625\u0646 \u062a\u0641\u0633\u064a\u0631\u0643 \u0627\u0644\u062c\u062f\u064a\u062f \u063a\u0644\u0637\u061f" },
-  b02: { en: "Before the lecture, write your current explanation of \u201cWater - Liquid Awesome\u201d in two sentences. After it, rewrite the same explanation and mark exactly what you changed. Then answer: what evidence would convince you that your new explanation is wrong?",
-            ar: "\u0642\u0628\u0644 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629: \u0627\u0643\u062a\u0628 \u062a\u0641\u0633\u064a\u0631\u0643 \u0627\u0644\u062d\u0627\u0644\u064a \u0644\u0640\u00abWater - Liquid Awesome\u00bb \u0641\u064a \u062c\u0645\u0644\u062a\u064a\u0646. \u0628\u0639\u062f\u0647\u0627 \u0623\u0639\u062f \u0643\u062a\u0627\u0628\u0629 \u0646\u0641\u0633 \u0627\u0644\u062a\u0641\u0633\u064a\u0631 \u0648\u062d\u062f\u062f \u0628\u0627\u0644\u0638\u0628\u0637 \u0625\u064a\u0647 \u0627\u0644\u0644\u064a \u063a\u064a\u0651\u0631\u062a\u0647. \u0648\u0628\u0639\u062f\u064a\u0646 \u062c\u0627\u0648\u0628: \u0625\u064a\u0647 \u0627\u0644\u062f\u0644\u064a\u0644 \u0627\u0644\u0644\u064a \u0644\u0648 \u0634\u0641\u062a\u0647 \u0647\u064a\u062e\u0644\u064a\u0643 \u062a\u0642\u062a\u0646\u0639 \u0625\u0646 \u062a\u0641\u0633\u064a\u0631\u0643 \u0627\u0644\u062c\u062f\u064a\u062f \u063a\u0644\u0637\u061f" },
-  b03: { en: "Before the lecture, write your current explanation of \u201cBiological Molecules - You Are What You Eat\u201d in two sentences. After it, rewrite the same explanation and mark exactly what you changed. Then answer: what evidence would convince you that your new explanation is wrong?",
-            ar: "\u0642\u0628\u0644 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629: \u0627\u0643\u062a\u0628 \u062a\u0641\u0633\u064a\u0631\u0643 \u0627\u0644\u062d\u0627\u0644\u064a \u0644\u0640\u00abBiological Molecules - You Are What You Eat\u00bb \u0641\u064a \u062c\u0645\u0644\u062a\u064a\u0646. \u0628\u0639\u062f\u0647\u0627 \u0623\u0639\u062f \u0643\u062a\u0627\u0628\u0629 \u0646\u0641\u0633 \u0627\u0644\u062a\u0641\u0633\u064a\u0631 \u0648\u062d\u062f\u062f \u0628\u0627\u0644\u0638\u0628\u0637 \u0625\u064a\u0647 \u0627\u0644\u0644\u064a \u063a\u064a\u0651\u0631\u062a\u0647. \u0648\u0628\u0639\u062f\u064a\u0646 \u062c\u0627\u0648\u0628: \u0625\u064a\u0647 \u0627\u0644\u062f\u0644\u064a\u0644 \u0627\u0644\u0644\u064a \u0644\u0648 \u0634\u0641\u062a\u0647 \u0647\u064a\u062e\u0644\u064a\u0643 \u062a\u0642\u062a\u0646\u0639 \u0625\u0646 \u062a\u0641\u0633\u064a\u0631\u0643 \u0627\u0644\u062c\u062f\u064a\u062f \u063a\u0644\u0637\u061f" },
-  b04: { en: "Before the lecture, write your current explanation of \u201cEukaryopolis - The City of Animal Cells\u201d in two sentences. After it, rewrite the same explanation and mark exactly what you changed. Then answer: what evidence would convince you that your new explanation is wrong?",
-            ar: "\u0642\u0628\u0644 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629: \u0627\u0643\u062a\u0628 \u062a\u0641\u0633\u064a\u0631\u0643 \u0627\u0644\u062d\u0627\u0644\u064a \u0644\u0640\u00abEukaryopolis - The City of Animal Cells\u00bb \u0641\u064a \u062c\u0645\u0644\u062a\u064a\u0646. \u0628\u0639\u062f\u0647\u0627 \u0623\u0639\u062f \u0643\u062a\u0627\u0628\u0629 \u0646\u0641\u0633 \u0627\u0644\u062a\u0641\u0633\u064a\u0631 \u0648\u062d\u062f\u062f \u0628\u0627\u0644\u0638\u0628\u0637 \u0625\u064a\u0647 \u0627\u0644\u0644\u064a \u063a\u064a\u0651\u0631\u062a\u0647. \u0648\u0628\u0639\u062f\u064a\u0646 \u062c\u0627\u0648\u0628: \u0625\u064a\u0647 \u0627\u0644\u062f\u0644\u064a\u0644 \u0627\u0644\u0644\u064a \u0644\u0648 \u0634\u0641\u062a\u0647 \u0647\u064a\u062e\u0644\u064a\u0643 \u062a\u0642\u062a\u0646\u0639 \u0625\u0646 \u062a\u0641\u0633\u064a\u0631\u0643 \u0627\u0644\u062c\u062f\u064a\u062f \u063a\u0644\u0637\u061f" },
-  b05: { en: "Before the lecture, write your current explanation of \u201cIn Da Club - Membranes & Transport\u201d in two sentences. After it, rewrite the same explanation and mark exactly what you changed. Then answer: what evidence would convince you that your new explanation is wrong?",
-            ar: "\u0642\u0628\u0644 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629: \u0627\u0643\u062a\u0628 \u062a\u0641\u0633\u064a\u0631\u0643 \u0627\u0644\u062d\u0627\u0644\u064a \u0644\u0640\u00abIn Da Club - Membranes & Transport\u00bb \u0641\u064a \u062c\u0645\u0644\u062a\u064a\u0646. \u0628\u0639\u062f\u0647\u0627 \u0623\u0639\u062f \u0643\u062a\u0627\u0628\u0629 \u0646\u0641\u0633 \u0627\u0644\u062a\u0641\u0633\u064a\u0631 \u0648\u062d\u062f\u062f \u0628\u0627\u0644\u0638\u0628\u0637 \u0625\u064a\u0647 \u0627\u0644\u0644\u064a \u063a\u064a\u0651\u0631\u062a\u0647. \u0648\u0628\u0639\u062f\u064a\u0646 \u062c\u0627\u0648\u0628: \u0625\u064a\u0647 \u0627\u0644\u062f\u0644\u064a\u0644 \u0627\u0644\u0644\u064a \u0644\u0648 \u0634\u0641\u062a\u0647 \u0647\u064a\u062e\u0644\u064a\u0643 \u062a\u0642\u062a\u0646\u0639 \u0625\u0646 \u062a\u0641\u0633\u064a\u0631\u0643 \u0627\u0644\u062c\u062f\u064a\u062f \u063a\u0644\u0637\u061f" },
-  b07: { en: "Before the lecture, write your current explanation of \u201cATP & Respiration\u201d in two sentences. After it, rewrite the same explanation and mark exactly what you changed. Then answer: what evidence would convince you that your new explanation is wrong?",
-            ar: "\u0642\u0628\u0644 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629: \u0627\u0643\u062a\u0628 \u062a\u0641\u0633\u064a\u0631\u0643 \u0627\u0644\u062d\u0627\u0644\u064a \u0644\u0640\u00abATP & Respiration\u00bb \u0641\u064a \u062c\u0645\u0644\u062a\u064a\u0646. \u0628\u0639\u062f\u0647\u0627 \u0623\u0639\u062f \u0643\u062a\u0627\u0628\u0629 \u0646\u0641\u0633 \u0627\u0644\u062a\u0641\u0633\u064a\u0631 \u0648\u062d\u062f\u062f \u0628\u0627\u0644\u0638\u0628\u0637 \u0625\u064a\u0647 \u0627\u0644\u0644\u064a \u063a\u064a\u0651\u0631\u062a\u0647. \u0648\u0628\u0639\u062f\u064a\u0646 \u062c\u0627\u0648\u0628: \u0625\u064a\u0647 \u0627\u0644\u062f\u0644\u064a\u0644 \u0627\u0644\u0644\u064a \u0644\u0648 \u0634\u0641\u062a\u0647 \u0647\u064a\u062e\u0644\u064a\u0643 \u062a\u0642\u062a\u0646\u0639 \u0625\u0646 \u062a\u0641\u0633\u064a\u0631\u0643 \u0627\u0644\u062c\u062f\u064a\u062f \u063a\u0644\u0637\u061f" },
-  b08: { en: "Before the lecture, write your current explanation of \u201cPhotosynthesis\u201d in two sentences. After it, rewrite the same explanation and mark exactly what you changed. Then answer: what evidence would convince you that your new explanation is wrong?",
-            ar: "\u0642\u0628\u0644 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629: \u0627\u0643\u062a\u0628 \u062a\u0641\u0633\u064a\u0631\u0643 \u0627\u0644\u062d\u0627\u0644\u064a \u0644\u0640\u00abPhotosynthesis\u00bb \u0641\u064a \u062c\u0645\u0644\u062a\u064a\u0646. \u0628\u0639\u062f\u0647\u0627 \u0623\u0639\u062f \u0643\u062a\u0627\u0628\u0629 \u0646\u0641\u0633 \u0627\u0644\u062a\u0641\u0633\u064a\u0631 \u0648\u062d\u062f\u062f \u0628\u0627\u0644\u0638\u0628\u0637 \u0625\u064a\u0647 \u0627\u0644\u0644\u064a \u063a\u064a\u0651\u0631\u062a\u0647. \u0648\u0628\u0639\u062f\u064a\u0646 \u062c\u0627\u0648\u0628: \u0625\u064a\u0647 \u0627\u0644\u062f\u0644\u064a\u0644 \u0627\u0644\u0644\u064a \u0644\u0648 \u0634\u0641\u062a\u0647 \u0647\u064a\u062e\u0644\u064a\u0643 \u062a\u0642\u062a\u0646\u0639 \u0625\u0646 \u062a\u0641\u0633\u064a\u0631\u0643 \u0627\u0644\u062c\u062f\u064a\u062f \u063a\u0644\u0637\u061f" },
-  b09: { en: "Before the lecture, write your current explanation of \u201cHeredity\u201d in two sentences. After it, rewrite the same explanation and mark exactly what you changed. Then answer: what evidence would convince you that your new explanation is wrong?",
-            ar: "\u0642\u0628\u0644 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629: \u0627\u0643\u062a\u0628 \u062a\u0641\u0633\u064a\u0631\u0643 \u0627\u0644\u062d\u0627\u0644\u064a \u0644\u0640\u00abHeredity\u00bb \u0641\u064a \u062c\u0645\u0644\u062a\u064a\u0646. \u0628\u0639\u062f\u0647\u0627 \u0623\u0639\u062f \u0643\u062a\u0627\u0628\u0629 \u0646\u0641\u0633 \u0627\u0644\u062a\u0641\u0633\u064a\u0631 \u0648\u062d\u062f\u062f \u0628\u0627\u0644\u0638\u0628\u0637 \u0625\u064a\u0647 \u0627\u0644\u0644\u064a \u063a\u064a\u0651\u0631\u062a\u0647. \u0648\u0628\u0639\u062f\u064a\u0646 \u062c\u0627\u0648\u0628: \u0625\u064a\u0647 \u0627\u0644\u062f\u0644\u064a\u0644 \u0627\u0644\u0644\u064a \u0644\u0648 \u0634\u0641\u062a\u0647 \u0647\u064a\u062e\u0644\u064a\u0643 \u062a\u0642\u062a\u0646\u0639 \u0625\u0646 \u062a\u0641\u0633\u064a\u0631\u0643 \u0627\u0644\u062c\u062f\u064a\u062f \u063a\u0644\u0637\u061f" },
-  b10: { en: "Before the lecture, write your current explanation of \u201cDNA Structure and Replication\u201d in two sentences. After it, rewrite the same explanation and mark exactly what you changed. Then answer: what evidence would convince you that your new explanation is wrong?",
-            ar: "\u0642\u0628\u0644 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629: \u0627\u0643\u062a\u0628 \u062a\u0641\u0633\u064a\u0631\u0643 \u0627\u0644\u062d\u0627\u0644\u064a \u0644\u0640\u00abDNA Structure and Replication\u00bb \u0641\u064a \u062c\u0645\u0644\u062a\u064a\u0646. \u0628\u0639\u062f\u0647\u0627 \u0623\u0639\u062f \u0643\u062a\u0627\u0628\u0629 \u0646\u0641\u0633 \u0627\u0644\u062a\u0641\u0633\u064a\u0631 \u0648\u062d\u062f\u062f \u0628\u0627\u0644\u0638\u0628\u0637 \u0625\u064a\u0647 \u0627\u0644\u0644\u064a \u063a\u064a\u0651\u0631\u062a\u0647. \u0648\u0628\u0639\u062f\u064a\u0646 \u062c\u0627\u0648\u0628: \u0625\u064a\u0647 \u0627\u0644\u062f\u0644\u064a\u0644 \u0627\u0644\u0644\u064a \u0644\u0648 \u0634\u0641\u062a\u0647 \u0647\u064a\u062e\u0644\u064a\u0643 \u062a\u0642\u062a\u0646\u0639 \u0625\u0646 \u062a\u0641\u0633\u064a\u0631\u0643 \u0627\u0644\u062c\u062f\u064a\u062f \u063a\u0644\u0637\u061f" },
-  b11: { en: "Before the lecture, write your current explanation of \u201cDNA, Hot Pockets, & The Longest Word Ever\u201d in two sentences. After it, rewrite the same explanation and mark exactly what you changed. Then answer: what evidence would convince you that your new explanation is wrong?",
-            ar: "\u0642\u0628\u0644 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629: \u0627\u0643\u062a\u0628 \u062a\u0641\u0633\u064a\u0631\u0643 \u0627\u0644\u062d\u0627\u0644\u064a \u0644\u0640\u00abDNA, Hot Pockets, & The Longest Word Ever\u00bb \u0641\u064a \u062c\u0645\u0644\u062a\u064a\u0646. \u0628\u0639\u062f\u0647\u0627 \u0623\u0639\u062f \u0643\u062a\u0627\u0628\u0629 \u0646\u0641\u0633 \u0627\u0644\u062a\u0641\u0633\u064a\u0631 \u0648\u062d\u062f\u062f \u0628\u0627\u0644\u0638\u0628\u0637 \u0625\u064a\u0647 \u0627\u0644\u0644\u064a \u063a\u064a\u0651\u0631\u062a\u0647. \u0648\u0628\u0639\u062f\u064a\u0646 \u062c\u0627\u0648\u0628: \u0625\u064a\u0647 \u0627\u0644\u062f\u0644\u064a\u0644 \u0627\u0644\u0644\u064a \u0644\u0648 \u0634\u0641\u062a\u0647 \u0647\u064a\u062e\u0644\u064a\u0643 \u062a\u0642\u062a\u0646\u0639 \u0625\u0646 \u062a\u0641\u0633\u064a\u0631\u0643 \u0627\u0644\u062c\u062f\u064a\u062f \u063a\u0644\u0637\u061f" },
-  b12: { en: "Before the lecture, write your current explanation of \u201cMitosis: Splitting Up is Complicated\u201d in two sentences. After it, rewrite the same explanation and mark exactly what you changed. Then answer: what evidence would convince you that your new explanation is wrong?",
-            ar: "\u0642\u0628\u0644 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629: \u0627\u0643\u062a\u0628 \u062a\u0641\u0633\u064a\u0631\u0643 \u0627\u0644\u062d\u0627\u0644\u064a \u0644\u0640\u00abMitosis: Splitting Up is Complicated\u00bb \u0641\u064a \u062c\u0645\u0644\u062a\u064a\u0646. \u0628\u0639\u062f\u0647\u0627 \u0623\u0639\u062f \u0643\u062a\u0627\u0628\u0629 \u0646\u0641\u0633 \u0627\u0644\u062a\u0641\u0633\u064a\u0631 \u0648\u062d\u062f\u062f \u0628\u0627\u0644\u0638\u0628\u0637 \u0625\u064a\u0647 \u0627\u0644\u0644\u064a \u063a\u064a\u0651\u0631\u062a\u0647. \u0648\u0628\u0639\u062f\u064a\u0646 \u062c\u0627\u0648\u0628: \u0625\u064a\u0647 \u0627\u0644\u062f\u0644\u064a\u0644 \u0627\u0644\u0644\u064a \u0644\u0648 \u0634\u0641\u062a\u0647 \u0647\u064a\u062e\u0644\u064a\u0643 \u062a\u0642\u062a\u0646\u0639 \u0625\u0646 \u062a\u0641\u0633\u064a\u0631\u0643 \u0627\u0644\u062c\u062f\u064a\u062f \u063a\u0644\u0637\u061f" },
-  b13: { en: "Before the lecture, write your current explanation of \u201cMeiosis: Where the Sex Starts\u201d in two sentences. After it, rewrite the same explanation and mark exactly what you changed. Then answer: what evidence would convince you that your new explanation is wrong?",
-            ar: "\u0642\u0628\u0644 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629: \u0627\u0643\u062a\u0628 \u062a\u0641\u0633\u064a\u0631\u0643 \u0627\u0644\u062d\u0627\u0644\u064a \u0644\u0640\u00abMeiosis: Where the Sex Starts\u00bb \u0641\u064a \u062c\u0645\u0644\u062a\u064a\u0646. \u0628\u0639\u062f\u0647\u0627 \u0623\u0639\u062f \u0643\u062a\u0627\u0628\u0629 \u0646\u0641\u0633 \u0627\u0644\u062a\u0641\u0633\u064a\u0631 \u0648\u062d\u062f\u062f \u0628\u0627\u0644\u0638\u0628\u0637 \u0625\u064a\u0647 \u0627\u0644\u0644\u064a \u063a\u064a\u0651\u0631\u062a\u0647. \u0648\u0628\u0639\u062f\u064a\u0646 \u062c\u0627\u0648\u0628: \u0625\u064a\u0647 \u0627\u0644\u062f\u0644\u064a\u0644 \u0627\u0644\u0644\u064a \u0644\u0648 \u0634\u0641\u062a\u0647 \u0647\u064a\u062e\u0644\u064a\u0643 \u062a\u0642\u062a\u0646\u0639 \u0625\u0646 \u062a\u0641\u0633\u064a\u0631\u0643 \u0627\u0644\u062c\u062f\u064a\u062f \u063a\u0644\u0637\u061f" }
-});
-Object.assign(PX.try, {
-  b01: { links:[
-      { r:'phetBio', task:{ en:"Open the simulations page, pick one that fits \u201cCarbon... SO SIMPLE\u201d, run it for five minutes, then write one thing you saw that you did not expect.", ar:"\u0627\u0641\u062a\u062d \u0635\u0641\u062d\u0629 \u0627\u0644\u0645\u062d\u0627\u0643\u0627\u0629\u060c \u0627\u062e\u062a\u0627\u0631 \u0648\u0627\u062d\u062f\u0629 \u0642\u0631\u064a\u0628\u0629 \u0645\u0646 \u00abCarbon... SO SIMPLE\u00bb\u060c \u0634\u063a\u0651\u0644\u0647\u0627 \u0665 \u062f\u0642\u0627\u064a\u0642\u060c \u0648\u0627\u0643\u062a\u0628 \u062d\u0627\u062c\u0629 \u0648\u0627\u062d\u062f\u0629 \u0634\u0641\u062a\u0647\u0627 \u0648\u0645\u0627 \u0643\u0646\u062a\u0634 \u0645\u062a\u0648\u0642\u0639\u0647\u0627." } } ],
-    today:{ en:"Explain \u201cCarbon... SO SIMPLE\u201d in three sentences to someone younger than you, with one example from your own day.", ar:"\u0627\u0634\u0631\u062d \u00abCarbon... SO SIMPLE\u00bb \u0641\u064a \u0663 \u062c\u0645\u0644 \u0644\u062d\u062f \u0623\u0635\u063a\u0631 \u0645\u0646\u0643\u060c \u0628\u0645\u062b\u0627\u0644 \u0648\u0627\u062d\u062f \u0645\u0646 \u064a\u0648\u0645\u0643." } },
-  b02: { links:[
-      { r:'phetBio', task:{ en:"Open the simulations page, pick one that fits \u201cWater - Liquid Awesome\u201d, run it for five minutes, then write one thing you saw that you did not expect.", ar:"\u0627\u0641\u062a\u062d \u0635\u0641\u062d\u0629 \u0627\u0644\u0645\u062d\u0627\u0643\u0627\u0629\u060c \u0627\u062e\u062a\u0627\u0631 \u0648\u0627\u062d\u062f\u0629 \u0642\u0631\u064a\u0628\u0629 \u0645\u0646 \u00abWater - Liquid Awesome\u00bb\u060c \u0634\u063a\u0651\u0644\u0647\u0627 \u0665 \u062f\u0642\u0627\u064a\u0642\u060c \u0648\u0627\u0643\u062a\u0628 \u062d\u0627\u062c\u0629 \u0648\u0627\u062d\u062f\u0629 \u0634\u0641\u062a\u0647\u0627 \u0648\u0645\u0627 \u0643\u0646\u062a\u0634 \u0645\u062a\u0648\u0642\u0639\u0647\u0627." } } ],
-    today:{ en:"Explain \u201cWater - Liquid Awesome\u201d in three sentences to someone younger than you, with one example from your own day.", ar:"\u0627\u0634\u0631\u062d \u00abWater - Liquid Awesome\u00bb \u0641\u064a \u0663 \u062c\u0645\u0644 \u0644\u062d\u062f \u0623\u0635\u063a\u0631 \u0645\u0646\u0643\u060c \u0628\u0645\u062b\u0627\u0644 \u0648\u0627\u062d\u062f \u0645\u0646 \u064a\u0648\u0645\u0643." } },
-  b03: { links:[
-      { r:'phetBio', task:{ en:"Open the simulations page, pick one that fits \u201cBiological Molecules - You Are What You Eat\u201d, run it for five minutes, then write one thing you saw that you did not expect.", ar:"\u0627\u0641\u062a\u062d \u0635\u0641\u062d\u0629 \u0627\u0644\u0645\u062d\u0627\u0643\u0627\u0629\u060c \u0627\u062e\u062a\u0627\u0631 \u0648\u0627\u062d\u062f\u0629 \u0642\u0631\u064a\u0628\u0629 \u0645\u0646 \u00abBiological Molecules - You Are What You Eat\u00bb\u060c \u0634\u063a\u0651\u0644\u0647\u0627 \u0665 \u062f\u0642\u0627\u064a\u0642\u060c \u0648\u0627\u0643\u062a\u0628 \u062d\u0627\u062c\u0629 \u0648\u0627\u062d\u062f\u0629 \u0634\u0641\u062a\u0647\u0627 \u0648\u0645\u0627 \u0643\u0646\u062a\u0634 \u0645\u062a\u0648\u0642\u0639\u0647\u0627." } } ],
-    today:{ en:"Explain \u201cBiological Molecules - You Are What You Eat\u201d in three sentences to someone younger than you, with one example from your own day.", ar:"\u0627\u0634\u0631\u062d \u00abBiological Molecules - You Are What You Eat\u00bb \u0641\u064a \u0663 \u062c\u0645\u0644 \u0644\u062d\u062f \u0623\u0635\u063a\u0631 \u0645\u0646\u0643\u060c \u0628\u0645\u062b\u0627\u0644 \u0648\u0627\u062d\u062f \u0645\u0646 \u064a\u0648\u0645\u0643." } },
-  b04: { links:[
-      { r:'phetBio', task:{ en:"Open the simulations page, pick one that fits \u201cEukaryopolis - The City of Animal Cells\u201d, run it for five minutes, then write one thing you saw that you did not expect.", ar:"\u0627\u0641\u062a\u062d \u0635\u0641\u062d\u0629 \u0627\u0644\u0645\u062d\u0627\u0643\u0627\u0629\u060c \u0627\u062e\u062a\u0627\u0631 \u0648\u0627\u062d\u062f\u0629 \u0642\u0631\u064a\u0628\u0629 \u0645\u0646 \u00abEukaryopolis - The City of Animal Cells\u00bb\u060c \u0634\u063a\u0651\u0644\u0647\u0627 \u0665 \u062f\u0642\u0627\u064a\u0642\u060c \u0648\u0627\u0643\u062a\u0628 \u062d\u0627\u062c\u0629 \u0648\u0627\u062d\u062f\u0629 \u0634\u0641\u062a\u0647\u0627 \u0648\u0645\u0627 \u0643\u0646\u062a\u0634 \u0645\u062a\u0648\u0642\u0639\u0647\u0627." } } ],
-    today:{ en:"Explain \u201cEukaryopolis - The City of Animal Cells\u201d in three sentences to someone younger than you, with one example from your own day.", ar:"\u0627\u0634\u0631\u062d \u00abEukaryopolis - The City of Animal Cells\u00bb \u0641\u064a \u0663 \u062c\u0645\u0644 \u0644\u062d\u062f \u0623\u0635\u063a\u0631 \u0645\u0646\u0643\u060c \u0628\u0645\u062b\u0627\u0644 \u0648\u0627\u062d\u062f \u0645\u0646 \u064a\u0648\u0645\u0643." } },
-  b05: { links:[
-      { r:'phetBio', task:{ en:"Open the simulations page, pick one that fits \u201cIn Da Club - Membranes & Transport\u201d, run it for five minutes, then write one thing you saw that you did not expect.", ar:"\u0627\u0641\u062a\u062d \u0635\u0641\u062d\u0629 \u0627\u0644\u0645\u062d\u0627\u0643\u0627\u0629\u060c \u0627\u062e\u062a\u0627\u0631 \u0648\u0627\u062d\u062f\u0629 \u0642\u0631\u064a\u0628\u0629 \u0645\u0646 \u00abIn Da Club - Membranes & Transport\u00bb\u060c \u0634\u063a\u0651\u0644\u0647\u0627 \u0665 \u062f\u0642\u0627\u064a\u0642\u060c \u0648\u0627\u0643\u062a\u0628 \u062d\u0627\u062c\u0629 \u0648\u0627\u062d\u062f\u0629 \u0634\u0641\u062a\u0647\u0627 \u0648\u0645\u0627 \u0643\u0646\u062a\u0634 \u0645\u062a\u0648\u0642\u0639\u0647\u0627." } } ],
-    today:{ en:"Explain \u201cIn Da Club - Membranes & Transport\u201d in three sentences to someone younger than you, with one example from your own day.", ar:"\u0627\u0634\u0631\u062d \u00abIn Da Club - Membranes & Transport\u00bb \u0641\u064a \u0663 \u062c\u0645\u0644 \u0644\u062d\u062f \u0623\u0635\u063a\u0631 \u0645\u0646\u0643\u060c \u0628\u0645\u062b\u0627\u0644 \u0648\u0627\u062d\u062f \u0645\u0646 \u064a\u0648\u0645\u0643." } },
-  b07: { links:[
-      { r:'phetBio', task:{ en:"Open the simulations page, pick one that fits \u201cATP & Respiration\u201d, run it for five minutes, then write one thing you saw that you did not expect.", ar:"\u0627\u0641\u062a\u062d \u0635\u0641\u062d\u0629 \u0627\u0644\u0645\u062d\u0627\u0643\u0627\u0629\u060c \u0627\u062e\u062a\u0627\u0631 \u0648\u0627\u062d\u062f\u0629 \u0642\u0631\u064a\u0628\u0629 \u0645\u0646 \u00abATP & Respiration\u00bb\u060c \u0634\u063a\u0651\u0644\u0647\u0627 \u0665 \u062f\u0642\u0627\u064a\u0642\u060c \u0648\u0627\u0643\u062a\u0628 \u062d\u0627\u062c\u0629 \u0648\u0627\u062d\u062f\u0629 \u0634\u0641\u062a\u0647\u0627 \u0648\u0645\u0627 \u0643\u0646\u062a\u0634 \u0645\u062a\u0648\u0642\u0639\u0647\u0627." } } ],
-    today:{ en:"Explain \u201cATP & Respiration\u201d in three sentences to someone younger than you, with one example from your own day.", ar:"\u0627\u0634\u0631\u062d \u00abATP & Respiration\u00bb \u0641\u064a \u0663 \u062c\u0645\u0644 \u0644\u062d\u062f \u0623\u0635\u063a\u0631 \u0645\u0646\u0643\u060c \u0628\u0645\u062b\u0627\u0644 \u0648\u0627\u062d\u062f \u0645\u0646 \u064a\u0648\u0645\u0643." } },
-  b08: { links:[
-      { r:'phetBio', task:{ en:"Open the simulations page, pick one that fits \u201cPhotosynthesis\u201d, run it for five minutes, then write one thing you saw that you did not expect.", ar:"\u0627\u0641\u062a\u062d \u0635\u0641\u062d\u0629 \u0627\u0644\u0645\u062d\u0627\u0643\u0627\u0629\u060c \u0627\u062e\u062a\u0627\u0631 \u0648\u0627\u062d\u062f\u0629 \u0642\u0631\u064a\u0628\u0629 \u0645\u0646 \u00abPhotosynthesis\u00bb\u060c \u0634\u063a\u0651\u0644\u0647\u0627 \u0665 \u062f\u0642\u0627\u064a\u0642\u060c \u0648\u0627\u0643\u062a\u0628 \u062d\u0627\u062c\u0629 \u0648\u0627\u062d\u062f\u0629 \u0634\u0641\u062a\u0647\u0627 \u0648\u0645\u0627 \u0643\u0646\u062a\u0634 \u0645\u062a\u0648\u0642\u0639\u0647\u0627." } } ],
-    today:{ en:"Explain \u201cPhotosynthesis\u201d in three sentences to someone younger than you, with one example from your own day.", ar:"\u0627\u0634\u0631\u062d \u00abPhotosynthesis\u00bb \u0641\u064a \u0663 \u062c\u0645\u0644 \u0644\u062d\u062f \u0623\u0635\u063a\u0631 \u0645\u0646\u0643\u060c \u0628\u0645\u062b\u0627\u0644 \u0648\u0627\u062d\u062f \u0645\u0646 \u064a\u0648\u0645\u0643." } },
-  b09: { links:[
-      { r:'phetBio', task:{ en:"Open the simulations page, pick one that fits \u201cHeredity\u201d, run it for five minutes, then write one thing you saw that you did not expect.", ar:"\u0627\u0641\u062a\u062d \u0635\u0641\u062d\u0629 \u0627\u0644\u0645\u062d\u0627\u0643\u0627\u0629\u060c \u0627\u062e\u062a\u0627\u0631 \u0648\u0627\u062d\u062f\u0629 \u0642\u0631\u064a\u0628\u0629 \u0645\u0646 \u00abHeredity\u00bb\u060c \u0634\u063a\u0651\u0644\u0647\u0627 \u0665 \u062f\u0642\u0627\u064a\u0642\u060c \u0648\u0627\u0643\u062a\u0628 \u062d\u0627\u062c\u0629 \u0648\u0627\u062d\u062f\u0629 \u0634\u0641\u062a\u0647\u0627 \u0648\u0645\u0627 \u0643\u0646\u062a\u0634 \u0645\u062a\u0648\u0642\u0639\u0647\u0627." } } ],
-    today:{ en:"Explain \u201cHeredity\u201d in three sentences to someone younger than you, with one example from your own day.", ar:"\u0627\u0634\u0631\u062d \u00abHeredity\u00bb \u0641\u064a \u0663 \u062c\u0645\u0644 \u0644\u062d\u062f \u0623\u0635\u063a\u0631 \u0645\u0646\u0643\u060c \u0628\u0645\u062b\u0627\u0644 \u0648\u0627\u062d\u062f \u0645\u0646 \u064a\u0648\u0645\u0643." } },
-  b10: { links:[
-      { r:'phetBio', task:{ en:"Open the simulations page, pick one that fits \u201cDNA Structure and Replication\u201d, run it for five minutes, then write one thing you saw that you did not expect.", ar:"\u0627\u0641\u062a\u062d \u0635\u0641\u062d\u0629 \u0627\u0644\u0645\u062d\u0627\u0643\u0627\u0629\u060c \u0627\u062e\u062a\u0627\u0631 \u0648\u0627\u062d\u062f\u0629 \u0642\u0631\u064a\u0628\u0629 \u0645\u0646 \u00abDNA Structure and Replication\u00bb\u060c \u0634\u063a\u0651\u0644\u0647\u0627 \u0665 \u062f\u0642\u0627\u064a\u0642\u060c \u0648\u0627\u0643\u062a\u0628 \u062d\u0627\u062c\u0629 \u0648\u0627\u062d\u062f\u0629 \u0634\u0641\u062a\u0647\u0627 \u0648\u0645\u0627 \u0643\u0646\u062a\u0634 \u0645\u062a\u0648\u0642\u0639\u0647\u0627." } } ],
-    today:{ en:"Explain \u201cDNA Structure and Replication\u201d in three sentences to someone younger than you, with one example from your own day.", ar:"\u0627\u0634\u0631\u062d \u00abDNA Structure and Replication\u00bb \u0641\u064a \u0663 \u062c\u0645\u0644 \u0644\u062d\u062f \u0623\u0635\u063a\u0631 \u0645\u0646\u0643\u060c \u0628\u0645\u062b\u0627\u0644 \u0648\u0627\u062d\u062f \u0645\u0646 \u064a\u0648\u0645\u0643." } },
-  b11: { links:[
-      { r:'phetBio', task:{ en:"Open the simulations page, pick one that fits \u201cDNA, Hot Pockets, & The Longest Word Ever\u201d, run it for five minutes, then write one thing you saw that you did not expect.", ar:"\u0627\u0641\u062a\u062d \u0635\u0641\u062d\u0629 \u0627\u0644\u0645\u062d\u0627\u0643\u0627\u0629\u060c \u0627\u062e\u062a\u0627\u0631 \u0648\u0627\u062d\u062f\u0629 \u0642\u0631\u064a\u0628\u0629 \u0645\u0646 \u00abDNA, Hot Pockets, & The Longest Word Ever\u00bb\u060c \u0634\u063a\u0651\u0644\u0647\u0627 \u0665 \u062f\u0642\u0627\u064a\u0642\u060c \u0648\u0627\u0643\u062a\u0628 \u062d\u0627\u062c\u0629 \u0648\u0627\u062d\u062f\u0629 \u0634\u0641\u062a\u0647\u0627 \u0648\u0645\u0627 \u0643\u0646\u062a\u0634 \u0645\u062a\u0648\u0642\u0639\u0647\u0627." } } ],
-    today:{ en:"Explain \u201cDNA, Hot Pockets, & The Longest Word Ever\u201d in three sentences to someone younger than you, with one example from your own day.", ar:"\u0627\u0634\u0631\u062d \u00abDNA, Hot Pockets, & The Longest Word Ever\u00bb \u0641\u064a \u0663 \u062c\u0645\u0644 \u0644\u062d\u062f \u0623\u0635\u063a\u0631 \u0645\u0646\u0643\u060c \u0628\u0645\u062b\u0627\u0644 \u0648\u0627\u062d\u062f \u0645\u0646 \u064a\u0648\u0645\u0643." } },
-  b12: { links:[
-      { r:'phetBio', task:{ en:"Open the simulations page, pick one that fits \u201cMitosis: Splitting Up is Complicated\u201d, run it for five minutes, then write one thing you saw that you did not expect.", ar:"\u0627\u0641\u062a\u062d \u0635\u0641\u062d\u0629 \u0627\u0644\u0645\u062d\u0627\u0643\u0627\u0629\u060c \u0627\u062e\u062a\u0627\u0631 \u0648\u0627\u062d\u062f\u0629 \u0642\u0631\u064a\u0628\u0629 \u0645\u0646 \u00abMitosis: Splitting Up is Complicated\u00bb\u060c \u0634\u063a\u0651\u0644\u0647\u0627 \u0665 \u062f\u0642\u0627\u064a\u0642\u060c \u0648\u0627\u0643\u062a\u0628 \u062d\u0627\u062c\u0629 \u0648\u0627\u062d\u062f\u0629 \u0634\u0641\u062a\u0647\u0627 \u0648\u0645\u0627 \u0643\u0646\u062a\u0634 \u0645\u062a\u0648\u0642\u0639\u0647\u0627." } } ],
-    today:{ en:"Explain \u201cMitosis: Splitting Up is Complicated\u201d in three sentences to someone younger than you, with one example from your own day.", ar:"\u0627\u0634\u0631\u062d \u00abMitosis: Splitting Up is Complicated\u00bb \u0641\u064a \u0663 \u062c\u0645\u0644 \u0644\u062d\u062f \u0623\u0635\u063a\u0631 \u0645\u0646\u0643\u060c \u0628\u0645\u062b\u0627\u0644 \u0648\u0627\u062d\u062f \u0645\u0646 \u064a\u0648\u0645\u0643." } },
-  b13: { links:[
-      { r:'phetBio', task:{ en:"Open the simulations page, pick one that fits \u201cMeiosis: Where the Sex Starts\u201d, run it for five minutes, then write one thing you saw that you did not expect.", ar:"\u0627\u0641\u062a\u062d \u0635\u0641\u062d\u0629 \u0627\u0644\u0645\u062d\u0627\u0643\u0627\u0629\u060c \u0627\u062e\u062a\u0627\u0631 \u0648\u0627\u062d\u062f\u0629 \u0642\u0631\u064a\u0628\u0629 \u0645\u0646 \u00abMeiosis: Where the Sex Starts\u00bb\u060c \u0634\u063a\u0651\u0644\u0647\u0627 \u0665 \u062f\u0642\u0627\u064a\u0642\u060c \u0648\u0627\u0643\u062a\u0628 \u062d\u0627\u062c\u0629 \u0648\u0627\u062d\u062f\u0629 \u0634\u0641\u062a\u0647\u0627 \u0648\u0645\u0627 \u0643\u0646\u062a\u0634 \u0645\u062a\u0648\u0642\u0639\u0647\u0627." } } ],
-    today:{ en:"Explain \u201cMeiosis: Where the Sex Starts\u201d in three sentences to someone younger than you, with one example from your own day.", ar:"\u0627\u0634\u0631\u062d \u00abMeiosis: Where the Sex Starts\u00bb \u0641\u064a \u0663 \u062c\u0645\u0644 \u0644\u062d\u062f \u0623\u0635\u063a\u0631 \u0645\u0646\u0643\u060c \u0628\u0645\u062b\u0627\u0644 \u0648\u0627\u062d\u062f \u0645\u0646 \u064a\u0648\u0645\u0643." } }
-});
