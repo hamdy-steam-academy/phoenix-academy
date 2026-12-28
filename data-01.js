@@ -1665,7 +1665,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=bDQkpNbsly4",
    "t": {
     "en": "India",
-    "ar": "\u0643\u0627\u062a\u062f\u0631\u0627\u0626\u064a\u0629 \u0627\u0644\u0639\u0644\u0645"
+    "ar": "\u0627\u0644\u0639\u0644\u0645 \u0641\u064a \u0627\u0644\u0647\u0646\u062f \u0627\u0644\u0642\u062f\u064a\u0645\u0629"
    },
    "src": {
     "raw": "India",
@@ -1681,7 +1681,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=dCBDUDwaeCA",
    "t": {
     "en": "The Americas and Time Keeping",
-    "ar": "\u0627\u0644\u0631\u064a\u0627\u0636\u064a\u0627\u062a \u0641\u064a \u0627\u0644\u0639\u0635\u0648\u0631 \u0627\u0644\u0648\u0633\u0637\u0649"
+    "ar": "\u0627\u0644\u0623\u0645\u0631\u064a\u0643\u062a\u0627\u0646 \u0648\u0642\u064a\u0627\u0633 \u0627\u0644\u0632\u0645\u0646"
    },
    "src": {
     "raw": "The Americas and Time Keeping",
@@ -1697,7 +1697,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=GcReek3z_38",
    "t": {
     "en": "Roman Engineering",
-    "ar": "\u0627\u0644\u062b\u0648\u0631\u0629 \u0627\u0644\u0639\u0644\u0645\u064a\u0629"
+    "ar": "\u0627\u0644\u0647\u0646\u062f\u0633\u0629 \u0627\u0644\u0631\u0648\u0645\u0627\u0646\u064a\u0629"
    },
    "src": {
     "raw": "Roman Engineering",
@@ -1713,7 +1713,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=bkVsus8Ehxs",
    "t": {
     "en": "The Medieval Islamicate World",
-    "ar": "\u0643\u0648\u0628\u0631\u0646\u064a\u0643\u0648\u0633 \u0648\u062c\u0627\u0644\u064a\u0644\u064a\u0648"
+    "ar": "\u0627\u0644\u0639\u0627\u0644\u0645 \u0627\u0644\u0625\u0633\u0644\u0627\u0645\u064a \u0641\u064a \u0627\u0644\u0639\u0635\u0648\u0631 \u0627\u0644\u0648\u0633\u0637\u0649"
    },
    "src": {
     "raw": "The Medieval Islamicate World",
@@ -1729,7 +1729,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=F6Su3rBxea8",
    "t": {
     "en": "Medieval China",
-    "ar": "\u0646\u064a\u0648\u062a\u0646 \u0648\u0627\u0644\u0641\u064a\u0632\u064a\u0627\u0621"
+    "ar": "\u0627\u0644\u0635\u064a\u0646 \u0641\u064a \u0627\u0644\u0639\u0635\u0648\u0631 \u0627\u0644\u0648\u0633\u0637\u0649"
    },
    "src": {
     "raw": "Medieval China",
@@ -1745,7 +1745,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=iGiZXQVGpbY",
    "t": {
     "en": "Ancient & Medieval Medicine",
-    "ar": "\u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0621 \u0642\u0628\u0644 \u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0621"
+    "ar": "\u0627\u0644\u0637\u0628 \u0627\u0644\u0642\u062f\u064a\u0645 \u0648\u0627\u0644\u0648\u0633\u064a\u0637"
    },
    "src": {
     "raw": "Ancient & Medieval Medicine",
@@ -1761,7 +1761,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=gxiLuz9kHi0",
    "t": {
     "en": "Alchemy: History of Science #10",
-    "ar": "\u0627\u0644\u062b\u0648\u0631\u0629 \u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0626\u064a\u0629"
+    "ar": "\u0627\u0644\u062e\u064a\u0645\u064a\u0627\u0621"
    },
    "src": {
     "raw": "Alchemy: History of Science #10",
@@ -1777,7 +1777,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=0wDlLwLIFeI",
    "t": {
     "en": "Cathedrals and Universities",
-    "ar": "\u0627\u0644\u0623\u0631\u0636 \u0648\u0627\u0644\u062a\u0627\u0631\u064a\u062e"
+    "ar": "\u0627\u0644\u0643\u0627\u062a\u062f\u0631\u0627\u0626\u064a\u0627\u062a \u0648\u0627\u0644\u062c\u0627\u0645\u0639\u0627\u062a"
    },
    "src": {
     "raw": "Cathedrals and Universities",
@@ -1793,7 +1793,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=vzo8vnxSARg",
    "t": {
     "en": "The Scientific Revolution",
-    "ar": "\u062a\u0635\u0646\u064a\u0641 \u0627\u0644\u062d\u064a\u0627\u0629"
+    "ar": "\u0627\u0644\u062b\u0648\u0631\u0629 \u0627\u0644\u0639\u0644\u0645\u064a\u0629"
    },
    "src": {
     "raw": "The Scientific Revolution",
@@ -1809,7 +1809,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=-FYvy3_egHw",
    "t": {
     "en": "The New Astronomy",
-    "ar": "\u0627\u0644\u0637\u0628 \u0648\u0627\u0644\u062c\u0633\u062f"
+    "ar": "\u0627\u0644\u0641\u0644\u0643 \u0627\u0644\u062c\u062f\u064a\u062f"
    },
    "src": {
     "raw": "The New Astronomy",
@@ -1825,7 +1825,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=UdQreBq6MOY",
    "t": {
     "en": "The Scientific Methods",
-    "ar": "\u0627\u0644\u062c\u0631\u0627\u062b\u064a\u0645 \u0648\u0627\u0644\u062a\u0637\u0647\u0631"
+    "ar": "\u0627\u0644\u0645\u0646\u0627\u0647\u062c \u0627\u0644\u0639\u0644\u0645\u064a\u0629"
    },
    "src": {
     "raw": "The Scientific Methods",
@@ -1841,7 +1841,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=3FX07HzYyqI",
    "t": {
     "en": "The New Anatomy",
-    "ar": "\u0627\u0644\u062a\u0637\u0648\u0631"
+    "ar": "\u0627\u0644\u062a\u0634\u0631\u064a\u062d \u0627\u0644\u062c\u062f\u064a\u062f"
    },
    "src": {
     "raw": "The New Anatomy",
@@ -1857,7 +1857,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=UC5km6-o2oM",
    "t": {
     "en": "The Columbian Exchange",
-    "ar": "\u0627\u0644\u0648\u0631\u0627\u062b\u0629"
+    "ar": "\u0627\u0644\u062a\u0628\u0627\u062f\u0644 \u0627\u0644\u0643\u0648\u0644\u0648\u0645\u0628\u064a"
    },
    "src": {
     "raw": "The Columbian Exchange",
@@ -1873,7 +1873,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=9UKGPOwR-iw",
    "t": {
     "en": "Newton and Leibniz",
-    "ar": "\u0627\u0644\u0641\u064a\u0632\u064a\u0627\u0621 \u0627\u0644\u062d\u062f\u064a\u062b\u0629"
+    "ar": "\u0646\u064a\u0648\u062a\u0646 \u0648\u0644\u0627\u064a\u0628\u0646\u062a\u0632"
    },
    "src": {
     "raw": "Newton and Leibniz",
@@ -1889,7 +1889,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=_M694ED8GtI",
    "t": {
     "en": "The New Chemistry",
-    "ar": "\u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0621 \u0627\u0644\u062d\u062f\u064a\u062b\u0629"
+    "ar": "\u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0621 \u0627\u0644\u062c\u062f\u064a\u062f\u0629"
    },
    "src": {
     "raw": "The New Chemistry",
@@ -1905,7 +1905,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=K4CKmYSMT_0",
    "t": {
     "en": "Biology Before Darwin",
-    "ar": "\u0639\u0644\u0645 \u0627\u0644\u0641\u0644\u0643 \u0627\u0644\u062d\u062f\u064a\u062b"
+    "ar": "\u0639\u0644\u0645 \u0627\u0644\u0623\u062d\u064a\u0627\u0621 \u0642\u0628\u0644 \u062f\u0627\u0631\u0648\u064a\u0646"
    },
    "src": {
     "raw": "Biology Before Darwin",
@@ -1937,7 +1937,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=FCpqN7GmLYk",
    "t": {
     "en": "The Industrial Revolution",
-    "ar": "\u0639\u0644\u0645 \u0627\u0644\u0646\u0641\u0633"
+    "ar": "\u0627\u0644\u062b\u0648\u0631\u0629 \u0627\u0644\u0635\u0646\u0627\u0639\u064a\u0629"
    },
    "src": {
     "raw": "The Industrial Revolution",
@@ -1953,7 +1953,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=dfsUz2O2jww",
    "t": {
     "en": "Darwin and Natural Selection",
-    "ar": "\u0639\u0644\u0645 \u0627\u0644\u0627\u062c\u062a\u0645\u0627\u0639"
+    "ar": "\u062f\u0627\u0631\u0648\u064a\u0646 \u0648\u0627\u0644\u0627\u0646\u062a\u062e\u0627\u0628 \u0627\u0644\u0637\u0628\u064a\u0639\u064a"
    },
    "src": {
     "raw": "Darwin and Natural Selection",
@@ -1969,7 +1969,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=JeCKftkNKJ0",
    "t": {
     "en": "Eugenics and Francis Galton",
-    "ar": "\u0627\u0644\u0623\u0646\u062b\u0631\u0648\u0628\u0648\u0644\u0648\u062c\u064a\u0627"
+    "ar": "\u062a\u062d\u0633\u064a\u0646 \u0627\u0644\u0646\u0633\u0644 \u0648\u0641\u0631\u0627\u0646\u0633\u064a\u0633 \u062c\u0627\u0644\u062a\u0648\u0646"
    },
    "src": {
     "raw": "Eugenics and Francis Galton",
@@ -1985,7 +1985,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=2JdBH2tys6M",
    "t": {
     "en": "Micro-Biology",
-    "ar": "\u0627\u0644\u0627\u0642\u062a\u0635\u0627\u062f"
+    "ar": "\u0639\u0644\u0645 \u0627\u0644\u0623\u062d\u064a\u0627\u0621 \u0627\u0644\u062f\u0642\u064a\u0642\u0629"
    },
    "src": {
     "raw": "Micro-Biology",
@@ -2001,7 +2001,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=QmiwQ0Kosa8",
    "t": {
     "en": "Genetics - Lost and Found",
-    "ar": "\u0627\u0644\u0644\u0633\u0627\u0646\u064a\u0627\u062a"
+    "ar": "\u0627\u0644\u0648\u0631\u0627\u062b\u0629: \u0645\u0641\u0642\u0648\u062f\u0629 \u062b\u0645 \u0645\u0643\u062a\u0634\u0641\u0629"
    },
    "src": {
     "raw": "Genetics - Lost and Found",
@@ -2017,7 +2017,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=VpiLucwH-AQ",
    "t": {
     "en": "Thermodynamics",
-    "ar": "\u0639\u0644\u0648\u0645 \u0627\u0644\u062d\u0648\u0633\u0628\u0629"
+    "ar": "\u0627\u0644\u062f\u064a\u0646\u0627\u0645\u064a\u0643\u0627 \u0627\u0644\u062d\u0631\u0627\u0631\u064a\u0629"
    },
    "src": {
     "raw": "Thermodynamics",
@@ -2033,7 +2033,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=JoscDcbAjbY",
    "t": {
     "en": "Electricity",
-    "ar": "\u0627\u0644\u0628\u064a\u0626\u0629"
+    "ar": "\u0627\u0644\u0643\u0647\u0631\u0628\u0627\u0621"
    },
    "src": {
     "raw": "Electricity",
@@ -2049,7 +2049,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=UPvwpYeOJnI",
    "t": {
     "en": "Ford, Cars, and a New Revolution",
-    "ar": "\u0627\u0644\u0637\u0627\u0642\u0629"
+    "ar": "\u0641\u0648\u0631\u062f \u0648\u0627\u0644\u0639\u0631\u0628\u0627\u062a \u0648\u062b\u0648\u0631\u0629 \u062c\u062f\u064a\u062f\u0629"
    },
    "src": {
     "raw": "Ford, Cars, and a New Revolution",
@@ -2065,7 +2065,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=go3AwYghhdI",
    "t": {
     "en": "Cinema, Radio, and Television",
-    "ar": "\u0627\u0644\u0637\u0628 \u0627\u0644\u062d\u062f\u064a\u062b"
+    "ar": "\u0627\u0644\u0633\u064a\u0646\u0645\u0627 \u0648\u0627\u0644\u0631\u0627\u062f\u064a\u0648 \u0648\u0627\u0644\u062a\u0644\u0641\u0632\u064a\u0648\u0646"
    },
    "src": {
     "raw": "Cinema, Radio, and Television",
@@ -2081,7 +2081,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=bmsTvIJamIs",
    "t": {
     "en": "The Mind/Brain",
-    "ar": "\u0627\u0644\u0635\u0646\u0627\u0639\u0629"
+    "ar": "\u0627\u0644\u0639\u0642\u0644 \u0648\u0627\u0644\u062f\u0645\u0627\u063a"
    },
    "src": {
     "raw": "The Mind/Brain",
@@ -2097,7 +2097,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=7qlRjqUMX4E",
    "t": {
     "en": "Marie Curie and Spooky Rays",
-    "ar": "\u0627\u0644\u062d\u0631\u0628 \u0648\u0627\u0644\u0639\u0644\u0645"
+    "ar": "\u0645\u0627\u0631\u064a \u0643\u0648\u0631\u064a \u0648\u0627\u0644\u0623\u0634\u0639\u0629 \u0627\u0644\u063a\u0631\u064a\u0628\u0629"
    },
    "src": {
     "raw": "Marie Curie and Spooky Rays",
@@ -2113,7 +2113,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=NgVSHXOz3jI",
    "t": {
     "en": "Einstein's Revolution",
-    "ar": "\u0627\u0644\u0641\u0636\u0627\u0621"
+    "ar": "\u062b\u0648\u0631\u0629 \u0623\u064a\u0646\u0634\u062a\u0627\u064a\u0646"
    },
    "src": {
     "raw": "Einstein's Revolution",
@@ -2129,7 +2129,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=w4q1fG1vh5I",
    "t": {
     "en": "The Atomic Bomb",
-    "ar": "\u0627\u0644\u0625\u0646\u062a\u0631\u0646\u062a"
+    "ar": "\u0627\u0644\u0642\u0646\u0628\u0644\u0629 \u0627\u0644\u0630\u0631\u064a\u0629"
    },
    "src": {
     "raw": "The Atomic Bomb",
@@ -2145,7 +2145,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=gQGWqA22s5s",
    "t": {
     "en": "Biomedicine",
-    "ar": "\u0627\u0644\u0628\u064a\u0627\u0646\u0627\u062a"
+    "ar": "\u0627\u0644\u0637\u0628 \u0627\u0644\u062d\u064a\u0648\u064a"
    },
    "src": {
     "raw": "Biomedicine",
@@ -2161,7 +2161,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=aax12eYKd4s",
    "t": {
     "en": "Genetics and The Modern Synthesis",
-    "ar": "\u0627\u0644\u0623\u062e\u0644\u0627\u0642\u064a\u0627\u062a"
+    "ar": "\u0627\u0644\u0648\u0631\u0627\u062b\u0629 \u0648\u0627\u0644\u062a\u0631\u0643\u064a\u0628 \u0627\u0644\u062d\u062f\u064a\u062b"
    },
    "src": {
     "raw": "Genetics and The Modern Synthesis",
@@ -2177,7 +2177,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=3xdmEwTIsd0",
    "t": {
     "en": "The Computer and Turing",
-    "ar": "\u0627\u0644\u0639\u0644\u0645 \u0648\u0627\u0644\u062c\u0645\u0647\u0648\u0631"
+    "ar": "\u0627\u0644\u062d\u0627\u0633\u0648\u0628 \u0648\u062a\u0648\u0631\u064a\u0646\u062c"
    },
    "src": {
     "raw": "The Computer and Turing",
@@ -2193,7 +2193,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=QhULJr-LKbg",
    "t": {
     "en": "Air Travel and The Space Race",
-    "ar": "\u0627\u0644\u062a\u062e\u0635\u0635\u0627\u062a"
+    "ar": "\u0627\u0644\u0637\u064a\u0631\u0627\u0646 \u0648\u0633\u0628\u0627\u0642 \u0627\u0644\u0641\u0636\u0627\u0621"
    },
    "src": {
     "raw": "Air Travel and The Space Race",
@@ -2209,7 +2209,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=KrwtWKPAcRs",
    "t": {
     "en": "Ecology",
-    "ar": "\u0627\u0644\u062c\u0627\u0645\u0639\u0627\u062a"
+    "ar": "\u0639\u0644\u0645 \u0627\u0644\u0628\u064a\u0626\u0629"
    },
    "src": {
     "raw": "Ecology",
@@ -2225,7 +2225,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=b51G5sB2_hM",
    "t": {
     "en": "Controlling the Environment",
-    "ar": "\u0627\u0644\u062a\u0645\u0648\u064a\u0644"
+    "ar": "\u0627\u0644\u062a\u062d\u0643\u0645 \u0641\u064a \u0627\u0644\u0628\u064a\u0626\u0629"
    },
    "src": {
     "raw": "Controlling the Environment",
@@ -2241,7 +2241,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=Qo9gcZ0r8k8",
    "t": {
     "en": "Biotechnology",
-    "ar": "\u0627\u0644\u0633\u064a\u0627\u0633\u0627\u062a"
+    "ar": "\u0627\u0644\u062a\u0642\u0646\u064a\u0629 \u0627\u0644\u062d\u064a\u0648\u064a\u0629"
    },
    "src": {
     "raw": "Biotechnology",
@@ -2257,7 +2257,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=RZvvZslgEWk",
    "t": {
     "en": "Bodies and Dollars",
-    "ar": "\u0627\u0644\u0639\u0644\u0645 \u0627\u0644\u0645\u0641\u062a\u0648\u062d"
+    "ar": "\u0627\u0644\u0623\u062c\u0633\u0627\u062f \u0648\u0627\u0644\u062f\u0648\u0644\u0627\u0631"
    },
    "src": {
     "raw": "Bodies and Dollars",
@@ -2273,7 +2273,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=TUvquCOGs3U",
    "t": {
     "en": "The Century of the Gene",
-    "ar": "\u0627\u0644\u0623\u0632\u0645\u0627\u062a"
+    "ar": "\u0642\u0631\u0646 \u0627\u0644\u062c\u064a\u0646"
    },
    "src": {
     "raw": "The Century of the Gene",
@@ -2289,7 +2289,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=ur9aGqcmq8M",
    "t": {
     "en": "The Internet and Computing",
-    "ar": "\u0627\u0644\u0635\u062d\u0629 \u0627\u0644\u0639\u0627\u0645\u0629"
+    "ar": "\u0627\u0644\u0625\u0646\u062a\u0631\u0646\u062a \u0648\u0627\u0644\u062d\u0648\u0633\u0628\u0629"
    },
    "src": {
     "raw": "The Internet and Computing",
@@ -2305,7 +2305,7 @@ PX.plan = {
    "yt": "https://www.youtube.com/watch?v=JlfFcPYaJIc",
    "t": {
     "en": "Life and Longevity",
-    "ar": "\u0627\u0644\u0623\u0648\u0628\u0626\u0629"
+    "ar": "\u0627\u0644\u062d\u064a\u0627\u0629 \u0648\u0637\u0648\u0644 \u0627\u0644\u0639\u0645\u0631"
    },
    "src": {
     "raw": "Life and Longevity",
