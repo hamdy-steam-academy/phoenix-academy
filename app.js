@@ -250,7 +250,7 @@
         default: h='<section class="card hero"><div class="kicker">404</div><h1 class="title">\u0627\u0644\u0635\u0641\u062d\u0629 \u0645\u0634 \u0645\u0648\u062c\u0648\u062f\u0629<span class="ar">\u0627\u0644\u0631\u0627\u0628\u0637 \u062f\u0647 \u0645\u0634 \u062c\u0632\u0621 \u0645\u0646 \u0627\u0644\u0645\u0646\u0635\u0629</span></h1><p class="muted">\u064a\u0645\u0643\u0646 \u0627\u0644\u0644\u064a\u0646\u0643 \u0642\u062f\u064a\u0645 \u0623\u0648 \u0641\u064a\u0647 \u063a\u0644\u0637\u0629 \u0643\u062a\u0627\u0628\u0629.</p><a class="btn primary" href="#/">\u0627\u0631\u062c\u0639 \u0644\u0644\u0635\u0641\u062d\u0629 \u0627\u0644\u0631\u0626\u064a\u0633\u064a\u0629</a></section>';
       }
     }catch(e){ h='<div class="card">\u062d\u0635\u0644 \u062e\u0637\u0623 \u0641\u064a \u0627\u0644\u0639\u0631\u0636: '+esc(e.message)+'</div>'; }
-    el('app').innerHTML=h; chrome(); setTitle(parts);
+    var ap=el('app'); ap.className='p-'+((parts[0])||'home'); ap.innerHTML=h; chrome(); setTitle(parts);
     if(P.afterRender) P.afterRender(parts);
     window.scrollTo(0,0);
   }
