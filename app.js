@@ -302,7 +302,7 @@
       var html=orig(id);
       if(P.pdfmap && P.pdfmap[id]){
         html=html.replace(/<button class="btn" onclick="window.print\(\)">[\s\S]*?\u0645\u0644\u062e\u0635 PDF<\/button>/,
-          '<a class="btn" href="'+P.pdfmap[id]+'" download>'+P.ico('dl')+' \u062a\u062d\u0645\u064a\u0644 \u0645\u0644\u062e\u0635 PDF</a>');
+          '<a class="btn" href="pdf/'+P.pdfmap[id]+'" download>'+P.ico('dl')+' \u062a\u062d\u0645\u064a\u0644 \u0645\u0644\u062e\u0635 PDF</a>');
       }
       return html;
     };
