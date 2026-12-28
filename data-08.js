@@ -1,4 +1,45 @@
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['l06'] = {
+  id:'l06', n:6, mins:12,
+  t:{ en:'Decimals: Notation and Operations', ar:'\u0627\u0644\u0623\u0639\u062f\u0627\u062f \u0627\u0644\u0639\u0634\u0631\u064a\u0629: \u0627\u0644\u0643\u062a\u0627\u0628\u0629 \u0648\u0627\u0644\u0639\u0645\u0644\u064a\u0627\u062a' },
+  yt:'https://www.youtube.com/watch?v=jC4SWFag6Qw',
+  s:{
+    en:[
+      { h:'Decimals are fractions in disguise', p:'0.7 means 7/10, and 0.75 means 75/100 = 3/4. The digits after the point count tenths, hundredths, thousandths, so the number of decimal places tells you the denominator: tenths, hundredths, thousandths.' },
+      { h:'Adding and subtracting', p:'Line up the decimal points, then add or subtract as usual: 3.4 + 12.75 becomes 3.40 + 12.75 = 16.15. Lining up the points lines up the place values, which is the only thing that matters.' },
+      { h:'Multiplying', p:'Multiply ignoring the points, then put back as many decimal places as the two numbers had together. 0.3 \u00d7 0.4: 3 \u00d7 4 = 12, and there are two decimal places, so 0.12 \u2014 which makes sense, since a third of 0.4 is about 0.12.' },
+      { h:'Multiplying and dividing by powers of ten', p:'Multiplying by 10 moves the point one place right, by 100 two places, and dividing moves it left. So 4.5 \u00f7 100 = 0.045. This is why decimals are the natural language of measurement and money.' }
+    ],
+    ar:[
+      { h:'\u0627\u0644\u0639\u0634\u0631\u064a \u0643\u0633\u0631 \u0645\u062a\u062e\u0641\u064a', p:'\u0660\u066b\u0667 \u0645\u0639\u0646\u0627\u0647\u0627 \u0667/\u0661\u0660\u060c \u0648\u0660\u066b\u0667\u0665 \u0645\u0639\u0646\u0627\u0647\u0627 \u0667\u0665/\u0661\u0660\u0660 = \u0663/\u0664. \u0627\u0644\u0623\u0631\u0642\u0627\u0645 \u0628\u0639\u062f \u0627\u0644\u0639\u0644\u0627\u0645\u0629 \u0628\u062a\u0639\u062f \u0627\u0644\u0623\u0639\u0634\u0627\u0631 \u0648\u0627\u0644\u0623\u062c\u0632\u0627\u0621 \u0645\u0646 \u0645\u0627\u0626\u0629 \u0648\u0627\u0644\u0623\u062c\u0632\u0627\u0621 \u0645\u0646 \u0623\u0644\u0641\u060c \u0641\u0639\u062f\u062f \u0627\u0644\u0645\u0646\u0627\u0632\u0644 \u0627\u0644\u0639\u0634\u0631\u064a\u0629 \u0628\u064a\u0642\u0648\u0644\u0643 \u0627\u0644\u0645\u0642\u0627\u0645.' },
+      { h:'\u0627\u0644\u062c\u0645\u0639 \u0648\u0627\u0644\u0637\u0631\u062d', p:'\u0631\u062a\u0651\u0628 \u0627\u0644\u0639\u0644\u0627\u0645\u0627\u062a \u0627\u0644\u0639\u0634\u0631\u064a\u0629 \u062a\u062d\u062a \u0628\u0639\u0636\u0647\u0627 \u0648\u0628\u0639\u062f\u064a\u0646 \u0627\u062c\u0645\u0639 \u0623\u0648 \u0627\u0637\u0631\u062d \u0639\u0627\u062f\u064a: \u0663\u066b\u0664 + \u0661\u0662\u066b\u0667\u0665 \u062a\u0628\u0642\u0649 \u0663\u066b\u0664\u0660 + \u0661\u0662\u066b\u0667\u0665 = \u0661\u0666\u066b\u0661\u0665. \u062a\u0631\u062a\u064a\u0628 \u0627\u0644\u0639\u0644\u0627\u0645\u0629 \u0628\u064a\u0631\u062a\u0651\u0628 \u0627\u0644\u0642\u064a\u0645 \u0627\u0644\u0645\u0643\u0627\u0646\u064a\u0629\u060c \u0648\u062f\u064a \u0627\u0644\u062d\u0627\u062c\u0629 \u0627\u0644\u0648\u062d\u064a\u062f\u0629 \u0627\u0644\u0645\u0647\u0645\u0629.' },
+      { h:'\u0627\u0644\u0636\u0631\u0628', p:'\u0627\u0636\u0631\u0628 \u0645\u0646 \u063a\u064a\u0631 \u0645\u0627 \u062a\u0628\u0635 \u0644\u0644\u0639\u0644\u0627\u0645\u0627\u062a\u060c \u0648\u0628\u0639\u062f\u064a\u0646 \u062d\u0637 \u0639\u062f\u062f \u0627\u0644\u0645\u0646\u0627\u0632\u0644 \u0627\u0644\u0639\u0634\u0631\u064a\u0629 \u0627\u0644\u0644\u064a \u0643\u0627\u0646 \u0641\u064a \u0627\u0644\u0639\u062f\u062f\u064a\u0646 \u0645\u0639 \u0628\u0639\u0636. \u0660\u066b\u0663 \u00d7 \u0660\u066b\u0664: \u0663 \u00d7 \u0664 = \u0661\u0662\u060c \u0648\u0641\u064a\u0647 \u0645\u0646\u0632\u0644\u062a\u064a\u0646 \u0639\u0634\u0631\u064a\u062a\u064a\u0646\u060c \u0641\u064a\u0628\u0642\u0649 \u0660\u066b\u0661\u0662 \u2014 \u0648\u062f\u0647 \u0645\u0646\u0637\u0642\u064a \u0644\u0623\u0646 \u0660\u066b\u0663 \u0645\u0646 \u0660\u066b\u0664 \u062d\u0627\u062c\u0629 \u0635\u063a\u064a\u0631\u0629.' },
+      { h:'\u0627\u0644\u0636\u0631\u0628 \u0648\u0627\u0644\u0642\u0633\u0645\u0629 \u0639\u0644\u0649 \u0642\u0648\u0649 \u0627\u0644\u0639\u0634\u0631\u0629', p:'\u0627\u0644\u0636\u0631\u0628 \u0641\u064a \u0661\u0660 \u0628\u064a\u062d\u0631\u0651\u0643 \u0627\u0644\u0639\u0644\u0627\u0645\u0629 \u062e\u0627\u0646\u0629 \u064a\u0645\u064a\u0646\u060c \u0648\u0641\u064a \u0661\u0660\u0660 \u062e\u0627\u0646\u062a\u064a\u0646\u060c \u0648\u0627\u0644\u0642\u0633\u0645\u0629 \u0628\u062a\u062d\u0631\u0643\u0647\u0627 \u0634\u0645\u0627\u0644. \u0641\u0640 \u0664\u066b\u0665 \u00f7 \u0661\u0660\u0660 = \u0660\u066b\u0660\u0664\u0665. \u0648\u0639\u0634\u0627\u0646 \u0643\u062f\u0647 \u0627\u0644\u0639\u0634\u0631\u064a \u0647\u0648 \u0644\u063a\u0629 \u0627\u0644\u0642\u064a\u0627\u0633 \u0648\u0627\u0644\u0641\u0644\u0648\u0633.' }
+    ]
+  },
+  defs:[
+    { t:'Decimal point', en:'The mark separating whole units from fractions of a unit.', ar:'\u0627\u0644\u0639\u0644\u0627\u0645\u0629 \u0627\u0644\u0644\u064a \u062a\u0641\u0635\u0644 \u0627\u0644\u0648\u062d\u062f\u0627\u062a \u0639\u0646 \u0623\u062c\u0632\u0627\u0626\u0647\u0627.' },
+    { t:'Tenths / hundredths / thousandths', en:'The first three places after the point.', ar:'\u0623\u0648\u0644 \u062b\u0644\u0627\u062b \u0645\u0646\u0627\u0632\u0644 \u0628\u0639\u062f \u0627\u0644\u0639\u0644\u0627\u0645\u0629.' },
+    { t:'Place alignment', en:'Writing numbers so decimal points sit under each other before adding.', ar:'\u062a\u0631\u062a\u064a\u0628 \u0627\u0644\u0639\u0644\u0627\u0645\u0627\u062a \u062a\u062d\u062a \u0628\u0639\u0636\u0647\u0627 \u0642\u0628\u0644 \u0627\u0644\u062c\u0645\u0639.' },
+    { t:'Decimal places', en:'How many digits follow the point; they decide the denominator.', ar:'\u0639\u062f\u062f \u0627\u0644\u0623\u0631\u0642\u0627\u0645 \u0628\u0639\u062f \u0627\u0644\u0639\u0644\u0627\u0645\u0629\u060c \u0648\u0647\u064a \u0627\u0644\u0644\u064a \u062a\u062d\u062f\u062f \u0627\u0644\u0645\u0642\u0627\u0645.' },
+    { t:'Powers of ten', en:'10, 100, 1000 \u2014 each one moves the decimal point one place.', ar:'\u0643\u0644 \u0648\u0627\u062d\u062f\u0629 \u062a\u062d\u0631\u0651\u0643 \u0627\u0644\u0639\u0644\u0627\u0645\u0629 \u062e\u0627\u0646\u0629.' }
+  ],
+  eqs:[
+    { f:'0.75 = 75/100 = 3/4', note:{ en:'Two decimal places means hundredths.', ar:'\u0645\u0646\u0632\u0644\u062a\u0627\u0646 \u0639\u0634\u0631\u064a\u062a\u0627\u0646 \u064a\u0639\u0646\u064a \u0623\u062c\u0632\u0627\u0621 \u0645\u0646 \u0645\u0627\u0626\u0629.' } },
+    { f:'3.40 + 12.75 = 16.15', note:{ en:'Line up the points, then add.', ar:'\u0631\u062a\u0651\u0628 \u0627\u0644\u0639\u0644\u0627\u0645\u0627\u062a \u062b\u0645 \u0627\u062c\u0645\u0639.' } },
+    { f:'0.3 \u00d7 0.4 = 0.12', note:{ en:'1 + 1 = 2 decimal places in the answer.', ar:'\u0645\u0646\u0632\u0644\u0629 + \u0645\u0646\u0632\u0644\u0629 = \u0645\u0646\u0632\u0644\u062a\u0627\u0646 \u0641\u064a \u0627\u0644\u0646\u0627\u062a\u062c.' } },
+    { f:'4.5 \u00f7 100 = 0.045', note:{ en:'Dividing by 100 moves the point two places left.', ar:'\u0627\u0644\u0642\u0633\u0645\u0629 \u0639\u0644\u0649 \u0661\u0660\u0660 \u062a\u062d\u0631\u0651\u0643 \u0627\u0644\u0639\u0644\u0627\u0645\u0629 \u062e\u0627\u0646\u062a\u064a\u0646 \u0634\u0645\u0627\u0644.' } }
+  ],
+  pr:[
+    { q:'What is 2.5 + 0.75?', o:['3.25','3.00','2.80','3.5'], a:0, x:'2.50 + 0.75 = 3.25.' },
+    { q:'What is 0.6 \u00d7 0.5?', o:['0.3','3.0','0.03','0.11'], a:0, x:'6 \u00d7 5 = 30, and there are two decimal places, so 0.30 = 0.3.' },
+    { q:'What is 7.2 \u00f7 10?', o:['0.72','72','0.072','7.02'], a:0, x:'Dividing by 10 moves the point one place left: 0.72.' },
+    { q:'Which is larger: 0.7 or 0.68?', o:['0.7','0.68','Equal','Cannot tell'], a:0, x:'Compare tenths: 7 tenths beats 6 tenths. Writing 0.70 makes it obvious.' },
+    { q:'A pen costs 2.35 and a notebook 4.8. What is the total?', o:['7.15','6.15','7.05','7.25'], a:0, x:'2.35 + 4.80 = 7.15.' }
+  ]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
 PX.lectures['l07'] = {
   id:'l07', n:7, mins:11,
   t:{ en:'Working With Percentages', ar:'\u0627\u0644\u062a\u0639\u0627\u0645\u0644 \u0645\u0639 \u0627\u0644\u0646\u0633\u0628 \u0627\u0644\u0645\u0626\u0648\u064a\u0629' },
@@ -77,45 +118,5 @@ PX.lectures['l08'] = {
     { q:'Write 0.45 as a percentage.', o:['4.5%','45%','0.45%','450%'], a:1, x:'Multiply by 100: 45%.' },
     { q:'Which is largest?', o:['0.7','2/3','65%','3/5'], a:0, x:'0.7 = 70%, 2/3 \u2248 66.7%, 65% = 0.65, 3/5 = 60%. The largest is 0.7.' },
     { q:'Write 12.5% as a fraction in simplest form.', o:['1/8','1/4','5/8','12/5'], a:0, x:'12.5% = 0.125 = 125/1000 = 1/8.' }
-  ]
-};
-
-window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
-PX.lectures['l09'] = {
-  id:'l09', n:9, mins:11,
-  t:{ en:'Addition and Subtraction of Large Numbers', ar:'\u062c\u0645\u0639 \u0648\u0637\u0631\u062d \u0627\u0644\u0623\u0639\u062f\u0627\u062f \u0627\u0644\u0643\u0628\u064a\u0631\u0629' },
-  yt:'https://www.youtube.com/watch?v=YFyOsvnr9ig',
-  s:{
-    en:[
-      { h:'The column method', p:'Write the numbers one under the other so the ones digits line up, then work from right to left. Working right to left matters because a carry always moves one column to the left.' },
-      { h:'Carrying through several columns', p:'Add the ones column first. If the total is ten or more, write the ones digit and add one to the next column. The carry can cascade: 999 + 1 makes the ones column 10 (write 0, carry 1), the tens column 10 (write 0, carry 1), the hundreds column 10 (write 0, carry 1) giving 1000.' },
-      { h:'Borrowing across zeros', p:'In 1000 \u2212 246 you cannot borrow from a zero, so you borrow from the thousands: 1000 becomes 9 hundreds, 9 tens and 10 ones. Then 10 \u2212 6 = 4, 9 \u2212 4 = 5, 9 \u2212 2 = 7, giving 754.' },
-      { h:'Checking with estimation and with addition', p:'Estimate first: 1000 \u2212 246 is about 1000 \u2212 250 = 750, and 754 is close. Then check exactly by adding the answer back: 754 + 246 = 1000. Two checks cost ten seconds and catch most errors.' }
-    ],
-    ar:[
-      { h:'\u0637\u0631\u064a\u0642\u0629 \u0627\u0644\u0639\u0645\u0648\u062f', p:'\u0627\u0643\u062a\u0628 \u0627\u0644\u0623\u0639\u062f\u0627\u062f \u062a\u062d\u062a \u0628\u0639\u0636\u0647\u0627 \u0628\u062d\u064a\u062b \u0623\u0631\u0642\u0627\u0645 \u0627\u0644\u0622\u062d\u0627\u062f \u062a\u062a\u062d\u0627\u0630\u0649\u060c \u0648\u0627\u0628\u062f\u0623 \u0645\u0646 \u0627\u0644\u064a\u0645\u064a\u0646 \u0644\u0644\u0634\u0645\u0627\u0644. \u0627\u0644\u062a\u0631\u062a\u064a\u0628 \u0645\u0647\u0645 \u0644\u0623\u0646 \u0627\u0644\u062d\u0645\u0644 \u0628\u064a\u062a\u062d\u0631\u0643 \u062f\u0627\u064a\u0645\u064b\u0627 \u062e\u0627\u0646\u0629 \u0644\u0644\u0634\u0645\u0627\u0644.' },
-      { h:'\u0627\u0644\u062a\u0631\u062d\u064a\u0644 \u0639\u0628\u0631 \u0639\u062f\u0629 \u062e\u0627\u0646\u0627\u062a', p:'\u0627\u062c\u0645\u0639 \u062e\u0627\u0646\u0629 \u0627\u0644\u0622\u062d\u0627\u062f \u0627\u0644\u0623\u0648\u0644. \u0644\u0648 \u0627\u0644\u0646\u0627\u062a\u062c \u0661\u0660 \u0623\u0648 \u0623\u0643\u062a\u0631\u060c \u0627\u0643\u062a\u0628 \u062e\u0627\u0646\u0629 \u0627\u0644\u0622\u062d\u0627\u062f \u0648\u0632\u0648\u0651\u062f \u0661 \u0639\u0644\u0649 \u0627\u0644\u062e\u0627\u0646\u0629 \u0627\u0644\u0644\u064a \u0628\u0639\u062f\u0647\u0627. \u0648\u0627\u0644\u062a\u0631\u062d\u064a\u0644 \u0645\u0645\u0643\u0646 \u064a\u062a\u0633\u0644\u0633\u0644: \u0669\u0669\u0669 + \u0661 \u0628\u062a\u062f\u064a \u0627\u0644\u0622\u062d\u0627\u062f \u0661\u0660 (\u0627\u0643\u062a\u0628 \u0660 \u0648\u0627\u0631\u062d\u0651\u0644 \u0661)\u060c \u0648\u0627\u0644\u0639\u0634\u0631\u0627\u062a \u0661\u0660 (\u0627\u0643\u062a\u0628 \u0660 \u0648\u0627\u0631\u062d\u0651\u0644 \u0661)\u060c \u0648\u0627\u0644\u0645\u0626\u0627\u062a \u0661\u0660 (\u0627\u0643\u062a\u0628 \u0660 \u0648\u0627\u0631\u062d\u0651\u0644 \u0661) \u0648\u0627\u0644\u0646\u0627\u062a\u062c \u0661\u0660\u0660\u0660.' },
-      { h:'\u0627\u0644\u0627\u0633\u062a\u0644\u0627\u0641 \u0639\u0628\u0631 \u0627\u0644\u0623\u0635\u0641\u0627\u0631', p:'\u0641\u064a \u0661\u0660\u0660\u0660 \u2212 \u0662\u0664\u0666 \u0645\u0634 \u0647\u062a\u0642\u062f\u0631 \u062a\u0633\u062a\u0644\u0641 \u0645\u0646 \u0635\u0641\u0631\u060c \u0641\u0628\u062a\u0633\u062a\u0644\u0641 \u0645\u0646 \u0627\u0644\u0622\u0644\u0627\u0641: \u0661\u0660\u0660\u0660 \u062a\u0628\u0642\u0649 \u0669 \u0645\u0626\u0627\u062a \u0648\u0669 \u0639\u0634\u0631\u0627\u062a \u0648\u0661\u0660 \u0622\u062d\u0627\u062f. \u0628\u0639\u062f\u0647\u0627 \u0661\u0660 \u2212 \u0666 = \u0664\u060c \u0648\u0669 \u2212 \u0664 = \u0665\u060c \u0648\u0669 \u2212 \u0662 = \u0667\u060c \u0648\u0627\u0644\u0646\u0627\u062a\u062c \u0667\u0665\u0664.' },
-      { h:'\u0627\u0644\u062a\u062d\u0642\u0642 \u0628\u0627\u0644\u062a\u0642\u062f\u064a\u0631 \u0648\u0628\u0627\u0644\u062c\u0645\u0639', p:'\u0642\u062f\u0651\u0631 \u0627\u0644\u0623\u0648\u0644: \u0661\u0660\u0660\u0660 \u2212 \u0662\u0664\u0666 \u062d\u0648\u0627\u0644\u064a \u0661\u0660\u0660\u0660 \u2212 \u0662\u0665\u0660 = \u0667\u0665\u0660\u060c \u0648\u0667\u0665\u0664 \u0642\u0631\u064a\u0628. \u0648\u0628\u0639\u062f\u064a\u0646 \u062a\u062d\u0642\u0642 \u0628\u0627\u0644\u062c\u0645\u0639: \u0667\u0665\u0664 + \u0662\u0664\u0666 = \u0661\u0660\u0660\u0660. \u0627\u0644\u062a\u062d\u0642\u0642\u064a\u0646 \u062f\u0648\u0644 \u0661\u0660 \u062b\u0648\u0627\u0646\u064a \u0648\u0628\u064a\u0645\u0633\u0643\u0648\u0627 \u0623\u063a\u0644\u0628 \u0627\u0644\u0623\u062e\u0637\u0627\u0621.' }
-    ]
-  },
-  defs:[
-    { t:'Column addition', en:'Adding digit by digit with the place values aligned.', ar:'\u0627\u0644\u062c\u0645\u0639 \u0631\u0642\u0645\u064b\u0627 \u0631\u0642\u0645\u064b\u0627 \u0645\u0639 \u0645\u062d\u0627\u0630\u0627\u0629 \u0627\u0644\u062e\u0627\u0646\u0627\u062a.' },
-    { t:'Carry', en:'The ten moved to the next column when a column totals ten or more.', ar:'\u0627\u0644\u0639\u0634\u0631\u0629 \u0627\u0644\u0645\u0631\u062d\u0651\u0644\u0629 \u0644\u0644\u062e\u0627\u0646\u0629 \u0627\u0644\u062a\u0627\u0644\u064a\u0629.' },
-    { t:'Borrow', en:'Taking one from the next column, sometimes through zeros.', ar:'\u0623\u062e\u0630 \u0648\u0627\u062d\u062f \u0645\u0646 \u0627\u0644\u062e\u0627\u0646\u0629 \u0627\u0644\u0645\u062c\u0627\u0648\u0631\u0629\u060c \u0648\u0623\u062d\u064a\u0627\u0646\u064b\u0627 \u0639\u0628\u0631 \u0623\u0635\u0641\u0627\u0631.' },
-    { t:'Regrouping', en:'Another name for carrying and borrowing: rewriting a group of ten as ten ones, or the reverse.', ar:'\u0625\u0639\u0627\u062f\u0629 \u062a\u062c\u0645\u064a\u0639: \u0639\u0634\u0631\u0629 \u0645\u0643\u0627\u0646 \u0639\u0634\u0631 \u0648\u062d\u062f\u0627\u062a \u0623\u0648 \u0627\u0644\u0639\u0643\u0633.' },
-    { t:'Check', en:'Confirming an answer by estimating or by reversing the operation.', ar:'\u062a\u0623\u0643\u064a\u062f \u0627\u0644\u0625\u062c\u0627\u0628\u0629 \u0628\u0627\u0644\u062a\u0642\u062f\u064a\u0631 \u0623\u0648 \u0628\u0639\u0643\u0633 \u0627\u0644\u0639\u0645\u0644\u064a\u0629.' }
-  ],
-  eqs:[
-    { f:'999 + 1 = 1000', note:{ en:'The carry cascades through three columns.', ar:'\u0627\u0644\u062a\u0631\u062d\u064a\u0644 \u0628\u064a\u062a\u0633\u0644\u0633\u0644 \u0639\u0628\u0631 \u062a\u0644\u0627\u062a \u062e\u0627\u0646\u0627\u062a.' } },
-    { f:'1000 \u2212 246 = 754', note:{ en:'Borrow through the zeros, then check 754 + 246 = 1000.', ar:'\u0627\u0633\u062a\u0644\u0641 \u0639\u0628\u0631 \u0627\u0644\u0623\u0635\u0641\u0627\u0631 \u062b\u0645 \u062a\u062d\u0642\u0642 \u0628\u0627\u0644\u062c\u0645\u0639.' } },
-    { f:'4,582,307 + 3,918,762 = 8,501,069', note:{ en:'Large numbers use exactly the same method.', ar:'\u0627\u0644\u0623\u0639\u062f\u0627\u062f \u0627\u0644\u0643\u0628\u064a\u0631\u0629 \u0628\u0646\u0641\u0633 \u0627\u0644\u0637\u0631\u064a\u0642\u0629 \u0628\u0627\u0644\u0638\u0628\u0637.' } }
-  ],
-  pr:[
-    { q:'What is 9,876 + 5,432?', o:['15,308','15,208','14,308','15,408'], a:0, x:'6+2=8; 7+3=10 write 0 carry 1; 8+4+1=13 write 3 carry 1; 9+5+1=15, giving 15,308.' },
-    { q:'What is 5,000 \u2212 2,736?', o:['2,264','2,364','3,264','2,164'], a:0, x:'Borrowing through the zeros: 5000 \u2212 2736 = 2264. Check 2264 + 2736 = 5000.' },
-    { q:'What is 1,000,000 \u2212 1?', o:['999,999','999,000','1,000,001','999,990'], a:0, x:'Borrowing cascades through every column, giving 999,999.' },
-    { q:'A warehouse has 12,450 boxes and receives 8,975 more. How many now?', o:['21,425','20,425','21,325','22,425'], a:0, x:'12,450 + 8,975 = 21,425.' },
-    { q:'Why is estimating before adding useful?', o:['It gives the exact answer','It catches answers that are wildly wrong','It replaces the calculation','It makes numbers smaller'], a:1, x:'An estimate brackets the answer, so a result far outside it signals a mistake.' }
   ]
 };
