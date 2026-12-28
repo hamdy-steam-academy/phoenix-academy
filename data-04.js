@@ -58,7 +58,7 @@ Object.assign(PX.try, {
          today:{ en:'Explain one demonstration from this track to someone at home in two minutes.', ar:'\u0627\u0634\u0631\u062d \u062a\u062c\u0631\u0628\u0629 \u0648\u0627\u062d\u062f\u0629 \u0645\u0646 \u0627\u0644\u0645\u0633\u0627\u0631 \u0644\u062d\u062f \u0641\u064a \u0627\u0644\u0628\u064a\u062a \u0641\u064a \u062f\u0642\u064a\u0642\u062a\u064a\u0646.' } }
 });
 
-/* Real photographs used on the site. Every entry carries author + licence + source. */
+/* Real photographs used on the site. Author, licence and source for every image. */
 window.PX = window.PX || {};
 PX.imgcredits = {
   sunflower:{ author:"Macdon", license:"CC0 1.0", source:"https://commons.wikimedia.org/wiki/File:%27ProCut_Plum%27_sunflower_IMG_4911.jpg", title:"Sunflower, Fibonacci spirals in the seed head", w:1200, h:1200 },
@@ -70,7 +70,8 @@ PX.imgcredits = {
   chem:{ author:"Horia Varlan (Flickr)", license:"CC BY 2.0", source:"https://live.staticflickr.com/2777/4273968004_4a7b1490c0_b.jpg", title:"Test tubes and glassware in a chemistry lab", w:683, h:1024 },
   bio:{ author:"nimrlondon (Flickr)", license:"CC BY 2.0", source:"https://live.staticflickr.com/456/18705201343_c6c42b4482_b.jpg", title:"Histology slide under the microscope", w:975, h:1023 },
   gsci:{ author:"quinet (Flickr)", license:"CC BY 2.0", source:"https://live.staticflickr.com/4693/39127140021_ef69a2368b_b.jpg", title:"Antique scientific instrument", w:1024, h:683 },
-  ai:{ author:"BotheredByBees (Flickr)", license:"CC BY 2.0", source:"https://live.staticflickr.com/2411/2389301860_8f9e7cb9e0_b.jpg", title:"Circuit board", w:1024, h:768 }
+  ai:{ author:"BotheredByBees (Flickr)", license:"CC BY 2.0", source:"https://live.staticflickr.com/2411/2389301860_8f9e7cb9e0_b.jpg", title:"Circuit board", w:1024, h:768 },
+  flame:{ author:"Elisabeth Kac (Wikimedia Commons)", license:"CC BY 4.0", source:"https://commons.wikimedia.org/wiki/File:Blue_Flame.jpg", title:"Bunsen burner flame", w:1200, h:974 }
 };
 PX.imgs = {
   l01: {
