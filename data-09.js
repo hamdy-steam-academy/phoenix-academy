@@ -1,4 +1,120 @@
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['sh03'] = {
+  id:'sh03', n:'S3', mins:11, yt:'https://www.youtube.com/watch?v=Y9y3Xb5ocp8',
+  t:{ en:"Midas' Magic", ar:'\u0633\u062d\u0631 \u0645\u064a\u062f\u0627\u0633: \u062a\u062d\u0648\u064a\u0644 \u0627\u0644\u0639\u0645\u0644\u0629' },
+  warn:{ en:'Demonstration only. It uses hot alkali and a zinc source. Both are corrosive: eye protection, gloves and ventilation are required, and it must not be repeated at home.',
+         ar:'\u0645\u0634\u0627\u0647\u062f\u0629 \u0641\u0642\u0637. \u0627\u0644\u062a\u062c\u0631\u0628\u0629 \u0641\u064a\u0647\u0627 \u0642\u0644\u0648\u064a \u0633\u0627\u062e\u0646 \u0648\u0645\u0635\u062f\u0631 \u0632\u0646\u0643\u060c \u0648\u0627\u0644\u0627\u062a\u0646\u064a\u0646 \u0643\u0627\u0648\u064a\u064a\u0646: \u0644\u0627\u0632\u0645 \u0648\u0627\u0642\u064a \u0639\u064a\u0646 \u0648\u0642\u0641\u0627\u0632\u0627\u062a \u0648\u062a\u0647\u0648\u064a\u0629\u060c \u0648\u0645\u0645\u0646\u0648\u0639 \u062a\u0643\u0631\u0627\u0631\u0647\u0627 \u0641\u064a \u0627\u0644\u0628\u064a\u062a.' },
+  s:{ en:[
+    { h:'What you see', p:'A copper coin turns silver, then gold, without any gold being used.' },
+    { h:'Why it works', p:'The coin is boiled in a solution that deposits a thin layer of zinc on its surface: the coin looks silver. Heating it then lets the zinc and copper diffuse into each other at the surface, forming brass, which is yellow. The colour change is an alloy, not a new element.' },
+    { h:'The chemistry to take away', p:'Colour in metals comes from their electron structure, and changing the mixture changes that structure. Alloying is the oldest materials technology there is: bronze and brass are copper with a second metal added.' }
+  ], ar:[
+    { h:'\u0627\u0644\u0644\u064a \u0628\u062a\u0634\u0648\u0641\u0647', p:'\u0639\u0645\u0644\u0629 \u0646\u062d\u0627\u0633\u064a\u0629 \u0628\u062a\u062a\u062d\u0648\u0644 \u0644\u0641\u0636\u064a\u0629 \u0648\u0628\u0639\u062f\u064a\u0646 \u0644\u0630\u0647\u0628\u064a\u0629\u060c \u0645\u0646 \u063a\u064a\u0631 \u0623\u064a \u0630\u0647\u0628.' },
+    { h:'\u0644\u064a\u0647 \u0628\u064a\u0634\u062a\u063a\u0644', p:'\u0627\u0644\u0639\u0645\u0644\u0629 \u0628\u062a\u062a\u063a\u0644\u064a \u0641\u064a \u0645\u062d\u0644\u0648\u0644 \u0628\u064a\u062a\u0631\u0633\u0651\u0628 \u0637\u0628\u0642\u0629 \u0631\u0642\u064a\u0642\u0629 \u0645\u0646 \u0627\u0644\u0632\u0646\u0643 \u0639\u0644\u0649 \u0633\u0637\u062d\u0647\u0627\u060c \u0641\u062a\u0628\u0627\u0646 \u0641\u0636\u064a\u0629. \u0628\u0639\u062f \u0643\u062f\u0647 \u0627\u0644\u062a\u0633\u062e\u064a\u0646 \u0628\u064a\u062e\u0644\u064a \u0627\u0644\u0632\u0646\u0643 \u0648\u0627\u0644\u0646\u062d\u0627\u0633 \u064a\u062a\u062f\u0627\u062e\u0644\u0648\u0627 \u0639\u0644\u0649 \u0627\u0644\u0633\u0637\u062d \u0648\u064a\u0643\u0648\u0651\u0646\u0648\u0627 \u0646\u062d\u0627\u0633 \u0623\u0635\u0641\u0631 (\u0628\u0631\u0627\u0633)\u060c \u0648\u0644\u0648\u0646\u0647 \u062f\u0647\u0628\u064a. \u062a\u063a\u064a\u0651\u0631 \u0627\u0644\u0644\u0648\u0646 \u0633\u0628\u064a\u0643\u0629\u060c \u0645\u0634 \u0639\u0646\u0635\u0631 \u062c\u062f\u064a\u062f.' },
+    { h:'\u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0621 \u0627\u0644\u0644\u064a \u062a\u0627\u062e\u062f\u0647\u0627 \u0645\u0639\u0627\u0643', p:'\u0644\u0648\u0646 \u0627\u0644\u0645\u0639\u0627\u062f\u0646 \u062c\u0627\u064a \u0645\u0646 \u062a\u0631\u0643\u064a\u0628 \u0625\u0644\u0643\u062a\u0631\u0648\u0646\u0627\u062a\u0647\u0627\u060c \u0648\u062a\u063a\u064a\u064a\u0631 \u0627\u0644\u062e\u0644\u064a\u0637 \u0628\u064a\u063a\u064a\u0651\u0631 \u0627\u0644\u062a\u0631\u0643\u064a\u0628 \u062f\u0647. \u0627\u0644\u0633\u0628\u0627\u0626\u0643 \u0623\u0642\u062f\u0645 \u062a\u0642\u0646\u064a\u0629 \u0645\u0648\u0627\u062f: \u0627\u0644\u0628\u0631\u0648\u0646\u0632 \u0648\u0627\u0644\u0646\u062d\u0627\u0633 \u0627\u0644\u0623\u0635\u0641\u0631 \u0647\u0645\u0627 \u0646\u062d\u0627\u0633 \u0645\u0636\u0627\u0641 \u0644\u0647 \u0645\u0639\u062f\u0646 \u062a\u0627\u0646\u064a.' }
+  ]},
+  defs:[
+    { t:'Alloy', ar:'\u0633\u0628\u064a\u0643\u0629', en:'A mixture of a metal with one or more other elements, made to change its properties.' },
+    { t:'Brass', ar:'\u0646\u062d\u0627\u0633 \u0623\u0635\u0641\u0631', en:'An alloy of copper and zinc; its colour depends on the zinc fraction.' },
+    { t:'Electroplating', ar:'\u0637\u0644\u0627\u0621 \u0643\u0647\u0631\u0628\u0627\u0626\u064a', en:'Depositing a thin metal layer on a surface using an electric current.' },
+    { t:'Diffusion', ar:'\u0627\u0646\u062a\u0634\u0627\u0631', en:'The slow mixing of atoms inside a solid when it is heated.' }
+  ],
+  eqs:[{ f:'Zn(s) + 4 OH- -> [Zn(OH)4]2- + 2 e-   (zinc dissolves in hot alkali)', note:{ en:'The dissolved zinc is what later plates onto the coin.', ar:'\u0627\u0644\u0632\u0646\u0643 \u0627\u0644\u0645\u0630\u0627\u0628 \u0647\u0648 \u0627\u0644\u0644\u064a \u0628\u064a\u062a\u0631\u0633\u0651\u0628 \u0628\u0639\u062f\u0647\u0627 \u0639\u0644\u0649 \u0627\u0644\u0639\u0645\u0644\u0629.' } }],
+  pr:[
+    { q:'Where does the gold colour come from?', o:['A thin layer of gold','Brass formed at the surface','Paint','Oxidation of copper only'], a:1, x:'Zinc diffuses into copper and forms brass, which looks gold.' },
+    { q:'The first step makes the coin look:', o:['Silver','Black','Green','Gold'], a:0, x:'A thin zinc layer is silver-grey.' },
+    { q:'The demonstration is best described as:', o:['Transmutation of elements','Formation of an alloy','A precipitation only','A combustion'], a:1, x:'No element changes; the surface becomes an alloy of copper and zinc.' }
+  ]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['sh04'] = {
+  id:'sh04', n:'S4', mins:12, yt:'https://www.youtube.com/watch?v=PY-R-7tkjSc',
+  t:{ en:'Mirror Mirror', ar:'\u0645\u0631\u0622\u0629 \u0645\u0631\u0622\u0629: \u0627\u0644\u0641\u0636\u0629 \u0639\u0644\u0649 \u0627\u0644\u0632\u062c\u0627\u062c' },
+  warn:{ en:'Demonstration only. The silvering solution contains ammonia and silver salts; mixing it with strong alkali can form a contact explosive. It is a laboratory procedure with trained supervision only.',
+         ar:'\u0645\u0634\u0627\u0647\u062f\u0629 \u0641\u0642\u0637. \u0645\u062d\u0644\u0648\u0644 \u0627\u0644\u0641\u0636\u0629 \u0641\u064a\u0647 \u0623\u0645\u0648\u0646\u064a\u0627 \u0648\u0623\u0645\u0644\u0627\u062d \u0641\u0636\u0629\u061b \u062e\u0644\u0637\u0647 \u0628\u0642\u0644\u0648\u064a \u0642\u0648\u064a \u0645\u0645\u0643\u0646 \u064a\u0643\u0648\u0651\u0646 \u0645\u0627\u062f\u0629 \u0645\u062a\u0641\u062c\u0631\u0629 \u0628\u0627\u0644\u0627\u062d\u062a\u0643\u0627\u0643. \u062f\u064a \u062e\u0637\u0648\u0629 \u0645\u0639\u0645\u0644\u064a\u0629 \u062a\u062d\u062a \u0625\u0634\u0631\u0627\u0641 \u0645\u062f\u0631\u064e\u0651\u0628 \u0628\u0633.' },
+  s:{ en:[
+    { h:'What you see', p:'A clear solution in a clean glass vessel slowly coats the inside with a bright silver mirror.' },
+    { h:'Why it works', p:'A soluble silver complex is reduced by a mild reducing agent, and silver metal forms. Silver atoms prefer to deposit on the glass surface rather than staying in solution, so the layer grows there and reflects light like a mirror.' },
+    { h:'The chemistry to take away', p:'This is a redox reaction: the aldehyde is oxidised, the silver ion is reduced from +1 to 0. The same reaction is the old test for aldehydes, and the reason good mirrors were once made by chemistry, not by polishing metal.' }
+  ], ar:[
+    { h:'\u0627\u0644\u0644\u064a \u0628\u062a\u0634\u0648\u0641\u0647', p:'\u0645\u062d\u0644\u0648\u0644 \u0634\u0641\u0627\u0641 \u062f\u0627\u062e\u0644 \u0625\u0646\u0627\u0621 \u0632\u062c\u0627\u062c\u064a \u0646\u0636\u064a\u0641 \u0628\u064a\u063a\u0637\u064a \u0627\u0644\u0633\u0637\u062d \u0627\u0644\u062f\u0627\u062e\u0644\u064a \u0628\u0627\u0644\u062a\u062f\u0631\u064a\u062c \u0628\u0637\u0628\u0642\u0629 \u0641\u0636\u0629 \u0644\u0627\u0645\u0639\u0629 \u0632\u064a \u0627\u0644\u0645\u0631\u0622\u0629.' },
+    { h:'\u0644\u064a\u0647 \u0628\u064a\u0634\u062a\u063a\u0644', p:'\u0645\u0631\u0643\u0651\u0628 \u0641\u0636\u0629 \u0642\u0627\u0628\u0644 \u0644\u0644\u0630\u0648\u0628\u0627\u0646 \u0628\u064a\u062e\u062a\u0632\u0644 \u0628\u0648\u0627\u0633\u0637\u0629 \u0639\u0627\u0645\u0644 \u0627\u062e\u062a\u0632\u0627\u0644 \u062e\u0641\u064a\u0641\u060c \u0648\u0627\u0644\u0641\u0636\u0629 \u0627\u0644\u0645\u0639\u062f\u0646\u064a\u0629 \u0628\u062a\u062a\u0643\u0648\u0651\u0646. \u0630\u0631\u0627\u062a \u0627\u0644\u0641\u0636\u0629 \u0628\u062a\u0641\u0636\u0651\u0644 \u062a\u062a\u0631\u0633\u0651\u0628 \u0639\u0644\u0649 \u0633\u0637\u062d \u0627\u0644\u0632\u062c\u0627\u062c \u0628\u062f\u0644 \u0645\u0627 \u062a\u0641\u0636\u0644 \u0641\u064a \u0627\u0644\u0645\u062d\u0644\u0648\u0644\u060c \u0641\u0627\u0644\u0637\u0628\u0642\u0629 \u0628\u062a\u0643\u0628\u0631 \u0647\u0646\u0627\u0643 \u0648\u0628\u062a\u0639\u0643\u0633 \u0627\u0644\u0636\u0648\u0621 \u0632\u064a \u0627\u0644\u0645\u0631\u0622\u0629.' },
+    { h:'\u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0621 \u0627\u0644\u0644\u064a \u062a\u0627\u062e\u062f\u0647\u0627 \u0645\u0639\u0627\u0643', p:'\u062f\u0647 \u062a\u0641\u0627\u0639\u0644 \u0623\u0643\u0633\u062f\u0629 \u0648\u0627\u062e\u062a\u0632\u0627\u0644: \u0627\u0644\u0623\u0644\u062f\u0647\u064a\u062f \u0628\u064a\u062a\u0623\u0643\u0633\u062f\u060c \u0648\u0623\u064a\u0648\u0646 \u0627\u0644\u0641\u0636\u0629 \u0628\u064a\u062a\u062e\u062a\u0632\u0644 \u0645\u0646 +\u0661 \u0625\u0644\u0649 \u0635\u0641\u0631. \u0646\u0641\u0633 \u0627\u0644\u062a\u0641\u0627\u0639\u0644 \u0643\u0627\u0646 \u0627\u062e\u062a\u0628\u0627\u0631 \u0627\u0644\u0623\u0644\u062f\u0647\u064a\u062f\u0627\u062a\u060c \u0648\u0647\u0648 \u0633\u0628\u0628 \u0625\u0646 \u0627\u0644\u0645\u0631\u0627\u064a\u0627 \u0627\u0644\u0643\u0648\u064a\u0633\u0629 \u0632\u0645\u0627\u0646 \u0643\u0627\u0646\u062a \u0628\u062a\u062a\u0635\u0646\u0639 \u0628\u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0621 \u0645\u0634 \u0628\u062a\u0644\u0645\u064a\u0639 \u0645\u0639\u062f\u0646.' }
+  ]},
+  defs:[
+    { t:'Reduction', ar:'\u0627\u062e\u062a\u0632\u0627\u0644', en:'Gain of electrons; here silver +1 becomes silver metal.' },
+    { t:'Aldehyde', ar:'\u0623\u0644\u062f\u0647\u064a\u062f', en:'A compound that is easily oxidised and can reduce silver ions.' },
+    { t:'Complex ion', ar:'\u0623\u064a\u0648\u0646 \u0645\u0639\u0642\u0651\u062f', en:'A metal ion surrounded by molecules or ions, such as the silver ammonia complex.' },
+    { t:'Mirror reaction', ar:'\u062a\u0641\u0627\u0639\u0644 \u0627\u0644\u0645\u0631\u0622\u0629', en:'Deposition of a thin metal film on glass from solution.' }
+  ],
+  eqs:[{ f:'2 Ag+ + RCHO + H2O -> 2 Ag(s) + RCOOH + 2 H+', note:{ en:'Silver ions are reduced to metal while the aldehyde is oxidised.', ar:'\u0623\u064a\u0648\u0646\u0627\u062a \u0627\u0644\u0641\u0636\u0629 \u0628\u062a\u062a\u062e\u062a\u0632\u0644 \u0644\u0645\u0639\u062f\u0646 \u0628\u064a\u0646\u0645\u0627 \u0627\u0644\u0623\u0644\u062f\u0647\u064a\u062f \u0628\u064a\u062a\u0623\u0643\u0633\u062f.' } }],
+  pr:[
+    { q:'What happens to the silver ion in this reaction?', o:['It is oxidised','It is reduced to metal','It evaporates','It becomes an acid'], a:1, x:'Ag+ gains an electron and becomes Ag(0), the mirror.' },
+    { q:'The glass must be very clean because:', o:['Dirt adds silver','Dust gives nucleation points that spoil the film','Glass absorbs water','Ammonia needs dirt'], a:1, x:'Particles cause uneven deposition, so the mirror looks patchy.' },
+    { q:'This reaction is a classic test for:', o:['Ketones','Aldehydes','Alkenes','Alcohols'], a:1, x:'Aldehydes reduce silver ions; ketones do not, which is how the two are told apart.' }
+  ]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['sh05'] = {
+  id:'sh05', n:'S5', mins:11, yt:'https://www.youtube.com/watch?v=nAhIrh9vM4A',
+  t:{ en:'Colorful Indicators', ar:'\u0627\u0644\u0643\u0648\u0627\u0634\u0641 \u0627\u0644\u0645\u0644\u0648\u0651\u0646\u0629' },
+  warn:{ en:'Demonstration only. Strong acids and bases are corrosive. Any repeat needs goggles, gloves and supervision.',
+         ar:'\u0645\u0634\u0627\u0647\u062f\u0629 \u0641\u0642\u0637. \u0627\u0644\u0623\u062d\u0645\u0627\u0636 \u0648\u0627\u0644\u0642\u0648\u0627\u0639\u062f \u0627\u0644\u0642\u0648\u064a\u0629 \u0643\u0627\u0648\u064a\u0629. \u0623\u064a \u062a\u0643\u0631\u0627\u0631 \u0645\u062d\u062a\u0627\u062c \u0648\u0627\u0642\u064a \u0639\u064a\u0646 \u0648\u0642\u0641\u0627\u0632\u0627\u062a \u0648\u0625\u0634\u0631\u0627\u0641.' },
+  s:{ en:[
+    { h:'What you see', p:'One colourless liquid changes colour as it is poured between vessels, and the colours run through a whole range.' },
+    { h:'Why it works', p:'An indicator is a weak acid whose two forms have different colours. Add acid and the equilibrium shifts to one form; add base and it shifts to the other. The colour is a visible readout of the pH, not a chemical change in the liquid itself.' },
+    { h:'The chemistry to take away', p:'Le Chatelier principle in one glass. The same logic runs pH meters, blood buffers and the colour of hydrangeas, which change with soil acidity.' }
+  ], ar:[
+    { h:'\u0627\u0644\u0644\u064a \u0628\u062a\u0634\u0648\u0641\u0647', p:'\u0633\u0627\u0626\u0644 \u0639\u062f\u064a\u0645 \u0627\u0644\u0644\u0648\u0646 \u0628\u064a\u062a\u063a\u064a\u0651\u0631 \u0644\u0648\u0646\u0647 \u0648\u0647\u0648 \u0628\u064a\u062a\u0646\u0642\u0644 \u0628\u064a\u0646 \u0623\u0648\u0627\u0646\u064a\u060c \u0648\u0627\u0644\u0623\u0644\u0648\u0627\u0646 \u0628\u062a\u0644\u0641 \u0645\u062f\u0649 \u0643\u0627\u0645\u0644.' },
+    { h:'\u0644\u064a\u0647 \u0628\u064a\u0634\u062a\u063a\u0644', p:'\u0627\u0644\u0643\u0627\u0634\u0641 \u062d\u0645\u0636 \u0636\u0639\u064a\u0641\u060c \u0648\u0634\u0643\u0644\u0647 \u0627\u0644\u0645\u0624\u064a\u0646 \u0648\u0634\u0643\u0644\u0647 \u063a\u064a\u0631 \u0627\u0644\u0645\u0624\u064a\u0646 \u0644\u0648\u0646\u0647\u0645 \u0645\u062e\u062a\u0644\u0641. \u0636\u064a\u0641 \u062d\u0645\u0636 \u0641\u0627\u0644\u0627\u062a\u0632\u0627\u0646 \u0628\u064a\u062a\u0632\u062d \u0646\u0627\u062d\u064a\u0629 \u0634\u0643\u0644\u060c \u0648\u0636\u064a\u0641 \u0642\u0627\u0639\u062f\u0629 \u0641\u0628\u064a\u062a\u0632\u062d \u0644\u0644\u062a\u0627\u0646\u064a. \u0627\u0644\u0644\u0648\u0646 \u0642\u0631\u0627\u0621\u0629 \u0645\u0631\u0626\u064a\u0629 \u0644\u0644\u0623\u0633 \u0627\u0644\u0647\u064a\u062f\u0631\u0648\u062c\u064a\u0646\u064a\u060c \u0645\u0634 \u062a\u063a\u064a\u0651\u0631 \u0643\u064a\u0645\u064a\u0627\u0626\u064a \u0641\u064a \u0627\u0644\u0633\u0627\u0626\u0644 \u0646\u0641\u0633\u0647.' },
+    { h:'\u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0621 \u0627\u0644\u0644\u064a \u062a\u0627\u062e\u062f\u0647\u0627 \u0645\u0639\u0627\u0643', p:'\u0645\u0628\u062f\u0623 \u0644\u0648\u0634\u0627\u062a\u0644\u064a\u064a\u0647 \u0641\u064a \u0643\u0648\u0628\u0627\u064a\u0629. \u0646\u0641\u0633 \u0627\u0644\u0645\u0646\u0637\u0642 \u0628\u064a\u0634\u063a\u0651\u0644 \u0623\u062c\u0647\u0632\u0629 \u0642\u064a\u0627\u0633 pH \u0648\u0645\u0646\u0638\u0645\u0627\u062a \u0627\u0644\u062f\u0645\u060c \u0648\u0644\u0648\u0646 \u0632\u0647\u0631\u0629 \u0627\u0644\u0647\u064a\u062f\u0631\u0627\u0646\u062c\u064a\u0627 \u0627\u0644\u0644\u064a \u0644\u0648\u0646\u0647\u0627 \u0628\u064a\u062a\u063a\u064a\u0631 \u0645\u0639 \u062d\u0645\u0648\u0636\u0629 \u0627\u0644\u062a\u0631\u0628\u0629.' }
+  ]},
+  defs:[
+    { t:'Indicator', ar:'\u0643\u0627\u0634\u0641', en:'A weak acid or base whose colour differs between its two forms.' },
+    { t:'pH', ar:'\u0627\u0644\u0623\u0633 \u0627\u0644\u0647\u064a\u062f\u0631\u0648\u062c\u064a\u0646\u064a', en:'A scale of acidity: pH = -log[H+].' },
+    { t:'Equilibrium shift', ar:'\u0625\u0632\u0627\u062d\u0629 \u0627\u0644\u0627\u062a\u0632\u0627\u0646', en:'The movement of a reversible reaction when a condition changes.' },
+    { t:'Buffer', ar:'\u0645\u0646\u0638\u0651\u0645', en:'A solution that resists pH change when acid or base is added.' }
+  ],
+  eqs:[{ f:'HIn <=> H+ + In-      (colour A)  (colour B)', note:{ en:'Acid shifts the equilibrium left, base shifts it right.', ar:'\u0627\u0644\u062d\u0645\u0636 \u0628\u064a\u0632\u062d \u0627\u0644\u0627\u062a\u0632\u0627\u0646 \u0634\u0645\u0627\u0644\u060c \u0648\u0627\u0644\u0642\u0627\u0639\u062f\u0629 \u0628\u062a\u0632\u062d\u0647 \u064a\u0645\u064a\u0646.' } }],
+  pr:[
+    { q:'Adding acid to an indicator solution mostly:', o:['Creates new atoms','Shifts an equilibrium between two coloured forms','Removes water','Raises the pH'], a:1, x:'The same indicator molecules switch form, so the colour changes.' },
+    { q:'pH = 3 is:', o:['Basic','Neutral','Acidic','Impossible'], a:2, x:'Below 7 is acidic; pH 3 means [H+] = 10^-3 mol/L.' },
+    { q:'Why does a buffer matter in blood?', o:['It adds oxygen','It keeps pH nearly constant','It makes blood red','It removes salt'], a:1, x:'Enzymes work in a narrow pH window, so buffers hold it steady.' }
+  ]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['sh06'] = {
+  id:'sh06', n:'S6', mins:12, yt:'https://www.youtube.com/watch?v=qSKhcFEpHcE',
+  t:{ en:'Anatomy of a Glowstick', ar:'\u062a\u0634\u0631\u064a\u062d \u0627\u0644\u0639\u0635\u0627 \u0627\u0644\u0645\u0636\u064a\u0626\u0629' },
+  warn:{ en:'Demonstration only. The chemicals inside a glowstick are irritants and must never be opened, tasted or poured out.',
+         ar:'\u0645\u0634\u0627\u0647\u062f\u0629 \u0641\u0642\u0637. \u0627\u0644\u0643\u064a\u0645\u0627\u0648\u064a\u0627\u062a \u062c\u0648\u0647 \u0627\u0644\u0639\u0635\u0627 \u0627\u0644\u0645\u0636\u064a\u0626\u0629 \u0645\u0647\u064a\u0651\u062c\u0629\u060c \u0648\u0645\u0645\u0646\u0648\u0639 \u0641\u062a\u062d\u0647\u0627 \u0623\u0648 \u062a\u0630\u0648\u0642\u0647\u0627 \u0623\u0648 \u0633\u0643\u0628\u0647\u0627.' },
+  s:{ en:[
+    { h:'What you see', p:'Bending a plastic stick breaks an inner tube; the liquid mixes with a second solution and the stick glows cold.' },
+    { h:'Why it works', p:'The reaction produces a product in an excited electronic state. When the molecule relaxes, it releases the energy as light instead of heat: chemiluminescence. Almost no heat is produced, which is why a glowstick stays cool.' },
+    { h:'The chemistry to take away', p:'Light from a chemical reaction does not need a filament or a flame. Fireflies use the same trick with a different molecule, and the same principle lights emergency markers and some lab assays.' }
+  ], ar:[
+    { h:'\u0627\u0644\u0644\u064a \u0628\u062a\u0634\u0648\u0641\u0647', p:'\u0644\u0648\u064a \u0627\u0644\u0639\u0635\u0627\u064a\u0629 \u0627\u0644\u0628\u0644\u0627\u0633\u062a\u064a\u0643 \u0628\u064a\u0643\u0633\u0631 \u0623\u0646\u0628\u0648\u0628\u0629 \u062f\u0627\u062e\u0644\u064a\u0629\u061b \u0627\u0644\u0633\u0627\u0626\u0644 \u0628\u064a\u062e\u062a\u0644\u0637 \u0628\u0645\u062d\u0644\u0648\u0644 \u062a\u0627\u0646\u064a \u0648\u0627\u0644\u0639\u0635\u0627\u064a\u0629 \u0628\u062a\u0646\u0648\u0651\u0631 \u0645\u0646 \u063a\u064a\u0631 \u062d\u0631\u0627\u0631\u0629.' },
+    { h:'\u0644\u064a\u0647 \u0628\u064a\u0634\u062a\u063a\u0644', p:'\u0627\u0644\u062a\u0641\u0627\u0639\u0644 \u0628\u064a\u0646\u062a\u062c \u062c\u0632\u064a\u0621 \u0641\u064a \u062d\u0627\u0644\u0629 \u0625\u0644\u0643\u062a\u0631\u0648\u0646\u064a\u0629 \u0645\u062b\u0627\u0631\u0629. \u0644\u0645\u0627 \u0627\u0644\u062c\u0632\u064a\u0621 \u064a\u0631\u062c\u0639 \u0644\u062d\u0627\u0644\u062a\u0647 \u0627\u0644\u0623\u0631\u0636\u064a\u0629 \u0628\u064a\u0637\u0644\u0642 \u0627\u0644\u0637\u0627\u0642\u0629 \u0641\u064a \u0635\u0648\u0631\u0629 \u0636\u0648\u0621 \u0645\u0634 \u062d\u0631\u0627\u0631\u0629: \u062f\u0647 \u0627\u0644\u0625\u0636\u0627\u0621\u0629 \u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0626\u064a\u0629. \u0627\u0644\u062d\u0631\u0627\u0631\u0629 \u0627\u0644\u0646\u0627\u062a\u062c\u0629 \u0634\u0628\u0647 \u0645\u0639\u062f\u0648\u0645\u0629\u060c \u0648\u0639\u0634\u0627\u0646 \u0643\u062f\u0647 \u0627\u0644\u0639\u0635\u0627\u064a\u0629 \u0628\u062a\u0641\u0636\u0644 \u0628\u0627\u0631\u062f\u0629.' },
+    { h:'\u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0621 \u0627\u0644\u0644\u064a \u062a\u0627\u062e\u062f\u0647\u0627 \u0645\u0639\u0627\u0643', p:'\u0627\u0644\u0636\u0648\u0621 \u0645\u0646 \u062a\u0641\u0627\u0639\u0644 \u0643\u064a\u0645\u064a\u0627\u0626\u064a \u0645\u0634 \u0645\u062d\u062a\u0627\u062c \u0633\u0644\u0643 \u0648\u0644\u0627 \u0644\u0647\u0628. \u0627\u0644\u064a\u0631\u0627\u0639\u0627\u062a \u0628\u062a\u0633\u062a\u062e\u062f\u0645 \u0646\u0641\u0633 \u0627\u0644\u062d\u064a\u0644\u0629 \u0628\u062c\u0632\u064a\u0621 \u0645\u062e\u062a\u0644\u0641\u060c \u0648\u0646\u0641\u0633 \u0627\u0644\u0645\u0628\u062f\u0623 \u0628\u064a\u0636\u064a\u0621 \u0639\u0644\u0627\u0645\u0627\u062a \u0627\u0644\u0637\u0648\u0627\u0631\u0626 \u0648\u0628\u0639\u0636 \u0627\u062e\u062a\u0628\u0627\u0631\u0627\u062a \u0627\u0644\u0645\u0639\u0645\u0644.' }
+  ]},
+  defs:[
+    { t:'Chemiluminescence', ar:'\u0625\u0636\u0627\u0621\u0629 \u0643\u064a\u0645\u064a\u0627\u0626\u064a\u0629', en:'Light produced by a chemical reaction without significant heat.' },
+    { t:'Excited state', ar:'\u062d\u0627\u0644\u0629 \u0645\u062b\u0627\u0631\u0629', en:'An electron configuration with more energy than the ground state.' },
+    { t:'Photon', ar:'\u0641\u0648\u062a\u0648\u0646', en:'A particle of light; its energy sets the colour.' },
+    { t:'Activation', ar:'\u062a\u0646\u0634\u064a\u0637', en:'Mixing or breaking the inner tube starts the reaction.' }
+  ],
+  eqs:[{ f:'A + B -> P* -> P + photon', note:{ en:'P* is the excited product; the photon energy determines the colour.', ar:'P* \u0647\u0648 \u0627\u0644\u0646\u0627\u062a\u062c \u0627\u0644\u0645\u062b\u0627\u0631\u061b \u0648\u0637\u0627\u0642\u0629 \u0627\u0644\u0641\u0648\u062a\u0648\u0646 \u0628\u062a\u062d\u062f\u062f \u0627\u0644\u0644\u0648\u0646.' } }],
+  pr:[
+    { q:'Why does a glowstick feel cold?', o:['The reaction absorbs heat','Energy leaves as light, not heat','It contains ice','The plastic insulates it'], a:1, x:'Chemiluminescence converts most of the energy into photons.' },
+    { q:'What sets the colour?', o:['The plastic colour','The energy gap of the emitting molecule','The room temperature','The amount of liquid'], a:1, x:'The photon energy equals the gap between excited and ground states.' },
+    { q:'Breaking the inner tube is needed because:', o:['It adds oxygen','It mixes the two reactants','It cools the liquid','It charges a battery'], a:1, x:'The reaction starts only when the two solutions meet.' }
+  ]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
 PX.lectures['sh07'] = {
   id:'sh07', n:'S7', mins:12, yt:'https://www.youtube.com/watch?v=slSy_ZDeWEg',
   t:{ en:'Steaming Gun', ar:'\u0627\u0644\u0645\u0633\u062f\u0633 \u0627\u0644\u0628\u062e\u0627\u0631\u064a' },
@@ -475,6 +591,10 @@ PX.pdfmap = {'b01':'bio-b01.pdf',
 'cm18':'chem-cm18.pdf',
 'cm19':'chem-cm19.pdf',
 'cm20':'chem-cm20.pdf',
+'cm21':'chem-cm21.pdf',
+'cm22':'chem-cm22.pdf',
+'cm23':'chem-cm23.pdf',
+'cm24':'chem-cm24.pdf',
 'l01':'math-01.pdf',
 'l02':'math-02.pdf',
 'l03':'math-03.pdf',
