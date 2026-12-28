@@ -18,7 +18,7 @@
     var done=!!S.done[id], th=(P.think&&P.think[id])||null, tr=(P.try&&P.try[id])||null;
     var h='<a class="backlink" href="#/course">\u2192 \u0627\u0644\u062e\u0637\u0629</a>';
     h+='<section class="card hero">';
-    h+='<div class="kicker">Lecture '+L.n+' \u00b7 Mathematics</div>';
+    h+='<div class="kicker">Lecture '+L.n+' \u00b7 '+esc((P.subjects.filter(function(x){return x.id===u.sub;})[0]||{name:{en:""}}).name.en)+'</div>';
     h+='<h1 class="title ltr">'+esc(L.t.en)+'<span class="ar">'+esc(L.t.ar)+'</span></h1>';
     h+='<div class="meta"><span class="tag">'+L.mins+' \u062f\u0642\u064a\u0642\u0629</span><span class="tag">'+(done?'\u062e\u0644\u0635\u062a\u0647\u0627 \u2713':'\u0644\u0633\u0647')+'</span></div>';
     h+='<a class="btn primary" target="_blank" rel="noopener" href="'+esc(L.yt)+'">'+P.ico('play')+' \u0627\u062d\u0636\u0631 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629 \u0639\u0644\u0649 \u064a\u0648\u062a\u064a\u0648\u0628</a>';
