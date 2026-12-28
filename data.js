@@ -680,3 +680,16 @@ PX.lectures['l10'] = {
     { q:'Which statement is true?', o:['a(b + c) = ab + c','a(b + c) = ab + ac','a + (b × c) = (a + b) × c','a(b + c) = a + b + c'], a:1, x:'The property distributes the multiplication over both terms inside the brackets.' }
   ]
 };
+
+/* ---- pdfmap.js ---- */
+window.PX = window.PX || {};
+PX.pdfmap = {'l01':'math-01.pdf',
+'l02':'math-02.pdf',
+'l03':'math-03.pdf',
+'l04':'math-04.pdf',
+'l05':'math-05.pdf',
+'l06':'math-06.pdf',
+'l07':'math-07.pdf',
+'l08':'math-08.pdf',
+'l09':'math-09.pdf',
+'l10':'math-10.pdf'};
