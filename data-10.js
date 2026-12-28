@@ -55,9 +55,9 @@ PX.lectures['l17'] = {
     { t:"Denominator", ar:"\u0627\u0644\u0645\u0642\u0627\u0645", en:"The bottom number of a fraction; it names the size of the parts." }],
   eqs:[{ f:"LCM(a, b) = 2^max \u00b7 3^max \u00b7 5^max ...", note:{ ar:"\u062e\u062f \u0623\u0643\u0628\u0631 \u0623\u0633 \u0644\u0643\u0644 \u0639\u0627\u0645\u0644 \u0623\u0648\u0644 \u0638\u0647\u0631 \u0641\u064a \u0623\u064a \u0645\u0646 \u0627\u0644\u0639\u062f\u062f\u064a\u0646." } },
     { f:"LCM(a, b) \u00d7 GCF(a, b) = a \u00d7 b", note:{ ar:"\u0639\u0644\u0627\u0642\u0629 \u062f\u0627\u064a\u0645\u0629 \u0628\u064a\u0646 \u0627\u0644\u0645\u0636\u0627\u0639\u0641 \u0627\u0644\u0645\u0634\u062a\u0631\u0643 \u0627\u0644\u0623\u0635\u063a\u0631 \u0648\u0627\u0644\u0639\u0627\u0645\u0644 \u0627\u0644\u0645\u0634\u062a\u0631\u0643 \u0627\u0644\u0623\u0643\u0628\u0631." } }],
-  pr:[{ q:"Find the LCM of 6 and 8.", o:["24", "48", "12", "16"] },
-    { q:"Two bells ring every 9 and every 12 minutes. They ring together now. After how many minutes do they ring together again?", o:["36", "21", "48", "108"] },
-    { q:"Find the LCM of 10 and 15.", o:["30", "150", "5", "60"] }]
+  pr:[{ q:"Find the LCM of 6 and 8.", o:["48", "12", "24", "16"], a:2, x:"24 is the first number in both the 6 and the 8 times tables." },
+    { q:"Two bells ring every 9 and every 12 minutes. They ring together now. After how many minutes do they ring together again?", o:["21", "36", "48", "108"], a:1, x:"The LCM of 9 and 12 is 36, so the bells meet again after 36 minutes." },
+    { q:"Find the LCM of 10 and 15.", o:["150", "5", "60", "30"], a:3, x:"10 = 2\u00b75 and 15 = 3\u00b75, so the LCM is 2\u00b73\u00b75 = 30." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -79,9 +79,9 @@ PX.lectures['l18'] = {
     { t:"Prime number", ar:"\u0639\u062f\u062f \u0623\u0648\u0644\u064a", en:"A whole number greater than 1 whose only factors are 1 and itself." }],
   eqs:[{ f:"GCF(a, b) = 2^min \u00b7 3^min \u00b7 5^min ...", note:{ ar:"\u062e\u062f \u0623\u0635\u063a\u0631 \u0623\u0633 \u0644\u0643\u0644 \u0639\u0627\u0645\u0644 \u0623\u0648\u0644 \u0645\u0634\u062a\u0631\u0643." } },
     { f:"a/b = (a \u00f7 GCF)/(b \u00f7 GCF)", note:{ ar:"\u0628\u0642\u0633\u0645\u0629 \u0627\u0644\u0628\u0633\u0637 \u0648\u0627\u0644\u0645\u0642\u0627\u0645 \u0639\u0644\u0649 \u0627\u0644\u0639\u0627\u0645\u0644 \u0627\u0644\u0645\u0634\u062a\u0631\u0643 \u0627\u0644\u0623\u0643\u0628\u0631 \u062a\u0637\u0644\u0639 \u0623\u0628\u0633\u0637 \u0635\u0648\u0631\u0629." } }],
-  pr:[{ q:"Find the GCF of 18 and 24.", o:["6", "3", "12", "2"] },
-    { q:"Simplify 42/56 completely.", o:["3/4", "6/8", "21/28", "7/8"] },
-    { q:"36 pencils and 48 erasers are split into identical packs with nothing left over. What is the largest number of packs?", o:["12", "6", "24", "48"] }]
+  pr:[{ q:"Find the GCF of 18 and 24.", o:["6", "3", "12", "2"], a:0, x:"18 = 2\u00b73\u00b2 and 24 = 2\u00b3\u00b73, so the shared part is 2\u00b73 = 6." },
+    { q:"Simplify 42/56 completely.", o:["3/4", "6/8", "21/28", "7/8"], a:0, x:"Dividing both parts by 14 gives 3/4." },
+    { q:"36 pencils and 48 erasers are split into identical packs with nothing left over. What is the largest number of packs?", o:["12", "6", "24", "48"], a:0, x:"12 is the GCF of 36 and 48, so 12 identical packs is the maximum." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -103,9 +103,9 @@ PX.lectures['l19'] = {
     { t:"Improper fraction", ar:"\u0643\u0633\u0631 \u063a\u064a\u0631 \u062d\u0642\u064a\u0642\u064a", en:"A fraction whose numerator is larger than or equal to its denominator." }],
   eqs:[{ f:"a/c + b/c = (a + b)/c", note:{ ar:"\u0646\u0641\u0633 \u0627\u0644\u0645\u0642\u0627\u0645: \u0627\u062c\u0645\u0639 \u0627\u0644\u0628\u0633\u0637 \u0641\u0642\u0637." } },
     { f:"a/b + c/d = (a\u00b7d + c\u00b7b)/(b\u00b7d)", note:{ ar:"\u0645\u0642\u0627\u0645\u0627\u062a \u0645\u062e\u062a\u0644\u0641\u0629: \u0648\u062d\u0651\u062f \u0627\u0644\u0645\u0642\u0627\u0645\u0627\u062a \u062b\u0645 \u0627\u062c\u0645\u0639." } }],
-  pr:[{ q:"1/5 + 3/5 = ?", o:["4/5", "4/10", "2/5", "3/25"] },
-    { q:"2/3 \u2212 1/4 = ?", o:["5/12", "1/1", "1/12", "8/3"] },
-    { q:"3\u00bd + 2\u00bc = ?", o:["5\u00be", "5\u00bd", "6\u00bc", "5\u2153"] }]
+  pr:[{ q:"1/5 + 3/5 = ?", o:["4/10", "2/5", "4/5", "3/25"], a:2, x:"The denominators match, so add the numerators: 4/5." },
+    { q:"2/3 \u2212 1/4 = ?", o:["5/12", "1/1", "1/12", "8/3"], a:0, x:"Use 12 as the common denominator: 8/12 \u2212 3/12 = 5/12." },
+    { q:"3\u00bd + 2\u00bc = ?", o:["5\u00bd", "5\u00be", "6\u00bc", "5\u2153"], a:1, x:"7/2 + 9/4 = 14/4 + 9/4 = 23/4 = 5\u00be." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -127,7 +127,7 @@ PX.lectures['l20'] = {
     { t:"Quotient", ar:"\u0646\u0627\u062a\u062c \u0627\u0644\u0642\u0633\u0645\u0629", en:"The result of a division." }],
   eqs:[{ f:"a/b \u00d7 c/d = (a\u00b7c)/(b\u00b7d)", note:{ ar:"\u0627\u0636\u0631\u0628 \u0627\u0644\u0628\u0633\u0637 \u0641\u064a \u0627\u0644\u0628\u0633\u0637 \u0648\u0627\u0644\u0645\u0642\u0627\u0645 \u0641\u064a \u0627\u0644\u0645\u0642\u0627\u0645." } },
     { f:"a/b \u00f7 c/d = a/b \u00d7 d/c", note:{ ar:"\u0627\u0642\u0644\u0628 \u0627\u0644\u0643\u0633\u0631 \u0627\u0644\u062b\u0627\u0646\u064a \u0648\u0627\u0636\u0631\u0628." } }],
-  pr:[{ q:"2/5 \u00d7 3/7 = ?", o:["6/35", "5/12", "6/12", "10/21"] },
-    { q:"3/8 \u00f7 3/4 = ?", o:["1/2", "9/32", "4/8", "2"] },
-    { q:"A recipe needs 2/3 cup of oil per cake. How much oil for 3/4 of a batch?", o:["1/2 cup", "5/7 cup", "8/9 cup", "6/7 cup"] }]
+  pr:[{ q:"2/5 \u00d7 3/7 = ?", o:["6/35", "5/12", "6/12", "10/21"], a:0, x:"Multiply straight across: 2\u00b73 over 5\u00b77 = 6/35." },
+    { q:"3/8 \u00f7 3/4 = ?", o:["1/2", "9/32", "4/8", "2"], a:0, x:"3/8 \u00f7 3/4 = 3/8 \u00d7 4/3 = 12/24 = 1/2." },
+    { q:"A recipe needs 2/3 cup of oil per cake. How much oil for 3/4 of a batch?", o:["5/7 cup", "8/9 cup", "6/7 cup", "1/2 cup"], a:3, x:"2/3 \u00d7 3/4 = 6/12 = 1/2 cup." }]
 };
