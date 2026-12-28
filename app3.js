@@ -4,11 +4,20 @@
   var P=window.PX, S=P.S, esc=P.esc;
   var live=null, timerH=null;
 
-  function pool(scope){
-    return P.bank.filter(function(q){
-      if(scope==='midterm') return q.id[0]==='m';
-      return true;
+  function bankPool(){
+    var out=[], b2=P.bank2||{};
+    Object.keys(b2).forEach(function(lec){
+      (b2[lec]||[]).forEach(function(q,i){
+        if(q.t!=='mcq' || !q.o || !q.o.length) return;
+        out.push({ id:lec+'-'+i, lec:lec, q:q.q, o:q.o, a:q.a, x:q.x, lv:q.lv, m:q.m });
+      });
     });
+    return out;
+  }
+  function pool(scope){
+    var base=bankPool();
+    if(!base.length) base=(P.bank||[]);
+    return base.filter(function(q){ return !!q.o && q.o.length>1; });
   }
   function completed(){ return Object.keys(S.done||{}); }
   function shuf(a){ a=a.slice(); for(var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var t=a[i]; a[i]=a[j]; a[j]=t; } return a; }
@@ -16,9 +25,9 @@
 
   var EXAMS={
     midterm:{ id:'midterm', n:20, mins:20, title:{ar:'\u0627\u0645\u062a\u062d\u0627\u0646 \u0627\u0644\u0641\u062a\u0631\u0629 (\u0646\u0635 \u0627\u0644\u062a\u0631\u0645)',en:'Midterm exam'},
-      desc:{ar:'\u0662\u0660 \u0633\u0624\u0627\u0644 \u0627\u062e\u062a\u064a\u0627\u0631 \u0645\u0646 \u0645\u062a\u0639\u062f\u062f \u0645\u0646 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0627\u062a \u0627\u0644\u0644\u064a \u062e\u0644\u0635\u062a\u0647\u0627. \u0627\u0644\u0645\u0624\u0642\u062a \u0662\u0660 \u062f\u0642\u064a\u0642\u0629. \u0627\u0644\u062a\u0635\u062d\u064a\u062d \u0641\u0648\u0631\u064a \u0648\u0645\u0631\u0627\u062c\u0639\u0629 \u0627\u0644\u0623\u062e\u0637\u0627\u0621 \u0628\u0639\u062f \u0627\u0644\u062a\u0633\u0644\u064a\u0645.',en:'20 MCQs from the lectures you completed. 20-minute timer.'} },
+      desc:{ar:'\u0623\u0633\u0626\u0644\u0629 \u0627\u062e\u062a\u064a\u0627\u0631 \u0645\u0646 \u0645\u062a\u0639\u062f\u062f \u0645\u0646 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0627\u062a \u0627\u0644\u0644\u064a \u062e\u0644\u0635\u062a\u0647\u0627. \u0627\u0644\u0623\u0639\u062f\u0627\u062f \u0648\u0627\u0644\u0645\u062f\u0629 \u062a\u062d\u062a \u0628\u062a\u062a\u0628\u0639 \u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0645\u062a\u0627\u062d\u0629 \u0641\u0639\u0644\u064b\u0627.',en:'MCQs drawn from the lectures you completed. The counts below follow the questions actually available.'} },
     final:{ id:'final', n:30, mins:40, title:{ar:'\u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646 \u0627\u0644\u0646\u0647\u0627\u0626\u064a',en:'Final exam'},
-      desc:{ar:'\u0663\u0660 \u0633\u0624\u0627\u0644 \u0645\u0646 \u0643\u0644 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0627\u062a \u0627\u0644\u0644\u064a \u062e\u0644\u0635\u062a\u0647\u0627. \u0627\u0644\u0645\u0624\u0642\u062a \u0664\u0660 \u062f\u0642\u064a\u0642\u0629. \u0627\u0644\u062a\u0635\u062d\u064a\u062d \u0641\u0648\u0631\u064a \u0648\u0645\u0631\u0627\u062c\u0639\u0629 \u0627\u0644\u0623\u062e\u0637\u0627\u0621.',en:'30 MCQs from every completed lecture. 40-minute timer.'} }
+      desc:{ar:'\u0623\u0633\u0626\u0644\u0629 \u0645\u0646 \u0643\u0644 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0627\u062a \u0627\u0644\u0644\u064a \u062e\u0644\u0635\u062a\u0647\u0627. \u0627\u0644\u0623\u0639\u062f\u0627\u062f \u0648\u0627\u0644\u0645\u062f\u0629 \u062a\u062d\u062a \u0628\u062a\u062a\u0628\u0639 \u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0645\u062a\u0627\u062d\u0629 \u0641\u0639\u0644\u064b\u0627.',en:'Questions from every completed lecture. The counts below follow the questions actually available.'} }
   };
 
   P.viewExams=function(){
