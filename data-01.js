@@ -1,4 +1,4 @@
-/* Phoenix Academy \u2014 platform data. Generated file: clean titles + src metadata (raw title, series, episode). */
+/* Phoenix Academy \u2014 platform data (generated). */
 window.PX = window.PX || {};
 PX.subjects = [
  {
@@ -51,6 +51,22 @@ PX.subjects = [
   "srcNote": {
    "ar": "\u0627\u0644\u0645\u0635\u0627\u062f\u0631: CrashCourse Chemistry (\u0664\u0666 \u062d\u0644\u0642\u0629) \u0644\u0644\u0645\u0633\u062a\u0648\u0649 \u0627\u0644\u0623\u0648\u0644. \u0628\u0639\u062f\u0647\u0627 \u0645\u0633\u0627\u0631 \u0645\u062a\u0642\u062f\u0645: \u0627\u0644\u0645\u0635\u062f\u0631 \u0627\u0644\u0623\u0635\u0644\u064a MIT OpenCourseWare \u2014 5.111 \u0645\u0628\u0627\u062f\u0626 \u0639\u0644\u0645 \u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0621 (\u062e\u0631\u064a\u0641 \u0662\u0660\u0660\u0668)\u060c \u0648\u0627\u0644\u062a\u0631\u062c\u0645\u0629 \u0627\u0644\u0639\u0631\u0628\u064a\u0629 \u0645\u0646\u0634\u0648\u0631\u0629 \u0639\u0644\u0649 \u064a\u0648\u062a\u064a\u0648\u0628 \u0639\u0644\u0649 \u0642\u0646\u0627\u0629 \u0637\u0631\u0641 \u062b\u0627\u0644\u062b (Shamsuna Al Arabia) \u0648\u0644\u064a\u0633\u062a \u0642\u0646\u0627\u0629 MIT \u0627\u0644\u0631\u0633\u0645\u064a\u0629. \u0631\u062e\u0635\u0629 MIT OCW \u0647\u064a CC BY-NC-SA: \u0627\u0633\u062a\u062e\u062f\u0627\u0645 \u063a\u064a\u0631 \u062a\u062c\u0627\u0631\u064a \u0645\u0639 \u0630\u0643\u0631 \u0627\u0644\u0645\u0635\u062f\u0631. \u0648\u062a\u062c\u0627\u0631\u0628 \u0634\u0627\u062e\u0627\u0634\u064a\u0631\u064a (Chemistry Behind the Magic) \u062c\u0646\u0628 \u0627\u0644\u0645\u0633\u0627\u0631 \u0627\u0644\u0645\u062a\u0642\u062f\u0645.",
    "en": "Sources: CrashCourse Chemistry (46 episodes) for the first level. Then an advanced track: original source MIT OpenCourseWare \u2014 5.111 Principles of Chemical Science (Fall 2008); the Arabic translation is published on YouTube by a third-party channel (Shamsuna Al Arabia), not by MIT. MIT OCW material is licensed CC BY-NC-SA: non-commercial use with attribution. Shakhashiri experiments sit alongside the advanced track."
+  }
+ },
+ {
+  "id": "lab",
+  "name": {
+   "en": "Chemistry Lab",
+   "ar": "\u0643\u064a\u0645\u064a\u0627\u0621 \u0639\u0645\u0644\u064a\u0629"
+  },
+  "glyph": "\u2697",
+  "desc": {
+   "en": "Thirteen classic MIT demonstrations, each with the chemistry explained and the safety rules stated.",
+   "ar": "\u062a\u0644\u062a\u0627\u0634\u0631 \u062a\u062c\u0631\u0628\u0629 \u0643\u0644\u0627\u0633\u064a\u0643\u064a\u0629 \u0645\u0646 MIT\u060c \u0648\u0643\u0644 \u0648\u0627\u062d\u062f\u0629 \u0628\u0634\u0631\u062d \u0643\u064a\u0645\u064a\u0627\u0621\u0647\u0627 \u0648\u0642\u0648\u0627\u0639\u062f \u0633\u0644\u0627\u0645\u062a\u0647\u0627."
+  },
+  "srcNote": {
+   "ar": "\u0627\u0644\u0645\u0635\u062f\u0631: MIT OpenCourseWare \u2014 Chemistry Behind the Magic (\u0633\u0644\u0633\u0644\u0629 \u062a\u062c\u0627\u0631\u0628 \u0644\u0644\u0645\u0639\u0627\u0645\u0644 \u0627\u0644\u0645\u062f\u0631\u0633\u064a\u0629\u060c \u0625\u0639\u062f\u0627\u062f \u062f. \u062c\u0648\u0646 \u062f\u0648\u0644\u0647\u0648\u0646). \u0627\u0644\u062a\u062d\u0630\u064a\u0631: \u062a\u062c\u0627\u0631\u0628 \u0628\u0645\u0648\u0627\u062f \u062e\u0637\u0631\u0629 \u2014 \u0645\u0634\u0627\u0647\u062f\u0629 \u0641\u0642\u0637\u060c \u0648\u0645\u0645\u0646\u0648\u0639 \u0627\u0644\u062a\u0646\u0641\u064a\u0630 \u0641\u064a \u0627\u0644\u0628\u064a\u062a \u0623\u0648 \u0627\u0644\u0645\u062f\u0631\u0633\u0629 \u0628\u062f\u0648\u0646 \u0625\u0634\u0631\u0627\u0641 \u0645\u062f\u0631\u064e\u0651\u0628 \u0648\u0645\u0639\u062f\u0627\u062a \u0633\u0644\u0627\u0645\u0629.",
+   "en": "Source: MIT OpenCourseWare \u2014 Chemistry Behind the Magic (classroom demonstrations by Dr. John Dolhun). Warning: these use hazardous materials; watch only, never repeat without trained supervision and safety equipment."
   }
  },
  {
@@ -1358,7 +1374,7 @@ PX.plan = {
   {
    "id": "sh01",
    "n": "S1",
-   "sub": "chem",
+   "sub": "lab",
    "pre": "cm36",
    "mins": 12,
    "track": "magic",
@@ -1375,7 +1391,7 @@ PX.plan = {
   {
    "id": "sh02",
    "n": "S2",
-   "sub": "chem",
+   "sub": "lab",
    "pre": "sh01",
    "mins": 12,
    "track": "magic",
@@ -1392,7 +1408,7 @@ PX.plan = {
   {
    "id": "sh03",
    "n": "S3",
-   "sub": "chem",
+   "sub": "lab",
    "pre": "sh02",
    "mins": 12,
    "track": "magic",
@@ -1409,7 +1425,7 @@ PX.plan = {
   {
    "id": "sh04",
    "n": "S4",
-   "sub": "chem",
+   "sub": "lab",
    "pre": "sh03",
    "mins": 12,
    "track": "magic",
@@ -1426,7 +1442,7 @@ PX.plan = {
   {
    "id": "sh05",
    "n": "S5",
-   "sub": "chem",
+   "sub": "lab",
    "pre": "sh04",
    "mins": 12,
    "track": "magic",
@@ -1443,7 +1459,7 @@ PX.plan = {
   {
    "id": "sh06",
    "n": "S6",
-   "sub": "chem",
+   "sub": "lab",
    "pre": "sh05",
    "mins": 12,
    "track": "magic",
@@ -1460,7 +1476,7 @@ PX.plan = {
   {
    "id": "sh07",
    "n": "S7",
-   "sub": "chem",
+   "sub": "lab",
    "pre": "sh06",
    "mins": 12,
    "track": "magic",
@@ -1477,7 +1493,7 @@ PX.plan = {
   {
    "id": "sh08",
    "n": "S8",
-   "sub": "chem",
+   "sub": "lab",
    "pre": "sh07",
    "mins": 12,
    "track": "magic",
@@ -1494,7 +1510,7 @@ PX.plan = {
   {
    "id": "sh09",
    "n": "S9",
-   "sub": "chem",
+   "sub": "lab",
    "pre": "sh08",
    "mins": 12,
    "track": "magic",
@@ -1511,7 +1527,7 @@ PX.plan = {
   {
    "id": "sh10",
    "n": "S10",
-   "sub": "chem",
+   "sub": "lab",
    "pre": "sh09",
    "mins": 12,
    "track": "magic",
@@ -1528,7 +1544,7 @@ PX.plan = {
   {
    "id": "sh11",
    "n": "S11",
-   "sub": "chem",
+   "sub": "lab",
    "pre": "sh10",
    "mins": 12,
    "track": "magic",
@@ -1545,7 +1561,7 @@ PX.plan = {
   {
    "id": "sh12",
    "n": "S12",
-   "sub": "chem",
+   "sub": "lab",
    "pre": "sh11",
    "mins": 12,
    "track": "magic",
@@ -1562,7 +1578,7 @@ PX.plan = {
   {
    "id": "sh13",
    "n": "S13",
-   "sub": "chem",
+   "sub": "lab",
    "pre": "sh12",
    "mins": 12,
    "track": "magic",
@@ -4326,7 +4342,8 @@ PX.goals = [
    "chem",
    "phys",
    "bio",
-   "gsci"
+   "gsci",
+   "lab"
   ],
   "t": {
    "en": "International science and chemistry teacher",
@@ -4339,7 +4356,7 @@ PX.goals = [
   "evidence": {
    "ar": [
     "\u0627\u0645\u062a\u062d\u0627\u0646 \u0625\u062a\u0642\u0627\u0646 \u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0621 (\u0664\u0660 \u0633\u0624\u0627\u0644) \u0628\u0646\u0633\u0628\u0629 \u0668\u0660\u066a \u0623\u0648 \u0623\u0639\u0644\u0649",
-    "\u0645\u0644\u0641 \u0625\u0646\u062c\u0627\u0632 \u0641\u064a\u0647 \u0663 \u062a\u0642\u0627\u0631\u064a\u0631 \u0645\u0639\u0645\u0644 \u0628\u0635\u064a\u063a\u0629 \u062c\u0627\u0645\u0639\u064a\u0629",
+    "\u0645\u0644\u0641 \u0625\u0646\u062c\u0627\u0632 \u0641\u064a\u0647 \u0663 \u062a\u0642\u0627\u0631\u064a\u0631 \u0645\u0639\u0645\u0644 \u0645\u0628\u0646\u064a\u0629 \u0639\u0644\u0649 \u062a\u062c\u0627\u0631\u0628 Chemistry Lab",
     "\u0634\u0647\u0627\u062f\u0629 \u0625\u062a\u0645\u0627\u0645 \u0645\u0633\u0627\u0631 \u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0621",
     "\u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u0645\u0631\u062d\u0644\u0629 \u0628\u062a\u0642\u064a\u064a\u0645 rubric"
    ],
@@ -4358,7 +4375,8 @@ PX.goals = [
    "math",
    "ai",
    "ev3",
-   "phys"
+   "phys",
+   "lab"
   ],
   "t": {
    "en": "STEAM coach",
@@ -4372,7 +4390,7 @@ PX.goals = [
    "ar": [
     "\u0645\u0634\u0631\u0648\u0639 \u0631\u0648\u0628\u0648\u062a EV3 \u0645\u0648\u062b\u0651\u0642 \u0628\u0627\u0644\u0643\u0648\u062f \u0648\u0627\u0644\u0635\u0648\u0631",
     "\u0645\u0634\u0631\u0648\u0639 \u0630\u0643\u0627\u0621 \u0627\u0635\u0637\u0646\u0627\u0639\u064a \u0648\u0627\u062d\u062f \u0645\u0646 \u0627\u0644\u0641\u0643\u0631\u0629 \u0644\u0644\u062a\u0634\u063a\u064a\u0644",
-    "\u0645\u0644\u0641 \u0625\u0646\u062c\u0627\u0632 \u064a\u062c\u0645\u0639 \u0627\u0644\u0627\u062a\u0646\u064a\u0646",
+    "\u0645\u0644\u0641 \u0625\u0646\u062c\u0627\u0632 \u064a\u062c\u0645\u0639 \u0627\u0644\u0627\u062a\u0646\u064a\u0646 + \u062a\u0642\u0631\u064a\u0631 \u062a\u062c\u0631\u0628\u0629 \u0645\u0648\u062b\u0651\u0642",
     "\u0627\u0645\u062a\u062d\u0627\u0646 \u0625\u062a\u0642\u0627\u0646 \u0627\u0644\u0631\u064a\u0627\u0636\u064a\u0627\u062a"
    ],
    "en": [
