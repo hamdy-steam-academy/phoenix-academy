@@ -134,19 +134,19 @@
     h+='<div class="sechead"><span class="bar"></span><div><h2>\u0627\u0644\u0645\u0648\u0627\u062f</h2><div class="en">Subjects \u2014 \u0627\u0628\u062f\u0623 \u0645\u0646 \u0623\u064a \u0645\u0627\u062f\u0629</div></div></div>';
     P.subjects.forEach(function(s){
       var n=subUnits(s.id).length, nx=nextIn(s.id), pc=pctOf(s.id), dn=doneIn(s.id);
+      var started=dn>0;
       h+='<section class="card subcard accent-'+esc(s.id)+(s.soon?' soon':'')+'">';
       h+='<div class="row"><div class="glyph">'+s.glyph+'</div><div class="grow"><div class="ltr sname">'+esc(s.name.en)+'</div><div class="small muted">'+esc(s.name.ar)+' \u00b7 '+n+' \u0645\u062d\u0627\u0636\u0631\u0629</div></div>';
       h+='<div class="pill">'+pc+'%</div></div>';
-      h+='<p class="small muted" style="margin:8px 0 4px">'+esc(s.desc.ar)+'</p>';
-      if(s.soon){ h+='<div class="small muted">\u0627\u0644\u0645\u062d\u062a\u0648\u0649 \u0628\u064a\u062a\u0636\u0627\u0641 \u0642\u0631\u064a\u0628\u064b\u0627</div>'; }
-      else{
-        h+='<div class="progbar" style="margin:8px 0"><i style="width:'+pc+'%"></i></div>';
-        if(nx){
-          h+='<div class="btnrow"><a class="btn primary" target="_blank" rel="noopener" href="'+esc(title(nx).en?nx.yt:nx.yt)+'">'+P.ico('play')+' \u0627\u062d\u0636\u0631: '+esc(title(nx).en.slice(0,28))+(title(nx).en.length>28?'\u2026':'')+'</a>';
-          h+='<a class="btn ghost" href="#/lecture/'+nx.id+'">\u0627\u0644\u0645\u0644\u062e\u0635</a></div>';
-        } else { h+='<div class="small" style="color:var(--ok)">\u062e\u0644\u0635\u062a \u0627\u0644\u0645\u0627\u062f\u0629 \u0643\u0644\u0647\u0627 \u2713</div>'; }
-        h+='<a class="small muted" href="#/subject/'+s.id+'" style="display:inline-block;margin-top:8px">\u0643\u0644 \u0645\u062d\u0627\u0636\u0631\u0627\u062a '+esc(s.name.ar)+' \u2192</a>';
-      }
+      h+='<p class="small muted clamp2">'+esc(s.desc.ar)+'</p>';
+      h+='<div class="progbar"><i style="width:'+pc+'%"></i></div>';
+      if(nx){ h+='<div class="subnext ltr">'+esc(title(nx).ar)+' \u00b7 <span class="muted">'+esc(title(nx).en)+'</span></div>'; }
+      else { h+='<div class="subnext muted">'+(n? '\u062e\u0644\u0635\u062a \u0627\u0644\u0645\u0627\u062f\u0629 \u2713' : '\u0627\u0644\u0645\u062d\u062a\u0648\u0649 \u0642\u064a\u062f \u0627\u0644\u0625\u0639\u062f\u0627\u062f')+'</div>'; }
+      h+='<div class="btnrow">';
+      if(nx) h+='<a class="btn primary" target="_blank" rel="noopener" href="'+esc(nx.yt)+'">'+P.ico('play')+' '+(started?'\u0643\u0645\u0651\u0644 \u0645\u0646 \u062d\u064a\u062b \u0648\u0642\u0641\u062a':'\u0627\u062d\u0636\u0631 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629')+'</a>';
+      else h+='<span class="btn primary disabled">'+(n?'\u062e\u0644\u0635\u062a':'\u0642\u0631\u064a\u0628\u064b\u0627')+'</span>';
+      h+='<a class="btn ghost" href="#/subject/'+s.id+'">'+(n?'\u0643\u0644 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0627\u062a':'\u0627\u0644\u062e\u0631\u064a\u0637\u0629')+'</a>';
+      h+='</div>';
       h+='</section>';
     });
     h+='<section class="card"><div class="row"><div class="grow"><div class="kicker">\u062e\u0631\u064a\u0637\u0629 \u0627\u0644\u0645\u062d\u062a\u0648\u0649</div><b>\u0634\u0648\u0641 \u0627\u0644\u0645\u0646\u0635\u0629 \u0643\u0644\u0647\u0627 \u0641\u064a \u0635\u0641\u062d\u0629 \u0648\u0627\u062d\u062f\u0629</b><div class="small muted">\u0643\u0644 \u0645\u0627\u062f\u0629\u060c \u0641\u0631\u0648\u0639\u0647\u0627\u060c \u0648\u0645\u0633\u0627\u0631\u0647\u0627 \u0645\u0646 \u0623\u0648\u0644\u0647\u0627 \u0644\u0622\u062e\u0631\u0647\u0627</div></div><a class="btn small" href="#/map">\u0627\u0641\u062a\u062d</a></div></section>';
@@ -167,7 +167,9 @@
     us.forEach(function(u){
       var dn=!!S.done[u.id], lk=isLocked(u), L=lec(u.id);
       h+='<li class="'+(dn?'done':'')+'"><span class="num">'+(dn?'\u2713':esc(u.n))+'</span><div class="grow">';
-      h+='<div class="ltitle ltr">'+esc(title(u).en)+'</div><div class="lsub">'+esc(title(u).ar)+(L?'':' \u00b7 \u0627\u0644\u0645\u0644\u062e\u0635 \u0642\u0631\u064a\u0628\u064b\u0627')+'</div>';
+      h+='<div class="ltitle">'+esc(title(u).ar)+'</div>';
+      h+='<div class="lsub ltr">'+esc(title(u).en)+'</div>';
+      if(u.src){ h+='<div class="tiny muted">'+esc(u.src.series||'')+(u.src.ep?' \u00b7 #'+esc(u.src.ep):'')+'</div>'; }
       if(u.pre){ var p=byId(u.pre); if(p) h+='<div class="tiny muted">\u0642\u0628\u0644\u0647\u0627: '+esc(title(p).en)+(S.done[u.pre]?' \u2713':'')+'</div>'; }
       h+='</div><a class="btn small ghost" href="#/lecture/'+u.id+'">'+(lk?'\u0645\u0639\u0627\u064a\u0646\u0629':'\u0641\u062a\u062d')+'</a></li>';
     });
