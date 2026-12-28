@@ -1,4 +1,4 @@
-/* Phoenix Academy LMS — core: state, router, subjects, content map */
+/* Phoenix Academy LMS \u2014 core: state, router, subjects, content map */
 (function(){
   'use strict';
   var P = window.PX, KEY = 'phoenix_v2';
@@ -78,31 +78,31 @@
   P.badges=function(){
     var d=doneCount(), n=S.streak.n||0, ex=S.exams||{};
     return [
-      {id:'b1',ico:'✦',name:'أول محاضرة',on:d>=1},
-      {id:'b5',ico:'✧',name:'٥ محاضرات',on:d>=5},
-      {id:'b10',ico:'❖',name:'١٠ محاضرات',on:d>=10},
-      {id:'b25',ico:'⬥',name:'٢٥ محاضرة',on:d>=25},
-      {id:'bio1',ico:'🧬',name:'أول محاضرة أحياء',on:doneIn('bio')>=1},
-      {id:'s3',ico:'🔥',name:'٣ أيام متتابعة',on:n>=3},
-      {id:'s7',ico:'⚡',name:'أسبوع كامل',on:n>=7},
-      {id:'p1',ico:'✎',name:'أول Problem Set',on:Object.keys(S.ps||{}).length>=1},
-      {id:'e1',ico:'◎',name:'امتحان الفترة',on:!!(ex.midterm&&ex.midterm.score!=null)},
-      {id:'e2',ico:'◎',name:'الامتحان النهائي',on:!!(ex.final&&ex.final.score!=null)},
-      {id:'pr',ico:'★',name:'مشروع المرحلة',on:!!(S.proj.proj1&&S.proj.proj1.done)},
-      {id:'math',ico:'∑',name:'أكملت الرياضيات',on:subUnits('math').length>0 && doneIn('math')===subUnits('math').length}
+      {id:'b1',ico:'\u2726',name:'\u0623\u0648\u0644 \u0645\u062d\u0627\u0636\u0631\u0629',on:d>=1},
+      {id:'b5',ico:'\u2727',name:'\u0665 \u0645\u062d\u0627\u0636\u0631\u0627\u062a',on:d>=5},
+      {id:'b10',ico:'\u2756',name:'\u0661\u0660 \u0645\u062d\u0627\u0636\u0631\u0627\u062a',on:d>=10},
+      {id:'b25',ico:'\u2b25',name:'\u0662\u0665 \u0645\u062d\u0627\u0636\u0631\u0629',on:d>=25},
+      {id:'bio1',ico:'\u1f9ec',name:'\u0623\u0648\u0644 \u0645\u062d\u0627\u0636\u0631\u0629 \u0623\u062d\u064a\u0627\u0621',on:doneIn('bio')>=1},
+      {id:'s3',ico:'\u1f525',name:'\u0663 \u0623\u064a\u0627\u0645 \u0645\u062a\u062a\u0627\u0628\u0639\u0629',on:n>=3},
+      {id:'s7',ico:'\u26a1',name:'\u0623\u0633\u0628\u0648\u0639 \u0643\u0627\u0645\u0644',on:n>=7},
+      {id:'p1',ico:'\u270e',name:'\u0623\u0648\u0644 Problem Set',on:Object.keys(S.ps||{}).length>=1},
+      {id:'e1',ico:'\u25ce',name:'\u0627\u0645\u062a\u062d\u0627\u0646 \u0627\u0644\u0641\u062a\u0631\u0629',on:!!(ex.midterm&&ex.midterm.score!=null)},
+      {id:'e2',ico:'\u25ce',name:'\u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646 \u0627\u0644\u0646\u0647\u0627\u0626\u064a',on:!!(ex.final&&ex.final.score!=null)},
+      {id:'pr',ico:'\u2605',name:'\u0645\u0634\u0631\u0648\u0639 \u0627\u0644\u0645\u0631\u062d\u0644\u0629',on:!!(S.proj.proj1&&S.proj.proj1.done)},
+      {id:'math',ico:'\u2211',name:'\u0623\u0643\u0645\u0644\u062a \u0627\u0644\u0631\u064a\u0627\u0636\u064a\u0627\u062a',on:subUnits('math').length>0 && doneIn('math')===subUnits('math').length}
     ];
   };
 
 
   function setTitle(parts){
-    var names={home:'المواد',map:'خريطة المحتوى',sets:'مجموعات المسائل',exams:'الامتحانات',portfolio:'ملف الإنجاز',certificate:'الشهادة',project:'المشروع',vault:'خزانة المعرفة',analytics:'التحليلات'};
+    var names={home:'\u0627\u0644\u0645\u0648\u0627\u062f',map:'\u062e\u0631\u064a\u0637\u0629 \u0627\u0644\u0645\u062d\u062a\u0648\u0649',sets:'\u0645\u062c\u0645\u0648\u0639\u0627\u062a \u0627\u0644\u0645\u0633\u0627\u0626\u0644',exams:'\u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a',portfolio:'\u0645\u0644\u0641 \u0627\u0644\u0625\u0646\u062c\u0627\u0632',certificate:'\u0627\u0644\u0634\u0647\u0627\u062f\u0629',project:'\u0627\u0644\u0645\u0634\u0631\u0648\u0639',vault:'\u062e\u0632\u0627\u0646\u0629 \u0627\u0644\u0645\u0639\u0631\u0641\u0629',analytics:'\u0627\u0644\u062a\u062d\u0644\u064a\u0644\u0627\u062a'};
     var k=parts[0]||'home', t=names[k];
     if(k==='lecture'){ var L=lec(parts[1]); if(L) t=L.t.en; else if(byId(parts[1])) t=title(byId(parts[1])).en; }
     if(k==='subject'){ var sj=subj(parts[1]); if(sj) t=sj.name.en; }
     if(k==='set'||k==='exam'||k==='result') t='Assessment';
-    document.title=(t? t+' · ':'')+'Phoenix Academy';
+    document.title=(t? t+' \u00b7 ':'')+'Phoenix Academy';
     var d=document.querySelector('meta[property="og:title"]');
-    if(d) d.setAttribute('content', (t||'Phoenix Academy')+' · Phoenix Academy LMS');
+    if(d) d.setAttribute('content', (t||'Phoenix Academy')+' \u00b7 Phoenix Academy LMS');
   }
   function rememberLast(id){ try{ S.last={ id:id, at:new Date().toISOString() }; P.save&&P.save(); }catch(e){} }
 
@@ -125,50 +125,50 @@
     var tu=todayUnit(), tuL=tu?lec(tu.id):null;
     var h='';
     if(tuL){
-      h+='<section class="card hero"><div class="kicker">محاضرة اليوم · '+esc(fmtDate(todayISO()))+'</div>';
+      h+='<section class="card hero"><div class="kicker">\u0645\u062d\u0627\u0636\u0631\u0629 \u0627\u0644\u064a\u0648\u0645 \u00b7 '+esc(fmtDate(todayISO()))+'</div>';
       h+='<h1 class="title ltr">'+esc(tuL.t.en)+'<span class="ar">'+esc(tuL.t.ar)+'</span></h1>';
-      h+='<div class="meta"><span class="tag">'+esc(subj(byId(tu.id).sub).name.ar)+'</span><span class="tag">'+tuL.mins+' دقيقة</span></div>';
-      h+='<a class="btn primary" target="_blank" rel="noopener" href="'+esc(tuL.yt)+'">'+P.ico('play')+' احضر المحاضرة</a>';
-      h+='<a class="btn" href="#/lecture/'+tu.id+'">الملخص والتدريبات</a></section>';
+      h+='<div class="meta"><span class="tag">'+esc(subj(byId(tu.id).sub).name.ar)+'</span><span class="tag">'+tuL.mins+' \u062f\u0642\u064a\u0642\u0629</span></div>';
+      h+='<a class="btn primary" target="_blank" rel="noopener" href="'+esc(tuL.yt)+'">'+P.ico('play')+' \u0627\u062d\u0636\u0631 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629</a>';
+      h+='<a class="btn" href="#/lecture/'+tu.id+'">\u0627\u0644\u0645\u0644\u062e\u0635 \u0648\u0627\u0644\u062a\u062f\u0631\u064a\u0628\u0627\u062a</a></section>';
     }
-    h+='<div class="sechead"><span class="bar"></span><div><h2>المواد</h2><div class="en">Subjects — ابدأ من أي مادة</div></div></div>';
+    h+='<div class="sechead"><span class="bar"></span><div><h2>\u0627\u0644\u0645\u0648\u0627\u062f</h2><div class="en">Subjects \u2014 \u0627\u0628\u062f\u0623 \u0645\u0646 \u0623\u064a \u0645\u0627\u062f\u0629</div></div></div>';
     P.subjects.forEach(function(s){
       var n=subUnits(s.id).length, nx=nextIn(s.id), pc=pctOf(s.id), dn=doneIn(s.id);
       h+='<section class="card subcard'+(s.soon?' soon':'')+'">';
-      h+='<div class="row"><div class="glyph">'+s.glyph+'</div><div class="grow"><div class="ltr sname">'+esc(s.name.en)+'</div><div class="small muted">'+esc(s.name.ar)+' · '+n+' محاضرة</div></div>';
+      h+='<div class="row"><div class="glyph">'+s.glyph+'</div><div class="grow"><div class="ltr sname">'+esc(s.name.en)+'</div><div class="small muted">'+esc(s.name.ar)+' \u00b7 '+n+' \u0645\u062d\u0627\u0636\u0631\u0629</div></div>';
       h+='<div class="pill">'+pc+'%</div></div>';
       h+='<p class="small muted" style="margin:8px 0 4px">'+esc(s.desc.ar)+'</p>';
-      if(s.soon){ h+='<div class="small muted">المحتوى بيتضاف قريبًا</div>'; }
+      if(s.soon){ h+='<div class="small muted">\u0627\u0644\u0645\u062d\u062a\u0648\u0649 \u0628\u064a\u062a\u0636\u0627\u0641 \u0642\u0631\u064a\u0628\u064b\u0627</div>'; }
       else{
         h+='<div class="progbar" style="margin:8px 0"><i style="width:'+pc+'%"></i></div>';
         if(nx){
-          h+='<div class="btnrow"><a class="btn primary" target="_blank" rel="noopener" href="'+esc(title(nx).en?nx.yt:nx.yt)+'">'+P.ico('play')+' احضر: '+esc(title(nx).en.slice(0,28))+(title(nx).en.length>28?'…':'')+'</a>';
-          h+='<a class="btn ghost" href="#/lecture/'+nx.id+'">الملخص</a></div>';
-        } else { h+='<div class="small" style="color:var(--ok)">خلصت المادة كلها ✓</div>'; }
-        h+='<a class="small muted" href="#/subject/'+s.id+'" style="display:inline-block;margin-top:8px">كل محاضرات '+esc(s.name.ar)+' →</a>';
+          h+='<div class="btnrow"><a class="btn primary" target="_blank" rel="noopener" href="'+esc(title(nx).en?nx.yt:nx.yt)+'">'+P.ico('play')+' \u0627\u062d\u0636\u0631: '+esc(title(nx).en.slice(0,28))+(title(nx).en.length>28?'\u2026':'')+'</a>';
+          h+='<a class="btn ghost" href="#/lecture/'+nx.id+'">\u0627\u0644\u0645\u0644\u062e\u0635</a></div>';
+        } else { h+='<div class="small" style="color:var(--ok)">\u062e\u0644\u0635\u062a \u0627\u0644\u0645\u0627\u062f\u0629 \u0643\u0644\u0647\u0627 \u2713</div>'; }
+        h+='<a class="small muted" href="#/subject/'+s.id+'" style="display:inline-block;margin-top:8px">\u0643\u0644 \u0645\u062d\u0627\u0636\u0631\u0627\u062a '+esc(s.name.ar)+' \u2192</a>';
       }
       h+='</section>';
     });
-    h+='<section class="card"><div class="row"><div class="grow"><div class="kicker">خريطة المحتوى</div><b>شوف المنصة كلها في صفحة واحدة</b><div class="small muted">كل مادة، فروعها، ومسارها من أولها لآخرها</div></div><a class="btn small" href="#/map">افتح</a></div></section>';
+    h+='<section class="card"><div class="row"><div class="grow"><div class="kicker">\u062e\u0631\u064a\u0637\u0629 \u0627\u0644\u0645\u062d\u062a\u0648\u0649</div><b>\u0634\u0648\u0641 \u0627\u0644\u0645\u0646\u0635\u0629 \u0643\u0644\u0647\u0627 \u0641\u064a \u0635\u0641\u062d\u0629 \u0648\u0627\u062d\u062f\u0629</b><div class="small muted">\u0643\u0644 \u0645\u0627\u062f\u0629\u060c \u0641\u0631\u0648\u0639\u0647\u0627\u060c \u0648\u0645\u0633\u0627\u0631\u0647\u0627 \u0645\u0646 \u0623\u0648\u0644\u0647\u0627 \u0644\u0622\u062e\u0631\u0647\u0627</div></div><a class="btn small" href="#/map">\u0627\u0641\u062a\u062d</a></div></section>';
     return h;
   }
 
   /* ---------- subject page ---------- */
   function viewSubject(id){
     var s=subj(id), us=subUnits(id), nx=nextIn(id), pc=pctOf(id);
-    var h='<a class="backlink" href="#/">'+P.ico('arrow')+' المواد</a>';
-    h+='<section class="card hero"><div class="kicker">'+esc(s.name.en)+'</div><h1 class="title">'+esc(s.name.ar)+'<span class="ar">'+us.length+' محاضرة · '+pc+'% مكتمل</span></h1>';
+    var h='<a class="backlink" href="#/">'+P.ico('arrow')+' \u0627\u0644\u0645\u0648\u0627\u062f</a>';
+    h+='<section class="card hero"><div class="kicker">'+esc(s.name.en)+'</div><h1 class="title">'+esc(s.name.ar)+'<span class="ar">'+us.length+' \u0645\u062d\u0627\u0636\u0631\u0629 \u00b7 '+pc+'% \u0645\u0643\u062a\u0645\u0644</span></h1>';
     h+='<div class="progbar"><i style="width:'+pc+'%"></i></div>';
-    if(nx) h+='<a class="btn primary" style="margin-top:12px" target="_blank" rel="noopener" href="'+esc(nx.yt)+'">'+P.ico('play')+' احضر المحاضرة التالية</a>';
+    if(nx) h+='<a class="btn primary" style="margin-top:12px" target="_blank" rel="noopener" href="'+esc(nx.yt)+'">'+P.ico('play')+' \u0627\u062d\u0636\u0631 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629 \u0627\u0644\u062a\u0627\u0644\u064a\u0629</a>';
     h+='</section>';
-    if(!us.length){ h+='<div class="card"><p class="muted">المحتوى بيتضاف قريبًا.</p></div>'; return h; }
+    if(!us.length){ h+='<div class="card"><p class="muted">\u0627\u0644\u0645\u062d\u062a\u0648\u0649 \u0628\u064a\u062a\u0636\u0627\u0641 \u0642\u0631\u064a\u0628\u064b\u0627.</p></div>'; return h; }
     h+='<section class="card"><ul class="list">';
     us.forEach(function(u){
       var dn=!!S.done[u.id], lk=isLocked(u), L=lec(u.id);
-      h+='<li class="'+(dn?'done':'')+'"><span class="num">'+(dn?'✓':esc(u.n))+'</span><div class="grow">';
-      h+='<div class="ltitle ltr">'+esc(title(u).en)+'</div><div class="lsub">'+esc(title(u).ar)+(L?'':' · الملخص قريبًا')+'</div>';
-      if(u.pre){ var p=byId(u.pre); if(p) h+='<div class="tiny muted">قبلها: '+esc(title(p).en)+(S.done[u.pre]?' ✓':'')+'</div>'; }
-      h+='</div><a class="btn small ghost" href="#/lecture/'+u.id+'">'+(lk?'معاينة':'فتح')+'</a></li>';
+      h+='<li class="'+(dn?'done':'')+'"><span class="num">'+(dn?'\u2713':esc(u.n))+'</span><div class="grow">';
+      h+='<div class="ltitle ltr">'+esc(title(u).en)+'</div><div class="lsub">'+esc(title(u).ar)+(L?'':' \u00b7 \u0627\u0644\u0645\u0644\u062e\u0635 \u0642\u0631\u064a\u0628\u064b\u0627')+'</div>';
+      if(u.pre){ var p=byId(u.pre); if(p) h+='<div class="tiny muted">\u0642\u0628\u0644\u0647\u0627: '+esc(title(p).en)+(S.done[u.pre]?' \u2713':'')+'</div>'; }
+      h+='</div><a class="btn small ghost" href="#/lecture/'+u.id+'">'+(lk?'\u0645\u0639\u0627\u064a\u0646\u0629':'\u0641\u062a\u062d')+'</a></li>';
     });
     h+='</ul></section>';
     return h;
@@ -176,11 +176,11 @@
 
   /* ---------- content map ---------- */
   function viewMap(){
-    var h='<div class="kicker">Content map</div><h1 class="title">خريطة المحتوى<span class="ar">كل مادة ومسارها من أولها لآخرها</span></h1>';
+    var h='<div class="kicker">Content map</div><h1 class="title">\u062e\u0631\u064a\u0637\u0629 \u0627\u0644\u0645\u062d\u062a\u0648\u0649<span class="ar">\u0643\u0644 \u0645\u0627\u062f\u0629 \u0648\u0645\u0633\u0627\u0631\u0647\u0627 \u0645\u0646 \u0623\u0648\u0644\u0647\u0627 \u0644\u0622\u062e\u0631\u0647\u0627</span></h1>';
     P.subjects.forEach(function(s){
       var us=subUnits(s.id), pc=pctOf(s.id);
-      h+='<section class="card"><div class="row"><div class="glyph">'+s.glyph+'</div><div class="grow"><b class="ltr">'+esc(s.name.en)+'</b><div class="small muted">'+esc(s.name.ar)+' · '+us.length+' محاضرة · '+pc+'%</div></div><a class="btn small ghost" href="#/subject/'+s.id+'">فتح</a></div>';
-      if(!us.length){ h+='<p class="small muted" style="margin-top:8px">المحتوى بيتضاف قريبًا.</p>'; }
+      h+='<section class="card"><div class="row"><div class="glyph">'+s.glyph+'</div><div class="grow"><b class="ltr">'+esc(s.name.en)+'</b><div class="small muted">'+esc(s.name.ar)+' \u00b7 '+us.length+' \u0645\u062d\u0627\u0636\u0631\u0629 \u00b7 '+pc+'%</div></div><a class="btn small ghost" href="#/subject/'+s.id+'">\u0641\u062a\u062d</a></div>';
+      if(!us.length){ h+='<p class="small muted" style="margin-top:8px">\u0627\u0644\u0645\u062d\u062a\u0648\u0649 \u0628\u064a\u062a\u0636\u0627\u0641 \u0642\u0631\u064a\u0628\u064b\u0627.</p>'; }
       else{
         h+='<div class="chain">';
         us.forEach(function(u,i){
@@ -215,9 +215,9 @@
         case 'certificate': h=P.viewCertificate(parts[1]||'math'); break;
         case 'vault': h=P.viewVault?P.viewVault():viewHome(); break;
         case 'analytics': h=P.viewAnalytics?P.viewAnalytics():viewHome(); break;
-        default: h='<section class="card hero"><div class="kicker">404</div><h1 class="title">الصفحة مش موجودة<span class="ar">الرابط ده مش جزء من المنصة</span></h1><p class="muted">يمكن اللينك قديم أو فيه غلطة كتابة.</p><a class="btn primary" href="#/">ارجع للصفحة الرئيسية</a></section>';
+        default: h='<section class="card hero"><div class="kicker">404</div><h1 class="title">\u0627\u0644\u0635\u0641\u062d\u0629 \u0645\u0634 \u0645\u0648\u062c\u0648\u062f\u0629<span class="ar">\u0627\u0644\u0631\u0627\u0628\u0637 \u062f\u0647 \u0645\u0634 \u062c\u0632\u0621 \u0645\u0646 \u0627\u0644\u0645\u0646\u0635\u0629</span></h1><p class="muted">\u064a\u0645\u0643\u0646 \u0627\u0644\u0644\u064a\u0646\u0643 \u0642\u062f\u064a\u0645 \u0623\u0648 \u0641\u064a\u0647 \u063a\u0644\u0637\u0629 \u0643\u062a\u0627\u0628\u0629.</p><a class="btn primary" href="#/">\u0627\u0631\u062c\u0639 \u0644\u0644\u0635\u0641\u062d\u0629 \u0627\u0644\u0631\u0626\u064a\u0633\u064a\u0629</a></section>';
       }
-    }catch(e){ h='<div class="card">حصل خطأ في العرض: '+esc(e.message)+'</div>'; }
+    }catch(e){ h='<div class="card">\u062d\u0635\u0644 \u062e\u0637\u0623 \u0641\u064a \u0627\u0644\u0639\u0631\u0636: '+esc(e.message)+'</div>'; }
     el('app').innerHTML=h; chrome(); setTitle(parts);
     if(P.afterRender) P.afterRender(parts);
     window.scrollTo(0,0);
@@ -229,8 +229,8 @@
     P.viewLecture=function(id){
       var html=orig(id);
       if(P.pdfmap && P.pdfmap[id]){
-        html=html.replace(/<button class="btn" onclick="window.print\(\)">[\s\S]*?ملخص PDF<\/button>/,
-          '<a class="btn" href="'+P.pdfmap[id]+'" download>'+P.ico('dl')+' تحميل ملخص PDF</a>');
+        html=html.replace(/<button class="btn" onclick="window.print\(\)">[\s\S]*?\u0645\u0644\u062e\u0635 PDF<\/button>/,
+          '<a class="btn" href="'+P.pdfmap[id]+'" download>'+P.ico('dl')+' \u062a\u062d\u0645\u064a\u0644 \u0645\u0644\u062e\u0635 PDF</a>');
       }
       return html;
     };
