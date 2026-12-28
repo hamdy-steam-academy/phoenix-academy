@@ -27,22 +27,89 @@ PX.lectures['sh06'] = {
   ]
 };
 
-window.PX = window.PX || {};
-PX.pdfmap = {'l01':'math-01.pdf',
-'l02':'math-02.pdf',
-'l03':'math-03.pdf',
-'l04':'math-04.pdf',
-'l05':'math-05.pdf',
-'l06':'math-06.pdf',
-'l07':'math-07.pdf',
-'l08':'math-08.pdf',
-'l09':'math-09.pdf',
-'l10':'math-10.pdf',
-'l11':'math-11.pdf',
-'l12':'math-12.pdf',
-'l13':'math-13.pdf',
-'l14':'math-14.pdf',
-'l15':'math-15.pdf',
-'l16':'math-16.pdf',
-'m04':'math-m04.pdf',
-'m05':'math-m05.pdf'};
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['sh07'] = {
+  id:'sh07', n:'S7', mins:12, yt:'https://www.youtube.com/watch?v=slSy_ZDeWEg',
+  t:{ en:'Steaming Gun', ar:'\u0627\u0644\u0645\u0633\u062f\u0633 \u0627\u0644\u0628\u062e\u0627\u0631\u064a' },
+  warn:{ en:'Demonstration only. Concentrated hydrogen peroxide is a strong oxidiser that burns skin and eyes and can decompose violently. The classroom version uses dilute peroxide with supervision, goggles and gloves only.',
+         ar:'\u0645\u0634\u0627\u0647\u062f\u0629 \u0641\u0642\u0637. \u0641\u0648\u0642 \u0623\u0643\u0633\u064a\u062f \u0627\u0644\u0647\u064a\u062f\u0631\u0648\u062c\u064a\u0646 \u0627\u0644\u0645\u0631\u0643\u0651\u0632 \u0645\u0624\u0643\u0633\u062f \u0642\u0648\u064a \u0628\u064a\u062d\u0631\u0642 \u0627\u0644\u062c\u0644\u062f \u0648\u0627\u0644\u0639\u064a\u0646 \u0648\u0645\u0645\u0643\u0646 \u064a\u062a\u062d\u0644\u0644 \u0628\u0639\u0646\u0641. \u0627\u0644\u0646\u0633\u062e\u0629 \u0627\u0644\u0645\u062f\u0631\u0633\u064a\u0629 \u0628\u062a\u0633\u062a\u062e\u062f\u0645 \u062a\u0631\u0643\u064a\u0632 \u0645\u062e\u0641\u0641 \u062a\u062d\u062a \u0625\u0634\u0631\u0627\u0641\u060c \u0645\u0639 \u0648\u0627\u0642\u064a \u0639\u064a\u0646 \u0648\u0642\u0641\u0627\u0632\u0627\u062a \u0628\u0633.' },
+  s:{ en:[
+    { h:'What you see', p:'A catalyst is dropped into a bottle of hydrogen peroxide and a jet of hot foam and steam shoots out of the neck.' },
+    { h:'Why it works', p:'Hydrogen peroxide decomposes into water and oxygen: 2 H2O2 \u2192 2 H2O + O2. At room temperature that is very slow, but manganese dioxide speeds it up thousands of times without being used up. The reaction releases heat, the water boils into vapour, and the escaping oxygen pushes the foam out of the bottle.' },
+    { h:'The chemistry to take away', p:'A catalyst lowers the barrier for a reaction that already wants to happen; it does not change the products. The same decomposition, run slowly, is why a bottle of peroxide in a cupboard eventually loses its strength.' }
+  ], ar:[
+    { h:'\u0627\u0644\u0644\u064a \u0628\u062a\u0634\u0648\u0641\u0647', p:'\u0643\u0627\u062a\u0627\u0644\u064a\u0632 \u0628\u064a\u062a\u0631\u0645\u064a \u0641\u064a \u0632\u062c\u0627\u062c\u0629 \u0641\u0648\u0642 \u0623\u0643\u0633\u064a\u062f \u0647\u064a\u062f\u0631\u0648\u062c\u064a\u0646\u060c \u0641\u064a\u0637\u0644\u0639 \u0645\u0646 \u0641\u0648\u0647\u062a\u0647\u0627 \u0646\u0627\u0641\u0648\u0631\u0629 \u0645\u0646 \u0627\u0644\u0631\u063a\u0648\u0629 \u0648\u0627\u0644\u0628\u062e\u0627\u0631 \u0627\u0644\u0633\u062e\u0646.' },
+    { h:'\u0644\u064a\u0647 \u0628\u064a\u0634\u062a\u063a\u0644', p:'\u0641\u0648\u0642 \u0623\u0643\u0633\u064a\u062f \u0627\u0644\u0647\u064a\u062f\u0631\u0648\u062c\u064a\u0646 \u0628\u064a\u062a\u062d\u0644\u0644 \u0644\u0645\u0627\u0621 \u0648\u0623\u0643\u0633\u062c\u064a\u0646: 2 H2O2 \u2192 2 H2O + O2. \u0641\u064a \u062d\u0631\u0627\u0631\u0629 \u0627\u0644\u063a\u0631\u0641\u0629 \u062f\u0647 \u0628\u0637\u064a\u0621 \u062c\u062f\u064b\u0627\u060c \u0644\u0643\u0646 \u062b\u0627\u0646\u064a \u0623\u0643\u0633\u064a\u062f \u0627\u0644\u0645\u0646\u062c\u0646\u064a\u0632 \u0628\u064a\u0633\u0631\u0651\u0639\u0647 \u0622\u0644\u0627\u0641 \u0627\u0644\u0645\u0631\u0627\u062a \u0645\u0646 \u063a\u064a\u0631 \u0645\u0627 \u064a\u064f\u0633\u062a\u0647\u0644\u0643. \u0627\u0644\u062a\u0641\u0627\u0639\u0644 \u0628\u064a\u0637\u0644\u0642 \u062d\u0631\u0627\u0631\u0629\u060c \u0648\u0627\u0644\u0645\u0627\u0621 \u0628\u064a\u063a\u0644\u064a \u0644\u0628\u062e\u0627\u0631\u060c \u0648\u0627\u0644\u0623\u0643\u0633\u062c\u064a\u0646 \u0627\u0644\u062e\u0627\u0631\u062c \u0628\u064a\u0632\u0642 \u0627\u0644\u0631\u063a\u0648\u0629 \u0628\u0631\u0629 \u0627\u0644\u0632\u062c\u0627\u062c\u0629.' },
+    { h:'\u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0621 \u0627\u0644\u0644\u064a \u062a\u0627\u062e\u062f\u0647\u0627 \u0645\u0639\u0627\u0643', p:'\u0627\u0644\u0643\u0627\u062a\u0627\u0644\u064a\u0632 \u0628\u064a\u0642\u0644\u0644 \u0627\u0644\u062d\u0627\u062c\u0632 \u0644\u062a\u0641\u0627\u0639\u0644 \u0639\u0627\u064a\u0632 \u064a\u062d\u0635\u0644 \u0623\u0635\u0644\u064b\u0627\u061b \u0645\u0634 \u0628\u064a\u063a\u064a\u0651\u0631 \u0627\u0644\u0646\u0648\u0627\u062a\u062c. \u0648\u0646\u0641\u0633 \u0627\u0644\u062a\u062d\u0644\u0644\u060c \u0644\u0648 \u062d\u0635\u0644 \u0628\u0628\u0637\u0621\u060c \u0647\u0648 \u0633\u0628\u0628 \u0625\u0646 \u0632\u062c\u0627\u062c\u0629 \u0627\u0644\u0623\u0643\u0633\u062c\u064a\u0646 \u0641\u064a \u0627\u0644\u062f\u0648\u0644\u0627\u0628 \u0628\u062a\u0636\u0639\u0641 \u0645\u0639 \u0627\u0644\u0648\u0642\u062a.' }
+  ]},
+  defs:[
+    { t:'Catalyst', ar:'\u0639\u0627\u0645\u0644 \u062d\u0641\u0627\u0632', en:'A substance that speeds a reaction without being consumed by it.' },
+    { t:'Decomposition', ar:'\u062a\u062d\u0644\u0644', en:'One compound breaking into simpler substances.' },
+    { t:'Manganese dioxide', ar:'\u062b\u0627\u0646\u064a \u0623\u0643\u0633\u064a\u062f \u0627\u0644\u0645\u0646\u062c\u0646\u064a\u0632', en:'MnO2, the catalyst used here.' },
+    { t:'Exothermic', ar:'\u0637\u0627\u0631\u062f \u0644\u0644\u062d\u0631\u0627\u0631\u0629', en:'Releases heat; the heat is what turns water into the visible steam.' }
+  ],
+  eqs:[{ f:'2 H2O2 (aq) --MnO2--> 2 H2O (l) + O2 (g)', note:{ en:'The catalyst is written above the arrow because it is not consumed.', ar:'\u0627\u0644\u0643\u0627\u062a\u0627\u0644\u064a\u0632 \u0645\u0643\u062a\u0648\u0628 \u0641\u0648\u0642 \u0627\u0644\u0633\u0647\u0645 \u0644\u0623\u0646\u0647 \u0645\u0634 \u0628\u064a\u064f\u0633\u062a\u0647\u0644\u0643.' } }],
+  pr:[
+    { q:'What gas pushes the foam out of the bottle?', o:['Hydrogen','Oxygen','Carbon dioxide','Nitrogen'], a:1, x:'Peroxide decomposition releases O2; the rapid gas release drives the foam.' },
+    { q:'The role of manganese dioxide is to:', o:['Add oxygen','Speed up the decomposition','Cool the mixture','Change the products'], a:1, x:'It is a catalyst: it lowers the activation barrier and is recovered unchanged.' },
+    { q:'Why is the foam hot?', o:['The catalyst is hot','The reaction is exothermic','The bottle was heated','Water condenses'], a:1, x:'Decomposition of peroxide releases energy as heat.' }
+  ]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['sh08'] = {
+  id:'sh08', n:'S8', mins:12, yt:'https://www.youtube.com/watch?v=3NlEuo_baRY',
+  t:{ en:"Bringin' Home the Bacon", ar:'\u0627\u062e\u062a\u0628\u0627\u0631 \u0627\u0644\u0631\u0648\u0627\u0628\u0637 \u0627\u0644\u0645\u0632\u062f\u0648\u062c\u0629 \u0628\u0627\u0644\u0628\u064a\u0643\u0648\u0646' },
+  warn:{ en:'Demonstration only. Bromine is corrosive and its vapour is toxic: this must never be done outside a fume hood with a trained demonstrator.',
+         ar:'\u0645\u0634\u0627\u0647\u062f\u0629 \u0641\u0642\u0637. \u0627\u0644\u0628\u0631\u0648\u0645 \u0643\u0627\u0648\u064a \u0648\u0628\u062e\u0627\u0631\u0647 \u0633\u0627\u0645: \u0645\u0645\u0646\u0648\u0639 \u062a\u0646\u0641\u064a\u0630\u0647\u0627 \u062e\u0627\u0631\u062c \u062f\u0648\u0644\u0627\u0628 \u0634\u0641\u0637 \u0648\u0645\u0639 \u0645\u064f\u062d\u0627\u0636\u0631 \u0645\u062f\u0631\u064e\u0651\u0628.' },
+  s:{ en:[
+    { h:'What you see', p:'A red-orange solution of bromine loses its colour when a piece of heated bacon fat is shaken with it.' },
+    { h:'Why it works', p:'Bromine adds across carbon-carbon double bonds, and the coloured Br2 molecule is used up, so the colour fades. Bacon fat contains unsaturated fats with double bonds, and cooking also makes acrolein, which has a double bond too. A fully saturated fat has no double bonds, so it would leave the colour almost unchanged.' },
+    { h:'The chemistry to take away', p:'The bromine test is a quick way to see whether a molecule is unsaturated. The same idea explains why unsaturated fats go rancid faster: their double bonds react with oxygen in the air.' }
+  ], ar:[
+    { h:'\u0627\u0644\u0644\u064a \u0628\u062a\u0634\u0648\u0641\u0647', p:'\u0645\u062d\u0644\u0648\u0644 \u0628\u0631\u0648\u0645 \u0644\u0648\u0646\u0647 \u0623\u062d\u0645\u0631 \u0628\u0631\u062a\u0642\u0627\u0644\u064a \u0628\u064a\u0641\u0642\u062f \u0644\u0648\u0646\u0647 \u0644\u0645\u0627 \u062a\u062a\u0634\u0637\u0641 \u0645\u0639\u0627\u0647 \u0642\u0637\u0639\u0629 \u062f\u0647\u0646 \u0628\u064a\u0643\u0648\u0646 \u0645\u0633\u062e\u0651\u0646\u0629.' },
+    { h:'\u0644\u064a\u0647 \u0628\u064a\u0634\u062a\u063a\u0644', p:'\u0627\u0644\u0628\u0631\u0648\u0645 \u0628\u064a\u062a\u0636\u0627\u0641 \u0639\u0644\u0649 \u0627\u0644\u0631\u0648\u0627\u0628\u0637 \u0627\u0644\u0645\u0632\u062f\u0648\u062c\u0629 \u0628\u064a\u0646 \u0630\u0631\u062a\u064a \u0627\u0644\u0643\u0631\u0628\u0648\u0646\u060c \u0648\u062c\u0632\u064a\u0621 \u0627\u0644\u0628\u0631\u0648\u0645 \u0627\u0644\u0645\u0644\u0648\u0651\u0646 \u0628\u064a\u064f\u0633\u062a\u0647\u0644\u0643 \u0641\u064a\u062e\u062a\u0641\u064a \u0627\u0644\u0644\u0648\u0646. \u062f\u0647\u0646 \u0627\u0644\u0628\u064a\u0643\u0648\u0646 \u0641\u064a\u0647 \u062f\u0647\u0648\u0646 \u063a\u064a\u0631 \u0645\u0634\u0628\u0639\u0629 \u0641\u064a\u0647\u0627 \u0631\u0648\u0627\u0628\u0637 \u0645\u0632\u062f\u0648\u062c\u0629\u060c \u0648\u0627\u0644\u0637\u0647\u064a \u0628\u064a\u0643\u0648\u0651\u0646 \u0623\u0643\u0631\u064a\u0644\u064a\u0646 \u0641\u064a\u0647 \u0631\u0627\u0628\u0637\u0629 \u0645\u0632\u062f\u0648\u062c\u0629 \u0643\u0645\u0627\u0646. \u0627\u0644\u062f\u0647\u0646 \u0627\u0644\u0645\u0634\u0628\u0639 \u0628\u0627\u0644\u0643\u0627\u0645\u0644 \u0645\u0641\u064a\u0634 \u0641\u064a\u0647 \u0631\u0648\u0627\u0628\u0637 \u0645\u0632\u062f\u0648\u062c\u0629\u060c \u0641\u0643\u0627\u0646 \u0647\u064a\u063a\u064a\u0651\u0631 \u0627\u0644\u0644\u0648\u0646 \u0628\u0627\u0644\u0643\u0627\u062f.' },
+    { h:'\u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0621 \u0627\u0644\u0644\u064a \u062a\u0627\u062e\u062f\u0647\u0627 \u0645\u0639\u0627\u0643', p:'\u0627\u062e\u062a\u0628\u0627\u0631 \u0627\u0644\u0628\u0631\u0648\u0645 \u0637\u0631\u064a\u0642\u0629 \u0633\u0631\u064a\u0639\u0629 \u062a\u0639\u0631\u0641 \u0628\u064a\u0647\u0627 \u0625\u0646 \u0627\u0644\u062c\u0632\u064a\u0621 \u063a\u064a\u0631 \u0645\u0634\u0628\u0639. \u0648\u0646\u0641\u0633 \u0627\u0644\u0641\u0643\u0631\u0629 \u0628\u062a\u0641\u0633\u0631 \u0644\u064a\u0647 \u0627\u0644\u062f\u0647\u0648\u0646 \u063a\u064a\u0631 \u0627\u0644\u0645\u0634\u0628\u0639\u0629 \u0628\u062a\u0632\u0646\u062e \u0623\u0633\u0631\u0639: \u0631\u0648\u0627\u0628\u0637\u0647\u0627 \u0627\u0644\u0645\u0632\u062f\u0648\u062c\u0629 \u0628\u062a\u062a\u0641\u0627\u0639\u0644 \u0645\u0639 \u0623\u0643\u0633\u062c\u064a\u0646 \u0627\u0644\u0647\u0648\u0627.' }
+  ]},
+  defs:[
+    { t:'Unsaturated', ar:'\u063a\u064a\u0631 \u0645\u0634\u0628\u0639', en:'A molecule containing at least one carbon-carbon double or triple bond.' },
+    { t:'Addition reaction', ar:'\u062a\u0641\u0627\u0639\u0644 \u0625\u0636\u0627\u0641\u0629', en:'Two atoms add across a double bond, turning it into a single bond.' },
+    { t:'Acrolein', ar:'\u0623\u0643\u0631\u064a\u0644\u064a\u0646', en:'A small aldehyde with a C=C bond, formed when fat is overheated.' },
+    { t:'Saturated fat', ar:'\u062f\u0647\u0646 \u0645\u0634\u0628\u0639', en:'A fat whose carbon chains have only single bonds.' }
+  ],
+  eqs:[{ f:'>C=C< + Br2 -> >C(Br)-C(Br)<', note:{ en:'The red-brown bromine colour disappears as the double bond is used up.', ar:'\u0644\u0648\u0646 \u0627\u0644\u0628\u0631\u0648\u0645 \u0627\u0644\u0623\u062d\u0645\u0631 \u0627\u0644\u0628\u0646\u064a \u0628\u064a\u062e\u062a\u0641\u064a \u0645\u0639 \u0627\u0633\u062a\u0647\u0644\u0627\u0643 \u0627\u0644\u0631\u0627\u0628\u0637\u0629 \u0627\u0644\u0645\u0632\u062f\u0648\u062c\u0629.' } }],
+  pr:[
+    { q:'What makes the bromine colour fade?', o:['Heating','Bromine adding across double bonds','Water dilution','The bacon absorbing it'], a:1, x:'Bromine is consumed in an addition reaction with C=C bonds.' },
+    { q:'A fat that leaves the colour unchanged is most likely:', o:['Unsaturated','Saturated','Rancid','An acid'], a:1, x:'With no double bonds there is nothing for bromine to add to.' },
+    { q:'Unsaturated fats spoil faster because:', o:['They melt faster','Their double bonds react with oxygen','They contain water','They are darker'], a:1, x:'Double bonds are sites of reaction with oxygen, which is oxidation and rancidity.' }
+  ]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['sh09'] = {
+  id:'sh09', n:'S9', mins:11, yt:'https://www.youtube.com/watch?v=_erP4SBOXRI',
+  t:{ en:'Elements on Fire', ar:'\u0627\u0644\u0639\u0646\u0627\u0635\u0631 \u0645\u0634\u062a\u0639\u0644\u0629: \u0623\u0644\u0648\u0627\u0646 \u0627\u0644\u0644\u0647\u0628' },
+  warn:{ en:'Demonstration only. Burning metal salts needs a high-temperature flame, a heat-proof surface and eye protection. Methanol flames are almost invisible, which makes them dangerous.',
+         ar:'\u0645\u0634\u0627\u0647\u062f\u0629 \u0641\u0642\u0637. \u062d\u0631\u0642 \u0623\u0645\u0644\u0627\u062d \u0627\u0644\u0645\u0639\u0627\u062f\u0646 \u0645\u062d\u062a\u0627\u062c \u0644\u0647\u0628 \u0639\u0627\u0644\u064a \u0627\u0644\u062d\u0631\u0627\u0631\u0629 \u0648\u0633\u0637\u062d \u0645\u0642\u0627\u0648\u0645 \u0644\u0644\u062d\u0631\u0627\u0631\u0629 \u0648\u0648\u0627\u0642\u064a \u0639\u064a\u0646. \u0644\u0647\u0628 \u0627\u0644\u0645\u064a\u062b\u0627\u0646\u0648\u0644 \u0634\u0628\u0647 \u063a\u064a\u0631 \u0645\u0631\u0626\u064a\u060c \u0648\u062f\u0647 \u0627\u0644\u0644\u064a \u0628\u064a\u062e\u0644\u064a\u0647 \u062e\u0637\u064a\u0631.' },
+  s:{ en:[
+    { h:'What you see', p:'Different metal salts are put into a flame and each one burns with its own colour: lithium crimson, sodium yellow, potassium lilac, strontium red, boron green.' },
+    { h:'Why it works', p:'Heat excites electrons in the metal atoms to higher energy levels. When they fall back, each element emits light at its own set of wavelengths, so the colour is a fingerprint of the element. Sodium is so bright that it can hide the others in a mixed flame.' },
+    { h:'The chemistry to take away', p:'This is the same principle as fireworks colours and as flame tests in analysis. It is also why street lamps had a sodium-orange glow, and why astronomers read the composition of stars from their spectra.' }
+  ], ar:[
+    { h:'\u0627\u0644\u0644\u064a \u0628\u062a\u0634\u0648\u0641\u0647', p:'\u0623\u0645\u0644\u0627\u062d \u0645\u0639\u0627\u062f\u0646 \u0645\u062e\u062a\u0644\u0641\u0629 \u0628\u062a\u062a\u062d\u0637 \u0641\u064a \u0644\u0647\u0628\u060c \u0648\u0643\u0644 \u0648\u0627\u062d\u062f \u0628\u064a\u062d\u062a\u0631\u0642 \u0628\u0644\u0648\u0646\u0647: \u0627\u0644\u0644\u064a\u062b\u064a\u0648\u0645 \u0642\u0631\u0645\u0632\u064a\u060c \u0627\u0644\u0635\u0648\u062f\u064a\u0648\u0645 \u0623\u0635\u0641\u0631\u060c \u0627\u0644\u0628\u0648\u062a\u0627\u0633\u064a\u0648\u0645 \u0628\u0646\u0641\u0633\u062c\u064a \u0641\u0627\u062a\u062d\u060c \u0627\u0644\u0633\u062a\u0631\u0648\u0646\u0634\u064a\u0648\u0645 \u0623\u062d\u0645\u0631\u060c \u0627\u0644\u0628\u0648\u0631\u0648\u0646 \u0623\u062e\u0636\u0631.' },
+    { h:'\u0644\u064a\u0647 \u0628\u064a\u0634\u062a\u063a\u0644', p:'\u0627\u0644\u062d\u0631\u0627\u0631\u0629 \u0628\u062a\u062d\u0641\u0651\u0632 \u0625\u0644\u0643\u062a\u0631\u0648\u0646\u0627\u062a \u0630\u0631\u0627\u062a \u0627\u0644\u0645\u0639\u062f\u0646 \u0644\u0645\u0633\u062a\u0648\u064a\u0627\u062a \u0637\u0627\u0642\u0629 \u0623\u0639\u0644\u0649. \u0648\u0644\u0645\u0627 \u062a\u0631\u062c\u0639 \u0644\u0645\u0643\u0627\u0646\u0647\u0627\u060c \u0643\u0644 \u0639\u0646\u0635\u0631 \u0628\u064a\u0637\u0644\u0642 \u0636\u0648\u0621 \u0628\u0623\u0637\u0648\u0627\u0644 \u0645\u0648\u062c\u064a\u0629 \u062e\u0627\u0635\u0629 \u0628\u064a\u0647\u060c \u0641\u0627\u0644\u0644\u0648\u0646 \u0628\u0635\u0645\u0629 \u0644\u0644\u0639\u0646\u0635\u0631. \u0648\u0627\u0644\u0635\u0648\u062f\u064a\u0648\u0645 \u0644\u0627\u0645\u0639 \u0644\u062f\u0631\u062c\u0629 \u0625\u0646\u0647 \u0628\u064a\u063a\u0637\u064a \u0639\u0644\u0649 \u0627\u0644\u0628\u0627\u0642\u064a \u0641\u064a \u0644\u0647\u0628 \u0645\u062e\u062a\u0644\u0637.' },
+    { h:'\u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0621 \u0627\u0644\u0644\u064a \u062a\u0627\u062e\u062f\u0647\u0627 \u0645\u0639\u0627\u0643', p:'\u0646\u0641\u0633 \u0627\u0644\u0645\u0628\u062f\u0623 \u0641\u064a \u0623\u0644\u0648\u0627\u0646 \u0627\u0644\u0623\u0644\u0639\u0627\u0628 \u0627\u0644\u0646\u0627\u0631\u064a\u0629 \u0648\u0641\u064a \u0627\u062e\u062a\u0628\u0627\u0631\u0627\u062a \u0627\u0644\u0644\u0647\u0628 \u0641\u064a \u0627\u0644\u062a\u062d\u0644\u064a\u0644. \u0648\u0647\u0648 \u0643\u0645\u0627\u0646 \u0633\u0628\u0628 \u0644\u0648\u0646 \u0645\u0635\u0627\u0628\u064a\u062d \u0627\u0644\u0634\u0648\u0627\u0631\u0639 \u0627\u0644\u0628\u0631\u062a\u0642\u0627\u0644\u064a (\u0627\u0644\u0635\u0648\u062f\u064a\u0648\u0645)\u060c \u0648\u0633\u0628\u0628 \u0642\u0631\u0627\u0621\u0629 \u0627\u0644\u0641\u0644\u0643\u064a\u064a\u0646 \u0644\u062a\u0631\u0643\u064a\u0628 \u0627\u0644\u0646\u062c\u0648\u0645 \u0645\u0646 \u0623\u0637\u064a\u0627\u0641\u0647\u0627.' }
+  ]},
+  defs:[
+    { t:'Flame test', ar:'\u0627\u062e\u062a\u0628\u0627\u0631 \u0627\u0644\u0644\u0647\u0628', en:'Identifying a metal from the colour it gives in a flame.' },
+    { t:'Excited state', ar:'\u062d\u0627\u0644\u0629 \u0645\u062b\u0627\u0631\u0629', en:'An electron raised to a higher energy level by heat or light.' },
+    { t:'Emission spectrum', ar:'\u0637\u064a\u0641 \u0627\u0644\u0627\u0646\u0628\u0639\u0627\u062b', en:'The set of wavelengths an element emits; each element has a unique one.' },
+    { t:'Quantised energy', ar:'\u0637\u0627\u0642\u0629 \u0645\u064f\u0643\u0645\u0651\u0645\u0629', en:'Electrons can only sit at particular energy levels, not in between.' }
+  ],
+  eqs:[{ f:'E(photon) = h * f = E(excited) - E(ground)', note:{ en:'The energy gap fixes the colour you see.', ar:'\u0641\u0631\u0642 \u0627\u0644\u0637\u0627\u0642\u0629 \u0647\u0648 \u0627\u0644\u0644\u064a \u0628\u064a\u062d\u062f\u062f \u0627\u0644\u0644\u0648\u0646 \u0627\u0644\u0644\u064a \u0628\u062a\u0634\u0648\u0641\u0647.' } }],
+  pr:[
+    { q:'The colour in a flame test comes from:', o:['The salt melting','Electrons falling back to lower levels','The fuel burning','Oxidation of the metal'], a:1, x:'Light is emitted when excited electrons relax.' },
+    { q:'Why is sodium a poor choice in a mixed flame test?', o:['It burns too slowly','Its yellow light is very intense and hides other colours','It is radioactive','It does not dissolve'], a:1, x:'Strong sodium emission swamps weaker lines; a cobalt glass filter is used to block it.' },
+    { q:'Flame colours and star spectra are related because both:', o:['Use the same fuel','Depend on element-specific electron energy gaps','Need oxygen','Use lenses'], a:1, x:'Both read the quantised energy levels of the elements present.' }
+  ]
+};
