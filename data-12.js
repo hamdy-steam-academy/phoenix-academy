@@ -1,4 +1,85 @@
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['l05'] = {
+  id:'l05', n:5, mins:12,
+  t:{ en:'Large Whole Numbers: Place Values and Estimating', ar:'\u0627\u0644\u0623\u0639\u062f\u0627\u062f \u0627\u0644\u0643\u0628\u064a\u0631\u0629: \u0627\u0644\u0642\u064a\u0645 \u0627\u0644\u0645\u0643\u0627\u0646\u064a\u0629 \u0648\u0627\u0644\u062a\u0642\u062f\u064a\u0631' },
+  yt:'https://www.youtube.com/watch?v=AkWtUOwlUgs',
+  s:{
+    en:[
+      { h:'Place value', p:'In 4,582,307 every digit has a job. The 4 means four millions, the 5 five hundred-thousands, the 8 eight ten-thousands, the 2 two thousands, the 3 three hundreds, the 0 zero tens and the 7 seven ones. Position, not the digit itself, carries the size.' },
+      { h:'Reading big numbers in groups', p:'Digits are grouped in threes from the right: 4,582,307 is read four million, five hundred eighty-two thousand, three hundred seven. Each group of three has its own name: ones, thousands, millions, billions.' },
+      { h:'Rounding', p:'To round to a place value, look at the digit immediately to its right. If it is 5 or more, round up; if it is 4 or less, round down. 4,582,307 rounded to the nearest thousand is 4,582,000 because the hundreds digit is 3.' },
+      { h:'Estimating before computing', p:'Estimation is a checking tool. 4,582,307 + 3,918,762 is about 4.6 million + 3.9 million = 8.5 million, so an exact answer far from that is a sign of an error. Always estimate first, compute second, compare third.' }
+    ],
+    ar:[
+      { h:'\u0627\u0644\u0642\u064a\u0645\u0629 \u0627\u0644\u0645\u0643\u0627\u0646\u064a\u0629', p:'\u0641\u064a \u0664\u066c\u0665\u0668\u0662\u066c\u0663\u0660\u0667 \u0643\u0644 \u0631\u0642\u0645 \u0644\u0647 \u062f\u0648\u0631. \u0627\u0644\u0640\u0664 \u062a\u0639\u0646\u064a \u0623\u0631\u0628\u0639\u0629 \u0645\u0644\u0627\u064a\u064a\u0646\u060c \u0648\u0627\u0644\u0640\u0665 \u062e\u0645\u0633\u0645\u0627\u0626\u0629 \u0623\u0644\u0641\u060c \u0648\u0627\u0644\u0640\u0668 \u062b\u0645\u0627\u0646\u0648\u0646 \u0623\u0644\u0641\u064b\u0627\u060c \u0648\u0627\u0644\u0640\u0662 \u0623\u0644\u0641\u0627\u0646\u060c \u0648\u0627\u0644\u0640\u0663 \u062b\u0644\u0627\u062b\u0645\u0627\u0626\u0629\u060c \u0648\u0627\u0644\u0635\u0641\u0631 \u0639\u0634\u0631\u0627\u062a \u0635\u0641\u0631\u064a\u0629\u060c \u0648\u0627\u0644\u0640\u0667 \u0633\u0628\u0639\u0629. \u0627\u0644\u0645\u0643\u0627\u0646 \u0647\u0648 \u0627\u0644\u0644\u064a \u0628\u064a\u062f\u064a \u0627\u0644\u062d\u062c\u0645\u060c \u0645\u0634 \u0627\u0644\u0631\u0642\u0645 \u0646\u0641\u0633\u0647.' },
+      { h:'\u0642\u0631\u0627\u0621\u0629 \u0627\u0644\u0623\u0639\u062f\u0627\u062f \u0627\u0644\u0643\u0628\u064a\u0631\u0629 \u0628\u0627\u0644\u0645\u062c\u0645\u0648\u0639\u0627\u062a', p:'\u0627\u0644\u0623\u0631\u0642\u0627\u0645 \u0628\u062a\u062a\u062c\u0645\u0651\u0639 \u062b\u0644\u0627\u062b\u0627\u062a \u0645\u0646 \u0627\u0644\u064a\u0645\u064a\u0646: \u0664\u066c\u0665\u0668\u0662\u066c\u0663\u0660\u0667 \u062a\u064f\u0642\u0631\u0623 \u0623\u0631\u0628\u0639\u0629 \u0645\u0644\u064a\u0648\u0646 \u0648\u062e\u0645\u0633\u0645\u0627\u0626\u0629 \u0648\u0627\u062b\u0646\u0627\u0646 \u0648\u062b\u0645\u0627\u0646\u0648\u0646 \u0623\u0644\u0641\u064b\u0627 \u0648\u062b\u0644\u0627\u062b\u0645\u0627\u0626\u0629 \u0648\u0633\u0628\u0639\u0629. \u0643\u0644 \u0645\u062c\u0645\u0648\u0639\u0629 \u0645\u0646 \u062a\u0644\u0627\u062a\u0629 \u0644\u064a\u0647\u0627 \u0627\u0633\u0645: \u0622\u062d\u0627\u062f\u060c \u0622\u0644\u0627\u0641\u060c \u0645\u0644\u0627\u064a\u064a\u0646\u060c \u0645\u0644\u064a\u0627\u0631\u0627\u062a.' },
+      { h:'\u0627\u0644\u062a\u0642\u0631\u064a\u0628', p:'\u0644\u0644\u062a\u0642\u0631\u064a\u0628 \u0644\u062e\u0627\u0646\u0629 \u0645\u0639\u064a\u0651\u0646\u0629\u060c \u0628\u0635 \u0639\u0644\u0649 \u0627\u0644\u0631\u0642\u0645 \u0627\u0644\u0644\u064a \u0639\u0644\u0649 \u064a\u0645\u064a\u0646\u0647\u0627. \u0644\u0648 \u0665 \u0623\u0648 \u0623\u0643\u062a\u0631 \u0642\u0631\u0651\u0628 \u0644\u0641\u0648\u0642\u060c \u0648\u0644\u0648 \u0664 \u0623\u0648 \u0623\u0642\u0644 \u0642\u0631\u0651\u0628 \u0644\u062a\u062d\u062a. \u0664\u066c\u0665\u0668\u0662\u066c\u0663\u0660\u0667 \u0644\u0623\u0642\u0631\u0628 \u0623\u0644\u0641 = \u0664\u066c\u0665\u0668\u0662\u066c\u0660\u0660\u0660 \u0644\u0623\u0646 \u0631\u0642\u0645 \u0627\u0644\u0645\u0626\u0627\u062a \u0663.' },
+      { h:'\u0642\u062f\u0651\u0631 \u0642\u0628\u0644 \u0645\u0627 \u062a\u062d\u0633\u0628', p:'\u0627\u0644\u062a\u0642\u062f\u064a\u0631 \u0623\u062f\u0627\u0629 \u062a\u062d\u0642\u0651\u0642. \u0664\u066c\u0665\u0668\u0662\u066c\u0663\u0660\u0667 + \u0663\u066c\u0669\u0661\u0668\u066c\u0667\u0666\u0662 \u062d\u0648\u0627\u0644\u064a \u0664\u066b\u0666 \u0645\u0644\u064a\u0648\u0646 + \u0663\u066b\u0669 \u0645\u0644\u064a\u0648\u0646 = \u0668\u066b\u0665 \u0645\u0644\u064a\u0648\u0646\u060c \u0641\u0623\u064a \u0646\u0627\u062a\u062c \u0628\u0639\u064a\u062f \u0639\u0646 \u0643\u062f\u0647 \u0645\u0639\u0646\u0627\u0647 \u0625\u0646 \u0641\u064a\u0647 \u063a\u0644\u0637\u0629. \u0642\u062f\u0651\u0631 \u0627\u0644\u0623\u0648\u0644\u060c \u0627\u062d\u0633\u0628 \u0627\u0644\u062a\u0627\u0646\u064a\u060c \u0642\u0627\u0631\u0646 \u0627\u0644\u062a\u0627\u0644\u062a.' }
+    ]
+  },
+  defs:[
+    { t:'Place value', en:'The value a digit carries because of its position.', ar:'\u0627\u0644\u0642\u064a\u0645\u0629 \u0627\u0644\u0644\u064a \u0628\u064a\u0627\u062e\u062f\u0647\u0627 \u0627\u0644\u0631\u0642\u0645 \u0628\u0633\u0628\u0628 \u0645\u0643\u0627\u0646\u0647.' },
+    { t:'Period', en:'A group of three digits with its own name: thousands, millions, billions.', ar:'\u0645\u062c\u0645\u0648\u0639\u0629 \u0645\u0646 \u062a\u0644\u0627\u062a \u0623\u0631\u0642\u0627\u0645 \u0628\u0627\u0633\u0645\u0647\u0627 \u0627\u0644\u062e\u0627\u0635.' },
+    { t:'Rounding', en:'Replacing a number with a nearby simpler one, decided by the next digit.', ar:'\u0627\u0633\u062a\u0628\u062f\u0627\u0644 \u0627\u0644\u0639\u062f\u062f \u0628\u0639\u062f\u062f \u0623\u0628\u0633\u0637 \u0642\u0631\u064a\u0628 \u0645\u0646\u0647.' },
+    { t:'Estimate', en:'A rough answer used to check an exact one.', ar:'\u0625\u062c\u0627\u0628\u0629 \u062a\u0642\u0631\u064a\u0628\u064a\u0629 \u0644\u0644\u062a\u062d\u0642\u0642 \u0645\u0646 \u0627\u0644\u0625\u062c\u0627\u0628\u0629 \u0627\u0644\u062f\u0642\u064a\u0642\u0629.' },
+    { t:'Standard form', en:'A number written with digits in place-value order, such as 4,582,307.', ar:'\u0627\u0644\u0639\u062f\u062f \u0645\u0643\u062a\u0648\u0628\u064b\u0627 \u0628\u0623\u0631\u0642\u0627\u0645\u0647 \u0641\u064a \u062a\u0631\u062a\u064a\u0628 \u0627\u0644\u062e\u0627\u0646\u0627\u062a.' }
+  ],
+  eqs:[
+    { f:'4,582,307 = 4\u00d710\u2076 + 5\u00d710\u2075 + 8\u00d710\u2074 + 2\u00d710\u00b3 + 3\u00d710\u00b2 + 0\u00d710 + 7', note:{ en:'Expanded form: place value written as powers of ten.', ar:'\u0627\u0644\u0635\u0648\u0631\u0629 \u0627\u0644\u0645\u0641\u0643\u0648\u0643\u0629 \u0628\u062f\u0644\u0627\u0644\u0629 \u0642\u0648\u0649 \u0627\u0644\u0639\u0634\u0631\u0629.' } },
+    { f:'4,582,307 \u2248 4,582,000 (nearest thousand)', note:{ en:'The hundreds digit 3 rounds down.', ar:'\u0631\u0642\u0645 \u0627\u0644\u0645\u0626\u0627\u062a \u0663 \u0641\u064a\u0642\u0631\u0651\u0628 \u0644\u062a\u062d\u062a.' } },
+    { f:'4.58 million + 3.92 million \u2248 8.5 million', note:{ en:'Estimate first, then compute.', ar:'\u0642\u062f\u0651\u0631 \u0623\u0648\u0644\u064b\u0627 \u062b\u0645 \u0627\u062d\u0633\u0628.' } }
+  ],
+  pr:[
+    { q:'What is the value of the digit 7 in 5,174,000?', o:['7,000','70,000','700,000','7'], a:1, x:'The 7 sits in the ten-thousands place, so it is worth 70,000.' },
+    { q:'Round 8,647 to the nearest hundred.', o:['8,600','8,650','8,700','8,000'], a:0, x:'The tens digit is 4, so round down: 8,600.' },
+    { q:'Which number is larger: 1,099,999 or 1,100,000?', o:['1,099,999','1,100,000','They are equal','Cannot tell'], a:1, x:'Compare place by place: the millions and hundred-thousands are equal, then 1 > 0 in the ten-thousands place.' },
+    { q:'Estimate 6,912 + 3,148 by rounding each to the nearest thousand.', o:['10,000','9,000','11,000','12,000'], a:0, x:'7,000 + 3,000 = 10,000, and the exact answer 10,060 is close.' },
+    { q:'How many thousands are in 2,000,000?', o:['200','2,000','20,000','2,000,000'], a:1, x:'2,000,000 \u00f7 1,000 = 2,000 thousands.' }
+  ]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['l06'] = {
+  id:'l06', n:6, mins:12,
+  t:{ en:'Decimals: Notation and Operations', ar:'\u0627\u0644\u0623\u0639\u062f\u0627\u062f \u0627\u0644\u0639\u0634\u0631\u064a\u0629: \u0627\u0644\u0643\u062a\u0627\u0628\u0629 \u0648\u0627\u0644\u0639\u0645\u0644\u064a\u0627\u062a' },
+  yt:'https://www.youtube.com/watch?v=jC4SWFag6Qw',
+  s:{
+    en:[
+      { h:'Decimals are fractions in disguise', p:'0.7 means 7/10, and 0.75 means 75/100 = 3/4. The digits after the point count tenths, hundredths, thousandths, so the number of decimal places tells you the denominator: tenths, hundredths, thousandths.' },
+      { h:'Adding and subtracting', p:'Line up the decimal points, then add or subtract as usual: 3.4 + 12.75 becomes 3.40 + 12.75 = 16.15. Lining up the points lines up the place values, which is the only thing that matters.' },
+      { h:'Multiplying', p:'Multiply ignoring the points, then put back as many decimal places as the two numbers had together. 0.3 \u00d7 0.4: 3 \u00d7 4 = 12, and there are two decimal places, so 0.12 \u2014 which makes sense, since three tenths of 0.4 is 0.12.' },
+      { h:'Multiplying and dividing by powers of ten', p:'Multiplying by 10 moves the point one place right, by 100 two places, and dividing moves it left. So 4.5 \u00f7 100 = 0.045. This is why decimals are the natural language of measurement and money.' }
+    ],
+    ar:[
+      { h:'\u0627\u0644\u0639\u0634\u0631\u064a \u0643\u0633\u0631 \u0645\u062a\u062e\u0641\u064a', p:'\u0660\u066b\u0667 \u0645\u0639\u0646\u0627\u0647\u0627 \u0667/\u0661\u0660\u060c \u0648\u0660\u066b\u0667\u0665 \u0645\u0639\u0646\u0627\u0647\u0627 \u0667\u0665/\u0661\u0660\u0660 = \u0663/\u0664. \u0627\u0644\u0623\u0631\u0642\u0627\u0645 \u0628\u0639\u062f \u0627\u0644\u0639\u0644\u0627\u0645\u0629 \u0628\u062a\u0639\u062f \u0627\u0644\u0623\u0639\u0634\u0627\u0631 \u0648\u0627\u0644\u0623\u062c\u0632\u0627\u0621 \u0645\u0646 \u0645\u0627\u0626\u0629 \u0648\u0627\u0644\u0623\u062c\u0632\u0627\u0621 \u0645\u0646 \u0623\u0644\u0641\u060c \u0641\u0639\u062f\u062f \u0627\u0644\u0645\u0646\u0627\u0632\u0644 \u0627\u0644\u0639\u0634\u0631\u064a\u0629 \u0628\u064a\u0642\u0648\u0644\u0643 \u0627\u0644\u0645\u0642\u0627\u0645.' },
+      { h:'\u0627\u0644\u062c\u0645\u0639 \u0648\u0627\u0644\u0637\u0631\u062d', p:'\u0631\u062a\u0651\u0628 \u0627\u0644\u0639\u0644\u0627\u0645\u0627\u062a \u0627\u0644\u0639\u0634\u0631\u064a\u0629 \u062a\u062d\u062a \u0628\u0639\u0636\u0647\u0627 \u0648\u0628\u0639\u062f\u064a\u0646 \u0627\u062c\u0645\u0639 \u0623\u0648 \u0627\u0637\u0631\u062d \u0639\u0627\u062f\u064a: \u0663\u066b\u0664 + \u0661\u0662\u066b\u0667\u0665 \u062a\u0628\u0642\u0649 \u0663\u066b\u0664\u0660 + \u0661\u0662\u066b\u0667\u0665 = \u0661\u0666\u066b\u0661\u0665. \u062a\u0631\u062a\u064a\u0628 \u0627\u0644\u0639\u0644\u0627\u0645\u0629 \u0628\u064a\u0631\u062a\u0651\u0628 \u0627\u0644\u0642\u064a\u0645 \u0627\u0644\u0645\u0643\u0627\u0646\u064a\u0629\u060c \u0648\u062f\u064a \u0627\u0644\u062d\u0627\u062c\u0629 \u0627\u0644\u0648\u062d\u064a\u062f\u0629 \u0627\u0644\u0645\u0647\u0645\u0629.' },
+      { h:'\u0627\u0644\u0636\u0631\u0628', p:'\u0627\u0636\u0631\u0628 \u0645\u0646 \u063a\u064a\u0631 \u0645\u0627 \u062a\u0628\u0635 \u0644\u0644\u0639\u0644\u0627\u0645\u0627\u062a\u060c \u0648\u0628\u0639\u062f\u064a\u0646 \u062d\u0637 \u0639\u062f\u062f \u0627\u0644\u0645\u0646\u0627\u0632\u0644 \u0627\u0644\u0639\u0634\u0631\u064a\u0629 \u0627\u0644\u0644\u064a \u0643\u0627\u0646 \u0641\u064a \u0627\u0644\u0639\u062f\u062f\u064a\u0646 \u0645\u0639 \u0628\u0639\u0636. \u0660\u066b\u0663 \u00d7 \u0660\u066b\u0664: \u0663 \u00d7 \u0664 = \u0661\u0662\u060c \u0648\u0641\u064a\u0647 \u0645\u0646\u0632\u0644\u062a\u064a\u0646 \u0639\u0634\u0631\u064a\u062a\u064a\u0646\u060c \u0641\u064a\u0628\u0642\u0649 \u0660\u066b\u0661\u0662 \u2014 \u0648\u062f\u0647 \u0645\u0646\u0637\u0642\u064a \u0644\u0623\u0646 \u0660\u066b\u0663 \u0645\u0646 \u0660\u066b\u0664 \u062d\u0627\u062c\u0629 \u0635\u063a\u064a\u0631\u0629.' },
+      { h:'\u0627\u0644\u0636\u0631\u0628 \u0648\u0627\u0644\u0642\u0633\u0645\u0629 \u0639\u0644\u0649 \u0642\u0648\u0649 \u0627\u0644\u0639\u0634\u0631\u0629', p:'\u0627\u0644\u0636\u0631\u0628 \u0641\u064a \u0661\u0660 \u0628\u064a\u062d\u0631\u0651\u0643 \u0627\u0644\u0639\u0644\u0627\u0645\u0629 \u062e\u0627\u0646\u0629 \u064a\u0645\u064a\u0646\u060c \u0648\u0641\u064a \u0661\u0660\u0660 \u062e\u0627\u0646\u062a\u064a\u0646\u060c \u0648\u0627\u0644\u0642\u0633\u0645\u0629 \u0628\u062a\u062d\u0631\u0643\u0647\u0627 \u0634\u0645\u0627\u0644. \u0641\u0640 \u0664\u066b\u0665 \u00f7 \u0661\u0660\u0660 = \u0660\u066b\u0660\u0664\u0665. \u0648\u0639\u0634\u0627\u0646 \u0643\u062f\u0647 \u0627\u0644\u0639\u0634\u0631\u064a \u0647\u0648 \u0644\u063a\u0629 \u0627\u0644\u0642\u064a\u0627\u0633 \u0648\u0627\u0644\u0641\u0644\u0648\u0633.' }
+    ]
+  },
+  defs:[
+    { t:'Decimal point', en:'The mark separating whole units from fractions of a unit.', ar:'\u0627\u0644\u0639\u0644\u0627\u0645\u0629 \u0627\u0644\u0644\u064a \u062a\u0641\u0635\u0644 \u0627\u0644\u0648\u062d\u062f\u0627\u062a \u0639\u0646 \u0623\u062c\u0632\u0627\u0626\u0647\u0627.' },
+    { t:'Tenths / hundredths / thousandths', en:'The first three places after the point.', ar:'\u0623\u0648\u0644 \u062b\u0644\u0627\u062b \u0645\u0646\u0627\u0632\u0644 \u0628\u0639\u062f \u0627\u0644\u0639\u0644\u0627\u0645\u0629.' },
+    { t:'Place alignment', en:'Writing numbers so decimal points sit under each other before adding.', ar:'\u062a\u0631\u062a\u064a\u0628 \u0627\u0644\u0639\u0644\u0627\u0645\u0627\u062a \u062a\u062d\u062a \u0628\u0639\u0636\u0647\u0627 \u0642\u0628\u0644 \u0627\u0644\u062c\u0645\u0639.' },
+    { t:'Decimal places', en:'How many digits follow the point; they decide the denominator.', ar:'\u0639\u062f\u062f \u0627\u0644\u0623\u0631\u0642\u0627\u0645 \u0628\u0639\u062f \u0627\u0644\u0639\u0644\u0627\u0645\u0629\u060c \u0648\u0647\u064a \u0627\u0644\u0644\u064a \u062a\u062d\u062f\u062f \u0627\u0644\u0645\u0642\u0627\u0645.' },
+    { t:'Powers of ten', en:'10, 100, 1000 \u2014 each is a 1 followed by zeros; multiplying or dividing by one moves the decimal point as many places as it has zeros.', ar:'\u0643\u0644 \u0648\u0627\u062d\u062f\u0629 \u0661 \u0648\u0631\u0627\u0647\u0627 \u0623\u0635\u0641\u0627\u0631\u061b \u0627\u0644\u0636\u0631\u0628 \u0623\u0648 \u0627\u0644\u0642\u0633\u0645\u0629 \u0639\u0644\u064a\u0647\u0627 \u0628\u064a\u062d\u0631\u0651\u0643\u0648\u0627 \u0627\u0644\u0639\u0644\u0627\u0645\u0629 \u0627\u0644\u0639\u0634\u0631\u064a\u0629 \u0628\u0639\u062f\u062f \u0627\u0644\u0623\u0635\u0641\u0627\u0631.' }
+  ],
+  eqs:[
+    { f:'0.75 = 75/100 = 3/4', note:{ en:'Two decimal places means hundredths.', ar:'\u0645\u0646\u0632\u0644\u062a\u0627\u0646 \u0639\u0634\u0631\u064a\u062a\u0627\u0646 \u064a\u0639\u0646\u064a \u0623\u062c\u0632\u0627\u0621 \u0645\u0646 \u0645\u0627\u0626\u0629.' } },
+    { f:'3.40 + 12.75 = 16.15', note:{ en:'Line up the points, then add.', ar:'\u0631\u062a\u0651\u0628 \u0627\u0644\u0639\u0644\u0627\u0645\u0627\u062a \u062b\u0645 \u0627\u062c\u0645\u0639.' } },
+    { f:'0.3 \u00d7 0.4 = 0.12', note:{ en:'1 + 1 = 2 decimal places in the answer.', ar:'\u0645\u0646\u0632\u0644\u0629 + \u0645\u0646\u0632\u0644\u0629 = \u0645\u0646\u0632\u0644\u062a\u0627\u0646 \u0641\u064a \u0627\u0644\u0646\u0627\u062a\u062c.' } },
+    { f:'4.5 \u00f7 100 = 0.045', note:{ en:'Dividing by 100 moves the point two places left.', ar:'\u0627\u0644\u0642\u0633\u0645\u0629 \u0639\u0644\u0649 \u0661\u0660\u0660 \u062a\u062d\u0631\u0651\u0643 \u0627\u0644\u0639\u0644\u0627\u0645\u0629 \u062e\u0627\u0646\u062a\u064a\u0646 \u0634\u0645\u0627\u0644.' } }
+  ],
+  pr:[
+    { q:'What is 2.5 + 0.75?', o:['3.25','3.00','2.80','3.5'], a:0, x:'2.50 + 0.75 = 3.25.' },
+    { q:'What is 0.6 \u00d7 0.5?', o:['0.3','3.0','0.03','0.11'], a:0, x:'6 \u00d7 5 = 30, and there are two decimal places, so 0.30 = 0.3.' },
+    { q:'What is 7.2 \u00f7 10?', o:['0.72','72','0.072','7.02'], a:0, x:'Dividing by 10 moves the point one place left: 0.72.' },
+    { q:'Which is larger: 0.7 or 0.68?', o:['0.7','0.68','Equal','Cannot tell'], a:0, x:'Compare tenths: 7 tenths beats 6 tenths. Writing 0.70 makes it obvious.' },
+    { q:'A pen costs 2.35 and a notebook 4.8. What is the total?', o:['7.15','6.15','7.05','7.25'], a:0, x:'2.35 + 4.80 = 7.15.' }
+  ]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
 PX.lectures['l07'] = {
   id:'l07', n:7, mins:11,
   t:{ en:'Working With Percentages', ar:'\u0627\u0644\u062a\u0639\u0627\u0645\u0644 \u0645\u0639 \u0627\u0644\u0646\u0633\u0628 \u0627\u0644\u0645\u0626\u0648\u064a\u0629' },
@@ -459,100 +540,4 @@ PX.lectures['l19'] = {
   pr:[{ q:"1/5 + 3/5 = ?", o:["2/5", "4/5", "3/25", "4/10"], a:1, x:"The denominators match, so add the numerators: 4/5." },
     { q:"2/3 \u2212 1/4 = ?", o:["1/1", "8/3", "1/12", "5/12"], a:3, x:"Use 12 as the common denominator: 8/12 \u2212 3/12 = 5/12." },
     { q:"3\u00bd + 2\u00bc = ?", o:["5\u2153", "5\u00bd", "5\u00be", "6\u00bc"], a:2, x:"7/2 + 9/4 = 14/4 + 9/4 = 23/4 = 5\u00be." }]
-};
-
-window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
-PX.lectures['l20'] = {
-  id:'l20', n:20, mins:12,
-  t:{ en:"Multiplication and Division of Fractions", ar:"\u0636\u0631\u0628 \u0648\u0642\u0633\u0645\u0629 \u0627\u0644\u0643\u0633\u0648\u0631" },
-  yt:'https://www.youtube.com/watch?v=Q9MCRjrrd6E',
-  s:{
-    en:[{ h:"Multiplication is straight across", p:"To multiply fractions, multiply numerator by numerator and denominator by denominator: 2/3 \u00d7 4/5 = 8/15. No common denominator is needed, because you are taking a part of a part." },
-      { h:"Cancelling first", p:"Cancel common factors before multiplying to keep numbers small: 6/7 \u00d7 7/9 cancels the 7 and the 6 with 9 to give 2/3." },
-      { h:"Division is multiplication by the reciprocal", p:"Dividing by a fraction is the same as multiplying by its reciprocal: 3/4 \u00f7 2/5 = 3/4 \u00d7 5/2 = 15/8. Ask how many 2/5 fit in 3/4 and the rule makes sense." }],
-    ar:[{ h:"\u0627\u0644\u0636\u0631\u0628 \u0639\u0644\u0649 \u0637\u0648\u0644", p:"\u0644\u0636\u0631\u0628 \u0627\u0644\u0643\u0633\u0648\u0631 \u0627\u0636\u0631\u0628 \u0627\u0644\u0628\u0633\u0637 \u0641\u064a \u0627\u0644\u0628\u0633\u0637 \u0648\u0627\u0644\u0645\u0642\u0627\u0645 \u0641\u064a \u0627\u0644\u0645\u0642\u0627\u0645: \u0662/\u0663 \u00d7 \u0664/\u0665 = \u0668/\u0661\u0665. \u0645\u0634 \u0645\u062d\u062a\u0627\u062c \u0645\u0642\u0627\u0645 \u0645\u0634\u062a\u0631\u0643\u060c \u0644\u0623\u0646\u0643 \u0628\u062a\u0627\u062e\u062f \u062c\u0632\u0621 \u0645\u0646 \u062c\u0632\u0621." },
-      { h:"\u0627\u0644\u0627\u062e\u062a\u0635\u0627\u0631 \u0642\u0628\u0644 \u0627\u0644\u0636\u0631\u0628", p:"\u0627\u062e\u062a\u0635\u0627\u0631 \u0627\u0644\u0639\u0648\u0627\u0645\u0644 \u0627\u0644\u0645\u0634\u062a\u0631\u0643\u0629 \u0642\u0628\u0644 \u0627\u0644\u0636\u0631\u0628 \u0628\u064a\u062e\u0644\u064a \u0627\u0644\u0623\u0631\u0642\u0627\u0645 \u0635\u063a\u064a\u0631\u0629: \u0666/\u0667 \u00d7 \u0667/\u0669 \u0628\u062a\u062e\u062a\u0635\u0631 \u0667 \u0648\u0666 \u0645\u0639 \u0669 \u0648\u062a\u0637\u0644\u0639 \u0662/\u0663." },
-      { h:"\u0627\u0644\u0642\u0633\u0645\u0629 \u0636\u0631\u0628 \u0641\u064a \u0627\u0644\u0645\u0642\u0644\u0648\u0628", p:"\u0627\u0644\u0642\u0633\u0645\u0629 \u0639\u0644\u0649 \u0643\u0633\u0631 \u0632\u064a \u0627\u0644\u0636\u0631\u0628 \u0641\u064a \u0645\u0642\u0644\u0648\u0628\u0647: \u0663/\u0664 \u00f7 \u0662/\u0665 = \u0663/\u0664 \u00d7 \u0665/\u0662 = \u0661\u0665/\u0668. \u0627\u0633\u0623\u0644 \u0646\u0641\u0633\u0643 \u0643\u0627\u0645 \u0645\u0631\u0629 \u064a\u062f\u062e\u0644 \u0662/\u0665 \u0641\u064a \u0663/\u0664 \u0648\u0647\u062a\u0644\u0627\u0642\u064a \u0627\u0644\u0642\u0627\u0639\u062f\u0629 \u0645\u0646\u0637\u0642\u064a\u0629." }]
-  },
-  defs:[{ t:"Reciprocal", ar:"\u0627\u0644\u0645\u0642\u0644\u0648\u0628", en:"The fraction flipped upside down; its product with the original is 1." },
-    { t:"Cancelling", ar:"\u0627\u0644\u0627\u062e\u062a\u0635\u0627\u0631", en:"Dividing a numerator and a denominator by a common factor before multiplying." },
-    { t:"Product", ar:"\u0646\u0627\u062a\u062c \u0627\u0644\u0636\u0631\u0628", en:"The result of a multiplication." },
-    { t:"Quotient", ar:"\u0646\u0627\u062a\u062c \u0627\u0644\u0642\u0633\u0645\u0629", en:"The result of a division." }],
-  eqs:[{ f:"a/b \u00d7 c/d = (a\u00b7c)/(b\u00b7d)", note:{ ar:"\u0627\u0636\u0631\u0628 \u0627\u0644\u0628\u0633\u0637 \u0641\u064a \u0627\u0644\u0628\u0633\u0637 \u0648\u0627\u0644\u0645\u0642\u0627\u0645 \u0641\u064a \u0627\u0644\u0645\u0642\u0627\u0645." } },
-    { f:"a/b \u00f7 c/d = a/b \u00d7 d/c", note:{ ar:"\u0627\u0642\u0644\u0628 \u0627\u0644\u0643\u0633\u0631 \u0627\u0644\u062b\u0627\u0646\u064a \u0648\u0627\u0636\u0631\u0628." } }],
-  pr:[{ q:"2/5 \u00d7 3/7 = ?", o:["6/12", "6/35", "5/12", "10/21"], a:1, x:"Multiply straight across: 2\u00b73 over 5\u00b77 = 6/35." },
-    { q:"3/8 \u00f7 3/4 = ?", o:["1/2", "4/8", "2", "9/32"], a:0, x:"3/8 \u00f7 3/4 = 3/8 \u00d7 4/3 = 12/24 = 1/2." },
-    { q:"A recipe needs 2/3 cup of oil per cake. How much oil for 3/4 of a batch?", o:["6/7 cup", "8/9 cup", "5/7 cup", "1/2 cup"], a:3, x:"2/3 \u00d7 3/4 = 6/12 = 1/2 cup." }]
-};
-
-window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
-PX.lectures['l21'] = {
-  id:'l21', n:21, mins:12,
-  t:{ en:"Analyzing Sets of Data: Range, Mean, Median, Mode", ar:"\u062a\u062d\u0644\u064a\u0644 \u0627\u0644\u0628\u064a\u0627\u0646\u0627\u062a: \u0627\u0644\u0645\u062f\u0649 \u0648\u0627\u0644\u0645\u062a\u0648\u0633\u0637 \u0648\u0627\u0644\u0648\u0633\u064a\u0637 \u0648\u0627\u0644\u0645\u0646\u0648\u0627\u0644" },
-  yt:'https://www.youtube.com/watch?v=FM7Q2yVLZIc',
-  s:{
-    en:[{ h:"Three questions about a list of numbers", p:"A data set can be described by its centre and its spread. Mean, median and mode each answer \"what is typical here\" in a different way; range answers \"how far apart are the values\"." },
-      { h:"Computing each one", p:"The mean adds all values and divides by how many there are. The median is the middle value once the list is in order. The mode is the value that appears most often. The range is the largest value minus the smallest." },
-      { h:"Which one to trust", p:"One very large value pulls the mean upward but leaves the median almost unchanged, so income and house prices are usually reported as medians. The mean is best when the data are fairly even; the mode is best for categories such as shoe sizes." }],
-    ar:[{ h:"\u062a\u0644\u0627\u062a \u0623\u0633\u0626\u0644\u0629 \u0639\u0646 \u0642\u0627\u0626\u0645\u0629 \u0623\u0631\u0642\u0627\u0645", p:"\u0623\u064a \u0645\u062c\u0645\u0648\u0639\u0629 \u0628\u064a\u0627\u0646\u0627\u062a \u0628\u062a\u062a\u0648\u0635\u0641 \u0628\u0645\u0631\u0643\u0632\u0647\u0627 \u0648\u0628\u062a\u0634\u062a\u062a\u0647\u0627. \u0627\u0644\u0645\u062a\u0648\u0633\u0637 \u0648\u0627\u0644\u0648\u0633\u064a\u0637 \u0648\u0627\u0644\u0645\u0646\u0648\u0627\u0644 \u0643\u0644 \u0648\u0627\u062d\u062f \u0628\u064a\u062c\u0627\u0648\u0628 \u00ab\u0625\u064a\u0647 \u0627\u0644\u0642\u064a\u0645\u0629 \u0627\u0644\u0646\u0645\u0648\u0630\u062c\u064a\u0629\u00bb \u0628\u0637\u0631\u064a\u0642\u0629 \u0645\u062e\u062a\u0644\u0641\u0629\u060c \u0648\u0627\u0644\u0645\u062f\u0649 \u0628\u064a\u062c\u0627\u0648\u0628 \u00ab\u0627\u0644\u0623\u0631\u0642\u0627\u0645 \u0628\u0639\u064a\u062f\u0629 \u0639\u0646 \u0628\u0639\u0636\u0647\u0627 \u0642\u062f \u0625\u064a\u0647\u00bb." },
-      { h:"\u0625\u0632\u0627\u064a \u062a\u062d\u0633\u0628 \u0643\u0644 \u0648\u0627\u062d\u062f", p:"\u0627\u0644\u0645\u062a\u0648\u0633\u0637: \u0627\u062c\u0645\u0639 \u0643\u0644 \u0627\u0644\u0642\u064a\u0645 \u0648\u0627\u0642\u0633\u0645 \u0639\u0644\u0649 \u0639\u062f\u062f\u0647\u0627. \u0627\u0644\u0648\u0633\u064a\u0637: \u0627\u0644\u0642\u064a\u0645\u0629 \u0627\u0644\u0644\u064a \u0641\u064a \u0627\u0644\u0646\u0635 \u0628\u0639\u062f \u0627\u0644\u062a\u0631\u062a\u064a\u0628. \u0627\u0644\u0645\u0646\u0648\u0627\u0644: \u0627\u0644\u0642\u064a\u0645\u0629 \u0627\u0644\u0644\u064a \u0628\u062a\u062a\u0643\u0631\u0631 \u0623\u0643\u062a\u0631. \u0627\u0644\u0645\u062f\u0649: \u0623\u0643\u0628\u0631 \u0642\u064a\u0645\u0629 \u0646\u0627\u0642\u0635 \u0623\u0635\u063a\u0631 \u0642\u064a\u0645\u0629." },
-      { h:"\u0645\u064a\u0646 \u062a\u062b\u0642 \u0641\u064a\u0647", p:"\u0642\u064a\u0645\u0629 \u0648\u0627\u062d\u062f\u0629 \u0643\u0628\u064a\u0631\u0629 \u062c\u062f\u064b\u0627 \u0628\u062a\u0631\u0641\u0639 \u0627\u0644\u0645\u062a\u0648\u0633\u0637 \u0644\u0643\u0646 \u0628\u062a\u0633\u064a\u0628 \u0627\u0644\u0648\u0633\u064a\u0637 \u062a\u0642\u0631\u064a\u0628\u064b\u0627 \u0632\u064a \u0645\u0627 \u0647\u0648\u060c \u0648\u0639\u0634\u0627\u0646 \u0643\u062f\u0647 \u0627\u0644\u062f\u062e\u0648\u0644 \u0648\u0623\u0633\u0639\u0627\u0631 \u0627\u0644\u0628\u064a\u0648\u062a \u0628\u062a\u062a\u0646\u0634\u0631 \u0628\u0627\u0644\u0648\u0633\u064a\u0637. \u0627\u0644\u0645\u062a\u0648\u0633\u0637 \u0623\u062d\u0633\u0646 \u0644\u0648 \u0627\u0644\u0628\u064a\u0627\u0646\u0627\u062a \u0645\u062a\u0642\u0627\u0631\u0628\u0629\u060c \u0648\u0627\u0644\u0645\u0646\u0648\u0627\u0644 \u0623\u062d\u0633\u0646 \u0644\u0644\u0641\u0626\u0627\u062a \u0632\u064a \u0645\u0642\u0627\u0633\u0627\u062a \u0627\u0644\u062c\u0632\u0645\u0629." }]
-  },
-  defs:[{ t:"Mean", ar:"\u0627\u0644\u0645\u062a\u0648\u0633\u0637 \u0627\u0644\u062d\u0633\u0627\u0628\u064a", en:"Sum of all values divided by the number of values." },
-    { t:"Median", ar:"\u0627\u0644\u0648\u0633\u064a\u0637", en:"The middle value of an ordered list; the average of the two middle values if the count is even." },
-    { t:"Mode", ar:"\u0627\u0644\u0645\u0646\u0648\u0627\u0644", en:"The value that occurs most often." },
-    { t:"Range", ar:"\u0627\u0644\u0645\u062f\u0649", en:"The largest value minus the smallest value." }],
-  eqs:[{ f:"mean = (x\u2081 + x\u2082 + ... + x\u2099) / n", note:{ ar:"\u0645\u062c\u0645\u0648\u0639 \u0627\u0644\u0642\u064a\u0645 \u0639\u0644\u0649 \u0639\u062f\u062f\u0647\u0627." } },
-    { f:"range = max \u2212 min", note:{ ar:"\u0627\u0644\u0645\u062f\u0649 \u0628\u064a\u0642\u064a\u0633 \u062a\u0628\u0627\u0639\u062f \u0627\u0644\u0628\u064a\u0627\u0646\u0627\u062a." } }],
-  pr:[{ q:"Find the mean of 4, 6, 8, 10.", o:["28", "7", "8", "6"], a:1, x:"(4+6+8+10)/4 = 28/4 = 7." },
-    { q:"Find the median of 3, 9, 5, 7, 11.", o:["9", "6", "7", "5"], a:2, x:"Ordered: 3, 5, 7, 9, 11 \u2014 the middle value is 7." },
-    { q:"Which measure is most affected by one extremely large value?", o:["Mean", "Median", "Mode", "Range of the middle half"], a:0, x:"One extreme value pulls the mean, while the median barely moves." }]
-};
-
-window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
-PX.lectures['l22'] = {
-  id:'l22', n:22, mins:12,
-  t:{ en:"Introduction to Algebra: Using Variables", ar:"\u0645\u0642\u062f\u0645\u0629 \u0641\u064a \u0627\u0644\u062c\u0628\u0631: \u0627\u0633\u062a\u062e\u062f\u0627\u0645 \u0627\u0644\u0645\u062a\u063a\u064a\u0631\u0627\u062a" },
-  yt:'https://www.youtube.com/watch?v=WZdZhuUSmpM',
-  s:{
-    en:[{ h:"A letter is a placeholder for a number", p:"Algebra replaces a number you do not know yet with a letter. If a notebook costs x pounds and you buy 3, you pay 3x. The letter is not a label; it is a number waiting to be found or chosen." },
-      { h:"Turning words into expressions", p:"Read the sentence and keep the operation: \"5 more than twice a number\" is 2x + 5. \"Three less than the product of 4 and a number\" is 4x \u2212 3. The order of the words decides which operation comes last." },
-      { h:"Evaluating", p:"Once you know the value of the letter, substitute it and calculate: 3x + 2 with x = 4 gives 14. Substitution is how an expression becomes an answer." }],
-    ar:[{ h:"\u0627\u0644\u062d\u0631\u0641 \u0645\u0643\u0627\u0646 \u0631\u0642\u0645", p:"\u0627\u0644\u062c\u0628\u0631 \u0628\u064a\u0633\u062a\u0628\u062f\u0644 \u0627\u0644\u0631\u0642\u0645 \u0627\u0644\u0644\u064a \u0644\u0633\u0647 \u0645\u0634 \u0639\u0627\u0631\u0641\u0647 \u0628\u062d\u0631\u0641. \u0644\u0648 \u0627\u0644\u0643\u0634\u0643\u0648\u0644 \u0628\u0640 x \u062c\u0646\u064a\u0647 \u0648\u0627\u0634\u062a\u0631\u064a\u062a \u0663\u060c \u0647\u062a\u062f\u0641\u0639 3x. \u0627\u0644\u062d\u0631\u0641 \u0645\u0634 \u0627\u0633\u0645\u060c \u062f\u0647 \u0631\u0642\u0645 \u0645\u0633\u062a\u0646\u064a \u062a\u0639\u0631\u0641\u0647 \u0623\u0648 \u062a\u062e\u062a\u0627\u0631\u0647." },
-      { h:"\u062d\u0648\u0651\u0644 \u0627\u0644\u0643\u0644\u0627\u0645 \u0644\u062a\u0639\u0628\u064a\u0631", p:"\u0627\u0642\u0631\u0627 \u0627\u0644\u062c\u0645\u0644\u0629 \u0648\u062d\u0627\u0641\u0638 \u0639\u0644\u0649 \u0627\u0644\u0639\u0645\u0644\u064a\u0629: \u00ab\u0665 \u0623\u0643\u062a\u0631 \u0645\u0646 \u0636\u0639\u0641 \u0639\u062f\u062f\u00bb \u062a\u0628\u0642\u0649 2x + 5. \u00ab\u0663 \u0623\u0642\u0644 \u0645\u0646 \u062d\u0627\u0635\u0644 \u0636\u0631\u0628 \u0664 \u0641\u064a \u0639\u062f\u062f\u00bb \u062a\u0628\u0642\u0649 4x \u2212 3. \u062a\u0631\u062a\u064a\u0628 \u0627\u0644\u0643\u0644\u0627\u0645 \u0647\u0648 \u0627\u0644\u0644\u064a \u0628\u064a\u062d\u062f\u062f \u0627\u0644\u0639\u0645\u0644\u064a\u0629 \u0627\u0644\u0644\u064a \u062a\u062a\u0646\u0641\u0630 \u0627\u0644\u0623\u062e\u064a\u0631\u0629." },
-      { h:"\u0627\u0644\u062a\u0639\u0648\u064a\u0636", p:"\u0644\u0645\u0627 \u062a\u0639\u0631\u0641 \u0642\u064a\u0645\u0629 \u0627\u0644\u062d\u0631\u0641 \u0639\u0648\u0651\u0636 \u0648\u0627\u062d\u0633\u0628: 3x + 2 \u0639\u0646\u062f x = 4 \u062a\u0628\u0642\u0649 \u0661\u0664. \u0627\u0644\u062a\u0639\u0648\u064a\u0636 \u0647\u0648 \u0627\u0644\u0644\u064a \u0628\u064a\u062d\u0648\u0651\u0644 \u0627\u0644\u062a\u0639\u0628\u064a\u0631 \u0644\u0625\u062c\u0627\u0628\u0629." }]
-  },
-  defs:[{ t:"Variable", ar:"\u0645\u062a\u063a\u064a\u0631", en:"A letter standing for a number that can change or is not known yet." },
-    { t:"Expression", ar:"\u062a\u0639\u0628\u064a\u0631 \u062c\u0628\u0631\u064a", en:"Numbers, variables and operations with no equals sign." },
-    { t:"Coefficient", ar:"\u0627\u0644\u0645\u0639\u0627\u0645\u0644", en:"The number multiplying a variable, as 3 in 3x." },
-    { t:"Substitution", ar:"\u0627\u0644\u062a\u0639\u0648\u064a\u0636", en:"Replacing a variable with a number and calculating." }],
-  eqs:[{ f:"a\u00b7x means a times x", note:{ ar:"\u0627\u0644\u0643\u062a\u0627\u0628\u0629 \u0627\u0644\u0645\u0644\u0627\u0635\u0642\u0629 \u0645\u0639\u0646\u0627\u0647\u0627 \u0636\u0631\u0628." } },
-    { f:"3x + 2 at x = 4 \u2192 3(4) + 2 = 14", note:{ ar:"\u0639\u0648\u0651\u0636 \u062b\u0645 \u0627\u062d\u0633\u0628 \u0628\u062a\u0631\u062a\u064a\u0628 \u0627\u0644\u0639\u0645\u0644\u064a\u0627\u062a." } }],
-  pr:[{ q:"\"7 more than 3 times a number\" is written as:", o:["3(x + 7)", "7x + 3", "3x + 7", "7 \u2212 3x"], a:2, x:"\"3 times a number\" is 3x, and 7 more gives 3x + 7." },
-    { q:"Evaluate 5x \u2212 4 when x = 3.", o:["11", "19", "4", "15"], a:0, x:"5(3) \u2212 4 = 15 \u2212 4 = 11." },
-    { q:"In 8y, the coefficient is:", o:["y", "1", "8", "8y"], a:2, x:"The coefficient is the number multiplying the variable: 8." }]
-};
-
-window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
-PX.lectures['l23'] = {
-  id:'l23', n:23, mins:12,
-  t:{ en:"Basic Number Properties for Algebra", ar:"\u062e\u0635\u0627\u0626\u0635 \u0627\u0644\u0623\u0639\u062f\u0627\u062f \u0627\u0644\u0623\u0633\u0627\u0633\u064a\u0629 \u0641\u064a \u0627\u0644\u062c\u0628\u0631" },
-  yt:'https://www.youtube.com/watch?v=0bZ2GcCTtCA',
-  s:{
-    en:[{ h:"Commutative and associative", p:"Addition and multiplication can swap order (a + b = b + a) and regroup (a + (b + c) = (a + b) + c). Subtraction and division cannot: 5 \u2212 3 is not 3 \u2212 5." },
-      { h:"Identity, inverse and zero", p:"Adding 0 or multiplying by 1 changes nothing. Every number has an additive inverse that brings it to 0, and every non-zero number has a multiplicative inverse that brings it to 1. Multiplying by 0 always gives 0." },
-      { h:"Distributive property", p:"a(b + c) = ab + ac is the property that lets you open brackets and factor. Almost every simplification in algebra is this one property used twice." }],
-    ar:[{ h:"\u0627\u0644\u062a\u0628\u062f\u064a\u0644 \u0648\u0627\u0644\u062f\u0645\u062c", p:"\u0627\u0644\u062c\u0645\u0639 \u0648\u0627\u0644\u0636\u0631\u0628 \u064a\u0646\u0641\u0639 \u062a\u0628\u062f\u0651\u0644 \u062a\u0631\u062a\u064a\u0628\u0647\u0645 (a + b = b + a) \u0648\u062a\u062c\u0645\u0651\u0639\u0647\u0645 (a + (b + c) = (a + b) + c). \u0627\u0644\u0637\u0631\u062d \u0648\u0627\u0644\u0642\u0633\u0645\u0629 \u0644\u0623: \u0665 \u2212 \u0663 \u0645\u0634 \u0632\u064a \u0663 \u2212 \u0665." },
-      { h:"\u0627\u0644\u0645\u062d\u0627\u064a\u062f \u0648\u0627\u0644\u0645\u0639\u0643\u0648\u0633 \u0648\u0627\u0644\u0635\u0641\u0631", p:"\u062c\u0645\u0639 \u0660 \u0623\u0648 \u0627\u0644\u0636\u0631\u0628 \u0641\u064a \u0661 \u0645\u0634 \u0628\u064a\u063a\u064a\u0651\u0631 \u062d\u0627\u062c\u0629. \u0644\u0643\u0644 \u0639\u062f\u062f \u0645\u0639\u0643\u0648\u0633 \u062c\u0645\u0639\u064a \u0628\u064a\u0648\u0635\u0651\u0644\u0647 \u0644\u0640 \u0660\u060c \u0648\u0644\u0643\u0644 \u0639\u062f\u062f \u063a\u064a\u0631 \u0635\u0641\u0631\u064a \u0645\u0639\u0643\u0648\u0633 \u0636\u0631\u0628\u064a \u0628\u064a\u0648\u0635\u0651\u0644\u0647 \u0644\u0640 \u0661. \u0648\u0627\u0644\u0636\u0631\u0628 \u0641\u064a \u0660 \u062f\u0627\u064a\u0645\u064b\u0627 \u0635\u0641\u0631." },
-      { h:"\u0627\u0644\u062e\u0627\u0635\u064a\u0629 \u0627\u0644\u062a\u0648\u0632\u064a\u0639\u064a\u0629", p:"a(b + c) = ab + ac \u0647\u064a \u0627\u0644\u0644\u064a \u0628\u062a\u0641\u062a\u062d \u0627\u0644\u0623\u0642\u0648\u0627\u0633 \u0648\u062a\u064f\u062d\u0644\u0651\u0644. \u062a\u0642\u0631\u064a\u0628\u064b\u0627 \u0643\u0644 \u062a\u0628\u0633\u064a\u0637 \u0641\u064a \u0627\u0644\u062c\u0628\u0631 \u0647\u0648 \u0627\u0644\u062e\u0627\u0635\u064a\u0629 \u062f\u064a \u0645\u0633\u062a\u062e\u062f\u0645\u0629 \u0645\u0631\u062a\u064a\u0646." }]
-  },
-  defs:[{ t:"Commutative property", ar:"\u0627\u0644\u062e\u0627\u0635\u064a\u0629 \u0627\u0644\u062a\u0628\u062f\u064a\u0644\u064a\u0629", en:"Order does not change the result: a + b = b + a." },
-    { t:"Associative property", ar:"\u0627\u0644\u062e\u0627\u0635\u064a\u0629 \u0627\u0644\u062a\u062c\u0645\u064a\u0639\u064a\u0629", en:"Grouping does not change the result: (a + b) + c = a + (b + c)." },
-    { t:"Distributive property", ar:"\u0627\u0644\u062e\u0627\u0635\u064a\u0629 \u0627\u0644\u062a\u0648\u0632\u064a\u0639\u064a\u0629", en:"a(b + c) = ab + ac." },
-    { t:"Additive inverse", ar:"\u0627\u0644\u0645\u0639\u0643\u0648\u0633 \u0627\u0644\u062c\u0645\u0639\u064a", en:"The number that adds to a given number to give 0." }],
-  eqs:[{ f:"a(b + c) = ab + ac", note:{ ar:"\u062a\u0648\u0632\u064a\u0639 \u0627\u0644\u0636\u0631\u0628 \u0639\u0644\u0649 \u0627\u0644\u062c\u0645\u0639." } },
-    { f:"a + (\u2212a) = 0 and a \u00b7 (1/a) = 1", note:{ ar:"\u0627\u0644\u0645\u0639\u0643\u0648\u0633 \u0627\u0644\u062c\u0645\u0639\u064a \u0648\u0627\u0644\u0636\u0631\u0628\u064a." } }],
-  pr:[{ q:"Which operation is NOT commutative?", o:["None of them", "Subtraction", "Addition", "Multiplication"], a:1, x:"5 \u2212 3 is not the same as 3 \u2212 5, so subtraction is not commutative." },
-    { q:"Expand 4(x + 5).", o:["4x + 9", "x + 20", "4x + 5", "4x + 20"], a:3, x:"4(x + 5) = 4x + 20 by the distributive property." },
-    { q:"Which property is used in 7 + 0 = 7?", o:["Distributive", "Inverse", "Associative", "Identity"], a:3, x:"Adding 0 leaves the number unchanged, which is the identity property." }]
 };
