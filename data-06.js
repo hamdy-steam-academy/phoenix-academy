@@ -17,9 +17,9 @@ PX.lectures['b07'] = {
     { t:"Anaerobic respiration", ar:"\u062a\u0646\u0641\u0633 \u0644\u0627\u0647\u0648\u0627\u0626\u064a", en:"Respiration without oxygen, producing lactate or ethanol." }],
   eqs:[{ f:"C6H12O6 + 6 O2 -> 6 CO2 + 6 H2O + ~30 ATP", note:{ ar:"\u0627\u0644\u062a\u0646\u0641\u0633 \u0627\u0644\u0647\u0648\u0627\u0626\u064a \u0627\u0644\u0643\u0627\u0645\u0644." } },
     { f:"glucose -> lactate + 2 ATP (anaerobic)", note:{ ar:"\u0627\u0644\u062a\u0646\u0641\u0633 \u0627\u0644\u0644\u0627\u0647\u0648\u0627\u0626\u064a \u0641\u064a \u0627\u0644\u0639\u0636\u0644\u0627\u062a." } }],
-  pr:[{ q:"Most ATP is made in:", o:["the electron transport chain", "glycolysis", "the nucleus", "the cytoplasm only"], a:0, x:"The chain produces the largest share of ATP." },
-    { q:"Anaerobic respiration in muscles produces:", o:["lactate", "ethanol", "oxygen", "glucose"], a:0, x:"Animal cells produce lactate." },
-    { q:"ATP releases energy when:", o:["the last phosphate is removed", "glucose is added", "oxygen binds", "water is added"], a:0, x:"Breaking the phosphate bond releases energy." }]
+  pr:[{ q:"Most ATP is made in:", o:["the cytoplasm only", "glycolysis", "the nucleus", "the electron transport chain"], a:3, x:"The chain produces the largest share of ATP." },
+    { q:"Anaerobic respiration in muscles produces:", o:["lactate", "glucose", "ethanol", "oxygen"], a:0, x:"Animal cells produce lactate." },
+    { q:"ATP releases energy when:", o:["oxygen binds", "glucose is added", "water is added", "the last phosphate is removed"], a:3, x:"Breaking the phosphate bond releases energy." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -41,9 +41,9 @@ PX.lectures['b08'] = {
     { t:"Limiting factor", ar:"\u0639\u0627\u0645\u0644 \u0645\u062d\u062f\u0651\u062f", en:"The factor in shortest supply that limits the rate." }],
   eqs:[{ f:"6 CO2 + 6 H2O + light -> C6H12O6 + 6 O2", note:{ ar:"\u0627\u0644\u0645\u0639\u0627\u062f\u0644\u0629 \u0627\u0644\u0643\u0644\u064a\u0629 \u0644\u0644\u0628\u0646\u0627\u0621 \u0627\u0644\u0636\u0648\u0626\u064a." } },
     { f:"light reactions -> ATP + NADPH + O2", note:{ ar:"\u0646\u0648\u0627\u062a\u062c \u0627\u0644\u062a\u0641\u0627\u0639\u0644\u0627\u062a \u0627\u0644\u0636\u0648\u0626\u064a\u0629." } }],
-  pr:[{ q:"Photosynthesis releases which gas?", o:["oxygen", "carbon dioxide", "nitrogen", "methane"], a:0, x:"Splitting water releases oxygen." },
-    { q:"The light-independent reactions happen in the:", o:["stroma", "thylakoid membrane", "nucleus", "mitochondrion"], a:0, x:"Carbon fixation happens in the stroma." },
-    { q:"If light intensity rises but CO2 is fixed, the rate will:", o:["level off", "keep rising forever", "fall to zero", "double"], a:0, x:"Another factor becomes limiting." }]
+  pr:[{ q:"Photosynthesis releases which gas?", o:["nitrogen", "methane", "oxygen", "carbon dioxide"], a:2, x:"Splitting water releases oxygen." },
+    { q:"The light-independent reactions happen in the:", o:["mitochondrion", "stroma", "nucleus", "thylakoid membrane"], a:1, x:"Carbon fixation happens in the stroma." },
+    { q:"If light intensity rises but CO2 is fixed, the rate will:", o:["fall to zero", "keep rising forever", "level off", "double"], a:2, x:"Another factor becomes limiting." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -65,9 +65,9 @@ PX.lectures['b09'] = {
     { t:"Heterozygous", ar:"\u0645\u062e\u062a\u0644\u0641 \u0627\u0644\u0632\u064a\u062c\u0648\u062a", en:"Carrying two different alleles of a gene." }],
   eqs:[{ f:"Aa x Aa -> 3 dominant : 1 recessive", note:{ ar:"\u0646\u062a\u064a\u062c\u0629 \u062a\u0632\u0648\u064a\u062c \u0645\u062e\u062a\u0644\u0641\u064a \u0627\u0644\u0632\u064a\u062c\u0648\u062a." } },
     { f:"genotype ratio 1 AA : 2 Aa : 1 aa", note:{ ar:"\u0646\u0633\u0628\u0629 \u0627\u0644\u0637\u0631\u0632 \u0627\u0644\u062c\u064a\u0646\u064a\u0629." } }],
-  pr:[{ q:"An organism with two identical alleles is:", o:["homozygous", "heterozygous", "dominant", "recessive"], a:0, x:"Identical alleles mean homozygous." },
-    { q:"Aa x Aa gives what phenotype ratio?", o:["3:1", "1:1", "1:2:1", "9:3:3:1"], a:0, x:"Three quarters show the dominant trait." },
-    { q:"The observable trait is the:", o:["phenotype", "genotype", "allele", "chromosome"], a:0, x:"Phenotype is what you can see." }]
+  pr:[{ q:"An organism with two identical alleles is:", o:["dominant", "homozygous", "recessive", "heterozygous"], a:1, x:"Identical alleles mean homozygous." },
+    { q:"Aa x Aa gives what phenotype ratio?", o:["1:2:1", "9:3:3:1", "1:1", "3:1"], a:3, x:"Three quarters show the dominant trait." },
+    { q:"The observable trait is the:", o:["phenotype", "genotype", "chromosome", "allele"], a:0, x:"Phenotype is what you can see." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -89,9 +89,9 @@ PX.lectures['b10'] = {
     { t:"Helicase", ar:"\u0647\u064a\u0644\u064a\u0643\u064a\u0632", en:"The enzyme that unwinds the double helix." }],
   eqs:[{ f:"A pairs with T, G pairs with C", note:{ ar:"\u0642\u0627\u0639\u062f\u0629 \u0627\u0644\u062a\u0632\u0627\u0648\u062c \u0627\u0644\u0645\u062a\u0643\u0627\u0645\u0644." } },
     { f:"5-prime -> 3-prime synthesis", note:{ ar:"\u0627\u062a\u062c\u0627\u0647 \u0628\u0646\u0627\u0621 \u0627\u0644\u0634\u0631\u064a\u0637 \u0627\u0644\u062c\u062f\u064a\u062f." } }],
-  pr:[{ q:"Adenine pairs with:", o:["thymine", "guanine", "cytosine", "adenine"], a:0, x:"A pairs with T." },
-    { q:"Replication is called semi-conservative because:", o:["each new molecule keeps one old strand", "it copies half the DNA", "it happens twice", "it only uses new strands"], a:0, x:"One original strand is kept in each product." },
-    { q:"The two DNA strands are:", o:["antiparallel", "identical in direction", "single stranded", "made of protein"], a:0, x:"They run in opposite directions." }]
+  pr:[{ q:"Adenine pairs with:", o:["guanine", "thymine", "cytosine", "adenine"], a:1, x:"A pairs with T." },
+    { q:"Replication is called semi-conservative because:", o:["it happens twice", "it only uses new strands", "it copies half the DNA", "each new molecule keeps one old strand"], a:3, x:"One original strand is kept in each product." },
+    { q:"The two DNA strands are:", o:["single stranded", "antiparallel", "identical in direction", "made of protein"], a:1, x:"They run in opposite directions." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -113,9 +113,9 @@ PX.lectures['b11'] = {
     { t:"Mutation", ar:"\u0637\u0641\u0631\u0629", en:"A change in the DNA base sequence." }],
   eqs:[{ f:"DNA -> mRNA (transcription)", note:{ ar:"\u0627\u0644\u0646\u0633\u062e \u0641\u064a \u0627\u0644\u0646\u0648\u0627\u0629." } },
     { f:"codon (3 bases) -> 1 amino acid", note:{ ar:"\u0642\u0627\u0639\u062f\u0629 \u0627\u0644\u0634\u064a\u0641\u0631\u0629 \u0627\u0644\u0648\u0631\u0627\u062b\u064a\u0629." } }],
-  pr:[{ q:"Transcription produces:", o:["mRNA", "a protein", "a new DNA strand", "a lipid"], a:0, x:"mRNA carries the message out of the nucleus." },
-    { q:"A codon is made of how many bases?", o:["3", "1", "2", "4"], a:0, x:"Three bases code for one amino acid." },
-    { q:"Translation happens at the:", o:["ribosome", "nucleus", "mitochondrion", "membrane"], a:0, x:"Ribosomes build the protein chain." }]
+  pr:[{ q:"Transcription produces:", o:["mRNA", "a lipid", "a new DNA strand", "a protein"], a:0, x:"mRNA carries the message out of the nucleus." },
+    { q:"A codon is made of how many bases?", o:["4", "2", "1", "3"], a:3, x:"Three bases code for one amino acid." },
+    { q:"Translation happens at the:", o:["nucleus", "ribosome", "membrane", "mitochondrion"], a:1, x:"Ribosomes build the protein chain." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -137,7 +137,7 @@ PX.lectures['b12'] = {
     { t:"Diploid", ar:"\u062b\u0646\u0627\u0626\u064a \u0627\u0644\u0639\u062f\u062f", en:"Having two sets of chromosomes." }],
   eqs:[{ f:"1 diploid cell -> 2 identical diploid cells", note:{ ar:"\u0646\u0627\u062a\u062c \u0627\u0644\u0645\u064a\u062a\u0648\u0632\u064a." } },
     { f:"prophase -> metaphase -> anaphase -> telophase", note:{ ar:"\u062a\u0631\u062a\u064a\u0628 \u0627\u0644\u0645\u0631\u0627\u062d\u0644." } }],
-  pr:[{ q:"Mitosis produces:", o:["two identical cells", "four different cells", "two cells with half the chromosomes", "one cell"], a:0, x:"The products are genetically identical." },
-    { q:"Chromosomes line up at the centre during:", o:["metaphase", "prophase", "anaphase", "telophase"], a:0, x:"Metaphase is the alignment stage." },
-    { q:"Mitosis is used for:", o:["growth and repair", "making gametes", "making proteins", "digestion"], a:0, x:"Growth and repair need identical cells." }]
+  pr:[{ q:"Mitosis produces:", o:["two identical cells", "four different cells", "one cell", "two cells with half the chromosomes"], a:0, x:"The products are genetically identical." },
+    { q:"Chromosomes line up at the centre during:", o:["prophase", "anaphase", "telophase", "metaphase"], a:3, x:"Metaphase is the alignment stage." },
+    { q:"Mitosis is used for:", o:["digestion", "making proteins", "making gametes", "growth and repair"], a:3, x:"Growth and repair need identical cells." }]
 };
