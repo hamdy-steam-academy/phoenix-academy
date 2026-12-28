@@ -246,7 +246,15 @@
     var complete = n>0 && done===n;
     var h='<a class="backlink" href="#/portfolio">\u2192 \u0645\u0644\u0641 \u0627\u0644\u0625\u0646\u062c\u0627\u0632</a>';
     h+='<div class="card tight"><div class="row"><div class="grow small muted">\u0634\u0647\u0627\u062f\u0629 \u0625\u062a\u0645\u0627\u0645 '+esc(s.name.ar)+'</div><div class="pill">'+done+'/'+n+'</div></div></div>';
-    h+='<section class="certificate'+(complete?'':' draft')+'">';
+    if(!complete){
+      var left=n-done;
+      h+='<section class="card"><div class="kicker">Certificate</div><h2 style="font-size:17px">\u0627\u0644\u0634\u0647\u0627\u062f\u0629 \u0644\u0633\u0647 \u0645\u0642\u0641\u0648\u0644\u0629</h2>';
+      h+='<p class="small muted">\u0627\u0644\u0634\u0647\u0627\u062f\u0629 \u0628\u062a\u062a\u0648\u0644\u0651\u062f \u0628\u0639\u062f \u0625\u0643\u0645\u0627\u0644 \u0643\u0644 \u0645\u062d\u0627\u0636\u0631\u0627\u062a \u0627\u0644\u0645\u0627\u062f\u0629. \u0641\u0627\u0636\u0644 '+left+' \u0645\u062d\u0627\u0636\u0631\u0629 \u0648\u0627\u0646\u062a \u0639\u0644\u0649 '+pc+'%.</p>';
+      h+='<div class="progbar"><i style="width:'+pc+'%"></i></div>';
+      h+='<a class="btn primary" style="margin-top:12px" href="#/subject/'+subId+'">\u0643\u0645\u0651\u0644 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0627\u062a</a></section>';
+      return h;
+    }
+    h+='<section class="certificate">';
     h+='<div class="cert-inner">';
     h+='<div class="cert-logo">'+P.logoSVG(64)+'</div>';
     h+='<div class="cert-kicker">PHOENIX ACADEMY</div>';
@@ -258,7 +266,6 @@
     h+='<div class="cert-course">'+esc(s.name.en)+'</div>';
     h+='<div class="cert-meta">'+n+' lectures \u00b7 '+esc(P.fmtDate(P.todayISO()))+'</div>';
     h+='<div class="cert-foot"><span>\u0625\u0639\u062f\u0627\u062f \u062f. \u0645\u062d\u0645\u062f \u062d\u0645\u062f\u064a</span><span>Phoenix Academy</span></div>';
-    if(!complete) h+='<div class="cert-draft">\u0645\u0639\u0627\u064a\u0646\u0629 \u2014 \u0627\u0644\u0634\u0647\u0627\u062f\u0629 \u0628\u062a\u062a\u0648\u0644\u062f \u0628\u0639\u062f \u0625\u0643\u0645\u0627\u0644 \u0643\u0644 \u0645\u062d\u0627\u0636\u0631\u0627\u062a \u0627\u0644\u0645\u0627\u062f\u0629</div>';
     h+='</div></section>';
     h+='<button class="btn ghost" onclick="window.print()">'+P.ico('print')+' \u0627\u0637\u0628\u0639 / \u062d\u0641\u0638 PDF</button>';
     return h;
