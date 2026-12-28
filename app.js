@@ -95,7 +95,7 @@
 
 
   function setTitle(parts){
-    var names={home:'\u0627\u0644\u0645\u0648\u0627\u062f',map:'\u062e\u0631\u064a\u0637\u0629 \u0627\u0644\u0645\u062d\u062a\u0648\u0649',sets:'\u0645\u062c\u0645\u0648\u0639\u0627\u062a \u0627\u0644\u0645\u0633\u0627\u0626\u0644',exams:'\u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a',portfolio:'\u0645\u0644\u0641 \u0627\u0644\u0625\u0646\u062c\u0627\u0632',certificate:'\u0627\u0644\u0634\u0647\u0627\u062f\u0629',project:'\u0627\u0644\u0645\u0634\u0631\u0648\u0639',vault:'\u062e\u0632\u0627\u0646\u0629 \u0627\u0644\u0645\u0639\u0631\u0641\u0629',podcasts:'\u0628\u0648\u062f\u0643\u0627\u0633\u062a',pod:'\u0628\u0648\u062f\u0643\u0627\u0633\u062a',analytics:'\u0627\u0644\u062a\u062d\u0644\u064a\u0644\u0627\u062a'};
+    var names={goals:'\u0648\u062c\u0647\u062a\u064a',home:'\u0627\u0644\u0645\u0648\u0627\u062f',map:'\u062e\u0631\u064a\u0637\u0629 \u0627\u0644\u0645\u062d\u062a\u0648\u0649',sets:'\u0645\u062c\u0645\u0648\u0639\u0627\u062a \u0627\u0644\u0645\u0633\u0627\u0626\u0644',exams:'\u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a',portfolio:'\u0645\u0644\u0641 \u0627\u0644\u0625\u0646\u062c\u0627\u0632',certificate:'\u0627\u0644\u0634\u0647\u0627\u062f\u0629',project:'\u0627\u0644\u0645\u0634\u0631\u0648\u0639',vault:'\u062e\u0632\u0627\u0646\u0629 \u0627\u0644\u0645\u0639\u0631\u0641\u0629',podcasts:'\u0628\u0648\u062f\u0643\u0627\u0633\u062a',pod:'\u0628\u0648\u062f\u0643\u0627\u0633\u062a',analytics:'\u0627\u0644\u062a\u062d\u0644\u064a\u0644\u0627\u062a'};
     var k=parts[0]||'home', t=names[k];
     if(k==='lecture'){ var L=lec(parts[1]); if(L) t=L.t.en; else if(byId(parts[1])) t=title(byId(parts[1])).en; }
     if(k==='subject'){ var sj=subj(parts[1]); if(sj) t=sj.name.en; }
@@ -134,7 +134,7 @@
     h+='<div class="sechead"><span class="bar"></span><div><h2>\u0627\u0644\u0645\u0648\u0627\u062f</h2><div class="en">Subjects \u2014 \u0627\u0628\u062f\u0623 \u0645\u0646 \u0623\u064a \u0645\u0627\u062f\u0629</div></div></div>';
     P.subjects.forEach(function(s){
       var n=subUnits(s.id).length, nx=nextIn(s.id), pc=pctOf(s.id), dn=doneIn(s.id);
-      h+='<section class="card subcard'+(s.soon?' soon':'')+'">';
+      h+='<section class="card subcard accent-'+esc(s.id)+(s.soon?' soon':'')+'">';
       h+='<div class="row"><div class="glyph">'+s.glyph+'</div><div class="grow"><div class="ltr sname">'+esc(s.name.en)+'</div><div class="small muted">'+esc(s.name.ar)+' \u00b7 '+n+' \u0645\u062d\u0627\u0636\u0631\u0629</div></div>';
       h+='<div class="pill">'+pc+'%</div></div>';
       h+='<p class="small muted" style="margin:8px 0 4px">'+esc(s.desc.ar)+'</p>';
@@ -157,7 +157,7 @@
   function viewSubject(id){
     var s=subj(id), us=subUnits(id), nx=nextIn(id), pc=pctOf(id);
     var h='<a class="backlink" href="#/">'+P.ico('arrow')+' \u0627\u0644\u0645\u0648\u0627\u062f</a>';
-    h+='<section class="card hero"><div class="kicker">'+esc(s.name.en)+'</div><h1 class="title">'+esc(s.name.ar)+'<span class="ar">'+us.length+' \u0645\u062d\u0627\u0636\u0631\u0629 \u00b7 '+pc+'% \u0645\u0643\u062a\u0645\u0644</span></h1>';
+    h+='<section class="card hero accent-'+esc(s.id)+'"><div class="kicker">'+esc(s.name.en)+'</div><h1 class="title">'+esc(s.name.ar)+'<span class="ar">'+us.length+' \u0645\u062d\u0627\u0636\u0631\u0629 \u00b7 '+pc+'% \u0645\u0643\u062a\u0645\u0644</span></h1>';
     h+='<div class="progbar"><i style="width:'+pc+'%"></i></div>';
     if(nx) h+='<a class="btn primary" style="margin-top:12px" target="_blank" rel="noopener" href="'+esc(nx.yt)+'">'+P.ico('play')+' \u0627\u062d\u0636\u0631 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629 \u0627\u0644\u062a\u0627\u0644\u064a\u0629</a>';
     h+='</section>';
@@ -196,12 +196,41 @@
     return h;
   }
 
+
+  function goalPct(g){
+    var subs=g.subs.map(function(id){ return {id:id, pct:pctOf(id), n:subUnits(id).length}; }).filter(function(x){ return x.n>0; });
+    if(!subs.length) return {pct:0, subs:[]};
+    var sum=0; subs.forEach(function(x){ sum+=x.pct; });
+    return { pct:Math.round(sum/subs.length), subs:subs };
+  }
+  function viewGoals(){
+    var h='<div class="kicker">North Star</div><h1 class="title">\u0648\u062c\u0647\u062a\u064a<span class="ar">\u0643\u0644 \u0645\u0627\u062f\u0629 \u0647\u0646\u0627 \u0628\u062a\u062e\u062f\u0645 \u0647\u062f\u0641 \u0645\u0646 \u0627\u0644\u062a\u0644\u0627\u062a\u0629\u060c \u0648\u0643\u0644 \u0647\u062f\u0641 \u0644\u0647 \u062f\u0644\u064a\u0644 \u0645\u0644\u0645\u0648\u0633</span></h1>';
+    (P.goals||[]).forEach(function(g,i){
+      var gp=goalPct(g);
+      h+='<section class="card goalcard accent-'+esc(g.accent||'math')+'">';
+      h+='<div class="gnum">\u0647\u062f\u0641 '+(i+1)+' \u0645\u0646 3</div>';
+      h+='<h2 class="title" style="font-size:19px;margin:4px 0 2px">'+esc(g.t.ar)+'</h2>';
+      h+='<div class="small muted ltr">'+esc(g.t.en)+'</div>';
+      h+='<p class="gwhy">'+esc(g.why.ar)+'</p>';
+      h+='<div class="gbar"><i style="width:'+gp.pct+'%"></i></div>';
+      h+='<div class="gmeta">'+gp.pct+'% \u0645\u0646 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0627\u062a \u0627\u0644\u0645\u0631\u062a\u0628\u0637\u0629 \u0628\u0627\u0644\u0647\u062f\u0641 \u062f\u0647</div>';
+      h+='<div class="tagrow">';
+      gp.subs.forEach(function(sx){ h+='<a class="tag" href="#/subject/'+sx.id+'">'+esc(subj(sx.id).name.ar)+' \u00b7 '+sx.pct+'%</a>'; });
+      h+='</div>';
+      h+='<div class="small" style="margin-top:10px;color:var(--gold2)">\u0627\u0644\u062f\u0644\u064a\u0644</div>';
+      h+='<ul class="list tight">'+g.evidence.ar.map(function(e){ return '<li><div class="grow"><div class="small">'+esc(e)+'</div></div></li>'; }).join('')+'</ul>';
+      h+='</section>';
+    });
+    return h;
+  }
+
   function route(){
     var parts=(location.hash||'#/').replace(/^#/,'').split('/').filter(Boolean);
     var h='';
     try{
       switch(parts[0]||'home'){
         case 'home': h=viewHome(); break;
+        case 'goals': h=viewGoals(); break;
         case 'subject': h=viewSubject(parts[1]); break;
         case 'map': h=viewMap(); break;
         case 'course': h=viewSubject('math'); break;
