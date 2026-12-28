@@ -1,4 +1,28 @@
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['b10'] = {
+  id:'b10', n:'B10', mins:11,
+  t:{ en:"DNA Structure and Replication", ar:"\u062a\u0631\u0643\u064a\u0628 DNA \u0648\u062a\u0636\u0627\u0639\u0641\u0647" },
+  yt:'https://www.youtube.com/watch?v=8kK2zwjRV0M',
+  s:{
+    en:[{ h:"The double helix", p:"DNA is two strands twisted into a helix, held together by hydrogen bonds between paired bases. Adenine pairs with thymine and guanine with cytosine, so one strand determines the other." },
+      { h:"Antiparallel strands", p:"The two strands run in opposite directions, one 5-prime to 3-prime and the other the reverse. This matters because enzymes can only add new bases in one direction." },
+      { h:"Replication", p:"Helicase unwinds the helix, polymerase builds the new strands using the old ones as templates, and the result is two identical double helices. Each new molecule keeps one old strand, which is why replication is called semi-conservative." }],
+    ar:[{ h:"\u0627\u0644\u0644\u0648\u0644\u0628 \u0627\u0644\u0645\u0632\u062f\u0648\u062c", p:"DNA \u0639\u0628\u0627\u0631\u0629 \u0639\u0646 \u0634\u0631\u064a\u0637\u064a\u0646 \u0645\u0644\u062a\u0641\u064a\u0646 \u0641\u064a \u0644\u0648\u0644\u0628\u060c \u0645\u062a\u0645\u0627\u0633\u0643\u064a\u0646 \u0628\u0631\u0648\u0627\u0628\u0637 \u0647\u064a\u062f\u0631\u0648\u062c\u064a\u0646\u064a\u0629 \u0628\u064a\u0646 \u0642\u0648\u0627\u0639\u062f \u0645\u062a\u0632\u0627\u0648\u062c\u0629. \u0627\u0644\u0623\u062f\u064a\u0646\u064a\u0646 \u0645\u0639 \u0627\u0644\u062b\u0627\u064a\u0645\u064a\u0646 \u0648\u0627\u0644\u062c\u0648\u0627\u0646\u064a\u0646 \u0645\u0639 \u0627\u0644\u0633\u064a\u062a\u0648\u0632\u064a\u0646\u060c \u0641\u0634\u0631\u064a\u0637 \u0628\u064a\u062d\u062f\u062f \u0627\u0644\u062a\u0627\u0646\u064a." },
+      { h:"\u0634\u0631\u064a\u0637\u0627\u0646 \u0645\u062a\u0639\u0627\u0643\u0633\u0627\u0646", p:"\u0627\u0644\u0634\u0631\u064a\u0637\u0627\u0646 \u0628\u064a\u0645\u0634\u0648\u0627 \u0641\u064a \u0627\u062a\u062c\u0627\u0647\u064a\u0646 \u0645\u062a\u0639\u0627\u0643\u0633\u064a\u0646\u060c \u0648\u0627\u062d\u062f \u0645\u0646 \u0665 \u0625\u0644\u0649 \u0663 \u0648\u0627\u0644\u062a\u0627\u0646\u064a \u0627\u0644\u0639\u0643\u0633. \u0648\u062f\u0647 \u0645\u0647\u0645 \u0644\u0623\u0646 \u0627\u0644\u0625\u0646\u0632\u064a\u0645\u0627\u062a \u0628\u062a\u0636\u064a\u0641 \u0642\u0648\u0627\u0639\u062f \u0641\u064a \u0627\u062a\u062c\u0627\u0647 \u0648\u0627\u062d\u062f \u0628\u0633." },
+      { h:"\u0627\u0644\u062a\u0636\u0627\u0639\u0641", p:"\u0627\u0644\u0647\u064a\u0644\u064a\u0643\u064a\u0632 \u0628\u064a\u0641\u0643 \u0627\u0644\u0644\u0648\u0644\u0628\u060c \u0648\u0627\u0644\u0628\u0644\u0645\u0631\u0629 \u0628\u062a\u0628\u0646\u064a \u0627\u0644\u0634\u0631\u064a\u0637\u064a\u0646 \u0627\u0644\u062c\u062f\u064a\u062f\u064a\u0646 \u0639\u0644\u0649 \u0627\u0644\u0642\u062f\u064a\u0645\u064a\u0646 \u0643\u0642\u0627\u0644\u0628\u060c \u0648\u0627\u0644\u0646\u0627\u062a\u062c \u0644\u0648\u0644\u0628\u0627\u0646 \u0645\u062a\u0637\u0627\u0628\u0642\u0627\u0646. \u0648\u0643\u0644 \u062c\u0632\u064a\u0621 \u062c\u062f\u064a\u062f \u0628\u064a\u0627\u062e\u062f \u0634\u0631\u064a\u0637 \u0642\u062f\u064a\u0645\u060c \u0648\u0639\u0634\u0627\u0646 \u0643\u062f\u0647 \u0627\u0644\u062a\u0636\u0627\u0639\u0641 \u0646\u0635\u064a \u0627\u0644\u0645\u062d\u0627\u0641\u0638\u0629." }]
+  },
+  defs:[{ t:"Nucleotide", ar:"\u0646\u064a\u0648\u0643\u0644\u064a\u0648\u062a\u064a\u062f", en:"The unit of DNA: a base, a sugar and a phosphate." },
+    { t:"Complementary base pairing", ar:"\u062a\u0632\u0627\u0648\u062c \u0627\u0644\u0642\u0648\u0627\u0639\u062f \u0627\u0644\u0645\u062a\u0643\u0627\u0645\u0644", en:"A with T and G with C." },
+    { t:"Semi-conservative replication", ar:"\u062a\u0636\u0627\u0639\u0641 \u0646\u0635\u064a \u0627\u0644\u0645\u062d\u0627\u0641\u0638\u0629", en:"Each new DNA molecule keeps one original strand." },
+    { t:"Helicase", ar:"\u0647\u064a\u0644\u064a\u0643\u064a\u0632", en:"The enzyme that unwinds the double helix." }],
+  eqs:[{ f:"A pairs with T, G pairs with C", note:{ ar:"\u0642\u0627\u0639\u062f\u0629 \u0627\u0644\u062a\u0632\u0627\u0648\u062c \u0627\u0644\u0645\u062a\u0643\u0627\u0645\u0644." } },
+    { f:"5-prime -> 3-prime synthesis", note:{ ar:"\u0627\u062a\u062c\u0627\u0647 \u0628\u0646\u0627\u0621 \u0627\u0644\u0634\u0631\u064a\u0637 \u0627\u0644\u062c\u062f\u064a\u062f." } }],
+  pr:[{ q:"Adenine pairs with:", o:["guanine", "thymine", "cytosine", "adenine"], a:1, x:"A pairs with T." },
+    { q:"Replication is called semi-conservative because:", o:["it happens twice", "it only uses new strands", "it copies half the DNA", "each new molecule keeps one old strand"], a:3, x:"One original strand is kept in each product." },
+    { q:"The two DNA strands are:", o:["single stranded", "antiparallel", "identical in direction", "made of protein"], a:1, x:"They run in opposite directions." }]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
 PX.lectures['b11'] = {
   id:'b11', n:'B11', mins:11,
   t:{ en:"DNA, Hot Pockets, & The Longest Word Ever", ar:"\u0645\u0646 DNA \u0625\u0644\u0649 \u0627\u0644\u0628\u0631\u0648\u062a\u064a\u0646" },
@@ -476,28 +500,4 @@ PX.lectures['ch14'] = {
   pr:[{ q:"Real gases deviate most from ideal behaviour at:", o:["high pressure and low temperature", "any conditions", "low pressure and high temperature", "standard conditions"], a:0, x:"Crowded particles and slow motion make both corrections matter." },
     { q:"The ideal gas law assumes particles:", o:["are liquid", "have large volume", "have no volume and no attractions", "attract strongly"], a:2, x:"The model ignores particle volume and intermolecular forces." },
     { q:"A gas closest to ideal behaviour is one at:", o:["high pressure and low temperature", "low pressure and high temperature", "low temperature only", "high pressure only"], a:1, x:"Particles are far apart and fast, so the assumptions hold best." }]
-};
-
-window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
-PX.lectures['ch15'] = {
-  id:'ch15', n:'C15', mins:11,
-  t:{ en:"Partial Pressures & Vapor Pressure", ar:"\u0627\u0644\u0636\u063a\u0648\u0637 \u0627\u0644\u062c\u0632\u0626\u064a\u0629 \u0648\u0636\u063a\u0637 \u0627\u0644\u0628\u062e\u0627\u0631" },
-  yt:'https://www.youtube.com/watch?v=JbqtqCunYzA',
-  s:{
-    en:[{ h:"Pressure in a mixture", p:"In a mixture of gases each gas contributes its own partial pressure, as if it alone filled the container. The total pressure is the sum of the partial pressures, which is Dalton law." },
-      { h:"Mole fraction", p:"The partial pressure of a gas equals its mole fraction times the total pressure. Mole fraction is the moles of that gas divided by the total moles, so the fractions always add to one." },
-      { h:"Vapour pressure", p:"A liquid in a closed container evaporates until the vapour above it exerts a steady pressure: the vapour pressure. It rises with temperature, and when it equals the external pressure the liquid boils." }],
-    ar:[{ h:"\u0627\u0644\u0636\u063a\u0637 \u0641\u064a \u062e\u0644\u064a\u0637", p:"\u0641\u064a \u062e\u0644\u064a\u0637 \u063a\u0627\u0632\u0627\u062a \u0643\u0644 \u063a\u0627\u0632 \u0628\u064a\u0633\u0627\u0647\u0645 \u0628\u0636\u063a\u0637\u0647 \u0627\u0644\u062c\u0632\u0626\u064a \u0643\u0623\u0646\u0647 \u0644\u0648\u062d\u062f\u0647 \u0641\u064a \u0627\u0644\u0648\u0639\u0627\u0621. \u0648\u0627\u0644\u0636\u063a\u0637 \u0627\u0644\u0643\u0644\u064a \u0645\u062c\u0645\u0648\u0639 \u0627\u0644\u0636\u063a\u0648\u0637 \u0627\u0644\u062c\u0632\u0626\u064a\u0629\u060c \u0648\u062f\u0647 \u0642\u0627\u0646\u0648\u0646 \u062f\u0627\u0644\u062a\u0648\u0646." },
-      { h:"\u0627\u0644\u0643\u0633\u0631 \u0627\u0644\u0645\u0648\u0644\u064a", p:"\u0627\u0644\u0636\u063a\u0637 \u0627\u0644\u062c\u0632\u0626\u064a \u0644\u063a\u0627\u0632 \u0628\u064a\u0633\u0627\u0648\u064a \u0643\u0633\u0631\u0647 \u0627\u0644\u0645\u0648\u0644\u064a \u0641\u064a \u0627\u0644\u0636\u063a\u0637 \u0627\u0644\u0643\u0644\u064a. \u0648\u0627\u0644\u0643\u0633\u0631 \u0627\u0644\u0645\u0648\u0644\u064a \u0647\u0648 \u0645\u0648\u0644\u0627\u062a \u0627\u0644\u063a\u0627\u0632 \u0639\u0644\u0649 \u0645\u062c\u0645\u0648\u0639 \u0627\u0644\u0645\u0648\u0644\u0627\u062a\u060c \u0641\u0627\u0644\u0645\u062c\u0645\u0648\u0639 \u062f\u0627\u064a\u0645\u064b\u0627 \u0648\u0627\u062d\u062f." },
-      { h:"\u0636\u063a\u0637 \u0627\u0644\u0628\u062e\u0627\u0631", p:"\u0627\u0644\u0633\u0627\u0626\u0644 \u0641\u064a \u0648\u0639\u0627\u0621 \u0645\u063a\u0644\u0642 \u0628\u064a\u062a\u0628\u062e\u0631 \u0644\u062d\u062f \u0645\u0627 \u0627\u0644\u0628\u062e\u0627\u0631 \u0641\u0648\u0642\u0647 \u064a\u0628\u0630\u0644 \u0636\u063a\u0637\u064b\u0627 \u062b\u0627\u0628\u062a\u064b\u0627 \u0647\u0648 \u0636\u063a\u0637 \u0627\u0644\u0628\u062e\u0627\u0631. \u0648\u0628\u064a\u0632\u064a\u062f \u0645\u0639 \u0627\u0644\u062d\u0631\u0627\u0631\u0629\u060c \u0648\u0644\u0645\u0627 \u064a\u0633\u0627\u0648\u064a \u0627\u0644\u0636\u063a\u0637 \u0627\u0644\u062e\u0627\u0631\u062c\u064a \u0627\u0644\u0633\u0627\u0626\u0644 \u0628\u064a\u063a\u0644\u064a." }]
-  },
-  defs:[{ t:"Partial pressure", ar:"\u0627\u0644\u0636\u063a\u0637 \u0627\u0644\u062c\u0632\u0626\u064a", en:"The pressure one gas in a mixture would exert alone." },
-    { t:"Mole fraction", ar:"\u0627\u0644\u0643\u0633\u0631 \u0627\u0644\u0645\u0648\u0644\u064a", en:"The moles of a component divided by the total moles." },
-    { t:"Vapour pressure", ar:"\u0636\u063a\u0637 \u0627\u0644\u0628\u062e\u0627\u0631", en:"The pressure of a vapour in equilibrium with its liquid." },
-    { t:"Boiling point", ar:"\u0646\u0642\u0637\u0629 \u0627\u0644\u063a\u0644\u064a\u0627\u0646", en:"The temperature at which vapour pressure equals external pressure." }],
-  eqs:[{ f:"P(total) = P1 + P2 + P3", note:{ ar:"\u0642\u0627\u0646\u0648\u0646 \u062f\u0627\u0644\u062a\u0648\u0646 \u0644\u0644\u0636\u063a\u0648\u0637 \u0627\u0644\u062c\u0632\u0626\u064a\u0629." } },
-    { f:"P1 = x1 x P(total)", note:{ ar:"\u0627\u0644\u0636\u063a\u0637 \u0627\u0644\u062c\u0632\u0626\u064a = \u0627\u0644\u0643\u0633\u0631 \u0627\u0644\u0645\u0648\u0644\u064a \u00d7 \u0627\u0644\u0636\u063a\u0637 \u0627\u0644\u0643\u0644\u064a." } }],
-  pr:[{ q:"A mixture has 0.2 mol of A and 0.8 mol of B at 1.0 atm. The partial pressure of A is:", o:["0.8 atm", "0.5 atm", "1.0 atm", "0.2 atm"], a:3, x:"Mole fraction of A is 0.2, so its partial pressure is 0.2 atm." },
-    { q:"Vapour pressure of a liquid rises when:", o:["the liquid is stirred faster", "the container is opened", "the volume doubles", "temperature rises"], a:3, x:"Higher temperature gives more molecules enough energy to escape." },
-    { q:"A liquid boils when its vapour pressure:", o:["equals the external pressure", "is double the external pressure", "is half the external pressure", "is zero"], a:0, x:"Boiling happens when vapour pressure matches the pressure above the liquid." }]
 };
