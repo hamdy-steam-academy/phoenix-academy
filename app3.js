@@ -1,4 +1,4 @@
-/* Phoenix Academy LMS — exams, project, portfolio */
+/* Phoenix Academy LMS \u2014 exams, project, portfolio */
 (function(){
   'use strict';
   var P=window.PX, S=P.S, esc=P.esc;
@@ -13,22 +13,22 @@
   function completed(){ return Object.keys(S.done||{}); }
 
   var EXAMS={
-    midterm:{ id:'midterm', n:20, mins:20, title:{ar:'امتحان الفترة (نص الترم)',en:'Midterm exam'},
-      desc:{ar:'٢٠ سؤال اختيار من متعدد من المحاضرات اللي خلصتها. المؤقت ٢٠ دقيقة. التصحيح فوري ومراجعة الأخطاء بعد التسليم.',en:'20 MCQs from the lectures you completed. 20-minute timer.'} },
-    final:{ id:'final', n:30, mins:40, title:{ar:'الامتحان النهائي',en:'Final exam'},
-      desc:{ar:'٣٠ سؤال من كل المحاضرات اللي خلصتها. المؤقت ٤٠ دقيقة. التصحيح فوري ومراجعة الأخطاء.',en:'30 MCQs from every completed lecture. 40-minute timer.'} }
+    midterm:{ id:'midterm', n:20, mins:20, title:{ar:'\u0627\u0645\u062a\u062d\u0627\u0646 \u0627\u0644\u0641\u062a\u0631\u0629 (\u0646\u0635 \u0627\u0644\u062a\u0631\u0645)',en:'Midterm exam'},
+      desc:{ar:'\u0662\u0660 \u0633\u0624\u0627\u0644 \u0627\u062e\u062a\u064a\u0627\u0631 \u0645\u0646 \u0645\u062a\u0639\u062f\u062f \u0645\u0646 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0627\u062a \u0627\u0644\u0644\u064a \u062e\u0644\u0635\u062a\u0647\u0627. \u0627\u0644\u0645\u0624\u0642\u062a \u0662\u0660 \u062f\u0642\u064a\u0642\u0629. \u0627\u0644\u062a\u0635\u062d\u064a\u062d \u0641\u0648\u0631\u064a \u0648\u0645\u0631\u0627\u062c\u0639\u0629 \u0627\u0644\u0623\u062e\u0637\u0627\u0621 \u0628\u0639\u062f \u0627\u0644\u062a\u0633\u0644\u064a\u0645.',en:'20 MCQs from the lectures you completed. 20-minute timer.'} },
+    final:{ id:'final', n:30, mins:40, title:{ar:'\u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646 \u0627\u0644\u0646\u0647\u0627\u0626\u064a',en:'Final exam'},
+      desc:{ar:'\u0663\u0660 \u0633\u0624\u0627\u0644 \u0645\u0646 \u0643\u0644 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0627\u062a \u0627\u0644\u0644\u064a \u062e\u0644\u0635\u062a\u0647\u0627. \u0627\u0644\u0645\u0624\u0642\u062a \u0664\u0660 \u062f\u0642\u064a\u0642\u0629. \u0627\u0644\u062a\u0635\u062d\u064a\u062d \u0641\u0648\u0631\u064a \u0648\u0645\u0631\u0627\u062c\u0639\u0629 \u0627\u0644\u0623\u062e\u0637\u0627\u0621.',en:'30 MCQs from every completed lecture. 40-minute timer.'} }
   };
 
   P.viewExams=function(){
-    var h='<div class="kicker">Exams</div><h1 class="title">الامتحانات<span class="ar">أسئلة من المحاضرات اللي خلصتها بس</span></h1>';
+    var h='<div class="kicker">Exams</div><h1 class="title">\u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a<span class="ar">\u0623\u0633\u0626\u0644\u0629 \u0645\u0646 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0627\u062a \u0627\u0644\u0644\u064a \u062e\u0644\u0635\u062a\u0647\u0627 \u0628\u0633</span></h1>';
     var c=completed().length;
-    h+='<div class="card tight"><div class="row"><div class="grow small muted">المحاضرات المكتملة: <b>'+c+'</b> — الأسئلة بتتسحب منها.</div></div></div>';
+    h+='<div class="card tight"><div class="row"><div class="grow small muted">\u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0627\u062a \u0627\u0644\u0645\u0643\u062a\u0645\u0644\u0629: <b>'+c+'</b> \u2014 \u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0628\u062a\u062a\u0633\u062d\u0628 \u0645\u0646\u0647\u0627.</div></div></div>';
     Object.keys(EXAMS).forEach(function(k){
       var e=EXAMS[k], r=S.exams[k];
       h+='<section class="card"><div class="kicker">'+esc(e.title.en)+'</div><h2 style="font-size:17px">'+esc(e.title.ar)+'</h2>';
       h+='<p class="small muted">'+esc(e.desc.ar)+'</p>';
-      if(r) h+='<div class="meta"><span class="tag">أفضل درجة '+r.score+'/'+r.total+'</span><span class="tag">'+Math.round(100*r.score/r.total)+'%</span><span class="tag">'+esc(P.fmtDate(r.at))+'</span></div>';
-      h+='<a class="btn '+(r?'ghost':'primary')+'" href="#/exam/'+k+'">'+(r?'أعد الامتحان':'ابدأ الامتحان')+'</a></section>';
+      if(r) h+='<div class="meta"><span class="tag">\u0623\u0641\u0636\u0644 \u062f\u0631\u062c\u0629 '+r.score+'/'+r.total+'</span><span class="tag">'+Math.round(100*r.score/r.total)+'%</span><span class="tag">'+esc(P.fmtDate(r.at))+'</span></div>';
+      h+='<a class="btn '+(r?'ghost':'primary')+'" href="#/exam/'+k+'">'+(r?'\u0623\u0639\u062f \u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646':'\u0627\u0628\u062f\u0623 \u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646')+'</a></section>';
     });
     return h;
   };
@@ -42,13 +42,13 @@
   }
 
   P.viewExam=function(id){
-    var e=EXAMS[id]; if(!e) return '<div class="card">امتحان غير موجود</div>';
+    var e=EXAMS[id]; if(!e) return '<div class="card">\u0627\u0645\u062a\u062d\u0627\u0646 \u063a\u064a\u0631 \u0645\u0648\u062c\u0648\u062f</div>';
     if(live && live.id===id) return renderExam();
     var qs=pick(id);
-    var h='<a class="backlink" href="#/exams">→ الامتحانات</a>';
+    var h='<a class="backlink" href="#/exams">\u2192 \u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a</a>';
     h+='<section class="card"><div class="kicker">'+esc(e.title.en)+'</div><h1 class="title">'+esc(e.title.ar)+'</h1><p class="small muted">'+esc(e.desc.ar)+'</p>';
-    h+='<div class="meta"><span class="tag">'+qs.length+' سؤال</span><span class="tag">'+e.mins+' دقيقة</span></div>';
-    h+='<button class="btn primary" id="startExam" data-id="'+id+'" data-n="'+qs.length+'">ابدأ الآن</button>';
+    h+='<div class="meta"><span class="tag">'+qs.length+' \u0633\u0624\u0627\u0644</span><span class="tag">'+e.mins+' \u062f\u0642\u064a\u0642\u0629</span></div>';
+    h+='<button class="btn primary" id="startExam" data-id="'+id+'" data-n="'+qs.length+'">\u0627\u0628\u062f\u0623 \u0627\u0644\u0622\u0646</button>';
     h+='</section>';
     return h;
   };
@@ -60,7 +60,7 @@
       q.o.forEach(function(o,j){ h+='<button class="opt" data-i="'+i+'" data-j="'+j+'">'+String.fromCharCode(65+j)+'. '+esc(o)+'</button>'; });
       h+='</section>';
     });
-    h+='<button class="btn primary" id="submitExam">سلّم الامتحان</button>';
+    h+='<button class="btn primary" id="submitExam">\u0633\u0644\u0651\u0645 \u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646</button>';
     return h;
   }
 
@@ -116,18 +116,18 @@
   }
 
   P.viewResult=function(id){
-    var r=S.exams[id]; if(!r) return '<div class="card">مفيش نتيجة محفوظة. <a href="#/exams">ارجع للامتحانات</a></div>';
+    var r=S.exams[id]; if(!r) return '<div class="card">\u0645\u0641\u064a\u0634 \u0646\u062a\u064a\u062c\u0629 \u0645\u062d\u0641\u0648\u0638\u0629. <a href="#/exams">\u0627\u0631\u062c\u0639 \u0644\u0644\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a</a></div>';
     var score=r.score, total=r.total, pc=Math.round(100*score/total), passed=pc>=70;
-    var h='<a class="backlink" href="#/exams">→ الامتحانات</a>';
-    h+='<section class="card hero"><div class="kicker">'+(EXAMS[id]?esc(EXAMS[id].title.ar):'نتيجة')+'</div>';
-    h+='<h1 class="title">'+score+'/'+total+'<span class="ar">'+pc+'% '+(passed?'— ناجح ✓':'— محتاج مراجعة')+'</span></h1>';
+    var h='<a class="backlink" href="#/exams">\u2192 \u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a</a>';
+    h+='<section class="card hero"><div class="kicker">'+(EXAMS[id]?esc(EXAMS[id].title.ar):'\u0646\u062a\u064a\u062c\u0629')+'</div>';
+    h+='<h1 class="title">'+score+'/'+total+'<span class="ar">'+pc+'% '+(passed?'\u2014 \u0646\u0627\u062c\u062d \u2713':'\u2014 \u0645\u062d\u062a\u0627\u062c \u0645\u0631\u0627\u062c\u0639\u0629')+'</span></h1>';
     h+='<div class="meta"><span class="tag">'+esc(P.fmtDate(r.at))+'</span></div>';
-    h+='<a class="btn ghost" href="#/exams">رجوع للامتحانات</a></section>';
-    h+='<section class="card"><div class="sechead"><span class="bar"></span><div><h2>مراجعة الأخطاء</h2><div class="en">Review</div></div></div>';
+    h+='<a class="btn ghost" href="#/exams">\u0631\u062c\u0648\u0639 \u0644\u0644\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a</a></section>';
+    h+='<section class="card"><div class="sechead"><span class="bar"></span><div><h2>\u0645\u0631\u0627\u062c\u0639\u0629 \u0627\u0644\u0623\u062e\u0637\u0627\u0621</h2><div class="en">Review</div></div></div>';
     var wrong=(r.review||[]).filter(function(x){return !x.ok;});
-    if(!wrong.length) h+='<p class="small muted">مفيش أخطاء في المحاولة دي — كل الإجابات صح.</p>';
+    if(!wrong.length) h+='<p class="small muted">\u0645\u0641\u064a\u0634 \u0623\u062e\u0637\u0627\u0621 \u0641\u064a \u0627\u0644\u0645\u062d\u0627\u0648\u0644\u0629 \u062f\u064a \u2014 \u0643\u0644 \u0627\u0644\u0625\u062c\u0627\u0628\u0627\u062a \u0635\u062d.</p>';
     wrong.forEach(function(x){
-      h+='<div class="q"><div class="qt">'+esc(x.q)+'</div><div class="small">إجابتك: <span style="color:var(--bad)">'+esc(x.chosen||'—')+'</span> · الصح: <span style="color:var(--ok)">'+esc(x.correct)+'</span></div><div class="fb show no">'+esc(x.x)+'</div></div>';
+      h+='<div class="q"><div class="qt">'+esc(x.q)+'</div><div class="small">\u0625\u062c\u0627\u0628\u062a\u0643: <span style="color:var(--bad)">'+esc(x.chosen||'\u2014')+'</span> \u00b7 \u0627\u0644\u0635\u062d: <span style="color:var(--ok)">'+esc(x.correct)+'</span></div><div class="fb show no">'+esc(x.x)+'</div></div>';
     });
     h+='</section>';
     return h;
@@ -136,19 +136,19 @@
   /* ---------- project ---------- */
   P.viewProject=function(){
     var pr=P.project, st=S.proj[pr.id]||{};
-    var h='<a class="backlink" href="#/">→ الرئيسية</a>';
-    h+='<section class="card hero"><div class="kicker">'+esc(pr.phase.ar)+' · Project</div><h1 class="title">'+esc(pr.title.ar)+'<span class="ar ltr">'+esc(pr.title.en)+'</span></h1>';
-    h+='<div class="meta"><span class="tag">'+pr.total+' درجة</span><span class="tag">'+(st.done?'تم ✓':'قيد التنفيذ')+'</span></div></section>';
-    h+='<section class="card"><div class="sechead"><span class="bar"></span><div><h2>المطلوب</h2><div class="en">Brief</div></div></div><ol>';
+    var h='<a class="backlink" href="#/">\u2192 \u0627\u0644\u0631\u0626\u064a\u0633\u064a\u0629</a>';
+    h+='<section class="card hero"><div class="kicker">'+esc(pr.phase.ar)+' \u00b7 Project</div><h1 class="title">'+esc(pr.title.ar)+'<span class="ar ltr">'+esc(pr.title.en)+'</span></h1>';
+    h+='<div class="meta"><span class="tag">'+pr.total+' \u062f\u0631\u062c\u0629</span><span class="tag">'+(st.done?'\u062a\u0645 \u2713':'\u0642\u064a\u062f \u0627\u0644\u062a\u0646\u0641\u064a\u0630')+'</span></div></section>';
+    h+='<section class="card"><div class="sechead"><span class="bar"></span><div><h2>\u0627\u0644\u0645\u0637\u0644\u0648\u0628</h2><div class="en">Brief</div></div></div><ol>';
     pr.brief.ar.forEach(function(b){ h+='<li style="margin-bottom:8px">'+esc(b)+'</li>'; });
-    h+='</ol><p class="small muted">التسليم: '+esc(pr.deliverable.ar)+'</p></section>';
+    h+='</ol><p class="small muted">\u0627\u0644\u062a\u0633\u0644\u064a\u0645: '+esc(pr.deliverable.ar)+'</p></section>';
     h+='<section class="card"><div class="sechead"><span class="bar"></span><div><h2>Rubric</h2><div class="en">' + pr.total + ' marks</div></div></div><table class="deftab">';
-    pr.rubric.forEach(function(r){ h+='<tr><td style="width:56px">'+r.w+' درجات</td><td>'+esc(r.c.ar)+'</td></tr>'; });
+    pr.rubric.forEach(function(r){ h+='<tr><td style="width:56px">'+r.w+' \u062f\u0631\u062c\u0627\u062a</td><td>'+esc(r.c.ar)+'</td></tr>'; });
     h+='</table></section>';
-    h+='<section class="card"><div class="sechead"><span class="bar"></span><div><h2>تسليمك</h2><div class="en">Your submission</div></div></div>';
-    h+='<input type="text" id="projLink" placeholder="لينك الملف أو الـnotebook (Google Drive / GitHub)" value="'+esc(st.link||'')+'">';
-    h+='<div class="checkline"><input type="checkbox" id="projDone" '+(st.done?'checked':'')+'><label for="projDone">سلّمت المشروع</label></div>';
-    h+='<button class="btn primary" id="saveProj" style="margin-top:10px">حفظ</button></section>';
+    h+='<section class="card"><div class="sechead"><span class="bar"></span><div><h2>\u062a\u0633\u0644\u064a\u0645\u0643</h2><div class="en">Your submission</div></div></div>';
+    h+='<input type="text" id="projLink" placeholder="\u0644\u064a\u0646\u0643 \u0627\u0644\u0645\u0644\u0641 \u0623\u0648 \u0627\u0644\u0640notebook (Google Drive / GitHub)" value="'+esc(st.link||'')+'">';
+    h+='<div class="checkline"><input type="checkbox" id="projDone" '+(st.done?'checked':'')+'><label for="projDone">\u0633\u0644\u0651\u0645\u062a \u0627\u0644\u0645\u0634\u0631\u0648\u0639</label></div>';
+    h+='<button class="btn primary" id="saveProj" style="margin-top:10px">\u062d\u0641\u0638</button></section>';
     return h;
   };
 
@@ -158,26 +158,26 @@
     var mins=0; P.plan.units.forEach(function(u){ if(S.done[u.id]) mins+=(P.lectures[u.id]?P.lectures[u.id].mins:u.mins)||50; });
     var hours=Math.round(mins/60*10)/10;
     var b=P.badges(), on=b.filter(function(x){return x.on;}).length;
-    var h='<section class="card hero"><div class="kicker">Portfolio · ملف الإنجاز</div>';
-    h+='<h1 class="title">محمد حمدي<span class="ar">Phoenix Academy — الترم الأول · المرحلة ٠١</span></h1>';
-    h+='<p class="small muted">MIT 18.01 Single Variable Calculus · بداية '+esc(P.fmtDate(S.start))+'</p>';
-    h+='<button class="btn ghost" onclick="window.print()">'+P.ico('print')+' اطبع ملف الإنجاز</button></section>';
+    var h='<section class="card hero"><div class="kicker">Portfolio \u00b7 \u0645\u0644\u0641 \u0627\u0644\u0625\u0646\u062c\u0627\u0632</div>';
+    h+='<h1 class="title">\u0645\u062d\u0645\u062f \u062d\u0645\u062f\u064a<span class="ar">Phoenix Academy \u2014 \u0627\u0644\u062a\u0631\u0645 \u0627\u0644\u0623\u0648\u0644 \u00b7 \u0627\u0644\u0645\u0631\u062d\u0644\u0629 \u0660\u0661</span></h1>';
+    h+='<p class="small muted">MIT 18.01 Single Variable Calculus \u00b7 \u0628\u062f\u0627\u064a\u0629 '+esc(P.fmtDate(S.start))+'</p>';
+    h+='<button class="btn ghost" onclick="window.print()">'+P.ico('print')+' \u0627\u0637\u0628\u0639 \u0645\u0644\u0641 \u0627\u0644\u0625\u0646\u062c\u0627\u0632</button></section>';
     h+='<div class="grid3">';
-    h+='<div class="stat"><b>'+pc+'%</b><span>إنجاز المحاضرات</span></div>';
-    h+='<div class="stat"><b>'+(avg==null?'—':avg+'%')+'</b><span>متوسط المسائل</span></div>';
-    h+='<div class="stat"><b>'+hours+'</b><span>ساعات دراسة</span></div>';
+    h+='<div class="stat"><b>'+pc+'%</b><span>\u0625\u0646\u062c\u0627\u0632 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0627\u062a</span></div>';
+    h+='<div class="stat"><b>'+(avg==null?'\u2014':avg+'%')+'</b><span>\u0645\u062a\u0648\u0633\u0637 \u0627\u0644\u0645\u0633\u0627\u0626\u0644</span></div>';
+    h+='<div class="stat"><b>'+hours+'</b><span>\u0633\u0627\u0639\u0627\u062a \u062f\u0631\u0627\u0633\u0629</span></div>';
     h+='</div>';
     h+='<div class="grid2" style="margin-top:8px">';
-    h+='<div class="stat"><b>'+(S.exams.midterm?S.exams.midterm.score+'/'+S.exams.midterm.total:'—')+'</b><span>امتحان الفترة</span></div>';
-    h+='<div class="stat"><b>'+(S.exams.final?S.exams.final.score+'/'+S.exams.final.total:'—')+'</b><span>الامتحان النهائي</span></div>';
+    h+='<div class="stat"><b>'+(S.exams.midterm?S.exams.midterm.score+'/'+S.exams.midterm.total:'\u2014')+'</b><span>\u0627\u0645\u062a\u062d\u0627\u0646 \u0627\u0644\u0641\u062a\u0631\u0629</span></div>';
+    h+='<div class="stat"><b>'+(S.exams.final?S.exams.final.score+'/'+S.exams.final.total:'\u2014')+'</b><span>\u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646 \u0627\u0644\u0646\u0647\u0627\u0626\u064a</span></div>';
     h+='</div>';
 
-    h+='<section class="card"><div class="sechead"><span class="bar"></span><div><h2>الشارات</h2><div class="en">'+on+'/'+b.length+'</div></div></div><div class="grid2">';
+    h+='<section class="card"><div class="sechead"><span class="bar"></span><div><h2>\u0627\u0644\u0634\u0627\u0631\u0627\u062a</h2><div class="en">'+on+'/'+b.length+'</div></div></div><div class="grid2">';
     b.forEach(function(x){ h+='<div class="badge '+(x.on?'on':'')+'"><span class="ico">'+x.ico+'</span>'+esc(x.name)+'</div>'; });
     h+='</div></section>';
 
-    h+='<section class="card"><div class="sechead"><span class="bar"></span><div><h2>المحاضرات المكتملة</h2><div class="en">'+dc+' lectures</div></div></div>';
-    if(!dc) h+='<p class="small muted">لسه مفيش محاضرات مكتملة. ابدأ من الرئيسية.</p>';
+    h+='<section class="card"><div class="sechead"><span class="bar"></span><div><h2>\u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0627\u062a \u0627\u0644\u0645\u0643\u062a\u0645\u0644\u0629</h2><div class="en">'+dc+' lectures</div></div></div>';
+    if(!dc) h+='<p class="small muted">\u0644\u0633\u0647 \u0645\u0641\u064a\u0634 \u0645\u062d\u0627\u0636\u0631\u0627\u062a \u0645\u0643\u062a\u0645\u0644\u0629. \u0627\u0628\u062f\u0623 \u0645\u0646 \u0627\u0644\u0631\u0626\u064a\u0633\u064a\u0629.</p>';
     else{
       h+='<table class="deftab">';
       P.plan.units.forEach(function(u){ if(!S.done[u.id]) return; var L=P.lectures[u.id];
@@ -186,19 +186,19 @@
     }
     h+='</section>';
 
-    h+='<section class="card"><div class="sechead"><span class="bar"></span><div><h2>درجات المسائل</h2><div class="en">Problem sets</div></div></div>';
+    h+='<section class="card"><div class="sechead"><span class="bar"></span><div><h2>\u062f\u0631\u062c\u0627\u062a \u0627\u0644\u0645\u0633\u0627\u0626\u0644</h2><div class="en">Problem sets</div></div></div>';
     var any=false;
     P.sets.forEach(function(s){ var r=S.ps[s.id]; if(!r) return; any=true;
       h+='<div class="row" style="padding:6px 0"><div class="grow small">'+esc(s.title.ar)+'</div><div class="pill">'+r.score+'/'+r.total+' ('+Math.round(100*r.score/r.total)+'%)</div></div>'; });
-    if(!any) h+='<p class="small muted">لسه مفيش تسليم.</p>';
+    if(!any) h+='<p class="small muted">\u0644\u0633\u0647 \u0645\u0641\u064a\u0634 \u062a\u0633\u0644\u064a\u0645.</p>';
     h+='</section>';
 
-    h+='<section class="card"><div class="sechead"><span class="bar"></span><div><h2>المشروع</h2><div class="en">'+P.project.total+' marks</div></div></div>';
+    h+='<section class="card"><div class="sechead"><span class="bar"></span><div><h2>\u0627\u0644\u0645\u0634\u0631\u0648\u0639</h2><div class="en">'+P.project.total+' marks</div></div></div>';
     var st=S.proj[P.project.id]||{};
-    h+='<p class="small">'+esc(P.project.title.ar)+' — '+(st.done?'<b style="color:var(--ok)">تم التسليم ✓</b>':'قيد التنفيذ')+'</p>';
+    h+='<p class="small">'+esc(P.project.title.ar)+' \u2014 '+(st.done?'<b style="color:var(--ok)">\u062a\u0645 \u0627\u0644\u062a\u0633\u0644\u064a\u0645 \u2713</b>':'\u0642\u064a\u062f \u0627\u0644\u062a\u0646\u0641\u064a\u0630')+'</p>';
     if(st.link) h+='<p class="small ltr"><a href="'+esc(st.link)+'" target="_blank" rel="noopener">'+esc(st.link)+'</a></p>';
     h+='</section>';
-    h+='<div class="printfoot">Phoenix Academy · MIT 18.01 · إعداد د. محمد حمدي</div>';
+    h+='<div class="printfoot">Phoenix Academy \u00b7 MIT 18.01 \u00b7 \u0625\u0639\u062f\u0627\u062f \u062f. \u0645\u062d\u0645\u062f \u062d\u0645\u062f\u064a</div>';
     return h;
   };
 
@@ -211,7 +211,7 @@
       if(sv) sv.addEventListener('click', function(){
         S.proj[P.project.id]={ done: document.getElementById('projDone').checked, link: document.getElementById('projLink').value, at:new Date().toISOString() };
         if(S.proj[P.project.id].done) P.touchStreak();
-        P.save(); P.toast('اتحفظ ✓');
+        P.save(); P.toast('\u0627\u062a\u062d\u0641\u0638 \u2713');
       });
     }
   };
@@ -220,23 +220,23 @@
   P.viewCertificate=function(subId){
     var s=P.subj(subId), us=P.subUnits(subId), done=P.doneIn(subId), n=us.length, pc=n?Math.round(100*done/n):0;
     var complete = n>0 && done===n;
-    var h='<a class="backlink" href="#/portfolio">→ ملف الإنجاز</a>';
-    h+='<div class="card tight"><div class="row"><div class="grow small muted">شهادة إتمام '+esc(s.name.ar)+'</div><div class="pill">'+done+'/'+n+'</div></div></div>';
+    var h='<a class="backlink" href="#/portfolio">\u2192 \u0645\u0644\u0641 \u0627\u0644\u0625\u0646\u062c\u0627\u0632</a>';
+    h+='<div class="card tight"><div class="row"><div class="grow small muted">\u0634\u0647\u0627\u062f\u0629 \u0625\u062a\u0645\u0627\u0645 '+esc(s.name.ar)+'</div><div class="pill">'+done+'/'+n+'</div></div></div>';
     h+='<section class="certificate'+(complete?'':' draft')+'">';
     h+='<div class="cert-inner">';
     h+='<div class="cert-logo">'+P.logoSVG(64)+'</div>';
     h+='<div class="cert-kicker">PHOENIX ACADEMY</div>';
     h+='<h1>Certificate of Completion</h1>';
-    h+='<div class="cert-sub">شهادة إتمام</div>';
+    h+='<div class="cert-sub">\u0634\u0647\u0627\u062f\u0629 \u0625\u062a\u0645\u0627\u0645</div>';
     h+='<p class="cert-line">This certifies that</p>';
     h+='<div class="cert-name">Mohamed Hamdy Elgalady</div>';
     h+='<p class="cert-line">has completed the course</p>';
     h+='<div class="cert-course">'+esc(s.name.en)+'</div>';
-    h+='<div class="cert-meta">'+n+' lectures · '+esc(P.fmtDate(P.todayISO()))+'</div>';
-    h+='<div class="cert-foot"><span>إعداد د. محمد حمدي</span><span>Phoenix Academy</span></div>';
-    if(!complete) h+='<div class="cert-draft">معاينة — الشهادة بتتولد بعد إكمال كل محاضرات المادة</div>';
+    h+='<div class="cert-meta">'+n+' lectures \u00b7 '+esc(P.fmtDate(P.todayISO()))+'</div>';
+    h+='<div class="cert-foot"><span>\u0625\u0639\u062f\u0627\u062f \u062f. \u0645\u062d\u0645\u062f \u062d\u0645\u062f\u064a</span><span>Phoenix Academy</span></div>';
+    if(!complete) h+='<div class="cert-draft">\u0645\u0639\u0627\u064a\u0646\u0629 \u2014 \u0627\u0644\u0634\u0647\u0627\u062f\u0629 \u0628\u062a\u062a\u0648\u0644\u062f \u0628\u0639\u062f \u0625\u0643\u0645\u0627\u0644 \u0643\u0644 \u0645\u062d\u0627\u0636\u0631\u0627\u062a \u0627\u0644\u0645\u0627\u062f\u0629</div>';
     h+='</div></section>';
-    h+='<button class="btn ghost" onclick="window.print()">'+P.ico('print')+' اطبع / حفظ PDF</button>';
+    h+='<button class="btn ghost" onclick="window.print()">'+P.ico('print')+' \u0627\u0637\u0628\u0639 / \u062d\u0641\u0638 PDF</button>';
     return h;
   };
 })();
