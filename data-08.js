@@ -1,4 +1,46 @@
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['l04'] = {
+  id:'l04', n:4, mins:13,
+  t:{ en:'Understanding Fractions: Proper, Improper and Mixed', ar:'\u0641\u0647\u0645 \u0627\u0644\u0643\u0633\u0648\u0631: \u0627\u0644\u0635\u062d\u064a\u062d\u0629 \u0648\u063a\u064a\u0631 \u0627\u0644\u0635\u062d\u064a\u062d\u0629 \u0648\u0627\u0644\u0645\u062e\u062a\u0644\u0637\u0629' },
+  yt:'https://www.youtube.com/watch?v=qyW2mWvvtZ8',
+  s:{
+    en:[
+      { h:'A fraction is a division and a part', p:'3/4 means three of four equal parts, and it also means 3 \u00f7 4 = 0.75. The bottom number (denominator) says how many equal parts the whole is cut into; the top number (numerator) says how many you have.' },
+      { h:'Proper, improper, mixed', p:'In a proper fraction the numerator is smaller than the denominator, so the value is less than 1: 3/4. In an improper fraction the numerator is larger than or equal to the denominator: 7/4 or 4/4, so the value is one whole or more. A mixed number writes that as a whole plus a fraction: 1\u00be.' },
+      { h:'Converting between them', p:'To turn 2\u2157 into a fraction, multiply the whole by the denominator and add the numerator: (2 \u00d7 5 + 3)/5 = 13/5. To go back, divide: 13 \u00f7 5 = 2 remainder 3, so 2\u2157.' },
+      { h:'Equivalent fractions', p:'Multiplying or dividing top and bottom by the same number does not change the value: 3/4 = 6/8 = 9/12. That is why you can simplify 6/8 to 3/4 and why fractions with different denominators can be compared once they share one.' }
+    ],
+    ar:[
+      { h:'\u0627\u0644\u0643\u0633\u0631 \u0642\u0633\u0645\u0629 \u0648\u062c\u0632\u0621', p:'\u0663/\u0664 \u0645\u0639\u0646\u0627\u0647\u0627 \u062b\u0644\u0627\u062b\u0629 \u0645\u0646 \u0623\u0631\u0628\u0639\u0629 \u0623\u062c\u0632\u0627\u0621 \u0645\u062a\u0633\u0627\u0648\u064a\u0629\u060c \u0648\u0645\u0639\u0646\u0627\u0647\u0627 \u0643\u0645\u0627\u0646 \u0663 \u00f7 \u0664 = \u0660\u066b\u0667\u0665. \u0627\u0644\u0631\u0642\u0645 \u0627\u0644\u0644\u064a \u062a\u062d\u062a (\u0627\u0644\u0645\u0642\u0627\u0645) \u0628\u064a\u0642\u0648\u0644 \u0627\u0644\u0643\u0644 \u0627\u062a\u0642\u0633\u0645 \u0644\u0643\u0627\u0645 \u062c\u0632\u0621\u060c \u0648\u0627\u0644\u0644\u064a \u0641\u0648\u0642 (\u0627\u0644\u0628\u0633\u0637) \u0628\u064a\u0642\u0648\u0644 \u0639\u0646\u062f\u0643 \u0643\u0627\u0645 \u062c\u0632\u0621.' },
+      { h:'\u0635\u062d\u064a\u062d\u060c \u063a\u064a\u0631 \u062d\u0642\u064a\u0642\u064a\u060c \u0645\u062e\u062a\u0644\u0637', p:'\u0641\u064a \u0627\u0644\u0643\u0633\u0631 \u0627\u0644\u0635\u062d\u064a\u062d \u0627\u0644\u0628\u0633\u0637 \u0623\u0635\u063a\u0631 \u0645\u0646 \u0627\u0644\u0645\u0642\u0627\u0645\u060c \u0641\u0627\u0644\u0642\u064a\u0645\u0629 \u0623\u0642\u0644 \u0645\u0646 \u0661: \u0663/\u0664. \u0641\u064a \u063a\u064a\u0631 \u0627\u0644\u0635\u062d\u064a\u062d \u0627\u0644\u0628\u0633\u0637 \u0623\u0643\u0628\u0631: \u0667/\u0664\u060c \u0648\u0647\u064a \u0623\u0643\u0628\u0631 \u0645\u0646 \u0648\u0627\u062d\u062f \u0635\u062d\u064a\u062d. \u0648\u0627\u0644\u0639\u062f\u062f \u0627\u0644\u0645\u062e\u062a\u0644\u0637 \u0628\u064a\u0643\u062a\u0628\u0647\u0627 \u0643\u0648\u062d\u062f\u0629 \u0635\u062d\u064a\u062d\u0629 + \u0643\u0633\u0631: \u0661\u00be.' },
+      { h:'\u0627\u0644\u062a\u062d\u0648\u064a\u0644 \u0628\u064a\u0646\u0647\u0645', p:'\u0644\u062a\u062d\u0648\u064a\u0644 \u0662\u2157 \u0644\u0643\u0633\u0631: \u0627\u0636\u0631\u0628 \u0627\u0644\u0635\u062d\u064a\u062d \u0641\u064a \u0627\u0644\u0645\u0642\u0627\u0645 \u0648\u0627\u062c\u0645\u0639 \u0627\u0644\u0628\u0633\u0637: (\u0662 \u00d7 \u0665 + \u0663)/\u0665 = \u0661\u0663/\u0665. \u0648\u0644\u0644\u0631\u062c\u0648\u0639\u060c \u0627\u0642\u0633\u0645: \u0661\u0663 \u00f7 \u0665 = \u0662 \u0648\u0627\u0644\u0628\u0627\u0642\u064a \u0663\u060c \u0641\u064a\u0628\u0642\u0649 \u0662\u2157.' },
+      { h:'\u0627\u0644\u0643\u0633\u0648\u0631 \u0627\u0644\u0645\u062a\u0643\u0627\u0641\u0626\u0629', p:'\u0636\u0631\u0628 \u0623\u0648 \u0642\u0633\u0645\u0629 \u0627\u0644\u0628\u0633\u0637 \u0648\u0627\u0644\u0645\u0642\u0627\u0645 \u0639\u0644\u0649 \u0646\u0641\u0633 \u0627\u0644\u0639\u062f\u062f \u0645\u0628\u064a\u063a\u064a\u0651\u0631\u0634 \u0627\u0644\u0642\u064a\u0645\u0629: \u0663/\u0664 = \u0666/\u0668 = \u0669/\u0661\u0662. \u0648\u0639\u0634\u0627\u0646 \u0643\u062f\u0647 \u062a\u0642\u062f\u0631 \u062a\u0628\u0633\u0651\u0637 \u0666/\u0668 \u0644\u0640 \u0663/\u0664\u060c \u0648\u062a\u0642\u0627\u0631\u0646 \u0643\u0633\u0648\u0631 \u0628\u0645\u0642\u0627\u0645\u0627\u062a \u0645\u062e\u062a\u0644\u0641\u0629 \u0628\u0639\u062f \u0645\u0627 \u062a\u0648\u062d\u0651\u062f\u0647\u0627.' }
+    ]
+  },
+  defs:[
+    { t:'Numerator', en:'The top number: how many parts you have.', ar:'\u0627\u0644\u0628\u0633\u0637: \u0639\u062f\u062f \u0627\u0644\u0623\u062c\u0632\u0627\u0621 \u0627\u0644\u0644\u064a \u0639\u0646\u062f\u0643.' },
+    { t:'Denominator', en:'The bottom number: how many equal parts the whole is divided into.', ar:'\u0627\u0644\u0645\u0642\u0627\u0645: \u0639\u062f\u062f \u0627\u0644\u0623\u062c\u0632\u0627\u0621 \u0627\u0644\u0645\u062a\u0633\u0627\u0648\u064a\u0629 \u0627\u0644\u0644\u064a \u0627\u062a\u0642\u0633\u0645 \u0644\u064a\u0647\u0627 \u0627\u0644\u0643\u0644.' },
+    { t:'Proper fraction', en:'Numerator smaller than denominator; value below 1.', ar:'\u0627\u0644\u0628\u0633\u0637 \u0623\u0635\u063a\u0631 \u0645\u0646 \u0627\u0644\u0645\u0642\u0627\u0645\u060c \u0648\u0627\u0644\u0642\u064a\u0645\u0629 \u0623\u0642\u0644 \u0645\u0646 \u0661.' },
+    { t:'Improper fraction', en:'Numerator larger than or equal to the denominator; value is 1 or more.', ar:'\u0627\u0644\u0628\u0633\u0637 \u0623\u0643\u0628\u0631 \u0645\u0646 \u0627\u0644\u0645\u0642\u0627\u0645\u060c \u0648\u0627\u0644\u0642\u064a\u0645\u0629 \u0623\u0643\u0628\u0631 \u0645\u0646 \u0661.' },
+    { t:'Mixed number', en:'A whole number plus a fraction, such as 2\u2157.', ar:'\u0639\u062f\u062f \u0635\u062d\u064a\u062d \u0645\u0639 \u0643\u0633\u0631.' },
+    { t:'Equivalent fractions', en:'Fractions with the same value, such as 3/4 and 6/8.', ar:'\u0643\u0633\u0648\u0631 \u0644\u0647\u0627 \u0646\u0641\u0633 \u0627\u0644\u0642\u064a\u0645\u0629.' }
+  ],
+  eqs:[
+    { f:'a/b = (a \u00d7 k)/(b \u00d7 k)', note:{ en:'Multiplying top and bottom by the same number keeps the value.', ar:'\u0636\u0631\u0628 \u0627\u0644\u0628\u0633\u0637 \u0648\u0627\u0644\u0645\u0642\u0627\u0645 \u0641\u064a \u0646\u0641\u0633 \u0627\u0644\u0639\u062f\u062f \u064a\u062d\u0641\u0638 \u0627\u0644\u0642\u064a\u0645\u0629.' } },
+    { f:'2\u2157 = (2 \u00d7 5 + 3)/5 = 13/5', note:{ en:'Mixed to improper.', ar:'\u0645\u0646 \u0645\u062e\u062a\u0644\u0637 \u0625\u0644\u0649 \u063a\u064a\u0631 \u062d\u0642\u064a\u0642\u064a.' } },
+    { f:'13/5 = 2 remainder 3 = 2\u2157', note:{ en:'Improper to mixed.', ar:'\u0645\u0646 \u063a\u064a\u0631 \u062d\u0642\u064a\u0642\u064a \u0625\u0644\u0649 \u0645\u062e\u062a\u0644\u0637.' } },
+    { f:'3/4 = 3 \u00f7 4 = 0.75', note:{ en:'Every fraction is a division.', ar:'\u0643\u0644 \u0643\u0633\u0631 \u0647\u0648 \u0642\u0633\u0645\u0629.' } }
+  ],
+  pr:[
+    { q:'Which fraction is improper?', o:['2/7','5/8','9/4','4/9'], a:2, x:'9/4 is the only one whose numerator is larger than its denominator, so its value is more than one whole.' },
+    { q:'Write 3\u2156 as an improper fraction.', o:['17/5','11/5','15/5','32/5'], a:0, x:'(3 \u00d7 5 + 2)/5 = 17/5.' },
+    { q:'Write 23/6 as a mixed number.', o:['3\u215a','4\u2159','3\u2159','6\u00be'], a:0, x:'23 \u00f7 6 = 3 remainder 5, so 3\u215a.' },
+    { q:'Which fraction equals 2/3?', o:['3/4','4/6','6/8','5/7'], a:1, x:'Multiply top and bottom of 2/3 by 2: 4/6.' },
+    { q:'A recipe needs \u00be cup of milk for one batch. How much for two batches?', o:['1\u00bd cups','1\u00bc cups','\u00be cup','2\u00be cups'], a:0, x:'\u00be + \u00be = 6/4 = 1\u00bd cups.' }
+  ]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
 PX.lectures['l05'] = {
   id:'l05', n:5, mins:12,
   t:{ en:'Large Whole Numbers: Place Values and Estimating', ar:'\u0627\u0644\u0623\u0639\u062f\u0627\u062f \u0627\u0644\u0643\u0628\u064a\u0631\u0629: \u0627\u0644\u0642\u064a\u0645 \u0627\u0644\u0645\u0643\u0627\u0646\u064a\u0629 \u0648\u0627\u0644\u062a\u0642\u062f\u064a\u0631' },
@@ -492,52 +534,4 @@ PX.lectures['l17'] = {
   pr:[{ q:"Find the LCM of 6 and 8.", o:["12", "48", "24", "16"], a:2, x:"24 is the first number in both the 6 and the 8 times tables." },
     { q:"Two bells ring every 9 and every 12 minutes. They ring together now. After how many minutes do they ring together again?", o:["21", "108", "36", "48"], a:2, x:"The LCM of 9 and 12 is 36, so the bells meet again after 36 minutes." },
     { q:"Find the LCM of 10 and 15.", o:["60", "150", "5", "30"], a:3, x:"10 = 2\u00b75 and 15 = 3\u00b75, so the LCM is 2\u00b73\u00b75 = 30." }]
-};
-
-window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
-PX.lectures['l18'] = {
-  id:'l18', n:18, mins:11,
-  t:{ en:"Greatest Common Factor (GCF)", ar:"\u0627\u0644\u0639\u0627\u0645\u0644 \u0627\u0644\u0645\u0634\u062a\u0631\u0643 \u0627\u0644\u0623\u0643\u0628\u0631" },
-  yt:'https://www.youtube.com/watch?v=GFmdqe4z9zU',
-  s:{
-    en:[{ h:"What a factor is", p:"A factor divides a number exactly, leaving no remainder. The factors of 24 are 1, 2, 3, 4, 6, 8, 12 and 24. The greatest common factor of two numbers is the largest number that divides both of them exactly." },
-      { h:"Why it matters", p:"The GCF is how you simplify a fraction to its shortest form, and how you split two quantities into equal groups with nothing left over: 24 pencils and 36 notebooks shared into identical packs." },
-      { h:"Finding it", p:"List the factors and take the largest shared one for small numbers. For bigger numbers use prime factors and take the smallest power of each common prime: 24 = 2\u00b3\u00b73 and 36 = 2\u00b2\u00b73\u00b2, so the GCF is 2\u00b2\u00b73 = 12." }],
-    ar:[{ h:"\u0625\u064a\u0647 \u0647\u0648 \u0627\u0644\u0639\u0627\u0645\u0644", p:"\u0627\u0644\u0639\u0627\u0645\u0644 \u0628\u064a\u0642\u0633\u0645 \u0627\u0644\u0639\u062f\u062f \u0645\u0646 \u063a\u064a\u0631 \u0628\u0627\u0642\u064a. \u0639\u0648\u0627\u0645\u0644 \u0662\u0664 \u0647\u064a \u0661\u060c \u0662\u060c \u0663\u060c \u0664\u060c \u0666\u060c \u0668\u060c \u0661\u0662\u060c \u0662\u0664. \u0627\u0644\u0639\u0627\u0645\u0644 \u0627\u0644\u0645\u0634\u062a\u0631\u0643 \u0627\u0644\u0623\u0643\u0628\u0631 \u0644\u0639\u062f\u062f\u064a\u0646 \u0647\u0648 \u0623\u0643\u0628\u0631 \u0639\u062f\u062f \u0628\u064a\u0642\u0633\u0645 \u0627\u0644\u0627\u062a\u0646\u064a\u0646 \u0645\u0646 \u063a\u064a\u0631 \u0628\u0627\u0642\u064a." },
-      { h:"\u0644\u064a\u0647 \u0645\u0647\u0645", p:"\u0628\u064a\u0647 \u062a\u0628\u0633\u0651\u0637 \u0627\u0644\u0643\u0633\u0631 \u0644\u0623\u0628\u0633\u0637 \u0635\u0648\u0631\u0629\u060c \u0648\u0628\u062a\u0642\u0633\u0645 \u0643\u0645\u064a\u062a\u064a\u0646 \u0644\u0645\u062c\u0645\u0648\u0639\u0627\u062a \u0645\u062a\u0633\u0627\u0648\u064a\u0629 \u0645\u0646 \u063a\u064a\u0631 \u0641\u0627\u064a\u0636: \u0662\u0664 \u0642\u0644\u0645 \u0648\u0663\u0666 \u0643\u0634\u0643\u0648\u0644 \u0641\u064a \u0628\u0627\u0643\u064a\u062a\u0627\u062a \u0645\u062a\u0637\u0627\u0628\u0642\u0629." },
-      { h:"\u0625\u0632\u0627\u064a \u062a\u062c\u064a\u0628\u0647", p:"\u0639\u062f\u0651 \u0627\u0644\u0639\u0648\u0627\u0645\u0644 \u0648\u062e\u062f \u0623\u0643\u0628\u0631 \u0648\u0627\u062d\u062f \u0645\u0634\u062a\u0631\u0643 \u0641\u064a \u0627\u0644\u0623\u0639\u062f\u0627\u062f \u0627\u0644\u0635\u063a\u064a\u0631\u0629. \u0641\u064a \u0627\u0644\u0623\u0639\u062f\u0627\u062f \u0627\u0644\u0643\u0628\u064a\u0631\u0629 \u0627\u0633\u062a\u062e\u062f\u0645 \u0627\u0644\u0639\u0648\u0627\u0645\u0644 \u0627\u0644\u0623\u0648\u0644\u064a\u0629 \u0648\u062e\u062f \u0623\u0635\u063a\u0631 \u0623\u0633 \u0644\u0643\u0644 \u0639\u0627\u0645\u0644 \u0645\u0634\u062a\u0631\u0643: \u0662\u0664 = \u0662\u00b3\u00b7\u0663 \u0648\u0663\u0666 = \u0662\u00b2\u00b7\u0663\u00b2\u060c \u064a\u0628\u0642\u0649 \u0627\u0644\u0639\u0627\u0645\u0644 \u0627\u0644\u0645\u0634\u062a\u0631\u0643 \u0627\u0644\u0623\u0643\u0628\u0631 = \u0662\u00b2\u00b7\u0663 = \u0661\u0662." }]
-  },
-  defs:[{ t:"Factor", ar:"\u0639\u0627\u0645\u0644", en:"A number that divides another exactly with no remainder." },
-    { t:"Greatest common factor", ar:"\u0627\u0644\u0639\u0627\u0645\u0644 \u0627\u0644\u0645\u0634\u062a\u0631\u0643 \u0627\u0644\u0623\u0643\u0628\u0631", en:"The largest number that divides two or more numbers exactly." },
-    { t:"Simplest form", ar:"\u0623\u0628\u0633\u0637 \u0635\u0648\u0631\u0629", en:"A fraction whose numerator and denominator share no factor except 1." },
-    { t:"Prime number", ar:"\u0639\u062f\u062f \u0623\u0648\u0644\u064a", en:"A whole number greater than 1 whose only factors are 1 and itself." }],
-  eqs:[{ f:"GCF(a, b) = 2^min \u00b7 3^min \u00b7 5^min ...", note:{ ar:"\u062e\u062f \u0623\u0635\u063a\u0631 \u0623\u0633 \u0644\u0643\u0644 \u0639\u0627\u0645\u0644 \u0623\u0648\u0644 \u0645\u0634\u062a\u0631\u0643." } },
-    { f:"a/b = (a \u00f7 GCF)/(b \u00f7 GCF)", note:{ ar:"\u0628\u0642\u0633\u0645\u0629 \u0627\u0644\u0628\u0633\u0637 \u0648\u0627\u0644\u0645\u0642\u0627\u0645 \u0639\u0644\u0649 \u0627\u0644\u0639\u0627\u0645\u0644 \u0627\u0644\u0645\u0634\u062a\u0631\u0643 \u0627\u0644\u0623\u0643\u0628\u0631 \u062a\u0637\u0644\u0639 \u0623\u0628\u0633\u0637 \u0635\u0648\u0631\u0629." } }],
-  pr:[{ q:"Find the GCF of 18 and 24.", o:["6", "2", "12", "3"], a:0, x:"18 = 2\u00b73\u00b2 and 24 = 2\u00b3\u00b73, so the shared part is 2\u00b73 = 6." },
-    { q:"Simplify 42/56 completely.", o:["7/8", "21/28", "3/4", "6/8"], a:2, x:"Dividing both parts by 14 gives 3/4." },
-    { q:"36 pencils and 48 erasers are split into identical packs with nothing left over. What is the largest number of packs?", o:["24", "6", "48", "12"], a:3, x:"12 is the GCF of 36 and 48, so 12 identical packs is the maximum." }]
-};
-
-window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
-PX.lectures['l19'] = {
-  id:'l19', n:19, mins:12,
-  t:{ en:"Addition and Subtraction of Fractions", ar:"\u062c\u0645\u0639 \u0648\u0637\u0631\u062d \u0627\u0644\u0643\u0633\u0648\u0631" },
-  yt:'https://www.youtube.com/watch?v=-ijpdtjDNZw',
-  s:{
-    en:[{ h:"Same denominator", p:"When the denominators match, the parts are the same size, so you add or subtract only the numerators: 3/8 + 2/8 = 5/8. The denominator stays as the name of the part." },
-      { h:"Different denominators", p:"You cannot add parts of different sizes. Rewrite both fractions with the least common denominator, then add: 1/4 + 1/6 becomes 3/12 + 2/12 = 5/12." },
-      { h:"Mixed numbers and signs", p:"Add whole parts and fraction parts separately, or turn the mixed number into an improper fraction first: 2\u2153 + 1\u2154 = 7/3 + 5/3 = 12/3 = 4. When subtracting, keep the sign with the fraction that follows it." }],
-    ar:[{ h:"\u0646\u0641\u0633 \u0627\u0644\u0645\u0642\u0627\u0645", p:"\u0644\u0648 \u0627\u0644\u0645\u0642\u0627\u0645\u0627\u062a \u0645\u062a\u0633\u0627\u0648\u064a\u0629 \u064a\u0628\u0642\u0649 \u0627\u0644\u0623\u062c\u0632\u0627\u0621 \u0628\u0646\u0641\u0633 \u0627\u0644\u062d\u062c\u0645\u060c \u0641\u062a\u062c\u0645\u0639 \u0623\u0648 \u062a\u0637\u0631\u062d \u0627\u0644\u0628\u0633\u0637 \u0628\u0633: \u0663/\u0668 + \u0662/\u0668 = \u0665/\u0668. \u0627\u0644\u0645\u0642\u0627\u0645 \u0628\u064a\u0641\u0636\u0644 \u0632\u064a \u0645\u0627 \u0647\u0648 \u0644\u0623\u0646\u0647 \u0627\u0633\u0645 \u0627\u0644\u062c\u0632\u0621." },
-      { h:"\u0645\u0642\u0627\u0645\u0627\u062a \u0645\u062e\u062a\u0644\u0641\u0629", p:"\u0645\u064a\u0646\u0641\u0639\u0634 \u062a\u062c\u0645\u0639 \u0623\u062c\u0632\u0627\u0621 \u0628\u0623\u062d\u062c\u0627\u0645 \u0645\u062e\u062a\u0644\u0641\u0629. \u062d\u0648\u0651\u0644 \u0627\u0644\u0643\u0633\u0631\u064a\u0646 \u0644\u0645\u0642\u0627\u0645 \u0645\u0634\u062a\u0631\u0643 \u0623\u0635\u063a\u0631 \u0648\u0628\u0639\u062f\u064a\u0646 \u0627\u062c\u0645\u0639: \u0661/\u0664 + \u0661/\u0666 \u062a\u0628\u0642\u0649 \u0663/\u0661\u0662 + \u0662/\u0661\u0662 = \u0665/\u0661\u0662." },
-      { h:"\u0627\u0644\u0623\u0639\u062f\u0627\u062f \u0627\u0644\u0643\u0633\u0631\u064a\u0629 \u0648\u0627\u0644\u0625\u0634\u0627\u0631\u0627\u062a", p:"\u0627\u062c\u0645\u0639 \u0627\u0644\u0623\u0639\u062f\u0627\u062f \u0627\u0644\u0635\u062d\u064a\u062d\u0629 \u0648\u0627\u0644\u0643\u0633\u0648\u0631 \u0643\u0644 \u0648\u0627\u062d\u062f \u0644\u0648\u062d\u062f\u0647\u060c \u0623\u0648 \u062d\u0648\u0651\u0644 \u0627\u0644\u0639\u062f\u062f \u0627\u0644\u0643\u0633\u0631\u064a \u0644\u0643\u0633\u0631 \u063a\u064a\u0631 \u062d\u0642\u064a\u0642\u064a \u0627\u0644\u0623\u0648\u0644: \u0662\u2153 + \u0661\u2154 = \u0667/\u0663 + \u0665/\u0663 = \u0661\u0662/\u0663 = \u0664. \u0648\u0641\u064a \u0627\u0644\u0637\u0631\u062d \u062e\u0644\u0651\u064a \u0627\u0644\u0625\u0634\u0627\u0631\u0629 \u0645\u0639 \u0627\u0644\u0643\u0633\u0631 \u0627\u0644\u0644\u064a \u0628\u0639\u062f\u0647\u0627." }]
-  },
-  defs:[{ t:"Numerator", ar:"\u0627\u0644\u0628\u0633\u0637", en:"The top number of a fraction; it counts how many parts you have." },
-    { t:"Least common denominator", ar:"\u0627\u0644\u0645\u0642\u0627\u0645 \u0627\u0644\u0645\u0634\u062a\u0631\u0643 \u0627\u0644\u0623\u0635\u063a\u0631", en:"The LCM of the denominators, used to make parts the same size." },
-    { t:"Equivalent fractions", ar:"\u0643\u0633\u0648\u0631 \u0645\u0643\u0627\u0641\u0626\u0629", en:"Fractions with the same value, written with different numbers." },
-    { t:"Improper fraction", ar:"\u0643\u0633\u0631 \u063a\u064a\u0631 \u062d\u0642\u064a\u0642\u064a", en:"A fraction whose numerator is larger than or equal to its denominator." }],
-  eqs:[{ f:"a/c + b/c = (a + b)/c", note:{ ar:"\u0646\u0641\u0633 \u0627\u0644\u0645\u0642\u0627\u0645: \u0627\u062c\u0645\u0639 \u0627\u0644\u0628\u0633\u0637 \u0641\u0642\u0637." } },
-    { f:"a/b + c/d = (a\u00b7d + c\u00b7b)/(b\u00b7d)", note:{ ar:"\u0645\u0642\u0627\u0645\u0627\u062a \u0645\u062e\u062a\u0644\u0641\u0629: \u0648\u062d\u0651\u062f \u0627\u0644\u0645\u0642\u0627\u0645\u0627\u062a \u062b\u0645 \u0627\u062c\u0645\u0639." } }],
-  pr:[{ q:"1/5 + 3/5 = ?", o:["2/5", "4/5", "3/25", "4/10"], a:1, x:"The denominators match, so add the numerators: 4/5." },
-    { q:"2/3 \u2212 1/4 = ?", o:["1/1", "8/3", "1/12", "5/12"], a:3, x:"Use 12 as the common denominator: 8/12 \u2212 3/12 = 5/12." },
-    { q:"3\u00bd + 2\u00bc = ?", o:["5\u2153", "5\u00bd", "5\u00be", "6\u00bc"], a:2, x:"7/2 + 9/4 = 14/4 + 9/4 = 23/4 = 5\u00be." }]
 };
