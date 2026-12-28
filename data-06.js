@@ -1,4 +1,28 @@
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['ch38'] = {
+  id:'ch38', n:'C38', mins:11,
+  t:{ en:"Nuclear Chemistry", ar:"\u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0621 \u0627\u0644\u0646\u0648\u0648\u064a\u0629" },
+  yt:'https://www.youtube.com/watch?v=KWAsz59F8gA',
+  s:{
+    en:[{ h:"The nucleus can change", p:"Chemical reactions rearrange electrons, but nuclear reactions change the nucleus itself, turning one element into another and releasing far more energy per atom." },
+      { h:"Types of decay", p:"Alpha decay emits a helium nucleus, reducing mass number by 4 and atomic number by 2. Beta decay converts a neutron into a proton and emits an electron, raising the atomic number by 1. Gamma emission releases energy without changing the element." },
+      { h:"Half-life", p:"Radioactive decay is random for a single nucleus but predictable for a large sample. The half-life is the time for half the nuclei to decay, and after n half-lives the fraction left is (1/2)^n." }],
+    ar:[{ h:"\u0627\u0644\u0646\u0648\u0627\u0629 \u0628\u062a\u062a\u063a\u064a\u0631", p:"\u0627\u0644\u062a\u0641\u0627\u0639\u0644\u0627\u062a \u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0626\u064a\u0629 \u0628\u062a\u0639\u064a\u062f \u062a\u0631\u062a\u064a\u0628 \u0627\u0644\u0625\u0644\u0643\u062a\u0631\u0648\u0646\u0627\u062a\u060c \u0644\u0643\u0646 \u0627\u0644\u0646\u0648\u0648\u064a\u0629 \u0628\u062a\u063a\u064a\u0651\u0631 \u0627\u0644\u0646\u0648\u0627\u0629 \u0646\u0641\u0633\u0647\u0627 \u0641\u062a\u062d\u0648\u0651\u0644 \u0639\u0646\u0635\u0631 \u0644\u0639\u0646\u0635\u0631 \u0648\u062a\u0637\u0644\u0642 \u0637\u0627\u0642\u0629 \u0623\u0643\u0628\u0631 \u0628\u0643\u062a\u064a\u0631 \u0644\u0643\u0644 \u0630\u0631\u0629." },
+      { h:"\u0623\u0646\u0648\u0627\u0639 \u0627\u0644\u062a\u062d\u0644\u0644", p:"\u062a\u062d\u0644\u0644 \u0623\u0644\u0641\u0627 \u0628\u064a\u0637\u0644\u0642 \u0646\u0648\u0627\u0629 \u0647\u064a\u0644\u064a\u0648\u0645 \u0641\u064a\u0642\u0644 \u0627\u0644\u0639\u062f\u062f \u0627\u0644\u0643\u062a\u0644\u064a \u0664 \u0648\u0627\u0644\u0630\u0631\u064a \u0662. \u0648\u062a\u062d\u0644\u0644 \u0628\u064a\u062a\u0627 \u0628\u064a\u062d\u0648\u0651\u0644 \u0646\u064a\u0648\u062a\u0631\u0648\u0646 \u0644\u0628\u0631\u0648\u062a\u0648\u0646 \u0648\u064a\u0637\u0644\u0642 \u0625\u0644\u0643\u062a\u0631\u0648\u0646 \u0641\u064a\u0632\u064a\u062f \u0627\u0644\u0639\u062f\u062f \u0627\u0644\u0630\u0631\u064a \u0661. \u0648\u0625\u0634\u0639\u0627\u0639 \u062c\u0627\u0645\u0627 \u0628\u064a\u0637\u0644\u0642 \u0637\u0627\u0642\u0629 \u0645\u0646 \u063a\u064a\u0631 \u062a\u063a\u064a\u064a\u0631 \u0627\u0644\u0639\u0646\u0635\u0631." },
+      { h:"\u0639\u0645\u0631 \u0627\u0644\u0646\u0635\u0641", p:"\u0627\u0644\u062a\u062d\u0644\u0644 \u0639\u0634\u0648\u0627\u0626\u064a \u0644\u0646\u0648\u0627\u0629 \u0648\u0627\u062d\u062f\u0629 \u0644\u0643\u0646\u0647 \u0645\u0646\u062a\u0638\u0645 \u0644\u0639\u064a\u0646\u0629 \u0643\u0628\u064a\u0631\u0629. \u0639\u0645\u0631 \u0627\u0644\u0646\u0635\u0641 \u0647\u0648 \u0627\u0644\u0632\u0645\u0646 \u0627\u0644\u0644\u064a \u0628\u064a\u062a\u062d\u0644\u0644 \u0641\u064a\u0647 \u0646\u0635\u0641 \u0627\u0644\u0623\u0646\u0648\u064a\u0629\u060c \u0648\u0628\u0639\u062f n \u0623\u0646\u0635\u0627\u0641 \u064a\u0641\u0636\u0644 (\u0661/\u0662)^n." }]
+  },
+  defs:[{ t:"Alpha decay", ar:"\u062a\u062d\u0644\u0644 \u0623\u0644\u0641\u0627", en:"Emission of a helium nucleus from a nucleus." },
+    { t:"Beta decay", ar:"\u062a\u062d\u0644\u0644 \u0628\u064a\u062a\u0627", en:"Conversion of a neutron into a proton with an emitted electron." },
+    { t:"Half-life", ar:"\u0639\u0645\u0631 \u0627\u0644\u0646\u0635\u0641", en:"The time for half the nuclei in a sample to decay." },
+    { t:"Isotope", ar:"\u0646\u0638\u064a\u0631", en:"Atoms of the same element with different neutron numbers." }],
+  eqs:[{ f:"A -> A-4, Z -> Z-2 (alpha)", note:{ ar:"\u062a\u063a\u064a\u0651\u0631 \u0627\u0644\u0639\u062f\u062f \u0627\u0644\u0643\u062a\u0644\u064a \u0648\u0627\u0644\u0630\u0631\u064a \u0641\u064a \u062a\u062d\u0644\u0644 \u0623\u0644\u0641\u0627." } },
+    { f:"N = N0 x (1/2)^n", note:{ ar:"\u0627\u0644\u0643\u0645\u064a\u0629 \u0627\u0644\u0645\u062a\u0628\u0642\u064a\u0629 \u0628\u0639\u062f n \u0623\u0646\u0635\u0627\u0641 \u0639\u0645\u0631." } }],
+  pr:[{ q:"Alpha decay changes the atomic number by:", o:["-2", "+1", "-4", "0"], a:0, x:"Emitting a helium nucleus removes two protons." },
+    { q:"Beta decay changes the atomic number by:", o:["-2", "-1", "0", "+1"], a:3, x:"A neutron becomes a proton, so Z rises by one." },
+    { q:"After 3 half-lives the fraction remaining is:", o:["1/2", "1/3", "1/6", "1/8"], a:3, x:"(1/2)^3 = 1/8." }]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
 PX.lectures['ch39'] = {
   id:'ch39', n:'C39', mins:11,
   t:{ en:"Nuclear Chemistry Part 2 - Fusion and Fission", ar:"\u0627\u0644\u0627\u0646\u062f\u0645\u0627\u062c \u0648\u0627\u0644\u0627\u0646\u0634\u0637\u0627\u0631" },
