@@ -206,8 +206,22 @@
     if(P.afterRender) P.afterRender(parts);
     window.scrollTo(0,0);
   }
+  /* Make the PDF button a direct download whenever a PDF is mapped for the lecture. */
+  function wrapLecture(){
+    if(!P.viewLecture || P.viewLecture.__wrapped) return;
+    var orig=P.viewLecture;
+    P.viewLecture=function(id){
+      var html=orig(id);
+      if(P.pdfmap && P.pdfmap[id]){
+        html=html.replace(/<button class="btn" onclick="window.print\(\)">[\s\S]*?ملخص PDF<\/button>/,
+          '<a class="btn" href="'+P.pdfmap[id]+'" download>'+P.ico('dl')+' تحميل ملخص PDF</a>');
+      }
+      return html;
+    };
+    P.viewLecture.__wrapped=true;
+  }
   window.addEventListener('hashchange',route);
-  document.addEventListener('DOMContentLoaded',route);
-  if(document.readyState!=='loading') route();
+  document.addEventListener('DOMContentLoaded',function(){ wrapLecture(); route(); });
+  if(document.readyState!=='loading'){ wrapLecture(); route(); }
   P.route=route;
 })();
