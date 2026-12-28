@@ -2,7 +2,7 @@
 (function(){
   'use strict';
   var P = window.PX, KEY = 'phoenix_v2';
-  var DEFAULT = { v:2, start:P.plan.start, done:{}, think:{}, today:{}, ps:{}, exams:{}, proj:{}, streak:{ last:'', n:0 } };
+  var DEFAULT = { v:2, start:P.plan.start, done:{}, think:{}, today:{}, ps:{}, exams:{}, proj:{}, prac:{}, watched:{}, streak:{ last:'', n:0 } };
   var S = load();
   function load(){
     try{ var raw=localStorage.getItem(KEY); if(!raw) return JSON.parse(JSON.stringify(DEFAULT));
