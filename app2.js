@@ -18,11 +18,11 @@
     var done=!!S.done[id], th=(P.think&&P.think[id])||null, tr=(P.try&&P.try[id])||null;
     var h='<a class="backlink" href="#/course">→ الخطة</a>';
     h+='<section class="card hero">';
-    h+='<div class="kicker">Lecture '+L.n+' · MIT 18.01</div>';
+    h+='<div class="kicker">Lecture '+L.n+' · Mathematics</div>';
     h+='<h1 class="title ltr">'+esc(L.t.en)+'<span class="ar">'+esc(L.t.ar)+'</span></h1>';
     h+='<div class="meta"><span class="tag">'+L.mins+' دقيقة</span><span class="tag">'+(done?'خلصتها ✓':'لسه')+'</span></div>';
     h+='<a class="btn primary" target="_blank" rel="noopener" href="'+esc(L.yt)+'">'+P.ico('play')+' احضر المحاضرة على يوتيوب</a>';
-    h+='<div class="btnrow"><a class="btn" href="lecture-'+pad2(L.n)+'.pdf" download>'+P.ico('dl')+' تحميل ملخص PDF</a><button class="btn ghost" onclick="window.print()">'+P.ico('print')+' نسخة طباعة</button></div>';
+    h+='<div class="btnrow"><button class="btn" onclick="window.print()">'+P.ico('dl')+' حفظ ملخص PDF</button><button class="btn ghost" onclick="window.print()">'+P.ico('print')+' نسخة طباعة</button></div>';
     h+='</section>';
 
     /* summary EN */
