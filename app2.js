@@ -25,6 +25,7 @@
     h+='<div class="btnrow">';
     h+='<a class="btn primary" target="_blank" rel="noopener" href="'+esc(L.yt)+'">'+P.ico('play')+' \u0627\u062d\u0636\u0631 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629</a>';
     h+=(pdfp? '<a class="btn" href="pdf/'+esc(pdfp)+'" download>'+P.ico('dl')+' \u062d\u0645\u0651\u0644 PDF \u0627\u0644\u0645\u0644\u062e\u0635</a>' : '<button class="btn" onclick="window.print()">'+P.ico('dl')+' \u062d\u0641\u0638 \u0645\u0644\u062e\u0635 PDF</button>');
+    h+='<button class="btn ghost" id="watchBtn" data-id="'+id+'">'+((S.watched&&S.watched[id])?'\u2713 \u0634\u0641\u062a\u0647\u0627':'\u0634\u0641\u062a \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629')+'</button>';
     h+='<button class="btn ghost" onclick="window.print()">'+P.ico('print')+' \u0646\u0633\u062e\u0629 \u0637\u0628\u0627\u0639\u0629</button></div>';
     h+='</section>';
 
@@ -84,8 +85,10 @@
     L.pr.forEach(function(q,i){
       h+='<div class="q" data-q="'+i+'"><div class="qt">'+(i+1)+'. '+esc(q.q)+'</div>';
       q.o.forEach(function(o,j){ h+='<button class="opt" data-i="'+i+'" data-j="'+j+'">'+String.fromCharCode(65+j)+'. '+esc(o)+'</button>'; });
-      h+='<div class="fb" id="fb'+i+'"></div></div>';
+      h+='<div class="qact"><button class="btn tiny" data-hint="'+i+'">\u062a\u0644\u0645\u064a\u062d</button><button class="btn tiny" data-sol="'+i+'">\u0627\u0639\u0631\u0636 \u0627\u0644\u062d\u0644</button></div>';
+      h+='<div class="hint" id="hint'+i+'"></div><div class="fb" id="fb'+i+'"></div></div>';
     });
+    h+='<div class="pracscore" id="pracScore"></div>';
     h+='</section>';
 
     /* think */
@@ -119,20 +122,60 @@
     if(id){
       var L=P.lectures[id];
       if(L){
+        var prac=S.prac[id]||(S.prac[id]={c:0,t:L.pr.length,ans:{},at:null});
+        prac.t=L.pr.length;
+        function pracRender(){
+          var el=document.getElementById('pracScore'); if(!el) return;
+          var n=Object.keys(prac.ans).length;
+          el.className='pracscore show';
+          el.innerHTML='<b>\u062f\u0631\u062c\u062a\u0643 \u0641\u064a \u0627\u0644\u062a\u062f\u0631\u064a\u0628: '+prac.c+' / '+prac.t+'</b>'+(n<prac.t?' <span class="muted">('+n+' \u0645\u0646 '+prac.t+')</span>':' <span class="ok">\u2014 \u062e\u0644\u0635\u062a \u2713</span>');
+        }
+        function lockQ(i, chosen){
+          var box=document.querySelector('.q[data-q="'+i+'"]'); if(!box) return;
+          var q=L.pr[i], fb=box.querySelector('.fb');
+          Array.prototype.forEach.call(box.querySelectorAll('.opt'), function(x,j){ x.disabled=true; if(j===q.a) x.classList.add('correct'); if(j===chosen && chosen!==q.a) x.classList.add('wrong'); });
+          fb.className='fb show '+((chosen===q.a)?'ok':'no');
+          fb.innerHTML='<b>'+((chosen===q.a)?'\u0635\u062d \u2713':'\u0645\u0634 \u0635\u062d')+'</b> \u2014 '+esc(q.x);
+        }
+        Object.keys(prac.ans).forEach(function(k){ lockQ(+k, prac.ans[k]); });
         Array.prototype.forEach.call(document.querySelectorAll('.opt'), function(b){
+          var i0=+b.getAttribute('data-i');
+          if(prac.ans[i0]!=null){ b.disabled=true; return; }
           b.addEventListener('click', function(){
             var i=+b.getAttribute('data-i'), j=+b.getAttribute('data-j'), q=L.pr[i];
-            var box=b.parentNode, fb=box.querySelector('.fb');
-            Array.prototype.forEach.call(box.querySelectorAll('.opt'), function(x){ x.classList.remove('correct','wrong'); x.disabled=true; });
-            var ok = j===q.a;
-            b.classList.add(ok?'correct':'wrong');
-            if(!ok) box.querySelectorAll('.opt')[q.a].classList.add('correct');
-            fb.className='fb show '+(ok?'ok':'no');
-            fb.innerHTML='<b>'+(ok?'\u0635\u062d \u2713':'\u0645\u0634 \u0635\u062d')+'</b> \u2014 '+esc(q.x);
-            if(ok) P.touchStreak();
+            if(prac.ans[i]!=null) return;
+            prac.ans[i]=j;
+            if(j===q.a){ prac.c++; P.touchStreak(); }
+            prac.at=new Date().toISOString();
+            S.prac[id]=prac; P.save();
+            lockQ(i,j); pracRender();
           });
         });
+        Array.prototype.forEach.call(document.querySelectorAll('[data-hint]'), function(b){
+          b.addEventListener('click', function(){
+            var i=+b.getAttribute('data-hint'), q=L.pr[i], el=document.getElementById('hint'+i);
+            var first=String(q.x||'').split(/\.\s/)[0];
+            el.className='hint show';
+            el.textContent=(q.h||('\u062a\u0644\u0645\u064a\u062d: '+first+'.'));
+          });
+        });
+        Array.prototype.forEach.call(document.querySelectorAll('[data-sol]'), function(b){
+          b.addEventListener('click', function(){
+            var i=+b.getAttribute('data-sol'), q=L.pr[i], el=document.getElementById('hint'+i);
+            el.className='hint show sol';
+            el.innerHTML='<b>\u0627\u0644\u062d\u0644: '+String.fromCharCode(65+q.a)+') '+esc(q.o[q.a])+'</b><br>'+esc(q.x);
+          });
+        });
+        pracRender();
       }
+      var wb=document.getElementById('watchBtn');
+      if(wb) wb.addEventListener('click', function(){
+        var k=wb.getAttribute('data-id');
+        S.watched=S.watched||{};
+        if(S.watched[k]){ delete S.watched[k]; P.toast('\u0627\u062a\u0634\u0627\u0644\u062a'); }
+        else { S.watched[k]=new Date().toISOString(); P.touchStreak(); P.toast('\u0627\u062a\u0633\u062c\u0644\u062a \u0627\u0644\u0645\u0634\u0627\u0647\u062f\u0629 \u2713'); }
+        P.save(); P.route();
+      });
       var md=document.getElementById('markDone');
       if(md) md.addEventListener('click', function(){
         var k=md.getAttribute('data-id');
