@@ -210,3 +210,11 @@ textarea:focus,input:focus{outline:2px solid rgba(212,175,55,.35);outline-offset
 .imgcredits b{display:block;color:#c8a13a;margin-bottom:4px;font-size:12px}
 .imgcredits .cr-row{margin-bottom:3px}
 .imgcredits a{color:#8a6d16;text-decoration:none}
+
+/* overflow guards (mobile) */
+html,body{max-width:100%;overflow-x:hidden}
+img,svg{max-width:100%}
+.card,.hero-photo,.photostrip{max-width:100%}
+.imgcredits .cr-row{overflow-wrap:anywhere;word-break:break-word}
+.imgcredits a{word-break:break-all}
+.hero-photo figcaption{white-space:normal}
