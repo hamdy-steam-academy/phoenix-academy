@@ -111,23 +111,3 @@ PX.lectures['m05'] = {
     { q:'Two groups differ by 2 points on a test where scores naturally vary by 15. The difference is:', o:['large and important','small compared with the variation','impossible to compute','proof of causation'], a:1, x:'A difference much smaller than the natural spread carries little information.' }
   ]
 };
-
-window.PX = window.PX || {};
-PX.pdfmap = {'l01':'math-01.pdf',
-'l02':'math-02.pdf',
-'l03':'math-03.pdf',
-'l04':'math-04.pdf',
-'l05':'math-05.pdf',
-'l06':'math-06.pdf',
-'l07':'math-07.pdf',
-'l08':'math-08.pdf',
-'l09':'math-09.pdf',
-'l10':'math-10.pdf',
-'l11':'math-11.pdf',
-'l12':'math-12.pdf',
-'l13':'math-13.pdf',
-'l14':'math-14.pdf',
-'l15':'math-15.pdf',
-'l16':'math-16.pdf',
-'m04':'math-m04.pdf',
-'m05':'math-m05.pdf'};
