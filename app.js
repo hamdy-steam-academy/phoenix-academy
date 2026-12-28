@@ -136,6 +136,8 @@
       var n=subUnits(s.id).length, nx=nextIn(s.id), pc=pctOf(s.id), dn=doneIn(s.id);
       var started=dn>0;
       h+='<section class="card subcard accent-'+esc(s.id)+(s.soon?' soon':'')+'">';
+      var si=(P.subjectImgs&&P.subjectImgs[s.id])||null, sc=si&&P.imgcredits?P.imgcredits[si]:null;
+      if(si&&sc){ h+='<figure class="subphoto"><img src="img/'+esc(si)+'.webp" width="'+sc.w+'" height="'+sc.h+'" loading="lazy" alt=""><figcaption>'+esc(sc.title)+' \u00b7 '+esc(sc.author)+' \u00b7 '+esc(sc.license)+'</figcaption></figure>'; }
       h+='<div class="row"><div class="glyph">'+s.glyph+'</div><div class="grow"><div class="ltr sname">'+esc(s.name.en)+'</div><div class="small muted">'+esc(s.name.ar)+' \u00b7 '+n+' \u0645\u062d\u0627\u0636\u0631\u0629</div></div>';
       h+='<div class="pill">'+pc+'%</div></div>';
       h+='<p class="small muted clamp2">'+esc(s.desc.ar)+'</p>';
@@ -157,7 +159,10 @@
   function viewSubject(id){
     var s=subj(id), us=subUnits(id), nx=nextIn(id), pc=pctOf(id);
     var h='<a class="backlink" href="#/">'+P.ico('arrow')+' \u0627\u0644\u0645\u0648\u0627\u062f</a>';
-    h+='<section class="card hero accent-'+esc(s.id)+'"><div class="kicker">'+esc(s.name.en)+'</div><h1 class="title">'+esc(s.name.ar)+'<span class="ar">'+us.length+' \u0645\u062d\u0627\u0636\u0631\u0629 \u00b7 '+pc+'% \u0645\u0643\u062a\u0645\u0644</span></h1>';
+    var hsi=(P.subjectImgs&&P.subjectImgs[s.id])||null;
+    h+='<section class="card hero accent-'+esc(s.id)+(hsi?' hasphoto':'')+'">';
+    if(hsi){ h+='<div class="heroimg" style="background-image:url(\'img/'+esc(hsi)+'.webp\')"></div>'; }
+    h+='<div class="kicker">'+esc(s.name.en)+'</div><h1 class="title">'+esc(s.name.ar)+'<span class="ar">'+us.length+' \u0645\u062d\u0627\u0636\u0631\u0629 \u00b7 '+pc+'% \u0645\u0643\u062a\u0645\u0644</span></h1>';
     h+='<div class="progbar"><i style="width:'+pc+'%"></i></div>';
     if(nx) h+='<a class="btn primary" style="margin-top:12px" target="_blank" rel="noopener" href="'+esc(nx.yt)+'">'+P.ico('play')+' \u0627\u062d\u0636\u0631 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629 \u0627\u0644\u062a\u0627\u0644\u064a\u0629</a>';
     h+='</section>';
