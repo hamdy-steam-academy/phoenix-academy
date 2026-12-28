@@ -1,4 +1,52 @@
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['l19'] = {
+  id:'l19', n:19, mins:12,
+  t:{ en:"Addition and Subtraction of Fractions", ar:"\u062c\u0645\u0639 \u0648\u0637\u0631\u062d \u0627\u0644\u0643\u0633\u0648\u0631" },
+  yt:'https://www.youtube.com/watch?v=-ijpdtjDNZw',
+  s:{
+    en:[{ h:"Same denominator", p:"When the denominators match, the parts are the same size, so you add or subtract only the numerators: 3/8 + 2/8 = 5/8. The denominator stays as the name of the part." },
+      { h:"Different denominators", p:"You cannot add parts of different sizes. Rewrite both fractions with the least common denominator, then add: 1/4 + 1/6 becomes 3/12 + 2/12 = 5/12." },
+      { h:"Mixed numbers and signs", p:"Add whole parts and fraction parts separately, or turn the mixed number into an improper fraction first: 2\u2153 + 1\u2154 = 7/3 + 5/3 = 12/3 = 4. When subtracting, keep the sign with the fraction that follows it." }],
+    ar:[{ h:"\u0646\u0641\u0633 \u0627\u0644\u0645\u0642\u0627\u0645", p:"\u0644\u0648 \u0627\u0644\u0645\u0642\u0627\u0645\u0627\u062a \u0645\u062a\u0633\u0627\u0648\u064a\u0629 \u064a\u0628\u0642\u0649 \u0627\u0644\u0623\u062c\u0632\u0627\u0621 \u0628\u0646\u0641\u0633 \u0627\u0644\u062d\u062c\u0645\u060c \u0641\u062a\u062c\u0645\u0639 \u0623\u0648 \u062a\u0637\u0631\u062d \u0627\u0644\u0628\u0633\u0637 \u0628\u0633: \u0663/\u0668 + \u0662/\u0668 = \u0665/\u0668. \u0627\u0644\u0645\u0642\u0627\u0645 \u0628\u064a\u0641\u0636\u0644 \u0632\u064a \u0645\u0627 \u0647\u0648 \u0644\u0623\u0646\u0647 \u0627\u0633\u0645 \u0627\u0644\u062c\u0632\u0621." },
+      { h:"\u0645\u0642\u0627\u0645\u0627\u062a \u0645\u062e\u062a\u0644\u0641\u0629", p:"\u0645\u064a\u0646\u0641\u0639\u0634 \u062a\u062c\u0645\u0639 \u0623\u062c\u0632\u0627\u0621 \u0628\u0623\u062d\u062c\u0627\u0645 \u0645\u062e\u062a\u0644\u0641\u0629. \u062d\u0648\u0651\u0644 \u0627\u0644\u0643\u0633\u0631\u064a\u0646 \u0644\u0645\u0642\u0627\u0645 \u0645\u0634\u062a\u0631\u0643 \u0623\u0635\u063a\u0631 \u0648\u0628\u0639\u062f\u064a\u0646 \u0627\u062c\u0645\u0639: \u0661/\u0664 + \u0661/\u0666 \u062a\u0628\u0642\u0649 \u0663/\u0661\u0662 + \u0662/\u0661\u0662 = \u0665/\u0661\u0662." },
+      { h:"\u0627\u0644\u0623\u0639\u062f\u0627\u062f \u0627\u0644\u0643\u0633\u0631\u064a\u0629 \u0648\u0627\u0644\u0625\u0634\u0627\u0631\u0627\u062a", p:"\u0627\u062c\u0645\u0639 \u0627\u0644\u0623\u0639\u062f\u0627\u062f \u0627\u0644\u0635\u062d\u064a\u062d\u0629 \u0648\u0627\u0644\u0643\u0633\u0648\u0631 \u0643\u0644 \u0648\u0627\u062d\u062f \u0644\u0648\u062d\u062f\u0647\u060c \u0623\u0648 \u062d\u0648\u0651\u0644 \u0627\u0644\u0639\u062f\u062f \u0627\u0644\u0643\u0633\u0631\u064a \u0644\u0643\u0633\u0631 \u063a\u064a\u0631 \u062d\u0642\u064a\u0642\u064a \u0627\u0644\u0623\u0648\u0644: \u0662\u2153 + \u0661\u2154 = \u0667/\u0663 + \u0665/\u0663 = \u0661\u0662/\u0663 = \u0664. \u0648\u0641\u064a \u0627\u0644\u0637\u0631\u062d \u062e\u0644\u0651\u064a \u0627\u0644\u0625\u0634\u0627\u0631\u0629 \u0645\u0639 \u0627\u0644\u0643\u0633\u0631 \u0627\u0644\u0644\u064a \u0628\u0639\u062f\u0647\u0627." }]
+  },
+  defs:[{ t:"Numerator", ar:"\u0627\u0644\u0628\u0633\u0637", en:"The top number of a fraction; it counts how many parts you have." },
+    { t:"Least common denominator", ar:"\u0627\u0644\u0645\u0642\u0627\u0645 \u0627\u0644\u0645\u0634\u062a\u0631\u0643 \u0627\u0644\u0623\u0635\u063a\u0631", en:"The LCM of the denominators, used to make parts the same size." },
+    { t:"Equivalent fractions", ar:"\u0643\u0633\u0648\u0631 \u0645\u0643\u0627\u0641\u0626\u0629", en:"Fractions with the same value, written with different numbers." },
+    { t:"Improper fraction", ar:"\u0643\u0633\u0631 \u063a\u064a\u0631 \u062d\u0642\u064a\u0642\u064a", en:"A fraction whose numerator is larger than or equal to its denominator." }],
+  eqs:[{ f:"a/c + b/c = (a + b)/c", note:{ ar:"\u0646\u0641\u0633 \u0627\u0644\u0645\u0642\u0627\u0645: \u0627\u062c\u0645\u0639 \u0627\u0644\u0628\u0633\u0637 \u0641\u0642\u0637." } },
+    { f:"a/b + c/d = (a\u00b7d + c\u00b7b)/(b\u00b7d)", note:{ ar:"\u0645\u0642\u0627\u0645\u0627\u062a \u0645\u062e\u062a\u0644\u0641\u0629: \u0648\u062d\u0651\u062f \u0627\u0644\u0645\u0642\u0627\u0645\u0627\u062a \u062b\u0645 \u0627\u062c\u0645\u0639." } }],
+  pr:[{ q:"1/5 + 3/5 = ?", o:["4/10", "2/5", "4/5", "3/25"], a:2, x:"The denominators match, so add the numerators: 4/5." },
+    { q:"2/3 \u2212 1/4 = ?", o:["5/12", "1/1", "1/12", "8/3"], a:0, x:"Use 12 as the common denominator: 8/12 \u2212 3/12 = 5/12." },
+    { q:"3\u00bd + 2\u00bc = ?", o:["5\u00bd", "5\u00be", "6\u00bc", "5\u2153"], a:1, x:"7/2 + 9/4 = 14/4 + 9/4 = 23/4 = 5\u00be." }]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['l20'] = {
+  id:'l20', n:20, mins:12,
+  t:{ en:"Multiplication and Division of Fractions", ar:"\u0636\u0631\u0628 \u0648\u0642\u0633\u0645\u0629 \u0627\u0644\u0643\u0633\u0648\u0631" },
+  yt:'https://www.youtube.com/watch?v=Q9MCRjrrd6E',
+  s:{
+    en:[{ h:"Multiplication is straight across", p:"To multiply fractions, multiply numerator by numerator and denominator by denominator: 2/3 \u00d7 4/5 = 8/15. No common denominator is needed, because you are taking a part of a part." },
+      { h:"Cancelling first", p:"Cancel common factors before multiplying to keep numbers small: 6/7 \u00d7 7/9 cancels the 7 and the 6 with 9 to give 2/3." },
+      { h:"Division is multiplication by the reciprocal", p:"Dividing by a fraction is the same as multiplying by its reciprocal: 3/4 \u00f7 2/5 = 3/4 \u00d7 5/2 = 15/8. Ask how many 2/5 fit in 3/4 and the rule makes sense." }],
+    ar:[{ h:"\u0627\u0644\u0636\u0631\u0628 \u0639\u0644\u0649 \u0637\u0648\u0644", p:"\u0644\u0636\u0631\u0628 \u0627\u0644\u0643\u0633\u0648\u0631 \u0627\u0636\u0631\u0628 \u0627\u0644\u0628\u0633\u0637 \u0641\u064a \u0627\u0644\u0628\u0633\u0637 \u0648\u0627\u0644\u0645\u0642\u0627\u0645 \u0641\u064a \u0627\u0644\u0645\u0642\u0627\u0645: \u0662/\u0663 \u00d7 \u0664/\u0665 = \u0668/\u0661\u0665. \u0645\u0634 \u0645\u062d\u062a\u0627\u062c \u0645\u0642\u0627\u0645 \u0645\u0634\u062a\u0631\u0643\u060c \u0644\u0623\u0646\u0643 \u0628\u062a\u0627\u062e\u062f \u062c\u0632\u0621 \u0645\u0646 \u062c\u0632\u0621." },
+      { h:"\u0627\u0644\u0627\u062e\u062a\u0635\u0627\u0631 \u0642\u0628\u0644 \u0627\u0644\u0636\u0631\u0628", p:"\u0627\u062e\u062a\u0635\u0627\u0631 \u0627\u0644\u0639\u0648\u0627\u0645\u0644 \u0627\u0644\u0645\u0634\u062a\u0631\u0643\u0629 \u0642\u0628\u0644 \u0627\u0644\u0636\u0631\u0628 \u0628\u064a\u062e\u0644\u064a \u0627\u0644\u0623\u0631\u0642\u0627\u0645 \u0635\u063a\u064a\u0631\u0629: \u0666/\u0667 \u00d7 \u0667/\u0669 \u0628\u062a\u062e\u062a\u0635\u0631 \u0667 \u0648\u0666 \u0645\u0639 \u0669 \u0648\u062a\u0637\u0644\u0639 \u0662/\u0663." },
+      { h:"\u0627\u0644\u0642\u0633\u0645\u0629 \u0636\u0631\u0628 \u0641\u064a \u0627\u0644\u0645\u0642\u0644\u0648\u0628", p:"\u0627\u0644\u0642\u0633\u0645\u0629 \u0639\u0644\u0649 \u0643\u0633\u0631 \u0632\u064a \u0627\u0644\u0636\u0631\u0628 \u0641\u064a \u0645\u0642\u0644\u0648\u0628\u0647: \u0663/\u0664 \u00f7 \u0662/\u0665 = \u0663/\u0664 \u00d7 \u0665/\u0662 = \u0661\u0665/\u0668. \u0627\u0633\u0623\u0644 \u0646\u0641\u0633\u0643 \u0643\u0627\u0645 \u0645\u0631\u0629 \u064a\u062f\u062e\u0644 \u0662/\u0665 \u0641\u064a \u0663/\u0664 \u0648\u0647\u062a\u0644\u0627\u0642\u064a \u0627\u0644\u0642\u0627\u0639\u062f\u0629 \u0645\u0646\u0637\u0642\u064a\u0629." }]
+  },
+  defs:[{ t:"Reciprocal", ar:"\u0627\u0644\u0645\u0642\u0644\u0648\u0628", en:"The fraction flipped upside down; its product with the original is 1." },
+    { t:"Cancelling", ar:"\u0627\u0644\u0627\u062e\u062a\u0635\u0627\u0631", en:"Dividing a numerator and a denominator by a common factor before multiplying." },
+    { t:"Product", ar:"\u0646\u0627\u062a\u062c \u0627\u0644\u0636\u0631\u0628", en:"The result of a multiplication." },
+    { t:"Quotient", ar:"\u0646\u0627\u062a\u062c \u0627\u0644\u0642\u0633\u0645\u0629", en:"The result of a division." }],
+  eqs:[{ f:"a/b \u00d7 c/d = (a\u00b7c)/(b\u00b7d)", note:{ ar:"\u0627\u0636\u0631\u0628 \u0627\u0644\u0628\u0633\u0637 \u0641\u064a \u0627\u0644\u0628\u0633\u0637 \u0648\u0627\u0644\u0645\u0642\u0627\u0645 \u0641\u064a \u0627\u0644\u0645\u0642\u0627\u0645." } },
+    { f:"a/b \u00f7 c/d = a/b \u00d7 d/c", note:{ ar:"\u0627\u0642\u0644\u0628 \u0627\u0644\u0643\u0633\u0631 \u0627\u0644\u062b\u0627\u0646\u064a \u0648\u0627\u0636\u0631\u0628." } }],
+  pr:[{ q:"2/5 \u00d7 3/7 = ?", o:["6/35", "5/12", "6/12", "10/21"], a:0, x:"Multiply straight across: 2\u00b73 over 5\u00b77 = 6/35." },
+    { q:"3/8 \u00f7 3/4 = ?", o:["1/2", "9/32", "4/8", "2"], a:0, x:"3/8 \u00f7 3/4 = 3/8 \u00d7 4/3 = 12/24 = 1/2." },
+    { q:"A recipe needs 2/3 cup of oil per cake. How much oil for 3/4 of a batch?", o:["5/7 cup", "8/9 cup", "6/7 cup", "1/2 cup"], a:3, x:"2/3 \u00d7 3/4 = 6/12 = 1/2 cup." }]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
 PX.lectures['l21'] = {
   id:'l21', n:21, mins:12,
   t:{ en:"Analyzing Sets of Data: Range, Mean, Median, Mode", ar:"\u062a\u062d\u0644\u064a\u0644 \u0627\u0644\u0628\u064a\u0627\u0646\u0627\u062a: \u0627\u0644\u0645\u062f\u0649 \u0648\u0627\u0644\u0645\u062a\u0648\u0633\u0637 \u0648\u0627\u0644\u0648\u0633\u064a\u0637 \u0648\u0627\u0644\u0645\u0646\u0648\u0627\u0644" },
@@ -92,42 +140,4 @@ PX.lectures['l24'] = {
   pr:[{ q:"Solve x + 9 = 15.", o:["24", "-6", "9", "6"], a:3, x:"Subtract 9 from both sides: x = 6." },
     { q:"Solve 4x = 28.", o:["7", "24", "32", "4"], a:0, x:"Divide both sides by 4: x = 7." },
     { q:"Solve 2x \u2212 3 = 11.", o:["4", "7", "14", "8"], a:1, x:"Add 3 to both sides: 2x = 14, then x = 7." }]
-};
-
-window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
-PX.lectures['m04'] = {
-  id:'m04', n:'M4', mins:13,
-  t:{ en:'Mathematical Thinking \u2014 Common Fallacies', ar:'\u0627\u0644\u062a\u0641\u0643\u064a\u0631 \u0627\u0644\u0631\u064a\u0627\u0636\u064a \u2014 \u0627\u0644\u0645\u063a\u0627\u0644\u0637\u0627\u062a \u0627\u0644\u0634\u0627\u0626\u0639\u0629' },
-  yt:'https://www.youtube.com/watch?v=83NjJ12fcxw',
-  s:{
-    en:[
-      { h:'What a fallacy is', p:'A fallacy is an argument whose conclusion does not follow from its premises, even when every premise is true. The premises can be perfectly correct and the conclusion can even be correct by luck; what fails is the link between them. Learning to see that link is the whole skill.' },
-      { h:'Two formal fallacies', p:'Affirming the consequent: from "if it rains the ground is wet" and "the ground is wet", concluding "it rained" is invalid, because a sprinkler also wets the ground. Denying the antecedent: from "if it rains the ground is wet" and "it did not rain", concluding "the ground is dry" is invalid for the same reason. Both reverse or cancel the arrow without justification.' },
-      { h:'Informal fallacies you meet daily', p:'Attacking the person instead of the claim (ad hominem), appealing to authority outside its field, presenting two options when more exist (false dilemma), attacking a distorted version of an argument (straw man), assuming one event caused another because it came first (post hoc), and sliding from a small step to an extreme consequence (slippery slope).' },
-      { h:'The test that works', p:'Ask two questions. Is there a case where the premises are all true and the conclusion false? If yes, the argument is invalid, and that case is your counterexample. And: what would have to be observed for the conclusion to be wrong? An argument that cannot fail in principle tells you nothing.' }
-    ],
-    ar:[
-      { h:'\u0627\u0644\u0645\u063a\u0627\u0644\u0637\u0629 \u0625\u064a\u0647', p:'\u0627\u0644\u0645\u063a\u0627\u0644\u0637\u0629 \u0627\u0633\u062a\u062f\u0644\u0627\u0644 \u0646\u062a\u064a\u062c\u062a\u0647 \u0645\u0634 \u0644\u0627\u0632\u0645\u0629 \u0645\u0646 \u0645\u0642\u062f\u0645\u0627\u062a\u0647\u060c \u062d\u062a\u0649 \u0644\u0648 \u0643\u0644 \u0645\u0642\u062f\u0645\u0629 \u0635\u062d\u064a\u062d\u0629. \u0627\u0644\u0645\u0642\u062f\u0645\u0627\u062a \u0645\u0645\u0643\u0646 \u062a\u0643\u0648\u0646 \u0633\u0644\u064a\u0645\u0629 \u062a\u0645\u0627\u0645\u064b\u0627 \u0648\u0627\u0644\u0646\u062a\u064a\u062c\u0629 \u0643\u0645\u0627\u0646 \u0635\u062d \u0628\u0627\u0644\u062d\u0638\u061b \u0627\u0644\u0644\u064a \u0628\u064a\u0641\u0634\u0644 \u0647\u0648 \u0627\u0644\u0631\u0627\u0628\u0637 \u0628\u064a\u0646\u0647\u0645. \u0625\u0646\u0643 \u062a\u0634\u0648\u0641 \u0627\u0644\u0631\u0627\u0628\u0637 \u062f\u0647 \u0647\u0648 \u0627\u0644\u0645\u0647\u0627\u0631\u0629 \u0643\u0644\u0647\u0627.' },
-      { h:'\u0645\u063a\u0627\u0644\u0637\u062a\u0627\u0646 \u0635\u0648\u0631\u064a\u062a\u0627\u0646', p:'\u062a\u0623\u0643\u064a\u062f \u0627\u0644\u062a\u0627\u0644\u064a: \u0645\u0646 \u00ab\u0644\u0648 \u0645\u0637\u0631\u062a \u0627\u0644\u0623\u0631\u0636 \u062a\u0628\u062a\u0644\u00bb \u0648\u00ab\u0627\u0644\u0623\u0631\u0636 \u0645\u0628\u062a\u0644\u0629\u00bb \u062a\u0633\u062a\u0646\u062a\u062c \u00ab\u0645\u0637\u0631\u062a\u00bb \u2014 \u062f\u0647 \u0628\u0627\u0637\u0644\u060c \u0644\u0623\u0646 \u0631\u0634\u0627\u0634 \u0627\u0644\u0645\u064a\u0629 \u0643\u0645\u0627\u0646 \u0628\u064a\u0628\u0644\u0651 \u0627\u0644\u0623\u0631\u0636. \u0648\u0625\u0646\u0643\u0627\u0631 \u0627\u0644\u0645\u0642\u062f\u0645: \u0645\u0646 \u00ab\u0644\u0648 \u0645\u0637\u0631\u062a \u0627\u0644\u0623\u0631\u0636 \u062a\u0628\u062a\u0644\u00bb \u0648\u00ab\u0645\u0637\u0631\u062a\u0634\u00bb \u062a\u0633\u062a\u0646\u062a\u062c \u00ab\u0627\u0644\u0623\u0631\u0636 \u0646\u0627\u0634\u0641\u0629\u00bb \u2014 \u0628\u0627\u0637\u0644 \u0644\u0646\u0641\u0633 \u0627\u0644\u0633\u0628\u0628. \u0627\u0644\u0627\u062a\u0646\u064a\u0646 \u0628\u064a\u0642\u0644\u0628\u0648\u0627 \u0627\u0644\u0633\u0647\u0645 \u0623\u0648 \u0628\u064a\u0644\u063a\u0648\u0647 \u0628\u062f\u0648\u0646 \u0645\u0628\u0631\u0631.' },
-      { h:'\u0645\u063a\u0627\u0644\u0637\u0627\u062a \u063a\u064a\u0631 \u0635\u0648\u0631\u064a\u0629 \u0628\u062a\u0642\u0627\u0628\u0644\u0647\u0627 \u0643\u0644 \u064a\u0648\u0645', p:'\u0645\u0647\u0627\u062c\u0645\u0629 \u0627\u0644\u0634\u062e\u0635 \u0628\u062f\u0644 \u0627\u0644\u0641\u0643\u0631\u0629\u060c \u0648\u0627\u0644\u0627\u062d\u062a\u0643\u0627\u0645 \u0644\u0645\u0631\u062c\u0639 \u062e\u0627\u0631\u062c \u062a\u062e\u0635\u0635\u0647\u060c \u0648\u062a\u0642\u062f\u064a\u0645 \u0627\u062e\u062a\u064a\u0627\u0631\u064a\u0646 \u0648\u0627\u0644\u0645\u0648\u062c\u0648\u062f \u0623\u0643\u062b\u0631\u060c \u0648\u0645\u0647\u0627\u062c\u0645\u0629 \u0646\u0633\u062e\u0629 \u0645\u0634\u0648\u0651\u0647\u0629 \u0645\u0646 \u0627\u0644\u062d\u062c\u0629\u060c \u0648\u0627\u0644\u0627\u0641\u062a\u0631\u0627\u0636 \u0625\u0646 \u062d\u062f\u062b \u0633\u0628\u0628 \u062d\u062f\u062b\u064b\u0627 \u0644\u0623\u0646\u0647 \u062c\u0647 \u0642\u0628\u0644\u0647\u060c \u0648\u0627\u0644\u0627\u0646\u0632\u0644\u0627\u0642 \u0645\u0646 \u062e\u0637\u0648\u0629 \u0635\u063a\u064a\u0631\u0629 \u0644\u0646\u062a\u064a\u062c\u0629 \u0642\u0635\u0648\u0649.' },
-      { h:'\u0627\u0644\u0627\u062e\u062a\u0628\u0627\u0631 \u0627\u0644\u0644\u064a \u0628\u064a\u0634\u062a\u063a\u0644', p:'\u0627\u0633\u0623\u0644 \u0633\u0624\u0627\u0644\u064a\u0646. \u0641\u064a\u0647 \u062d\u0627\u0644\u0629 \u062a\u0643\u0648\u0646 \u0641\u064a\u0647\u0627 \u0643\u0644 \u0627\u0644\u0645\u0642\u062f\u0645\u0627\u062a \u0635\u062d\u064a\u062d\u0629 \u0648\u0627\u0644\u0646\u062a\u064a\u062c\u0629 \u063a\u0644\u0637\u061f \u0644\u0648 \u0623\u064a\u0648\u0629\u060c \u0627\u0644\u0627\u0633\u062a\u062f\u0644\u0627\u0644 \u0628\u0627\u0637\u0644\u060c \u0648\u0627\u0644\u062d\u0627\u0644\u0629 \u062f\u064a \u0647\u064a \u0627\u0644\u0645\u062b\u0627\u0644 \u0627\u0644\u0646\u0627\u0642\u0636. \u0648\u0627\u0644\u062a\u0627\u0646\u064a: \u0625\u064a\u0647 \u0627\u0644\u0644\u064a \u0644\u0627\u0632\u0645 \u064a\u062a\u0644\u0627\u062d\u0638 \u0639\u0634\u0627\u0646 \u0627\u0644\u0646\u062a\u064a\u062c\u0629 \u062a\u0637\u0644\u0639 \u063a\u0644\u0637\u061f \u0627\u0644\u062d\u062c\u0629 \u0627\u0644\u0644\u064a \u0645\u0633\u062a\u062d\u064a\u0644 \u062a\u0641\u0634\u0644 \u0645\u0641\u064a\u0634 \u0645\u0646\u0647\u0627 \u0641\u0627\u064a\u062f\u0629.' }
-    ]
-  },
-  defs:[
-    { t:'Premise', ar:'\u0645\u0642\u062f\u0645\u0629', en:'A statement offered as a reason in an argument.' },
-    { t:'Conclusion', ar:'\u0646\u062a\u064a\u062c\u0629', en:'The statement the argument is trying to establish.' },
-    { t:'Valid', ar:'\u0635\u062d\u064a\u062d \u0635\u0648\u0631\u064a\u064b\u0627', en:'An argument where the conclusion must be true if the premises are true.' },
-    { t:'Counterexample', ar:'\u0645\u062b\u0627\u0644 \u0646\u0627\u0642\u0636', en:'A case where the premises are true and the conclusion is false; it proves the argument invalid.' }
-  ],
-  eqs:[
-    { f:'P \u2192 Q ,  P  \u22a2  Q        (modus ponens, valid)', note:{ en:'Affirming the antecedent is valid.', ar:'\u062a\u0623\u0643\u064a\u062f \u0627\u0644\u0645\u0642\u062f\u0645 \u0627\u0633\u062a\u062f\u0644\u0627\u0644 \u0635\u062d\u064a\u062d.' } },
-    { f:'P \u2192 Q ,  Q  \u22ac  P        (affirming the consequent, invalid)', note:{ en:'The reverse direction is not given by the implication.', ar:'\u0627\u0644\u0627\u062a\u062c\u0627\u0647 \u0627\u0644\u0639\u0643\u0633\u064a \u063a\u064a\u0631 \u0645\u0636\u0645\u0648\u0646 \u0641\u064a \u0627\u0644\u062a\u0644\u0627\u0632\u0645.' } }
-  ],
-  pr:[
-    { q:'"If a shape is a square, it has four sides. This shape has four sides. So it is a square." This argument is:', o:['valid','invalid: affirming the consequent','valid but unsound','invalid: denying the antecedent'], a:1, x:'Many four-sided shapes are not squares. The conclusion reverses the implication.' },
-    { q:'"If she studied, she passed. She did not study. So she did not pass." This is:', o:['valid','invalid: denying the antecedent','a false dilemma','valid and sound'], a:1, x:'She might have passed without studying. Denying the antecedent does not deny the consequent.' },
-    { q:'A speaker says: "You cannot trust his view on vaccines, he is a bad driver." Which fallacy?', o:['ad hominem','slippery slope','post hoc','straw man'], a:0, x:'The attack is on the person, not on the evidence about vaccines.' },
-    { q:'"Either we ban all cars or the planet is lost." Which fallacy?', o:['false dilemma','circular reasoning','appeal to authority','straw man'], a:0, x:'Other options exist (electric cars, public transport, regulation), so the two-option frame is false.' },
-    { q:'What is the strongest way to show an argument is invalid?', o:['Say the conclusion is false','Give a case where the premises are true and the conclusion false','Cite an expert who disagrees','Show the author is biased'], a:1, x:'A single counterexample with true premises and a false conclusion settles invalidity.' }
-  ]
 };
