@@ -1,4 +1,28 @@
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
+PX.lectures['cm28'] = {
+  id:'cm28', n:'M28', mins:11,
+  t:{ en:"MIT 5.111: Crystal Field Theory", ar:"MIT 5.111: \u0646\u0638\u0631\u064a\u0629 \u0627\u0644\u0645\u062c\u0627\u0644 \u0627\u0644\u0628\u0644\u0648\u0631\u064a" },
+  yt:'https://www.youtube.com/watch?v=3pqP8vImI2Y',
+  s:{
+    en:[{ h:"The idea", p:"Crystal field theory treats the ligands as point charges that repel the metal d electrons. Orbitals pointing straight at the ligands are raised in energy more than those pointing between them, and that splitting is the origin of colour and magnetism." },
+      { h:"High spin and low spin", p:"Whether electrons spread out before pairing depends on how large the splitting is. Weak field ligands give a small splitting and high spin; strong field ligands give a large splitting and low spin, with fewer unpaired electrons." },
+      { h:"What the model misses", p:"Treating ligands as point charges ignores covalent character, which is why the spectrochemical series has to be memorised rather than derived. The model is a useful first picture, not the final one." }],
+    ar:[{ h:"\u0627\u0644\u0641\u0643\u0631\u0629", p:"\u0646\u0638\u0631\u064a\u0629 \u0627\u0644\u0645\u062c\u0627\u0644 \u0627\u0644\u0628\u0644\u0648\u0631\u064a \u0628\u062a\u0639\u0627\u0645\u0644 \u0627\u0644\u0644\u064a\u062c\u0646\u062f\u0627\u062a \u0643\u0634\u062d\u0646\u0627\u062a \u0646\u0642\u0637\u064a\u0629 \u0628\u062a\u062a\u0646\u0627\u0641\u0631 \u0645\u0639 \u0625\u0644\u0643\u062a\u0631\u0648\u0646\u0627\u062a d \u0641\u064a \u0627\u0644\u0645\u0639\u062f\u0646. \u0648\u0627\u0644\u0623\u0648\u0631\u0628\u064a\u062a\u0627\u0644\u0627\u062a \u0627\u0644\u0644\u064a \u0628\u062a\u0634\u0627\u0648\u0631 \u0639\u0644\u0649 \u0627\u0644\u0644\u064a\u062c\u0646\u062f\u0627\u062a \u0628\u062a\u062a\u0631\u0641\u0639 \u0637\u0627\u0642\u062a\u0647\u0627 \u0623\u0643\u062a\u0631 \u0645\u0646 \u0627\u0644\u0644\u064a \u0628\u064a\u0646\u0647\u0645\u060c \u0648\u0627\u0644\u0627\u0646\u0641\u0635\u0627\u0644 \u062f\u0647 \u0647\u0648 \u0623\u0635\u0644 \u0627\u0644\u0644\u0648\u0646 \u0648\u0627\u0644\u0645\u063a\u0646\u0627\u0637\u064a\u0633\u064a\u0629." },
+      { h:"\u0633\u0628\u064a\u0646 \u0639\u0627\u0644\u064a \u0648\u0633\u0628\u064a\u0646 \u0645\u0646\u062e\u0641\u0636", p:"\u0647\u0644 \u0627\u0644\u0625\u0644\u0643\u062a\u0631\u0648\u0646\u0627\u062a \u062a\u062a\u0648\u0632\u0639 \u0642\u0628\u0644 \u0627\u0644\u0627\u0632\u062f\u0648\u0627\u062c \u0628\u064a\u0639\u062a\u0645\u062f \u0639\u0644\u0649 \u062d\u062c\u0645 \u0627\u0644\u0627\u0646\u0641\u0635\u0627\u0644. \u0627\u0644\u0644\u064a\u062c\u0646\u062f\u0627\u062a \u0636\u0639\u064a\u0641\u0629 \u0627\u0644\u0645\u062c\u0627\u0644 \u0628\u062a\u062f\u064a \u0627\u0646\u0641\u0635\u0627\u0644 \u0635\u063a\u064a\u0631 \u0648\u0633\u0628\u064a\u0646 \u0639\u0627\u0644\u064a\u060c \u0648\u0627\u0644\u0642\u0648\u064a\u0629 \u0628\u062a\u062f\u064a \u0627\u0646\u0641\u0635\u0627\u0644 \u0643\u0628\u064a\u0631 \u0648\u0633\u0628\u064a\u0646 \u0645\u0646\u062e\u0641\u0636 \u0628\u0625\u0644\u0643\u062a\u0631\u0648\u0646\u0627\u062a \u0641\u0631\u062f\u064a\u0629 \u0623\u0642\u0644." },
+      { h:"\u0627\u0644\u0646\u0645\u0648\u0630\u062c \u0628\u064a\u0641\u0648\u0651\u062a \u0625\u064a\u0647", p:"\u0645\u0639\u0627\u0645\u0644\u0629 \u0627\u0644\u0644\u064a\u062c\u0646\u062f\u0627\u062a \u0643\u0634\u062d\u0646\u0627\u062a \u0646\u0642\u0637\u064a\u0629 \u0628\u062a\u062a\u062c\u0627\u0647\u0644 \u0627\u0644\u0637\u0627\u0628\u0639 \u0627\u0644\u062a\u0633\u0627\u0647\u0645\u064a\u060c \u0648\u0639\u0634\u0627\u0646 \u0643\u062f\u0647 \u0627\u0644\u0633\u0644\u0633\u0644\u0629 \u0627\u0644\u0637\u064a\u0641\u064a\u0629 \u0643\u064a\u0645\u064a\u0627\u0626\u064a\u0629 \u0628\u062a\u062a\u062d\u0641\u0638 \u0645\u0634 \u0628\u062a\u0633\u062a\u0646\u062a\u062c. \u0627\u0644\u0646\u0645\u0648\u0630\u062c \u0635\u0648\u0631\u0629 \u0623\u0648\u0644\u0649 \u0645\u0641\u064a\u062f\u0629 \u0645\u0634 \u0627\u0644\u0635\u0648\u0631\u0629 \u0627\u0644\u0646\u0647\u0627\u0626\u064a\u0629." }]
+  },
+  defs:[{ t:"Crystal field splitting", ar:"\u0627\u0646\u0641\u0635\u0627\u0644 \u0627\u0644\u0645\u062c\u0627\u0644 \u0627\u0644\u0628\u0644\u0648\u0631\u064a", en:"Energy gap between d orbital groups caused by ligands." },
+    { t:"High spin", ar:"\u0633\u0628\u064a\u0646 \u0639\u0627\u0644\u064a", en:"Maximum unpaired electrons, small splitting." },
+    { t:"Low spin", ar:"\u0633\u0628\u064a\u0646 \u0645\u0646\u062e\u0641\u0636", en:"Fewer unpaired electrons, large splitting." },
+    { t:"Spectrochemical series", ar:"\u0627\u0644\u0633\u0644\u0633\u0644\u0629 \u0627\u0644\u0637\u064a\u0641\u064a\u0629 \u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0626\u064a\u0629", en:"The empirical ordering of ligands by splitting strength." }],
+  eqs:[{ f:"large splitting -> low spin", note:{ ar:"\u0627\u0646\u0641\u0635\u0627\u0644 \u0643\u0628\u064a\u0631 = \u0633\u0628\u064a\u0646 \u0645\u0646\u062e\u0641\u0636." } },
+    { f:"splitting energy -> colour absorbed", note:{ ar:"\u0637\u0627\u0642\u0629 \u0627\u0644\u0627\u0646\u0641\u0635\u0627\u0644 = \u0627\u0644\u0636\u0648\u0621 \u0627\u0644\u0645\u0645\u062a\u0635." } }],
+  pr:[{ q:"Crystal field theory treats ligands as:", o:["point charges that repel d electrons", "covalent partners only", "neutral atoms", "protons"], a:0, x:"Point charges." },
+    { q:"Strong field ligands give:", o:["large splitting and low spin", "small splitting and high spin", "no splitting", "no colour"], a:0, x:"Large splitting, low spin." },
+    { q:"A limitation of the model is that it ignores:", o:["covalent character of the metal-ligand bond", "the metal charge", "the number of ligands", "temperature"], a:0, x:"It ignores covalency." }]
+};
+
+window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
 PX.lectures['cm29'] = {
   id:'cm29', n:'M29', mins:11,
   t:{ en:"MIT 5.111: Metals in Biology", ar:"MIT 5.111: \u0627\u0644\u0645\u0639\u0627\u062f\u0646 \u0641\u064a \u0627\u0644\u0628\u064a\u0648\u0644\u0648\u062c\u064a\u0627" },
@@ -435,45 +459,5 @@ PX.lectures['l02'] = {
     { q:'What is 3 \u2212 11?', o:['8','\u22128','\u221214','14'], a:1, x:'Start at 3 and move 11 places left, past zero, landing on \u22128.' },
     { q:'Which property fails for subtraction?', o:['Associativity','Commutativity','Neither','Both'], a:1, x:'5 \u2212 3 \u2260 3 \u2212 5, so subtraction is not commutative. (It is not associative either, but commutativity is the standard example.)' },
     { q:'A shop had 250 items and sold 187. How many are left?', o:['63','73','53','137'], a:0, x:'250 \u2212 187 = 63. Check: 63 + 187 = 250.' }
-  ]
-};
-
-window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
-PX.lectures['l03'] = {
-  id:'l03', n:3, mins:11,
-  t:{ en:'Multiplication and Division of Small Numbers', ar:'\u0636\u0631\u0628 \u0648\u0642\u0633\u0645\u0629 \u0627\u0644\u0623\u0639\u062f\u0627\u062f \u0627\u0644\u0635\u063a\u064a\u0631\u0629' },
-  yt:'https://www.youtube.com/watch?v=fr04p6Ar9ic',
-  s:{
-    en:[
-      { h:'Multiplication is fast addition', p:'3 \u00d7 4 means four groups of 3, or 3 added four times: 3 + 3 + 3 + 3 = 12. The multiplication table is just this repeated addition, memorised so you do not have to count every time.' },
-      { h:'Division undoes multiplication', p:'12 \u00f7 4 asks how many groups of 4 fit into 12. The answer is 3 because 4 \u00d7 3 = 12. Every division question can be checked by multiplying back, which is why the two operations are learned together.' },
-      { h:'Remainders', p:'Division does not always come out exact. 13 \u00f7 4 gives 3 groups of 4 with 1 left over: 13 = 4 \u00d7 3 + 1. The leftover is the remainder, and it must always be smaller than the divisor.' },
-      { h:'Zero and one', p:'Multiplying by 1 leaves a number unchanged, and multiplying by 0 always gives 0. You cannot divide by 0: asking how many groups of 0 fit into 5 has no answer, because any number of zero groups still adds to 0.' }
-    ],
-    ar:[
-      { h:'\u0627\u0644\u0636\u0631\u0628 \u062c\u0645\u0639 \u0633\u0631\u064a\u0639', p:'\u0663 \u00d7 \u0664 \u0645\u0639\u0646\u0627\u0647\u0627 \u0623\u0631\u0628\u0639 \u0645\u062c\u0645\u0648\u0639\u0627\u062a \u0645\u0646 \u0663\u060c \u0623\u0648 \u0663 \u0645\u0636\u0627\u0641\u0629 \u0623\u0631\u0628\u0639 \u0645\u0631\u0627\u062a: \u0663+\u0663+\u0663+\u0663 = \u0661\u0662. \u062c\u062f\u0648\u0644 \u0627\u0644\u0636\u0631\u0628 \u0647\u0648 \u0646\u0641\u0633 \u0627\u0644\u062c\u0645\u0639 \u0627\u0644\u0645\u062a\u0643\u0631\u0631\u060c \u0628\u0633 \u0645\u062d\u0641\u0648\u0638 \u0639\u0634\u0627\u0646 \u0645\u0634 \u062a\u0639\u062f \u0643\u0644 \u0645\u0631\u0629.' },
-      { h:'\u0627\u0644\u0642\u0633\u0645\u0629 \u0639\u0643\u0633 \u0627\u0644\u0636\u0631\u0628', p:'\u0661\u0662 \u00f7 \u0664 \u0628\u064a\u0633\u0623\u0644: \u0643\u0627\u0645 \u0645\u062c\u0645\u0648\u0639\u0629 \u0645\u0646 \u0664 \u062a\u062f\u062e\u0644 \u0641\u064a \u0661\u0662\u061f \u0627\u0644\u0625\u062c\u0627\u0628\u0629 \u0663 \u0644\u0623\u0646 \u0664 \u00d7 \u0663 = \u0661\u0662. \u0623\u064a \u0642\u0633\u0645\u0629 \u062a\u062a\u0623\u0643\u062f \u0645\u0646\u0647\u0627 \u0628\u0627\u0644\u0636\u0631\u0628\u060c \u0648\u0639\u0634\u0627\u0646 \u0643\u062f\u0647 \u0627\u0644\u0639\u0645\u0644\u064a\u062a\u064a\u0646 \u0628\u064a\u062a\u0639\u0644\u0645\u0648\u0627 \u0645\u0639 \u0628\u0639\u0636.' },
-      { h:'\u0627\u0644\u0628\u0627\u0642\u064a', p:'\u0627\u0644\u0642\u0633\u0645\u0629 \u0645\u0634 \u062f\u0627\u064a\u0645\u064b\u0627 \u0628\u062a\u0637\u0644\u0639 \u0628\u0627\u0644\u0638\u0628\u0637. \u0661\u0663 \u00f7 \u0664 \u0628\u062a\u062f\u064a \u0663 \u0645\u062c\u0645\u0648\u0639\u0627\u062a \u0645\u0646 \u0664 \u0648\u0641\u0627\u0636\u0644 \u0661: \u0661\u0663 = \u0664 \u00d7 \u0663 + \u0661. \u0627\u0644\u0628\u0627\u0642\u064a \u0644\u0627\u0632\u0645 \u064a\u0643\u0648\u0646 \u0623\u0635\u063a\u0631 \u0645\u0646 \u0627\u0644\u0645\u0642\u0633\u0648\u0645 \u0639\u0644\u064a\u0647 \u062f\u0627\u064a\u0645\u064b\u0627.' },
-      { h:'\u0627\u0644\u0635\u0641\u0631 \u0648\u0627\u0644\u0648\u0627\u062d\u062f', p:'\u0627\u0644\u0636\u0631\u0628 \u0641\u064a \u0661 \u0645\u0628\u064a\u063a\u064a\u0651\u0631\u0634 \u0627\u0644\u0639\u062f\u062f\u060c \u0648\u0627\u0644\u0636\u0631\u0628 \u0641\u064a \u0660 \u0628\u064a\u062f\u064a \u0660 \u062f\u0627\u064a\u0645\u064b\u0627. \u0648\u0627\u0644\u0642\u0633\u0645\u0629 \u0639\u0644\u0649 \u0660 \u0645\u0645\u0646\u0648\u0639\u0629: \u0643\u0627\u0645 \u0645\u062c\u0645\u0648\u0639\u0629 \u0645\u0646 \u0635\u0641\u0631 \u062a\u062f\u062e\u0644 \u0641\u064a \u0665\u061f \u0645\u0641\u064a\u0634 \u0625\u062c\u0627\u0628\u0629\u060c \u0644\u0623\u0646 \u0623\u064a \u0639\u062f\u062f \u0645\u0646 \u0627\u0644\u0645\u062c\u0645\u0648\u0639\u0627\u062a \u0627\u0644\u0635\u0641\u0631\u064a\u0629 \u0628\u064a\u062c\u0645\u0639 \u0635\u0641\u0631.' }
-    ]
-  },
-  defs:[
-    { t:'Product', en:'The result of a multiplication.', ar:'\u0646\u0627\u062a\u062c \u0627\u0644\u0636\u0631\u0628.' },
-    { t:'Quotient', en:'The result of a division.', ar:'\u0646\u0627\u062a\u062c \u0627\u0644\u0642\u0633\u0645\u0629.' },
-    { t:'Remainder', en:'What is left over after dividing; always less than the divisor.', ar:'\u0627\u0644\u0641\u0627\u0636\u0644 \u0628\u0639\u062f \u0627\u0644\u0642\u0633\u0645\u0629\u060c \u0648\u0623\u0635\u063a\u0631 \u0645\u0646 \u0627\u0644\u0645\u0642\u0633\u0648\u0645 \u0639\u0644\u064a\u0647.' },
-    { t:'Factor', en:'A number that divides another exactly.', ar:'\u0639\u062f\u062f \u064a\u0642\u0633\u0645 \u0639\u062f\u062f\u064b\u0627 \u0622\u062e\u0631 \u0628\u062f\u0648\u0646 \u0628\u0627\u0642\u064a.' },
-    { t:'Inverse operations', en:'Multiplication and division undo each other.', ar:'\u0627\u0644\u0636\u0631\u0628 \u0648\u0627\u0644\u0642\u0633\u0645\u0629 \u064a\u0644\u063a\u064a\u0627\u0646 \u0628\u0639\u0636\u0647\u0645\u0627.' }
-  ],
-  eqs:[
-    { f:'a \u00d7 b = b \u00d7 a', note:{ en:'Order does not matter in multiplication.', ar:'\u0627\u0644\u062a\u0631\u062a\u064a\u0628 \u0644\u0627 \u064a\u0647\u0645 \u0641\u064a \u0627\u0644\u0636\u0631\u0628.' } },
-    { f:'13 = 4 \u00d7 3 + 1', note:{ en:'Dividend = divisor \u00d7 quotient + remainder.', ar:'\u0627\u0644\u0645\u0642\u0633\u0648\u0645 = \u0627\u0644\u0645\u0642\u0633\u0648\u0645 \u0639\u0644\u064a\u0647 \u00d7 \u0627\u0644\u0646\u0627\u062a\u062c + \u0627\u0644\u0628\u0627\u0642\u064a.' } },
-    { f:'a \u00f7 b = c  \u27fa  b \u00d7 c = a', note:{ en:'Use this to check every division.', ar:'\u0627\u0633\u062a\u062e\u062f\u0645\u0647\u0627 \u0644\u0644\u062a\u062d\u0642\u0642 \u0645\u0646 \u0623\u064a \u0642\u0633\u0645\u0629.' } }
-  ],
-  pr:[
-    { q:'What is 7 \u00d7 8?', o:['48','54','56','64'], a:2, x:'7 \u00d7 8 = 56. Remember 7 \u00d7 8 = 7 \u00d7 4 \u00d7 2 = 28 \u00d7 2 = 56.' },
-    { q:'What is 45 \u00f7 6?', o:['7 remainder 3','6 remainder 9','7 remainder 5','8 remainder 1'], a:0, x:'6 \u00d7 7 = 42, and 45 \u2212 42 = 3, so the answer is 7 remainder 3.' },
-    { q:'Which division is impossible?', o:['0 \u00f7 5','5 \u00f7 0','0 \u00f7 0.5','5 \u00f7 1'], a:1, x:'Division by zero is undefined; 0 \u00f7 5 is simply 0.' },
-    { q:'A box holds 12 pens. How many boxes for 80 pens?', o:['6 boxes with 8 left','7 boxes with 4 left','7 boxes with 8 left','8 boxes'], a:1, x:'80 = 12 \u00d7 6 + 8, so 6 full boxes and 8 left over, needing a 7th box: 7 boxes with 4 spare places.' },
-    { q:'What is 9 \u00d7 0 + 4?', o:['4','0','13','36'], a:0, x:'9 \u00d7 0 = 0, then 0 + 4 = 4. Multiplication happens before addition.' }
   ]
 };
