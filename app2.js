@@ -13,7 +13,14 @@
       return '<a class="backlink" href="#/course">\u2192 \u0627\u0644\u062e\u0637\u0629</a>'+
         '<section class="card"><div class="kicker">Lecture '+u.n+'</div><h1 class="title ltr">'+esc(u.t.en)+'<span class="ar">'+esc(u.t.ar)+'</span></h1>'+
         '<p class="muted">\u0627\u0644\u0645\u0644\u062e\u0635 \u0648\u0627\u0644\u062a\u062f\u0631\u064a\u0628\u0627\u062a \u0644\u0633\u0647 \u0628\u062a\u062a\u0636\u0627\u0641. \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629 \u0645\u062a\u0627\u062d\u0629 \u0627\u0644\u0622\u0646 \u0639\u0644\u0649 \u064a\u0648\u062a\u064a\u0648\u0628:</p>'+
-        '<a class="btn primary" target="_blank" rel="noopener" href="'+esc(u.yt)+'">\u25b6 \u0627\u062d\u0636\u0631 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629</a></section>';
+        '<a class="btn primary" target="_blank" rel="noopener" href="'+esc(u.yt)+'">\u25b6 \u0627\u062d\u0636\u0631 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629</a>'+
+        '<div class="small muted" style="margin-top:10px">\u0627\u0644\u0645\u0644\u062e\u0635 \u0648\u0627\u0644\u062a\u062f\u0631\u064a\u0628 \u0648\u0627\u0644\u0640PDF \u0644\u0633\u0647 \u0645\u0634 \u0645\u062a\u0627\u062d\u064a\u0646 \u0644\u0644\u0645\u062d\u0627\u0636\u0631\u0629 \u062f\u064a.</div></section>'+
+        (function(){ var th=(P.think&&P.think[id])||null, tr=(P.try&&P.try[id])||null, x='';
+          if(th){ x+='<section class="card"><div class="sechead"><span class="bar"></span><div><h2>Think</h2><div class="en">\u0633\u0624\u0627\u0644 \u0645\u0641\u062a\u0648\u062d \u0644\u0644\u062a\u0641\u0643\u064a\u0631</div></div></div><p class="ltr">'+esc(th.en)+'</p><p class="small muted">'+esc(th.ar)+'</p></section>'; }
+          if(tr){ x+='<section class="card"><div class="sechead"><span class="bar"></span><div><h2>Try it yourself</h2><div class="en">\u062c\u0631\u0651\u0628 \u0628\u0625\u064a\u062f\u0643</div></div></div>';
+            tr.links.forEach(function(l){ var r=P.res[l.r]; x+='<a class="linkbox" target="_blank" rel="noopener" href="'+esc(r.url)+'"><b>'+esc(r.name)+' \u2197</b><span>'+esc(l.task.ar)+'</span></a>'; });
+            x+='<div class="checkline"><input type="checkbox" id="todayTask" '+(S.today[id]?'checked':'')+'><label for="todayTask"><b>\u062a\u0645\u0631\u064a\u0646 \u0627\u0644\u0646\u0647\u0627\u0631\u062f\u0629</b> \u2014 '+esc(tr.today.ar)+'</label></div></section>'; }
+          return x; })();
     }
     var done=!!S.done[id], th=(P.think&&P.think[id])||null, tr=(P.try&&P.try[id])||null;
     var h='<a class="backlink" href="#/course">\u2192 \u0627\u0644\u062e\u0637\u0629</a>';
