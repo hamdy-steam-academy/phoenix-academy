@@ -22,7 +22,8 @@
     h+='<h1 class="title ltr">'+esc(L.t.en)+'<span class="ar">'+esc(L.t.ar)+'</span></h1>';
     h+='<div class="meta"><span class="tag">'+L.mins+' دقيقة</span><span class="tag">'+(done?'خلصتها ✓':'لسه')+'</span></div>';
     h+='<a class="btn primary" target="_blank" rel="noopener" href="'+esc(L.yt)+'">'+P.ico('play')+' احضر المحاضرة على يوتيوب</a>';
-    h+='<div class="btnrow"><button class="btn" onclick="window.print()">'+P.ico('dl')+' حفظ ملخص PDF</button><button class="btn ghost" onclick="window.print()">'+P.ico('print')+' نسخة طباعة</button></div>';
+    var pdfp=(P.pdfmap&&P.pdfmap[id])||null;
+    h+='<div class="btnrow">'+(pdfp? '<a class="btn" href="'+esc(pdfp)+'" download>'+P.ico('dl')+' تحميل ملخص PDF</a>' : '<button class="btn" onclick="window.print()">'+P.ico('dl')+' حفظ ملخص PDF</button>')+'<button class="btn ghost" onclick="window.print()">'+P.ico('print')+' نسخة طباعة</button></div>';
     h+='</section>';
 
     /* prerequisites chain */
