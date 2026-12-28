@@ -112,7 +112,7 @@
   function chrome(){
     var lm=el('logomark'); if(lm && !lm.innerHTML) lm.innerHTML=P.logoSVG(30);
     el('streakN').textContent=S.streak.n||0;
-    el('pctN').textContent=pct();
+    var pv=pct(), dc=doneCount(), un=units().length; el('pctN').textContent=(pv===0&&dc>0&&un)?(Math.round(1000*dc/un)/10):pv;
     var r=(location.hash||'#/').replace('#/','').split('/')[0]||'home';
     Array.prototype.forEach.call(document.querySelectorAll('.tabbar a'),function(a){
       var t=a.getAttribute('data-tab');
