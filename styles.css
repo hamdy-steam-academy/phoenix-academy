@@ -464,3 +464,13 @@ html[data-theme="light"] .card.hero .btn.ghost,
 html[data-theme="light"] .btnrow .btn.ghost{color:#1d2230 !important;background:rgba(29,34,48,.05) !important;border-color:rgba(29,34,48,.22) !important}
 html[data-theme="light"] .card.hero .btn:not(.primary){color:#1d2230 !important}
 html[data-theme="light"] .card.hero .tag{color:#3a4150 !important}
+
+/* ---- جلسة اليوم ---- */
+.sesscard .sess-steps{margin:12px 0 14px;display:grid;gap:6px}
+.srow{display:flex;align-items:center;gap:10px;font-size:14px;padding:7px 10px;border-radius:10px;background:rgba(255,255,255,.04)}
+.srow .sn{color:var(--gold2);font-weight:700}
+.srow .sm{margin-inline-start:auto;color:var(--muted);font-size:12px}
+.sesscard.donecard{border-color:rgba(80,200,140,.45)}
+.sesscard .title{font-size:22px;line-height:1.35}
+.celebrate .title{font-size:22px}
+@media (max-width:520px){.sesscard .title{font-size:19px}.srow{font-size:13px}}

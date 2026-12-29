@@ -149,6 +149,6 @@
         wirePad(id, tr.write);
       }
     }
-    if (k === 'home' || !k) homeCard();
+    /* home is the daily session screen now; the IELTS card is reachable from #/subjects */
   };
 })();
