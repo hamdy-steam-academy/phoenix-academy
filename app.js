@@ -131,15 +131,7 @@
   /* ---------- home: subjects ---------- */
   function viewHome(){ return (P.sessionHome? P.sessionHome() : viewSubjects()); }
   function viewSubjects(){
-    var tu=todayUnit(), tuL=tu?lec(tu.id):null;
     var h='';
-    if(tuL){
-      h+='<section class="card hero"><div class="kicker">\u0645\u062d\u0627\u0636\u0631\u0629 \u0627\u0644\u064a\u0648\u0645 \u00b7 '+esc(fmtDate(todayISO()))+'</div>';
-      h+='<h1 class="title ltr">'+esc(tuL.t.en)+'<span class="ar">'+esc(tuL.t.ar)+'</span></h1>';
-      h+='<div class="meta"><span class="tag">'+esc(subj(byId(tu.id).sub).name.ar)+'</span><span class="tag">'+tuL.mins+' \u062f\u0642\u064a\u0642\u0629</span></div>';
-      h+='<a class="btn primary" target="_blank" rel="noopener" href="'+esc(tuL.yt)+'">'+P.ico(isRead(tu)?'book':'play')+' '+openLabel(tu,false)+'</a>';
-      h+='<a class="btn" href="#/lecture/'+tu.id+'">\u0627\u0644\u0645\u0644\u062e\u0635 \u0648\u0627\u0644\u062a\u062f\u0631\u064a\u0628\u0627\u062a</a></section>';
-    }
     h+='<div class="sechead"><span class="bar"></span><div><h2>\u0627\u0644\u0645\u0648\u0627\u062f</h2><div class="en">Subjects \u2014 \u0627\u0628\u062f\u0623 \u0645\u0646 \u0623\u064a \u0645\u0627\u062f\u0629</div></div></div>';
     P.subjects.forEach(function(s){
       var n=subUnits(s.id).length, nx=nextIn(s.id), pc=pctOf(s.id), dn=doneIn(s.id);
