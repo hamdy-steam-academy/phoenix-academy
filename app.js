@@ -306,6 +306,10 @@
         case 'week': h=P.viewWeek? P.viewWeek() : ''; break;
         case 'ps': h=P.viewPS? P.viewPS(parts[1]||'ielts', parts[2]||'1') : ''; break;
         case 'report': h=P.viewReport? P.viewReport() : ''; break;
+        case 'interview': h=P.viewInterview? P.viewInterview() : ''; break;
+        case 'iv': h=P.viewIVDay? P.viewIVDay(parts[1]||'1') : ''; break;
+        case 'ivbank': h=P.viewIVBank? P.viewIVBank() : ''; break;
+        case 'ivfull': h=P.viewIVFull? P.viewIVFull() : ''; break;
         case 'lecture': h=P.viewLecture(parts[1]); break;
         case 'bank': h=P.viewBank? P.viewBank(parts[1]) : ''; break;
         case 'search': h=P.viewSearch? P.viewSearch() : ''; break;
