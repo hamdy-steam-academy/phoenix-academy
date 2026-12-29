@@ -110,7 +110,7 @@
 
     /* try it yourself */
     if(tr){
-      h+='<section class="card"><div class="sechead"><span class="bar"></span><div><h2>Try it yourself</h2><div class="en">\u062c\u0631\u0651\u0628 \u0628\u0625\u064a\u062f\u0643 \u2014 \u0645\u062c\u0627\u0646\u064a \u0648\u0628\u062f\u0648\u0646 \u062a\u0633\u062c\u064a\u0644</div></div></div>';
+      h+='<section class="card"><div class="sechead"><span class="bar"></span><div><h2>Try it yourself</h2><div class="en">'+((tr&&tr.needAccount)?'\u062c\u0631\u0651\u0628 \u0628\u0625\u064a\u062f\u0643 \u2014 \u0645\u062c\u0627\u0646\u064a\u060c \u0648\u064a\u062d\u062a\u0627\u062c \u062d\u0633\u0627\u0628 \u0645\u062c\u0627\u0646\u064a \u0639\u0644\u0649 Claude':'\u062c\u0631\u0651\u0628 \u0628\u0625\u064a\u062f\u0643 \u2014 \u0645\u062c\u0627\u0646\u064a \u0648\u0628\u062f\u0648\u0646 \u062a\u0633\u062c\u064a\u0644')+'</div></div></div>';
       tr.links.forEach(function(l){
         var r=P.res[l.r];
         h+='<a class="linkbox" target="_blank" rel="noopener" href="'+esc(r.url)+'"><b>'+esc(r.name)+' \u2197</b><span>'+esc(l.task.ar)+'</span></a>';
