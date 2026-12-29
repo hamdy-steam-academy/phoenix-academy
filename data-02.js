@@ -443,3 +443,31 @@ Object.assign(PX.think, {
   hs45:{ en:"Why is healthspan more important than lifespan alone? Give one example from a society you know.",
         ar:"\u0644\u064a\u0647 \u0633\u0646\u0648\u0627\u062a \u0627\u0644\u0635\u062d\u0629 \u0623\u0647\u0645 \u0645\u0646 \u0627\u0644\u0639\u0645\u0631 \u0644\u0648\u062d\u062f\u0647\u061f \u0627\u0643\u062a\u0628 \u0645\u062b\u0627\u0644 \u0648\u0627\u062d\u062f \u0645\u0646 \u0645\u062c\u062a\u0645\u0639 \u062a\u0639\u0631\u0641\u0647." }
 });
+
+/* Think + Try-it for the philosophy units and the two general-science units that lacked them. */
+window.PX = window.PX || {};
+PX.think = PX.think || {}; PX.try = PX.try || {};
+Object.assign(PX.think, {
+  p02:{ en:'Van Fraassen says a theory is a family of models and a model is empirically adequate when everything we observe fits it. Pick one theory you know and name what its model leaves out. Does leaving it out make the theory wrong, or only incomplete?',
+        ar:'فان فراسن بيقول إن النظرية عيلة من النماذج، والنموذج «كافٍ تجريبيًا» لما كل اللي بنقيسه يدخل فيه. خد نظرية تعرفها وسمّي الحاجة اللي نموذجها سايبها برّه. السكوت عنها بيخلّي النظرية غلط، ولا ناقصة بس؟' },
+  p03:{ en:'Perspectival realism says a claim can be true from one perspective and false from another without either side being irrational. Give one example from science or from your own work, and say what makes the two perspectives differ.',
+        ar:'الواقعية المنظورية بتقول إن الجملة ينفع تكون صح من منظور وغلط من منظور تاني من غير ما حد فيهم يكون غير عقلاني. ادّي مثال من العلم أو من شغلك، وقول إيه اللي بيخلّي المنظورين مختلفين.' },
+  p04:{ en:'Longino ties objectivity to criticism from a community, not to a single neutral observer. What kind of criticism does your own field actually practice, and what does it miss?',
+        ar:'لونجينو بتربط الموضوعية بالنقد اللي جاي من مجتمع، مش بمراقب محايد واحد. مجالك بيمارس أنهي نوع من النقد فعلًا، وفاتته إيه؟' },
+  hs46:{ en:'A climate claim is a range, not a number. Explain why a 1.5 °C target is stated as a threshold and a probability, and what a single hot year does and does not prove.',
+        ar:'كلام المناخ بيجي كمدى مش كرقم. اشرح ليه هدف ١٫٥° بيتقال كحدّ واحتمال، والسنة الحرّة الواحدة بتثبت إيه ومش بتثبت إيه.' },
+  hs47:{ en:'History of science reads instruments, letters and lab notebooks as evidence. Pick one historical claim you trust and say what kind of source it rests on and what could overturn it.',
+        ar:'تاريخ العلم بيقرأ الأجهزة والخطابات ودفاتر المعامل كأدلة. خد ادعاء تاريخي بتثق فيه وقول قايم على أنهي نوع مصدر، وإيه اللي ممكن يقلبه.' }
+});
+Object.assign(PX.try, {
+  p02:{ links:[{r:'geogebra',task:{en:'Plot a simple model (a line or a curve) and then plot three real points around it. Write one sentence on what the model leaves out.',ar:'ارسم نموذج بسيط (خط أو منحنى) وبعده حط تلات نقاط حقيقية حواليه. اكتب جملة واحدة عن الحاجة اللي النموذج سايبها.'}}],
+        today:{ en:'Take one claim you read today, write the model behind it in one line, and mark what it predicts and what it ignores.', ar:'خد ادعاء قريته النهاردة، واكتب النموذج اللي وراه في سطر، وحدّد بيتوقع إيه وبيتجاهل إيه.' } },
+  p03:{ links:[{r:'phet',task:{en:'Run one simulation twice with different starting settings and write what changed in the conclusion, not only in the numbers.',ar:'شغّل محاكاة مرتين بإعدادات بداية مختلفة واكتب إيه اللي اتغير في الاستنتاج، مش في الأرقام بس.'}}],
+        today:{ en:'Describe one disagreement you had this week twice: once from your side and once from the other side, using the same facts.', ar:'وصف خلاف حصل معاك الأسبوع ده مرتين: مرة من ناحيتك ومرة من ناحية الطرف التاني، بنفس الحقائق.' } },
+  p04:{ links:[{r:'wolfram',task:{en:'Look up how a scientific body states its uncertainty, then note who reviewed the statement.',ar:'شوف جهة علمية بتقول إزاي حدود عدم اليقين، وبعدين لاحظ مين راجع البيان.'}}],
+        today:{ en:'Name three people whose criticism would actually change your mind, and what each of them would attack first.', ar:'سمّي تلات أشخاص نقدهم هيغيّر رأيك فعلًا، وكل واحد فيهم هيهاجم إيه الأول.' } },
+  hs46:{ links:[{r:'phet',task:{en:'Open the greenhouse-effect simulation, raise the gas concentration, and record the temperature change you see.',ar:'افتح محاكاة ظاهرة الاحتباس، زوّد تركيز الغاز، وسجّل تغيّر الحرارة اللي شفته.'}},{r:'wolfram',task:{en:'Type: global temperature anomaly 2020..2025 and compare the values with the 1.5 threshold.',ar:'اكتب: global temperature anomaly 2020..2025 وقارن القيم بحدّ ١٫٥.'}}],
+        today:{ en:'Find one climate chart and write down its baseline year, its unit and its uncertainty band.', ar:'لاقي رسم بياني مناخي واكتب سنة الأساس والوحدة ونطاق عدم اليقين.' } },
+  hs47:{ links:[{r:'wolfram',task:{en:'Look up one historical data set (for example Kepler observations) and note how many points the conclusion rested on.',ar:'شوف مجموعة بيانات تاريخية (زي أرصاد كبلر) ولاحظ الاستنتاج قام على كام نقطة.'}}],
+        today:{ en:'Pick one historical claim and write what source type backs it: instrument record, letter, memoir or later textbook.', ar:'خد ادعاء تاريخي واكتب بيدعمه أنهي نوع مصدر: سجل جهاز، خطاب، مذكرات، ولا كتاب متأخر.' } }
+});
