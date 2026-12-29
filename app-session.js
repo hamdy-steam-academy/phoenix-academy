@@ -65,9 +65,9 @@
 
 
   /* ---------- study priority (user, 29 Dec): ielts > chem > phys > lab > the rest ---------- */
-  var PRIORITY = ['ielts', 'chem', 'phys', 'lab', 'ai', 'gclaude'];
+  var PRIORITY = ['ielts', 'chem', 'phys', 'lab', 'ai', 'gclaude', 'teaching'];
   /* only the owner's own material appears in his daily session; student-stage subjects stay on the platform */
-  var OWN = ['ielts', 'chem', 'phys', 'lab', 'ai', 'gclaude'];
+  var OWN = ['ielts', 'chem', 'phys', 'lab', 'ai', 'gclaude', 'teaching'];
   function isOwn(sub) { return OWN.indexOf(sub) >= 0; }
   function dayNum() { return Math.floor(new Date(today() + 'T00:00:00').getTime() / 86400000); }
   function orderedSubjects() {
@@ -104,7 +104,7 @@
     return 'ielts';
   }
   function weekPlan() {
-    var out = [], rest = ['chem', 'phys', 'lab', 'ai', 'gclaude'];
+    var out = [], rest = ['chem', 'phys', 'lab', 'ai', 'gclaude', 'teaching'];
     var wd = new Date(today() + 'T00:00:00').getDay();
     for (var i = 0; i < rest.length; i++) {
       var sub = rest[(wd + i) % rest.length];
