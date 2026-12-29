@@ -95,6 +95,13 @@
       h += '<div class="sechead" style="margin-top:10px"><span class="bar"></span><div><h2>معايير التصحيح</h2><div class="en">Rubric</div></div></div>';
       A.rubric.forEach(function (r) { h += '<div class="row small" style="justify-content:space-between"><span>' + esc(r.ar) + '</span><b>' + r.w + '%</b></div>'; });
       h += '</section>';
+
+      h += '<section class="card"><div class="sechead"><span class="bar"></span><div><h2>السيمينار والمناقشة</h2><div class="en">Seminar, viva, calendar, report</div></div></div>';
+      h += '<div class="btnrow"><a class="btn ghost" href="#/seminar/' + esc(c.sub) + '">السيمينار الأسبوعي</a>';
+      h += '<a class="btn ghost" href="#/viva/' + esc(c.sub) + '">مناقشة المشروع (viva)</a></div>';
+      h += '<div class="btnrow" style="margin-top:8px"><a class="btn ghost" href="#/ical">مواعيد التسليم + ملف iCal</a>';
+      h += '<a class="btn ghost" href="#/report">التقرير الأسبوعي</a>';
+      h += '<a class="btn ghost" href="#/gradebook">سجل الدرجات</a></div></section>';
     }
     return h;
   };
