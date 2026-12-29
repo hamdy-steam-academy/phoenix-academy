@@ -46,6 +46,6 @@
         }
       });
     }
-    if (k === 'home' || !k) card();
+    /* home is the daily session screen; the General Claude card lives on #/subjects */
   };
 })();

@@ -135,11 +135,13 @@
   function ensureSess() {
     var t = today();
     if (!S.sess || S.sess.date !== t) {
-      S.sess = { date: t, step: 'lecture', unit: pickUnit(), qs: null, rev: null, ans: {}, revAns: {}, think: '', startedAt: new Date().toISOString() };
+      S.sess = { date: t, step: 'lecture', unit: pickUnit(), qs: null, rev: null, ans: {}, revAns: {}, think: '', i: 0, revI: 0, startedAt: new Date().toISOString() };
       ev('session_start', { unit: S.sess.unit });
       P.save();
     }
     if (!S.sess.qs) S.sess.qs = sessionQs(S.sess.unit);
+    if (S.sess.i == null) S.sess.i = Object.keys(S.sess.ans || {}).length;
+    if (S.sess.revI == null) S.sess.revI = Object.keys(S.sess.revAns || {}).length;
     return S.sess;
   }
 
@@ -188,7 +190,7 @@
     if (s.step === 'quiz' || s.step === 'review') {
       var list = s.step === 'quiz' ? (s.qs || []) : (s.rev || pickReview());
       var ansMap = s.step === 'quiz' ? s.ans : s.revAns;
-      var doneN = Object.keys(ansMap).length;
+      var doneN = s.step === 'quiz' ? (s.i || 0) : (s.revI || 0);
       if (doneN >= list.length) {
         h += '<section class="card"><p class="small muted">خلّصت الأسئلة.</p><button class="btn primary" data-sess="' + (s.step === 'quiz' ? 'tothink' : 'finish') + '">' + (s.step === 'quiz' ? 'سؤال فكّر' : 'شوف نتيجتك') + '</button></section>';
         return h;
@@ -207,7 +209,7 @@
       if (picked != null) {
         var ok = picked === q.a;
         h += '<div class="fb show ' + (ok ? 'ok' : 'no') + '" aria-live="polite"><b>' + (ok ? 'صح ✓' : 'مش صح') + '</b> — ' + esc(q.x || '') + '</div>';
-        h += '<button class="btn primary" data-sess="next">' + (doneN + 1 === list.length ? (s.step === 'quiz' ? 'سؤال فكّر' : 'شوف نتيجتك') : 'السؤال اللي بعده') + '</button>';
+        h += '<button class="btn primary" data-sess="next">' + (doneN + 1 >= list.length ? (s.step === 'quiz' ? 'سؤال فكّر' : 'شوف نتيجتك') : 'السؤال اللي بعده') + '</button>';
       }
       h += '</section>';
       return h;
@@ -276,7 +278,8 @@
       b.addEventListener('click', function () {
         var j = +b.getAttribute('data-opt');
         var list = s.step === 'quiz' ? s.qs : s.rev;
-        var key = list[Object.keys(s.step === 'quiz' ? s.ans : s.revAns).length];
+        var ptr = s.step === 'quiz' ? (s.i || 0) : (s.revI || 0);
+        var key = list[ptr];
         var it = qByKey(key); if (!it) return;
         var map = s.step === 'quiz' ? s.ans : s.revAns;
         map[key] = j;
@@ -295,9 +298,14 @@
     });
     on('[data-sess="watch"]', function () { var m = u(s.unit); m.st = m.st === 'mastered' ? 'mastered' : 'watched'; m.seen = today(); S.done[s.unit] = today(); P.save(); P.toast('اتسجلت ✓'); });
     on('[data-sess="next"]', function () {
-      var map = s.step === 'quiz' ? s.ans : s.revAns;
       var list = s.step === 'quiz' ? s.qs : s.rev;
-      if (Object.keys(map).length >= list.length) { s.step = s.step === 'quiz' ? 'think' : 'done'; }
+      if (s.step === 'quiz') {
+        s.i = (s.i || 0) + 1;
+        if (s.i >= (list || []).length) { finishQuiz(); s.step = 'think'; }
+      } else {
+        s.revI = (s.revI || 0) + 1;
+        if (s.revI >= (list || []).length) { complete(); }
+      }
       P.save(); rerender();
     });
     on('[data-sess="tothink"]', function () { finishQuiz(); s.step = 'think'; P.save(); rerender(); });
