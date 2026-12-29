@@ -63,19 +63,59 @@
     var q2 = bankQ(id)[idx]; return q2 ? { key: k, q: q2, unit: id } : null;
   }
 
+
+  /* ---------- study priority (user, 29 Dec): ielts > chem > phys > lab > the rest ---------- */
+  var PRIORITY = ['ielts', 'chem', 'phys', 'lab', 'bio', 'gsci', 'math', 'phil', 'ai', 'gclaude'];
+  /* every day starts with ielts; the rest rotate so every subject still appears each week */
+  var CYCLE = ['ielts', 'chem', 'ielts', 'phys', 'ielts', 'lab', 'ielts', 'bio', 'gsci', 'ielts', 'math', 'phil', 'ai', 'gclaude'];
+  function dayNum() { return Math.floor(new Date(today() + 'T00:00:00').getTime() / 86400000); }
+  function orderedSubjects() {
+    var rest = PRIORITY.slice();
+    return (P.subjects || []).slice().sort(function (a, b) {
+      var ia = rest.indexOf(a.id), ib = rest.indexOf(b.id);
+      if (ia < 0) ia = 99; if (ib < 0) ib = 99;
+      return ia - ib;
+    });
+  }
+  function nextInSubject(sub) {
+    var list = subUnits(sub);
+    for (var i = 0; i < list.length; i++) {
+      var m = S.unit[list[i].id];
+      if (!m || m.st !== 'mastered') return list[i];
+    }
+    return null;
+  }
+  /* priority: ielts is the day's first subject every day; the others follow in order,
+     one per day, so every subject still appears during the week. */
+  function todaySubject() {
+    if (nextInSubject('ielts')) return 'ielts';
+    for (var i = 0; i < PRIORITY.length; i++) if (nextInSubject(PRIORITY[i])) return PRIORITY[i];
+    return 'ielts';
+  }
+  function weekPlan() {
+    var out = [], rest = ['chem', 'phys', 'lab', 'bio', 'gsci', 'math', 'phil', 'ai', 'gclaude'];
+    var wd = new Date(today() + 'T00:00:00').getDay();
+    for (var i = 0; i < rest.length; i++) {
+      var sub = rest[(wd + i) % rest.length];
+      if (!nextInSubject(sub)) continue;
+      out.push(subName(sub));
+      if (out.length >= 4) break;
+    }
+    return out.join(' ← ');
+  }
+
   /* ---------- day unit ---------- */
   function pickUnit() {
     if (S.sess && S.sess.date === today() && S.sess.unit && byId(S.sess.unit)) return S.sess.unit;
-    var tu = P.todayUnit && P.todayUnit();
-    var id = tu && tu.id;
-    var m = id && S.unit[id];
-    if (id && (!m || m.st !== 'mastered')) return id;
-    if (id) {
-      var same = subUnits(byId(id).sub).filter(function (x) { var mm = S.unit[x.id]; return !mm || mm.st !== 'mastered'; });
-      if (same.length) return same[0].id;
+    var sub = todaySubject();
+    var u1 = nextInSubject(sub);
+    if (u1) return u1.id;
+    for (var i = 0; i < PRIORITY.length; i++) {
+      var u2 = nextInSubject(PRIORITY[i]);
+      if (u2) return u2.id;
     }
-    var all = (P.plan.units || []).filter(function (x) { var mm = S.unit[x.id]; return !mm || mm.st !== 'mastered'; });
-    return all.length ? all[0].id : (id || null);
+    var all = (P.plan.units || []);
+    return all.length ? all[0].id : null;
   }
 
   /* ---------- streak ---------- */
@@ -124,6 +164,8 @@
     h += '<a class="btn ' + (doneToday ? 'ghost' : 'primary') + '" href="#/session">' + esc(btn) + '</a>';
     h += '<div class="small muted" style="margin-top:8px">' + esc(sub) + ' · <a href="#/session?pick=1" style="color:var(--gold2)">تغيير المحاضرة</a></div>';
     h += '<div class="small muted" style="margin-top:10px">' + esc(streakLine()) + '</div>';
+    h += '<div class="small muted" style="margin-top:6px">الأولوية: آيلتس ← كيمياء ← فيزياء ← معمل ← الباقي · النهاردة: ' + esc(subName(id)) + '</div>';
+    h += '<div class="small muted" style="margin-top:4px">بعد الآيلتس في الأسبوع: ' + esc(weekPlan()) + '</div>';
     h += '<div class="small muted" style="margin-top:6px">متقن ' + ar(masteredAll()) + ' من ' + ar((P.plan.units || []).length) + '</div>';
     h += '<div class="btnrow" style="margin-top:10px"><a class="btn ghost" href="#/subjects">المواد →</a></div>';
     h += '</section>';
@@ -359,6 +401,14 @@
     ev('session_done', { unit: s.unit });
     P.save();
   }
+
+  try {
+    if (P.subjects && P.subjects.length) {
+      var ordered = orderedSubjects();
+      P.subjects.length = 0;
+      ordered.forEach(function (x) { P.subjects.push(x); });
+    }
+  } catch (e) {}
 
   /* expose for tests */
   P.session = { need: need, sessionQs: sessionQs, pickReview: pickReview, masteredAll: masteredAll, masteredIn: masteredIn };
