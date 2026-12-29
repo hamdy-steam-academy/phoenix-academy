@@ -1,0 +1,19 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"></head><body><pre id="out">…</pre>
+<script>
+var f=document.createElement('iframe'); f.style.cssText='width:400px;height:600px;position:absolute;left:-9999px';
+f.src='index.html?t='+Math.random()+'#/ical';
+f.onload=function(){ setTimeout(function(){
+  var PX=f.contentWindow.PX, out={};
+  try{
+    var t=PX.icsText();
+    out.begin=(t.match(/BEGIN:VEVENT/g)||[]).length;
+    out.end=(t.match(/END:VEVENT/g)||[]).length;
+    out.firstLine=t.split('\r\n')[0];
+    out.sample=t.split('\r\n').slice(4,8).join(' | ');
+    out.hasThursday=/(T220000)/.test(t);
+    out.bytes=t.length;
+    document.getElementById('out').textContent=JSON.stringify(out); document.title='DONE';
+  }catch(e){ document.getElementById('out').textContent='ERR '+e.message; }
+},1500); };
+document.body.appendChild(f);
+</script></body></html>

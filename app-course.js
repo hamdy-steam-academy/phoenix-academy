@@ -282,6 +282,149 @@
     });
   };
 
+  /* ---------- seminar ---------- */
+  function courseWeek(c) { var w = weekNo(c); var wk = (c.weeksPlan || []).filter(function (x) { return x.w === w; })[0]; return { w: w, wk: wk }; }
+  function seminarState() { if (!S.course.seminar) S.course.seminar = {}; return S.course.seminar; }
+
+  P.viewSeminar = function (sub) {
+    var c = P.courseOf(sub) || P.courseOf('ielts'); if (!c) return '<div class="card">لا يوجد مقرر.</div>';
+    var cw = courseWeek(c), st = seminarState(), key = c.sub + ':' + cw.w;
+    var prompts = [
+      { ar: 'اعرض الفكرة الأساسية للأسبوع في ٣ دقايق، بمثال من فصلك.', en: 'Present this week’s central idea in three minutes, with an example from your class.' },
+      { ar: 'إيه الدليل اللي عندك إن الطلبة فهموا؟ اذكر رقم أو ملاحظة.', en: 'What evidence do you have that pupils understood? Give a number or an observation.' },
+      { ar: 'إيه اللي كان هتعمله بشكل مختلف لو درّست الأسبوع ده تاني؟', en: 'What would you do differently if you taught this week again?' }
+    ];
+    var h = '<a class="backlink" href="#/syllabus/' + esc(c.sub) + '">→ خطة المقرر</a>';
+    h += '<section class="card hero"><div class="kicker">' + 'سيمينار · الأسبوع ' + cw.w + '</div>';
+    h += '<h1 class="title" style="font-size:19px">' + esc(cw.wk ? cw.wk.theme.ar : c.title.ar) + '<span class="ar">' + esc(cw.wk ? cw.wk.theme.en : c.title.en) + '</span></h1>';
+    h += '<div class="meta"><span class="tag">٢٠ دقيقة</span><span class="tag">٣ أسئلة مناقشة</span><span class="tag">' + (st[key] ? 'اتعمل ' + esc(st[key].at) : 'لسه') + '</span></div></section>';
+    prompts.forEach(function (p, i) {
+      h += '<section class="card"><div class="kicker">سؤال ' + (i + 1) + '</div><div class="small">' + esc(p.ar) + '</div><div class="tiny muted ltr" style="text-align:left">' + esc(p.en) + '</div></section>';
+    });
+    h += '<section class="card"><div class="sechead"><span class="bar"></span><div><h2>مؤقت السيمينار</h2><div class="en">20 minutes</div></div></div>';
+    h += '<div class="timer" id="semClock" style="font-size:28px">20:00</div><div class="btnrow" style="margin-top:8px"><button class="btn primary" id="semStart">ابدأ</button><button class="btn ghost" id="semReset">إعادة</button></div></section>';
+    h += '<section class="card"><div class="sechead"><span class="bar"></span><div><h2>ملاحظاتك</h2><div class="en">Saved with the week</div></div></div>';
+    h += '<textarea id="semNotes" style="width:100%;min-height:140px;background:rgba(255,255,255,.04);color:inherit;border:1px solid rgba(255,255,255,.12);border-radius:10px;padding:10px;font-size:14px" placeholder="اكتب خلاصة المناقشة والقرارات…">' + esc(st[key] ? st[key].notes : '') + '</textarea>';
+    h += '<div class="btnrow" style="margin-top:8px"><button class="btn primary" id="semSave">احفظ السيمينار</button><a class="btn ghost" href="#/viva/' + esc(c.sub) + '">الـviva</a></div></section>';
+    return h;
+  };
+  P.bindSeminar = function (sub) {
+    var c = P.courseOf(sub) || P.courseOf('ielts'); var cw = courseWeek(c), key = c.sub + ':' + cw.w;
+    var clock = document.getElementById('semClock'), left = 1200, tick = null;
+    function paint() { if (clock) clock.textContent = ('0' + Math.floor(left / 60)).slice(-2) + ':' + ('0' + (left % 60)).slice(-2); }
+    var st = document.getElementById('semStart');
+    if (st) st.addEventListener('click', function () { if (tick) return; tick = setInterval(function () { left--; paint(); if (left <= 0) { clearInterval(tick); tick = null; if (P.toast) P.toast('خلص وقت السيمينار'); } }, 1000); });
+    var rs = document.getElementById('semReset');
+    if (rs) rs.addEventListener('click', function () { clearInterval(tick); tick = null; left = 1200; paint(); });
+    var sv = document.getElementById('semSave');
+    if (sv) sv.addEventListener('click', function () {
+      var t = document.getElementById('semNotes');
+      seminarState()[key] = { notes: t ? t.value : '', at: P.fmtDate(P.todayISO()) };
+      P.save(); if (P.toast) P.toast('اتحفظ السيمينار');
+      P.route();
+    });
+  };
+
+  /* ---------- viva ---------- */
+  function vivaState() { if (!S.course.viva) S.course.viva = {}; return S.course.viva; }
+  P.viewViva = function (sub) {
+    var c = P.courseOf(sub) || P.courseOf('ielts'); if (!c) return '<div class="card">لا يوجد مقرر.</div>';
+    var bank = (P.IV && P.IV.bank) ? P.IV.bank : [];
+    var pool = bank.filter(function (q) { return q.cat === 'science' || q.cat === 'assess' || q.cat === 'phil'; });
+    var v = vivaState()[c.sub] || {};
+    var h = '<a class="backlink" href="#/syllabus/' + esc(c.sub) + '">→ خطة المقرر</a>';
+    h += '<section class="card hero"><div class="kicker">' + 'Viva · مناقشة شفهية' + '</div>';
+    h += '<h1 class="title" style="font-size:19px">' + esc(c.title.ar) + '<span class="ar">' + '٥ أسئلة · دقيقتين لكل سؤال' + '</span></h1>';
+    h += '<div class="meta"><span class="tag">' + (v.at ? 'آخر مناقشة ' + esc(v.at) : 'لسه متعملتش') + '</span></div>';
+    h += '<div class="btnrow" style="margin-top:8px"><button class="btn primary" id="vivaStart">ابدأ المناقشة</button></div></section>';
+    h += '<div id="vivaBox"></div>';
+    h += '<section class="card"><div class="sechead"><span class="bar"></span><div><h2>تقييمك</h2><div class="en">Same five criteria as the interview</div></div></div>';
+    ['الوضوح', 'الدليل', 'الصلة بالسؤال', 'اللغة', 'الطول'].forEach(function (x, i) {
+      h += '<label class="row small" style="gap:8px;padding:4px 0"><input type="checkbox" class="vself" data-i="' + i + '"><span>' + esc(x) + '</span></label>';
+    });
+    h += '<div class="btnrow" style="margin-top:8px"><button class="btn primary" id="vivaSave">احفظ</button></div><div id="vivaOut" class="small" style="margin-top:6px"></div></section>';
+    return h;
+  };
+  P.bindViva = function (sub) {
+    var c = P.courseOf(sub) || P.courseOf('ielts');
+    var bank = (P.IV && P.IV.bank) ? P.IV.bank : [];
+    var pool = bank.filter(function (q) { return q.cat === 'science' || q.cat === 'assess' || q.cat === 'phil'; });
+    var b = document.getElementById('vivaStart'); if (!b) return;
+    b.addEventListener('click', function () {
+      var pick = [];
+      for (var i = 0; i < 5 && pool.length; i++) pick.push(pool[Math.floor(Math.random() * pool.length)]);
+      var box = document.getElementById('vivaBox');
+      box.innerHTML = '<section class="card"><div class="sechead"><span class="bar"></span><div><h2>الأسئلة</h2><div class="en">Answer out loud, two minutes each</div></div></div>' +
+        pick.map(function (q, i) { return '<div style="border-top:1px solid rgba(255,255,255,.08);padding:8px 0"><div class="small ltr" style="text-align:left">' + (i + 1) + '. ' + esc(q.q) + '</div><div class="tiny muted">' + esc(q.tip) + '</div></div>'; }).join('') + '</section>';
+    });
+    var sv = document.getElementById('vivaSave');
+    if (sv) sv.addEventListener('click', function () {
+      var n = 0; Array.prototype.forEach.call(document.querySelectorAll('input.vself'), function (x) { if (x.checked) n++; });
+      var pct = Math.round(n / 5 * 100);
+      vivaState()[c.sub] = { at: P.fmtDate(P.todayISO()), pct: pct };
+      P.save();
+      document.getElementById('vivaOut').innerHTML = 'التقييم: <b>' + pct + '%</b> · ' + (pct >= 80 ? 'جاهز للمناقشة' : pct >= 60 ? 'قريب' : 'محتاج جولة تانية');
+      if (P.toast) P.toast('اتحفظ');
+    });
+  };
+
+  /* ---------- iCal ---------- */
+  function pad2(n) { return ('0' + n).slice(-2); }
+  function icsDate(d) { return d.getFullYear() + pad2(d.getMonth() + 1) + pad2(d.getDate()) + 'T220000'; }
+  function deadlines() {
+    var out = [];
+    (P.courseList ? P.courseList() : []).forEach(function (c) {
+      var A = P.ASSESS[c.sub]; if (!A) return;
+      var start = new Date((S.course.start[c.id] || c.start) + 'T00:00:00');
+      A.items.forEach(function (it) {
+        var d = new Date(start.getTime());
+        d.setDate(d.getDate() + (it.week - 1) * 7);
+        /* Thursday of that week */
+        var add = (4 - d.getDay() + 7) % 7;
+        d.setDate(d.getDate() + add);
+        out.push({ course: c, item: it, date: d });
+      });
+    });
+    out.sort(function (a, b) { return a.date - b.date; });
+    return out;
+  }
+  P.viewICal = function () {
+    var list = deadlines();
+    var h = '<div class="kicker">Calendar</div><h1 class="title">مواعيد التسليم<span class="ar">iCal export</span></h1>';
+    h += '<section class="card"><div class="btnrow"><button class="btn primary" id="icsDownload">نزّل ملف iCal</button></div><div class="tiny muted" style="margin-top:6px">كل المواعيد بتفتح في تقويم جوجل أو آبل بعد التنزيل. الخميس ٢٢:٠٠ لكل مسألة.</div></section>';
+    h += '<section class="card">';
+    list.forEach(function (x) {
+      h += '<div class="row small" style="justify-content:space-between;padding:5px 0;border-top:1px solid rgba(255,255,255,.06)"><span>' + esc(x.course.code) + ' · ' + esc(x.item.title.ar) + '</span><b class="ltr">' + x.date.getDate() + '/' + (x.date.getMonth() + 1) + '</b></div>';
+    });
+    h += '</section>';
+    return h;
+  };
+  P.icsText = function () {
+    var lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Phoenix Academy//Courses//AR', 'CALSCALE:GREGORIAN'];
+    deadlines().forEach(function (x) {
+      var uid = 'phoenix-' + x.course.sub + '-' + x.item.id + '@phoenix';
+      lines.push('BEGIN:VEVENT', 'UID:' + uid, 'DTSTAMP:' + icsDate(new Date()), 'DTSTART:' + icsDate(x.date));
+      lines.push('SUMMARY:' + x.course.code + ' — ' + x.item.title.en);
+      lines.push('DESCRIPTION:Weight ' + x.item.weight + '% · ' + x.item.due);
+      lines.push('END:VEVENT');
+    });
+    lines.push('END:VCALENDAR');
+    return lines.join('\r\n');
+  };
+  P.bindICal = function () {
+    var b = document.getElementById('icsDownload'); if (!b) return;
+    b.addEventListener('click', function () {
+      var text = P.icsText();
+      var blob = new Blob([text], { type: 'text/calendar;charset=utf-8' });
+      var a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'phoenix-deadlines.ics';
+      document.body.appendChild(a); a.click();
+      setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
+      if (P.toast) P.toast('اتنزّل الملف');
+    });
+  };
+
   var _after = P.afterRender;
   P.afterRender = function (parts) {
     if (_after) { try { _after(parts); } catch (e) {} }
@@ -289,6 +432,9 @@
     if (r === 'ps') P.bindPS(parts[1], parts[2]);
     else if (r === 'gradebook') P.bindGradebook();
     else if (r === 'report') P.bindReport();
+    else if (r === 'seminar') P.bindSeminar(parts[1]);
+    else if (r === 'viva') P.bindViva(parts[1]);
+    else if (r === 'ical') P.bindICal();
   };
 
   function maybe() {
