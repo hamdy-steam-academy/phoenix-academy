@@ -69,6 +69,8 @@ h1.title .ar{display:block;font-size:16px;color:var(--muted);font-weight:400;mar
   background:conic-gradient(var(--gold) calc(var(--p)*1%),var(--line-soft) 0);}
 .ring>span{width:52px;height:52px;border-radius:50%;background:var(--bg2);display:grid;place-items:center;font-size:14px;color:var(--gold2);font-weight:700}
 .row{display:flex;align-items:center;gap:12px}
+/* a button inside a horizontal row sizes to its label, not to the row */
+.row>.btn{width:auto;margin-top:0;flex:0 0 auto}
 .grow{flex:1}
 .muted{color:var(--muted)}
 .small{font-size:14px}

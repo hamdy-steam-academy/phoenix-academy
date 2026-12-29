@@ -11,7 +11,9 @@
   P.hourHome = true;
   (function () {
     var st = document.createElement('style');
-    st.textContent = '#app.p-home{display:block!important}#app.p-home>.card{width:100%;margin-bottom:12px}';
+    st.textContent = '#app.p-home{display:block!important}#app.p-home>.card{width:100%;margin-bottom:12px}' +
+      '.msum-grid{display:block}@media(min-width:860px){.msum-grid{display:grid;grid-template-columns:1fr 1fr;column-gap:28px}.msum-grid>div:nth-child(-n+2){border-top:0!important}}' +
+      '@media(min-width:860px){.card.hero .title{font-size:26px}}';
     (document.head || document.documentElement).appendChild(st);
   })();
 
@@ -27,7 +29,20 @@
   }
   function unitsOf(sub) { return ((P.plan && P.plan.units) || []).filter(function (u) { return u.sub === sub; }); }
   function isDone(id) { return !!(S.done && S.done[id]); }
-  function nextUnit(sub) { var l = unitsOf(sub); for (var i = 0; i < l.length; i++) if (!isDone(l[i].id)) return l[i]; return l[0] || null; }
+  function nextUnit(sub) {
+    /* the home card follows the mission queue so both point at the same unit */
+    var m = missionOf(currentMissionNo());
+    if (m && m.items) {
+      for (var j = 0; j < m.items.length; j++) {
+        var it = m.items[j];
+        if (it.type === 'u' && it.sub === sub && it.id) {
+          var list0 = unitsOf(sub);
+          for (var k = 0; k < list0.length; k++) if (list0[k].id === it.id && !isDone(it.id)) return list0[k];
+        }
+      }
+    }
+    var l = unitsOf(sub); for (var i = 0; i < l.length; i++) if (!isDone(l[i].id)) return l[i]; return l[0] || null;
+  }
   function titleOf(id) { var L = P.lectures && P.lectures[id]; if (L && L.t) return L.t; for (var i = 0; i < (P.plan.units || []).length; i++) if (P.plan.units[i].id === id) return P.plan.units[i].t || { ar: id, en: id }; return { ar: id, en: id }; }
   function arNum(n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'.charAt(+d); }); }
 
@@ -220,12 +235,13 @@
     var h = '<section class="card hero"><div class="kicker">' + 'خلصت مهمة ' + arNum(sum.n) + '</div>';
     h += '<h1 class="title">' + arNum(done) + ' من ' + arNum(sum.marks.length) + '<span class="ar">' + 'بلوكات خلصت' + '</span></h1>';
     h += '<div class="meta"><span class="tag">' + arNum(mins) + ' دقيقة</span><span class="tag">' + 'اتخطى ' + arNum(skipped) + '</span><span class="tag">' + 'تغطية ' + arNum(pct) + '%</span><span class="tag">' + 'السلسلة ' + arNum((S.streak && S.streak.n) || 0) + '</span></div></section>';
-    h += '<section class="card">';
+    h += '<section class="card"><div class="msum-grid">';
     m.items.forEach(function (it, i) {
       var lab = it.type === 'iv' ? 'مقابلات' : (subj(it.sub) ? subj(it.sub).name.ar : it.sub);
       var mk = sum.marks[i] || {};
       h += '<div class="row small" style="justify-content:space-between;padding:5px 0;border-top:1px solid rgba(255,255,255,.06)"><span>' + esc(lab) + '</span><b>' + (mk.done ? '✓ خلص' : mk.skipped ? 'اتخطى' : '—') + '</b></div>';
     });
+    h += '</div>';
     h += '<div class="btnrow" style="margin-top:10px"><button class="btn primary" id="hourAgain">' + 'ابدأ مهمة ' + arNum(Math.min(totalMissions(), sum.n + 1)) + '</button><a class="btn ghost" href="#/">' + 'الرئيسية' + '</a></div>';
     h += '<div class="tiny muted" style="margin-top:6px">' + 'العدّاد بيمشي مهمة كل يوم. لو خلصت بدري، تقدر تبدأ مهمة بكرة من غير ما العدّاد يتخطى يوم.' + '</div></section>';
     return h;

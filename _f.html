@@ -1,0 +1,31 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"></head><body><pre id="out">…</pre><script>
+var f=document.createElement('iframe');f.style.cssText='width:1200px;height:1200px;position:absolute;left:-9999px';
+f.src='index.html?t='+Math.random()+'#/';
+var log={},d,w,PX;
+function step(fn,ms){return new Promise(function(r){setTimeout(function(){try{fn();}catch(e){(log.err=log.err||[]).push(e.message);}r();},ms);});}
+f.onload=function(){d=f.contentDocument;w=f.contentWindow;PX=w.PX;
+(async function(){
+ await step(function(){},1400);
+ // 7: header percent integer after one completed unit
+ await step(function(){ var u=(PX.plan.units||[]).filter(function(x){return x.sub==='ielts';})[0]; PX.S.done[u.id]=new Date().toISOString(); PX.save(); PX.chrome&&PX.chrome(); },300);
+ await step(function(){ log.headerPct=(d.getElementById('pctN')||{}).textContent; },500);
+ // 2: teaching subject page lesson link
+ await step(function(){ w.location.hash='#/subject/teaching'; },300);
+ await step(function(){ var a=Array.prototype.filter.call(d.querySelectorAll('a.btn'),function(x){return /افتح الدرس|شفت|كمّل/.test(x.textContent);})[0]; log.teachingLink=a?a.getAttribute('href'):'none'; },900);
+ // 13: one completion control on a unit page
+ await step(function(){ w.location.hash='#/lecture/ielts01'; },300);
+ await step(function(){ var btns=Array.prototype.filter.call(d.querySelectorAll('button'),function(b){return /خلّصت|شفت المحاضرة/.test(b.textContent);}); log.completionButtons=btns.map(function(b){return b.textContent.trim();}); },900);
+ // 14: home card unit vs mission block unit
+ await step(function(){ w.location.hash='#/mission'; },300);
+ await step(function(){ var rs=PX.S.mission.run||{}; var m=PX.__missionPlan?PX.__missionPlan():null; log.missionBlockIdx=rs.i; },700);
+ await step(function(){ w.location.hash='#/'; },300);
+ await step(function(){ var t=d.body.innerText; log.homeHasMissionLine=/مهمة ١ من/.test(t); log.homeInterviewLine=(t.match(/يوم [٠-٩0-9]+ · [^\n]{0,40}/)||[])[0]||'none'; },900);
+ // 8: summary grid css present
+ await step(function(){ var css=Array.prototype.map.call(d.querySelectorAll('style'),function(s){return s.textContent;}).join(''); log.gridCss=/msum-grid\{display:grid/.test(css); },200);
+ // 9: exam labels
+ await step(function(){ w.location.hash='#/exams'; },300);
+ await step(function(){ var t=d.body.innerText; log.examLabels={new1:/محاضرات خلّصتها/.test(t), new2:/أسئلة جاهزة من محاضراتك/.test(t)}; },900);
+ document.getElementById('out').textContent=JSON.stringify(log,null,1);document.title='DONE';
+})();};
+document.body.appendChild(f);
+</script></body></html>

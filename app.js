@@ -117,7 +117,7 @@
   function chrome(){
     var lm=el('logomark'); if(lm && !lm.innerHTML) lm.innerHTML=P.logoSVG(30);
     el('streakN').textContent=S.streak.n||0;
-    var pv=pct(), dc=doneCount(), un=units().length; el('pctN').textContent=(pv===0&&dc>0&&un)?(Math.round(1000*dc/un)/10):pv;
+    var pv=pct(), dc=doneCount(), un=units().length; el('pctN').textContent=(pv===0&&dc>0&&un)?Math.round(100*dc/un):pv;
     var r=(location.hash||'#/').replace('#/','').split('/')[0]||'home';
     Array.prototype.forEach.call(document.querySelectorAll('.tabbar a'),function(a){
       var t=a.getAttribute('data-tab');
@@ -147,7 +147,9 @@
       if(nx){ h+='<div class="subnext ltr">'+esc(title(nx).ar)+' \u00b7 <span class="muted">'+esc(title(nx).en)+'</span></div>'; }
       else { h+='<div class="subnext muted">'+(n? '\u062e\u0644\u0635\u062a \u0627\u0644\u0645\u0627\u062f\u0629 \u2713' : '\u0627\u0644\u0645\u062d\u062a\u0648\u0649 \u0642\u064a\u062f \u0627\u0644\u0625\u0639\u062f\u0627\u062f')+'</div>'; }
       h+='<div class="btnrow">';
-      if(nx) h+='<a class="btn primary" target="_blank" rel="noopener" href="'+esc(nx.yt)+'">'+P.ico(isRead(nx)?'book':'play')+' '+openLabel(nx,started)+'</a>';
+      if(nx){ var lk=nx.yt||(''), lab=P.ico(isRead(nx)?'book':'play')+' '+openLabel(nx,started);
+        h+= lk ? '<a class="btn primary" target="_blank" rel="noopener" href="'+esc(lk)+'">'+lab+'</a>'
+               : '<a class="btn primary" href="#/lecture/'+esc(nx.id)+'">'+lab+'</a>'; }
       else h+='<span class="btn primary disabled">'+(n?'\u062e\u0644\u0635\u062a':'\u0642\u0631\u064a\u0628\u064b\u0627')+'</span>';
       h+='<a class="btn ghost" href="#/subject/'+s.id+'">'+(n?'\u0643\u0644 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0627\u062a':'\u0627\u0644\u062e\u0631\u064a\u0637\u0629')+'</a>';
       h+='</div>';
@@ -166,7 +168,8 @@
     if(hsi){ h+='<div class="heroimg" style="background-image:url(\'img/'+esc(hsi)+'.webp\')"></div>'; }
     h+='<div class="kicker">'+esc(s.name.en)+'</div><h1 class="title">'+esc(s.name.ar)+'<span class="ar">'+us.length+' \u0645\u062d\u0627\u0636\u0631\u0629 \u00b7 '+pc+'% \u0645\u0643\u062a\u0645\u0644</span></h1>';
     h+='<div class="progbar"><i style="width:'+pc+'%"></i></div>';
-    if(nx) h+='<a class="btn primary" style="margin-top:12px" target="_blank" rel="noopener" href="'+esc(nx.yt)+'">'+P.ico(isRead(nx)?'book':'play')+' '+(isRead(nx)?'\u0627\u0641\u062a\u062d \u0627\u0644\u062f\u0631\u0633 \u0627\u0644\u062a\u0627\u0644\u064a':'\u0627\u062d\u0636\u0631 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629 \u0627\u0644\u062a\u0627\u0644\u064a\u0629')+'</a>';
+    if(nx && !nx.yt) h+='<a class="btn primary" style="margin-top:12px" href="#/lecture/'+esc(nx.id)+'">'+P.ico(isRead(nx)?'book':'play')+' \u0627\u0641\u062a\u062d \u0627\u0644\u062f\u0631\u0633 \u0627\u0644\u062a\u0627\u0644\u064a</a>';
+    else if(nx) h+='<a class="btn primary" style="margin-top:12px" target="_blank" rel="noopener" href="'+esc(nx.yt)+'">'+P.ico(isRead(nx)?'book':'play')+' '+(isRead(nx)?'\u0627\u0641\u062a\u062d \u0627\u0644\u062f\u0631\u0633 \u0627\u0644\u062a\u0627\u0644\u064a':'\u0627\u062d\u0636\u0631 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629 \u0627\u0644\u062a\u0627\u0644\u064a\u0629')+'</a>';
     h+='</section>';
     if(!us.length){ h+='<div class="card"><p class="muted">\u0627\u0644\u0645\u062d\u062a\u0648\u0649 \u0628\u064a\u062a\u0636\u0627\u0641 \u0642\u0631\u064a\u0628\u064b\u0627.</p></div>'; return h; }
     if(s.srcNote){ h+='<section class="card tight"><div class="small muted" style="line-height:1.75">'+esc(s.srcNote.ar)+'</div></section>'; }

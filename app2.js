@@ -38,7 +38,6 @@
     h+='<a class="btn primary" target="_blank" rel="noopener" href="'+esc(L.yt)+'">'+P.ico(L.kind==='read'?'book':'play')+' '+(L.kind==='read'?'\u0627\u0641\u062a\u062d \u0627\u0644\u062f\u0631\u0633':'\u0627\u062d\u0636\u0631 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629')+'</a>';
     h+=(pdfp? '<a class="btn" href="pdf/'+esc(pdfp)+'" download>'+P.ico('dl')+' \u062d\u0645\u0651\u0644 PDF \u0627\u0644\u0645\u0644\u062e\u0635</a>' : '<button class="btn" onclick="window.print()">'+P.ico('dl')+' \u062d\u0641\u0638 \u0645\u0644\u062e\u0635 PDF</button>');
     if(P.bank2&&P.bank2[id]) h+='<a class="btn ghost" href="#/bank/'+id+'">\u0628\u0646\u0643 \u0627\u0644\u0623\u0633\u0626\u0644\u0629</a>';
-    h+='<button class="btn ghost" id="watchBtn" data-id="'+id+'">'+((S.watched&&S.watched[id])?'\u2713 \u0634\u0641\u062a\u0647\u0627':'\u0634\u0641\u062a \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629')+'</button>';
     h+='<button class="btn ghost" onclick="window.print()">'+P.ico('print')+' \u0646\u0633\u062e\u0629 \u0637\u0628\u0627\u0639\u0629</button></div>';
     h+='</section>';
 
@@ -204,19 +203,12 @@
         });
         pracRender();
       }
-      var wb=document.getElementById('watchBtn');
-      if(wb) wb.addEventListener('click', function(){
-        var k=wb.getAttribute('data-id');
-        S.watched=S.watched||{};
-        if(S.watched[k]){ delete S.watched[k]; P.toast('\u0627\u062a\u0634\u0627\u0644\u062a'); }
-        else { S.watched[k]=new Date().toISOString(); P.touchStreak(); P.toast('\u0627\u062a\u0633\u062c\u0644\u062a \u0627\u0644\u0645\u0634\u0627\u0647\u062f\u0629 \u2713'); }
-        P.save(); P.route();
-      });
       var md=document.getElementById('markDone');
       if(md) md.addEventListener('click', function(){
         var k=md.getAttribute('data-id');
-        if(S.done[k]){ delete S.done[k]; P.toast('\u0627\u062a\u0634\u0627\u0644\u062a \u0645\u0646 \u0627\u0644\u0645\u0643\u062a\u0645\u0644'); }
-        else { S.done[k]=new Date().toISOString(); P.touchStreak(); P.toast('\u062a\u0645\u0627\u0645! \u0627\u062a\u0633\u062c\u0644\u062a \u2713'); }
+        S.watched = S.watched || {};
+        if(S.done[k]){ delete S.done[k]; delete S.watched[k]; P.toast('\u0627\u062a\u0634\u0627\u0644\u062a \u0645\u0646 \u0627\u0644\u0645\u0643\u062a\u0645\u0644'); }
+        else { S.done[k]=new Date().toISOString(); S.watched[k]=new Date().toISOString(); P.touchStreak(); P.toast('\u062a\u0645\u0627\u0645! \u0627\u062a\u0633\u062c\u0644\u062a \u2713'); }
         P.save(); P.route();
       });
       var st=document.getElementById('saveThink');
