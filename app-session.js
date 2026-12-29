@@ -65,7 +65,10 @@
 
 
   /* ---------- study priority (user, 29 Dec): ielts > chem > phys > lab > the rest ---------- */
-  var PRIORITY = ['ielts', 'chem', 'phys', 'lab', 'bio', 'gsci', 'math', 'phil', 'ai', 'gclaude'];
+  var PRIORITY = ['ielts', 'chem', 'phys', 'lab', 'ai', 'gclaude'];
+  /* only the owner's own material appears in his daily session; student-stage subjects stay on the platform */
+  var OWN = ['ielts', 'chem', 'phys', 'lab', 'ai', 'gclaude'];
+  function isOwn(sub) { return OWN.indexOf(sub) >= 0; }
   /* every day starts with ielts; the rest rotate so every subject still appears each week */
   var CYCLE = ['ielts', 'chem', 'ielts', 'phys', 'ielts', 'lab', 'ielts', 'bio', 'gsci', 'ielts', 'math', 'phil', 'ai', 'gclaude'];
   function dayNum() { return Math.floor(new Date(today() + 'T00:00:00').getTime() / 86400000); }
@@ -78,6 +81,7 @@
     });
   }
   function nextInSubject(sub) {
+    if (!isOwn(sub)) return null;
     var list = subUnits(sub);
     for (var i = 0; i < list.length; i++) {
       var m = S.unit[list[i].id];
@@ -93,7 +97,7 @@
     return 'ielts';
   }
   function weekPlan() {
-    var out = [], rest = ['chem', 'phys', 'lab', 'bio', 'gsci', 'math', 'phil', 'ai', 'gclaude'];
+    var out = [], rest = ['chem', 'phys', 'lab', 'ai', 'gclaude'];
     var wd = new Date(today() + 'T00:00:00').getDay();
     for (var i = 0; i < rest.length; i++) {
       var sub = rest[(wd + i) % rest.length];
@@ -106,7 +110,10 @@
 
   /* ---------- day unit ---------- */
   function pickUnit() {
-    if (S.sess && S.sess.date === today() && S.sess.unit && byId(S.sess.unit)) return S.sess.unit;
+    if (S.sess && S.sess.date === today() && S.sess.unit && byId(S.sess.unit)) {
+      if (isOwn(byId(S.sess.unit).sub)) return S.sess.unit;
+      S.sess = {};
+    }
     var sub = todaySubject();
     var u1 = nextInSubject(sub);
     if (u1) return u1.id;
@@ -114,7 +121,7 @@
       var u2 = nextInSubject(PRIORITY[i]);
       if (u2) return u2.id;
     }
-    var all = (P.plan.units || []);
+    var all = (P.plan.units || []).filter(function (x) { return isOwn(x.sub); });
     return all.length ? all[0].id : null;
   }
 
@@ -195,6 +202,7 @@
     var bySub = {};
     (P.plan.units || []).forEach(function (x) { (bySub[x.sub] = bySub[x.sub] || []).push(x); });
     (P.subjects || []).forEach(function (sj) {
+      if (!isOwn(sj.id)) return;
       var list = bySub[sj.id] || [];
       if (!list.length) return;
       h += '<section class="card"><div class="sechead"><span class="bar"></span><div><h2>' + esc(sj.name.ar) + '</h2><div class="en">' + esc(sj.name.en) + '</div></div></div>';
@@ -276,6 +284,7 @@
     var s = S.sess, pool = [];
     (P.plan.units || []).forEach(function (x, ui) {
       if (x.id === s.unit) return;
+      if (!isOwn(x.sub)) return;
       var m = S.unit[x.id];
       if (!m || m.st === 'new') return;
       qList(x.id).forEach(function (it) {
