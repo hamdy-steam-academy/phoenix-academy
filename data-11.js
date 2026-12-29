@@ -337,7 +337,7 @@ PX.lectures['l02'] = {
     { q:'What is 68 + 27?', o:['85','811','95','84'], a: 2, x:'8 + 7 = 15, write 5 carry 1; 6 + 2 + 1 = 9, so 95.' },
     { q:'What is 84 \u2212 57?', o:['33','37','23','27'], a: 3, x:'Borrow: 14 \u2212 7 = 7; 7 \u2212 5 = 2, giving 27. Check: 27 + 57 = 84.' },
     { q:'What is 3 \u2212 11?', o:['\u22128','8','\u221214','14'], a: 0, x:'Start at 3 and move 11 places left, past zero, landing on \u22128.' },
-    { q:'Which property fails for subtraction?', o:['Associativity','Commutativity','Neither','Both'], a:1, x:'5 \u2212 3 \u2260 3 \u2212 5, so subtraction is not commutative. (It is not associative either, but commutativity is the standard example.)' },
+    { q:'Which of these properties still holds for subtraction?', o:['Associativity','Commutativity','Neither holds'], a:2, x:'5 \u2212 3 \u2260 3 \u2212 5, so subtraction is not commutative. (It is not associative either, but commutativity is the standard example.)' },
     { q:'A shop had 250 items and sold 187. How many are left?', o:['73','53','63','137'], a: 2, x:'250 \u2212 187 = 63. Check: 63 + 187 = 250.' }
   ]
 };
@@ -377,7 +377,7 @@ PX.lectures['l03'] = {
     { q:'What is 7 \u00d7 8?', o:['48','54','64','56'], a: 3, x:'7 \u00d7 8 = 56. Remember 7 \u00d7 8 = 7 \u00d7 4 \u00d7 2 = 28 \u00d7 2 = 56.' },
     { q:'What is 45 \u00f7 6?', o:['7 remainder 3','6 remainder 9','7 remainder 5','8 remainder 1'], a:0, x:'6 \u00d7 7 = 42, and 45 \u2212 42 = 3, so the answer is 7 remainder 3.' },
     { q:'Which division is impossible?', o:['0 \u00f7 5','5 \u00f7 0','0 \u00f7 0.5','5 \u00f7 1'], a:1, x:'Division by zero is undefined; 0 \u00f7 5 is simply 0.' },
-    { q:'A box holds 12 pens. How many boxes for 80 pens?', o:['6 boxes with 8 left','7 boxes with 8 left','7 boxes with 4 left','8 boxes'], a: 2, x:'80 = 12 \u00d7 6 + 8, so 6 full boxes and 8 left over, needing a 7th box: 7 boxes with 4 spare places.' },
+    { q:'A box holds 12 pens. How many boxes do you need for 80 pens, and what is left in the last box?', o:['6 boxes, 8 pens left over','7 boxes, 4 places left in the last box','7 boxes, 8 places left in the last box','8 boxes, 16 places left in the last box'], a: 1, x:'80 = 12 \u00d7 6 + 8, so 6 full boxes and 8 left over, needing a 7th box: 7 boxes with 4 spare places.' },
     { q:'What is 9 \u00d7 0 + 4?', o:['0','13','36','4'], a: 3, x:'9 \u00d7 0 = 0, then 0 + 4 = 4. Multiplication happens before addition.' }
   ]
 };
