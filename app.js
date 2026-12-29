@@ -287,7 +287,7 @@
   }
 
   function route(){
-    var parts=(location.hash||'#/').replace(/^#/,'').split('/').filter(Boolean);
+    var parts=(location.hash||'#/').replace(/^#/,'').split('?')[0].split('/').filter(Boolean);
     var h='';
     try{
       switch(parts[0]||'home'){

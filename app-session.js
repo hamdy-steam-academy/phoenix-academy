@@ -143,7 +143,29 @@
     return S.sess;
   }
 
+
+  function picker() {
+    var s = S.sess && S.sess.date === today() ? S.sess : null;
+    var cur = s ? s.unit : null;
+    var h = '<section class="card hero"><div class="kicker">جلسة اليوم</div><h1 class="title" style="font-size:20px">اختار محاضرة النهاردة<span class="ar">الجلسة بتبدأ بمحاضرة واحدة بس</span></h1></section>';
+    var bySub = {};
+    (P.plan.units || []).forEach(function (x) { (bySub[x.sub] = bySub[x.sub] || []).push(x); });
+    (P.subjects || []).forEach(function (sj) {
+      var list = bySub[sj.id] || [];
+      if (!list.length) return;
+      h += '<section class="card"><div class="sechead"><span class="bar"></span><div><h2>' + esc(sj.name.ar) + '</h2><div class="en">' + esc(sj.name.en) + '</div></div></div>';
+      list.forEach(function (x) {
+        var m = S.unit[x.id] || {};
+        var tag = m.st === 'mastered' ? 'متقن ✓' : (m.st === 'practiced' ? 'اتدرّب' : (m.st === 'watched' ? 'اتفرّج' : 'جديد'));
+        h += '<button class="opt" dir="auto" data-pick="' + x.id + '"' + (x.id === cur ? ' disabled' : '') + '>' + esc(x.t.ar) + ' <span class="small muted">· ' + tag + '</span></button>';
+      });
+      h += '</section>';
+    });
+    return h;
+  }
+
   P.viewSession = function () {
+    if (String(location.hash).indexOf('pick=1') >= 0) return picker();
     var s = ensureSess(), id = s.unit, t = titleOf(id), L = P.lectures[id] || {};
     var h = '<section class="card hero"><div class="kicker">جلسة اليوم · خطوة ' + stepNo(s.step) + ' من ٤</div>';
     h += '<h1 class="title" style="font-size:20px">' + esc(t.ar) + '<span class="ar">' + esc(t.en) + '</span></h1>';
@@ -288,6 +310,17 @@
       if (alt) { body = '<p class="small">' + esc(alt.model || '') + '</p><ul>' + (alt.ms || []).map(function (m) { return '<li class="small">' + esc(m) + '</li>'; }).join('') + '</ul>'; }
       else { var L = P.lectures[s.unit] || {}; body = '<p class="small muted">قارن بملخص المحاضرة:</p><ul>' + ((L.s && L.s.ar) || []).map(function (b) { return '<li class="small">' + esc(b.h) + '</li>'; }).join('') + '</ul>'; }
       box.innerHTML = '<div class="card tight">' + body + '</div>';
+    });
+    Array.prototype.forEach.call(app.querySelectorAll('[data-pick]'), function (b) {
+      b.addEventListener('click', function () {
+        var id = b.getAttribute('data-pick');
+        var t = today();
+        S.sess = { date: t, step: 'lecture', unit: id, qs: sessionQs(id), rev: null, ans: {}, revAns: {}, think: '', startedAt: new Date().toISOString() };
+        ev('session_start', { unit: id });
+        P.save();
+        location.hash = '#/session';
+        P.route();
+      });
     });
     var ta = document.getElementById('sessThink');
     if (ta) {
