@@ -1,0 +1,17 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"></head><body><pre id="out">…</pre>
+<script>
+var f=document.createElement('iframe'); f.style.cssText='width:400px;height:700px;position:absolute;left:-9999px';
+f.src='index.html?t='+Math.random();
+f.onload=function(){ setTimeout(function(){
+  var w=f.contentWindow,PX=w.PX;
+  try{
+    var plan=PX.__missionPlan();
+    var counts={}, ivs=0, units=0;
+    plan.forEach(function(m){ m.items.forEach(function(it){ if(it.indexOf('iv')===0){ivs++;} else {units++; var s=it.split(':')[0]; counts[s]=(counts[s]||0)+1;} }); });
+    var ivDays=Object.keys(PX.IV.units).length;
+    var out={missions:plan.length, blocks:ivs+units, ivBlocks:ivs, unitBlocks:units, perSub:counts, interviewUnitsWritten:ivDays, first:plan[0].items, last:plan[plan.length-1].items};
+    document.getElementById('out').textContent=JSON.stringify(out); document.title='DONE';
+  }catch(e){ document.getElementById('out').textContent='ERR '+e.message; }
+},1400); };
+document.body.appendChild(f);
+</script></body></html>
