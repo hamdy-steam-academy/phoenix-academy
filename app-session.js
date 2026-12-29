@@ -69,8 +69,6 @@
   /* only the owner's own material appears in his daily session; student-stage subjects stay on the platform */
   var OWN = ['ielts', 'chem', 'phys', 'lab', 'ai', 'gclaude'];
   function isOwn(sub) { return OWN.indexOf(sub) >= 0; }
-  /* every day starts with ielts; the rest rotate so every subject still appears each week */
-  var CYCLE = ['ielts', 'chem', 'ielts', 'phys', 'ielts', 'lab', 'ielts', 'bio', 'gsci', 'ielts', 'math', 'phil', 'ai', 'gclaude'];
   function dayNum() { return Math.floor(new Date(today() + 'T00:00:00').getTime() / 86400000); }
   function orderedSubjects() {
     var rest = PRIORITY.slice();
@@ -80,17 +78,26 @@
       return ia - ib;
     });
   }
+  /* his own level first: chemistry starts at MIT 5.111 (cm*), physics at MIT 22.01 (nu*), basics after */
+  var PREFIX_ORDER = { chem: ['cm', 'ch'], phys: ['nu', 'f'] };
+  function idPrefix(id) { return String(id).replace(/[0-9]+$/, ''); }
   function nextInSubject(sub) {
     if (!isOwn(sub)) return null;
     var list = subUnits(sub);
+    var pref = PREFIX_ORDER[sub];
+    if (pref) {
+      list = list.slice().sort(function (a, b) {
+        var ia = pref.indexOf(idPrefix(a.id)), ib = pref.indexOf(idPrefix(b.id));
+        if (ia < 0) ia = 90; if (ib < 0) ib = 90;
+        return ia - ib;
+      });
+    }
     for (var i = 0; i < list.length; i++) {
       var m = S.unit[list[i].id];
       if (!m || m.st !== 'mastered') return list[i];
     }
     return null;
   }
-  /* priority: ielts is the day's first subject every day; the others follow in order,
-     one per day, so every subject still appears during the week. */
   function todaySubject() {
     if (nextInSubject('ielts')) return 'ielts';
     for (var i = 0; i < PRIORITY.length; i++) if (nextInSubject(PRIORITY[i])) return PRIORITY[i];
@@ -168,7 +175,8 @@
     h += '<div class="srow"><span class="sn">③</span><span>سؤال فكّر</span><span class="sm">٢ دقايق</span></div>';
     h += '<div class="srow"><span class="sn">④</span><span>مراجعة</span><span class="sm">٣ أسئلة · ٣ دقايق</span></div>';
     h += '</div>';
-    h += '<a class="btn ' + (doneToday ? 'ghost' : 'primary') + '" href="#/session">' + esc(btn) + '</a>';
+    if (bridge) h += '<button class="btn primary" data-sess="bridge">' + esc(btn) + '</button>';
+    else h += '<a class="btn ' + (doneToday ? 'ghost' : 'primary') + '" href="#/session">' + esc(btn) + '</a>';
     h += '<div class="small muted" style="margin-top:8px">' + esc(sub) + ' · <a href="#/session?pick=1" style="color:var(--gold2)">تغيير المحاضرة</a></div>';
     h += '<div class="small muted" style="margin-top:10px">' + esc(streakLine()) + '</div>';
     h += '<div class="small muted" style="margin-top:6px">الأولوية: آيلتس ← كيمياء ← فيزياء ← معمل ← الباقي · النهاردة: ' + esc(subName(id)) + '</div>';
@@ -241,6 +249,11 @@
       var list = s.step === 'quiz' ? (s.qs || []) : (s.rev || pickReview());
       var ansMap = s.step === 'quiz' ? s.ans : s.revAns;
       var doneN = s.step === 'quiz' ? (s.i || 0) : (s.revI || 0);
+      if (!list.length) {
+        h += '<section class="card"><p class="small muted">مفيش أسئلة لهذه المحاضرة لسه — المحاضرة بتتحسب «مقروءة» ومش بتدي إتقان.</p>';
+        h += '<button class="btn primary" data-sess="tothink">سؤال فكّر</button></section>';
+        return h;
+      }
       if (doneN >= list.length) {
         h += '<section class="card"><p class="small muted">خلّصت الأسئلة.</p><button class="btn primary" data-sess="' + (s.step === 'quiz' ? 'tothink' : 'finish') + '">' + (s.step === 'quiz' ? 'سؤال فكّر' : 'شوف نتيجتك') + '</button></section>';
         return h;
@@ -308,11 +321,12 @@
     var okR = (s.rev || []).filter(function (k) { var it = qByKey(k); return it && s.revAns[k] === it.q.a; }).length;
     var h = '<section class="card hero celebrate" aria-live="polite"><div class="kicker">جلسة اليوم</div>';
     h += '<h1 class="title" style="color:var(--ok)">خلصت جلسة اليوم ✓<span class="ar">٢٠ دقيقة وخلاص. بكرة نكمل.</span></h1>';
-    h += '<p>' + okQ + ' من ' + nq + ' صح' + ((s.rev || []).length ? ' · المراجعة ' + okR + ' من ' + (s.rev || []).length : '') + '</p>';
+    if (!nq) h += '<p class="small muted">المحاضرة دي مفيش أسئلة لها لسه — اتحسبت «مقروءة».</p>';
+    else h += '<p>' + okQ + ' من ' + nq + ' صح' + ((s.rev || []).length ? ' · المراجعة ' + okR + ' من ' + (s.rev || []).length : '') + '</p>';
     if (m.st === 'mastered') h += '<p class="ok">المحاضرة بقت متقنة ✓ · ' + esc(subName(id)) + ': ' + masteredIn(byId(id).sub) + ' متقن من ' + subUnits(byId(id).sub).length + '</p>';
     else if (nq) h += '<p class="small muted">ناقصك ' + Math.max(0, need(nq) - okQ) + ' سؤال للإتقان — عيد الأسئلة؟</p>';
     h += '<p>' + (S.streak.n > 1 ? 'السلسلة بقت ' + S.streak.n + ' 🔥' : 'أول يوم في سلسلة جديدة 🔥') + ' · أطول سلسلة: ' + (S.streak.best || 0) + '</p>';
-    h += '<div class="btnrow"><a class="btn primary" href="#/">تمام</a><a class="btn ghost" href="#/lecture/' + id + '">شوف اللي كسبته</a></div></section>';
+    h += '<div class="btnrow"><a class="btn primary" href="#/">تمام</a><button class="btn ghost" data-sess="retry">عيد الأسئلة</button><a class="btn ghost" href="#/lecture/' + id + '">شوف اللي كسبته</a></div></section>';
     return h;
   }
 
@@ -320,9 +334,19 @@
   var orig = P.afterRender;
   P.afterRender = function (parts) {
     if (orig) orig(parts);
+    var app = document.getElementById('app');
+    if (!parts[0] || parts[0] === 'home') {
+      var bb = app.querySelector('[data-sess="bridge"]');
+      if (bb) bb.addEventListener('click', function () {
+        var t = today(), uid = pickUnit();
+        S.sess = { date: t, step: 'review', unit: uid, qs: [], rev: null, ans: {}, revAns: {}, think: '', i: 0, revI: 0, bridge: true };
+        S.sess.rev = pickReview();
+        P.save(); location.hash = '#/session'; P.route();
+      });
+      return;
+    }
     if (parts[0] !== 'session') return;
     var s = ensureSess();
-    var app = document.getElementById('app');
     function rerender() { P.route(); }
     function on(sel, fn) { var b = app.querySelector(sel); if (b) b.addEventListener('click', fn); }
     Array.prototype.forEach.call(app.querySelectorAll('[data-opt]'), function (b) {
@@ -347,7 +371,10 @@
       if (!m.seen) m.seen = today();
       s.step = 'quiz'; ev('step_done', { step: 'lecture' }); P.save(); rerender();
     });
-    on('[data-sess="watch"]', function () { var m = u(s.unit); m.st = m.st === 'mastered' ? 'mastered' : 'watched'; m.seen = today(); S.done[s.unit] = today(); P.save(); P.toast('اتسجلت ✓'); });
+    on('[data-sess="watch"]', function () {
+      var m = u(s.unit); m.st = m.st === 'mastered' ? 'mastered' : 'watched'; m.seen = today(); S.done[s.unit] = today();
+      s.step = 'quiz'; ev('step_done', { step: 'lecture' }); P.save(); rerender();
+    });
     on('[data-sess="next"]', function () {
       var list = s.step === 'quiz' ? s.qs : s.rev;
       if (s.step === 'quiz') {
@@ -358,6 +385,15 @@
         if (s.revI >= (list || []).length) { complete(); }
       }
       P.save(); rerender();
+    });
+    on('[data-sess="bridge"]', function () {
+      var t = today(), uid = pickUnit();
+      S.sess = { date: t, step: 'review', unit: uid, qs: [], rev: null, ans: {}, revAns: {}, think: '', i: 0, revI: 0, bridge: true };
+      S.sess.rev = pickReview();
+      P.save(); location.hash = '#/session'; P.route();
+    });
+    on('[data-sess="retry"]', function () {
+      s.ans = {}; s.i = 0; s.step = 'quiz'; s.qs = sessionQs(s.unit); P.save(); rerender();
     });
     on('[data-sess="tothink"]', function () { finishQuiz(); s.step = 'think'; P.save(); rerender(); });
     on('[data-sess="toreview"]', function () { s.step = 'review'; ev('step_done', { step: 'think' }); P.save(); rerender(); });
@@ -393,6 +429,7 @@
 
   function finishQuiz() {
     var s = S.sess, id = s.unit, n = (s.qs || []).length;
+    if (!n) { var m0 = u(id); if (m0.st !== 'mastered') m0.st = 'read'; if (!m0.seen) m0.seen = today(); P.save(); return; }
     var ok = (s.qs || []).filter(function (k) { var it = qByKey(k); return it && s.ans[k] === it.q.a; }).length;
     var m = u(id);
     m.last = ok; m.n = n; m.tries = (m.tries || 0) + 1;
@@ -405,7 +442,18 @@
   function complete() {
     var s = S.sess;
     if (s.step === 'done') return;
+    var nq = (s.qs || []).length;
     s.step = 'done'; s.doneAt = new Date().toISOString();
+    if (!nq && !s.bridge) { P.save(); return; }   /* a lecture with no questions earns no streak */
+    if (s.bridge) {
+      S.streak.n = (S.streak.n || 0) + 1;
+      S.streak.last = today();
+      S.streak.best = Math.max(S.streak.best || 0, S.streak.n);
+      S.streak.bridge = { usedOn: today(), day: today() };
+      P.save();
+      ev('bridge_used', {});
+      return;
+    }
     bumpStreak();
     ev('session_done', { unit: s.unit });
     P.save();
