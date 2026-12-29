@@ -301,6 +301,9 @@
         case 'subject': h=viewSubject(parts[1]); break;
         case 'map': h=viewMap(); break;
         case 'course': h=viewSubject('math'); break;
+        case 'syllabus': h=P.viewSyllabus? P.viewSyllabus(parts[1]||'ielts') : ''; break;
+        case 'gradebook': h=P.viewGradebook? P.viewGradebook() : ''; break;
+        case 'week': h=P.viewWeek? P.viewWeek() : ''; break;
         case 'lecture': h=P.viewLecture(parts[1]); break;
         case 'bank': h=P.viewBank? P.viewBank(parts[1]) : ''; break;
         case 'search': h=P.viewSearch? P.viewSearch() : ''; break;
