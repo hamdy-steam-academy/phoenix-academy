@@ -17,9 +17,9 @@ PX.lectures['b07'] = {
     { t:"Anaerobic respiration", ar:"\u062a\u0646\u0641\u0633 \u0644\u0627\u0647\u0648\u0627\u0626\u064a", en:"Respiration without oxygen, producing lactate or ethanol." }],
   eqs:[{ f:"C6H12O6 + 6 O2 -> 6 CO2 + 6 H2O + ~30 ATP", note:{ ar:"\u0627\u0644\u062a\u0646\u0641\u0633 \u0627\u0644\u0647\u0648\u0627\u0626\u064a \u0627\u0644\u0643\u0627\u0645\u0644." } },
     { f:"glucose -> lactate + 2 ATP (anaerobic)", note:{ ar:"\u0627\u0644\u062a\u0646\u0641\u0633 \u0627\u0644\u0644\u0627\u0647\u0648\u0627\u0626\u064a \u0641\u064a \u0627\u0644\u0639\u0636\u0644\u0627\u062a." } }],
-  pr:[{ q:"Most ATP is made in:", o:["the cytoplasm only", "glycolysis", "the nucleus", "the electron transport chain"], a:3, x:"The chain produces the largest share of ATP." },
-    { q:"Anaerobic respiration in muscles produces:", o:["lactate", "glucose", "ethanol", "oxygen"], a:0, x:"Animal cells produce lactate." },
-    { q:"ATP releases energy when:", o:["oxygen binds", "glucose is added", "water is added", "the last phosphate is removed"], a:3, x:"Breaking the phosphate bond releases energy." }]
+  pr:[{ q:"Most ATP is made in:", o:["the electron transport chain", "the cytoplasm only", "glycolysis", "the nucleus"], a: 0, x:"The chain produces the largest share of ATP." },
+    { q:"Anaerobic respiration in muscles produces:", o:["glucose", "lactate", "ethanol", "oxygen"], a: 1, x:"Animal cells produce lactate." },
+    { q:"ATP releases energy when:", o:["oxygen binds", "glucose is added", "the last phosphate is removed", "water is added"], a: 2, x:"Breaking the phosphate bond releases energy." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -41,9 +41,9 @@ PX.lectures['b08'] = {
     { t:"Limiting factor", ar:"\u0639\u0627\u0645\u0644 \u0645\u062d\u062f\u0651\u062f", en:"The factor in shortest supply that limits the rate." }],
   eqs:[{ f:"6 CO2 + 6 H2O + light -> C6H12O6 + 6 O2", note:{ ar:"\u0627\u0644\u0645\u0639\u0627\u062f\u0644\u0629 \u0627\u0644\u0643\u0644\u064a\u0629 \u0644\u0644\u0628\u0646\u0627\u0621 \u0627\u0644\u0636\u0648\u0626\u064a." } },
     { f:"light reactions -> ATP + NADPH + O2", note:{ ar:"\u0646\u0648\u0627\u062a\u062c \u0627\u0644\u062a\u0641\u0627\u0639\u0644\u0627\u062a \u0627\u0644\u0636\u0648\u0626\u064a\u0629." } }],
-  pr:[{ q:"Photosynthesis releases which gas?", o:["nitrogen", "methane", "oxygen", "carbon dioxide"], a:2, x:"Splitting water releases oxygen." },
-    { q:"The light-independent reactions happen in the:", o:["mitochondrion", "stroma", "nucleus", "thylakoid membrane"], a:1, x:"Carbon fixation happens in the stroma." },
-    { q:"If light intensity rises but CO2 is fixed, the rate will:", o:["fall to zero", "keep rising forever", "level off", "double"], a:2, x:"Another factor becomes limiting." }]
+  pr:[{ q:"Photosynthesis releases which gas?", o:["nitrogen", "methane", "carbon dioxide", "oxygen"], a: 3, x:"Splitting water releases oxygen." },
+    { q:"The light-independent reactions happen in the:", o:["stroma", "mitochondrion", "nucleus", "thylakoid membrane"], a: 0, x:"Carbon fixation happens in the stroma." },
+    { q:"If light intensity rises but CO2 is fixed, the rate will:", o:["fall to zero", "level off", "keep rising forever", "double"], a: 1, x:"Another factor becomes limiting." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -65,7 +65,7 @@ PX.lectures['b09'] = {
     { t:"Heterozygous", ar:"\u0645\u062e\u062a\u0644\u0641 \u0627\u0644\u0632\u064a\u062c\u0648\u062a", en:"Carrying two different alleles of a gene." }],
   eqs:[{ f:"Aa x Aa -> 3 dominant : 1 recessive", note:{ ar:"\u0646\u062a\u064a\u062c\u0629 \u062a\u0632\u0648\u064a\u062c \u0645\u062e\u062a\u0644\u0641\u064a \u0627\u0644\u0632\u064a\u062c\u0648\u062a." } },
     { f:"genotype ratio 1 AA : 2 Aa : 1 aa", note:{ ar:"\u0646\u0633\u0628\u0629 \u0627\u0644\u0637\u0631\u0632 \u0627\u0644\u062c\u064a\u0646\u064a\u0629." } }],
-  pr:[{ q:"An organism with two identical alleles is:", o:["dominant", "homozygous", "recessive", "heterozygous"], a:1, x:"Identical alleles mean homozygous." },
+  pr:[{ q:"An organism with two identical alleles is:", o:["dominant", "recessive", "homozygous", "heterozygous"], a: 2, x:"Identical alleles mean homozygous." },
     { q:"Aa x Aa gives what phenotype ratio?", o:["1:2:1", "9:3:3:1", "1:1", "3:1"], a:3, x:"Three quarters show the dominant trait." },
     { q:"The observable trait is the:", o:["phenotype", "genotype", "chromosome", "allele"], a:0, x:"Phenotype is what you can see." }]
 };
@@ -90,8 +90,8 @@ PX.lectures['b10'] = {
   eqs:[{ f:"A pairs with T, G pairs with C", note:{ ar:"\u0642\u0627\u0639\u062f\u0629 \u0627\u0644\u062a\u0632\u0627\u0648\u062c \u0627\u0644\u0645\u062a\u0643\u0627\u0645\u0644." } },
     { f:"5-prime -> 3-prime synthesis", note:{ ar:"\u0627\u062a\u062c\u0627\u0647 \u0628\u0646\u0627\u0621 \u0627\u0644\u0634\u0631\u064a\u0637 \u0627\u0644\u062c\u062f\u064a\u062f." } }],
   pr:[{ q:"Adenine pairs with:", o:["guanine", "thymine", "cytosine", "adenine"], a:1, x:"A pairs with T." },
-    { q:"Replication is called semi-conservative because:", o:["it happens twice", "it only uses new strands", "it copies half the DNA", "each new molecule keeps one old strand"], a:3, x:"One original strand is kept in each product." },
-    { q:"The two DNA strands are:", o:["single stranded", "antiparallel", "identical in direction", "made of protein"], a:1, x:"They run in opposite directions." }]
+    { q:"Replication is called semi-conservative because:", o:["it happens twice", "it only uses new strands", "each new molecule keeps one old strand", "it copies half the DNA"], a: 2, x:"One original strand is kept in each product." },
+    { q:"The two DNA strands are:", o:["single stranded", "identical in direction", "made of protein", "antiparallel"], a: 3, x:"They run in opposite directions." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -114,8 +114,8 @@ PX.lectures['b11'] = {
   eqs:[{ f:"DNA -> mRNA (transcription)", note:{ ar:"\u0627\u0644\u0646\u0633\u062e \u0641\u064a \u0627\u0644\u0646\u0648\u0627\u0629." } },
     { f:"codon (3 bases) -> 1 amino acid", note:{ ar:"\u0642\u0627\u0639\u062f\u0629 \u0627\u0644\u0634\u064a\u0641\u0631\u0629 \u0627\u0644\u0648\u0631\u0627\u062b\u064a\u0629." } }],
   pr:[{ q:"Transcription produces:", o:["mRNA", "a lipid", "a new DNA strand", "a protein"], a:0, x:"mRNA carries the message out of the nucleus." },
-    { q:"A codon is made of how many bases?", o:["4", "2", "1", "3"], a:3, x:"Three bases code for one amino acid." },
-    { q:"Translation happens at the:", o:["nucleus", "ribosome", "membrane", "mitochondrion"], a:1, x:"Ribosomes build the protein chain." }]
+    { q:"A codon is made of how many bases?", o:["4", "3", "2", "1"], a: 1, x:"Three bases code for one amino acid." },
+    { q:"Translation happens at the:", o:["nucleus", "membrane", "ribosome", "mitochondrion"], a: 2, x:"Ribosomes build the protein chain." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -137,9 +137,9 @@ PX.lectures['b12'] = {
     { t:"Diploid", ar:"\u062b\u0646\u0627\u0626\u064a \u0627\u0644\u0639\u062f\u062f", en:"Having two sets of chromosomes." }],
   eqs:[{ f:"1 diploid cell -> 2 identical diploid cells", note:{ ar:"\u0646\u0627\u062a\u062c \u0627\u0644\u0645\u064a\u062a\u0648\u0632\u064a." } },
     { f:"prophase -> metaphase -> anaphase -> telophase", note:{ ar:"\u062a\u0631\u062a\u064a\u0628 \u0627\u0644\u0645\u0631\u0627\u062d\u0644." } }],
-  pr:[{ q:"Mitosis produces:", o:["two identical cells", "four different cells", "one cell", "two cells with half the chromosomes"], a:0, x:"The products are genetically identical." },
-    { q:"Chromosomes line up at the centre during:", o:["prophase", "anaphase", "telophase", "metaphase"], a:3, x:"Metaphase is the alignment stage." },
-    { q:"Mitosis is used for:", o:["digestion", "making proteins", "making gametes", "growth and repair"], a:3, x:"Growth and repair need identical cells." }]
+  pr:[{ q:"Mitosis produces:", o:["four different cells", "one cell", "two cells with half the chromosomes", "two identical cells"], a: 3, x:"The products are genetically identical." },
+    { q:"Chromosomes line up at the centre during:", o:["metaphase", "prophase", "anaphase", "telophase"], a: 0, x:"Metaphase is the alignment stage." },
+    { q:"Mitosis is used for:", o:["digestion", "growth and repair", "making proteins", "making gametes"], a: 1, x:"Growth and repair need identical cells." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -162,8 +162,8 @@ PX.lectures['b13'] = {
   eqs:[{ f:"1 diploid cell -> 4 haploid cells", note:{ ar:"\u0646\u0627\u062a\u062c \u0627\u0644\u0645\u064a\u0648\u0632\u064a." } },
     { f:"2n -> n", note:{ ar:"\u062a\u0646\u0635\u064a\u0641 \u0639\u062f\u062f \u0627\u0644\u0643\u0631\u0648\u0645\u0648\u0633\u0648\u0645\u0627\u062a." } }],
   pr:[{ q:"Meiosis produces:", o:["two identical cells", "eight cells", "four haploid cells", "one diploid cell"], a:2, x:"Four cells with half the chromosome number." },
-    { q:"Crossing over happens during:", o:["anaphase I", "prophase I", "telophase", "metaphase II"], a:1, x:"Exchange occurs in prophase I." },
-    { q:"Gametes must be haploid so that:", o:["they can photosynthesise", "they contain more DNA", "fertilisation restores the diploid number", "they can divide faster"], a:2, x:"Two haploids make one diploid zygote." }]
+    { q:"Crossing over happens during:", o:["anaphase I", "telophase", "metaphase II", "prophase I"], a: 3, x:"Exchange occurs in prophase I." },
+    { q:"Gametes must be haploid so that:", o:["fertilisation restores the diploid number", "they can photosynthesise", "they contain more DNA", "they can divide faster"], a: 0, x:"Two haploids make one diploid zygote." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -185,9 +185,9 @@ PX.lectures['b14'] = {
     { t:"Population", ar:"\u0645\u062c\u062a\u0645\u0639 \u062d\u064a\u0648\u064a", en:"A group of the same species living in one area." }],
   eqs:[{ f:"more offspring + variation + selection -> change over generations", note:{ ar:"\u0622\u0644\u064a\u0629 \u0627\u0644\u0627\u0646\u062a\u062e\u0627\u0628 \u0627\u0644\u0637\u0628\u064a\u0639\u064a." } },
     { f:"fitness = relative reproductive success", note:{ ar:"\u062a\u0639\u0631\u064a\u0641 \u0627\u0644\u0644\u064a\u0627\u0642\u0629." } }],
-  pr:[{ q:"Natural selection acts on:", o:["individuals deliberately adapting", "non-living things", "a single organism", "variation within a population"], a:3, x:"Selection needs inherited variation." },
-    { q:"An adaptation is a trait that:", o:["improves survival or reproduction", "appears by choice", "is always larger", "is learned"], a:0, x:"Adaptations improve fitness in a given environment." },
-    { q:"Evolution happens to:", o:["a single cell", "populations over generations", "individuals within a lifetime", "genes only"], a:1, x:"Populations evolve, not individuals." }]
+  pr:[{ q:"Natural selection acts on:", o:["individuals deliberately adapting", "variation within a population", "non-living things", "a single organism"], a: 1, x:"Selection needs inherited variation." },
+    { q:"An adaptation is a trait that:", o:["appears by choice", "is always larger", "improves survival or reproduction", "is learned"], a: 2, x:"Adaptations improve fitness in a given environment." },
+    { q:"Evolution happens to:", o:["a single cell", "individuals within a lifetime", "genes only", "populations over generations"], a: 3, x:"Populations evolve, not individuals." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -209,9 +209,9 @@ PX.lectures['b20'] = {
     { t:"Fossil record", ar:"\u0633\u062c\u0644 \u0627\u0644\u062d\u0641\u0631\u064a\u0627\u062a", en:"The ordered evidence of past life preserved in rocks." }],
   eqs:[{ f:"mutation + selection + drift + gene flow -> change in allele frequencies", note:{ ar:"\u0622\u0644\u064a\u0627\u062a \u0627\u0644\u062a\u063a\u064a\u0651\u0631 \u0627\u0644\u062a\u0637\u0648\u0631\u064a." } },
     { f:"shared DNA sequences -> shared ancestry", note:{ ar:"\u0627\u0644\u0623\u062f\u0644\u0629 \u0627\u0644\u062c\u0632\u064a\u0626\u064a\u0629 \u0639\u0644\u0649 \u0627\u0644\u0633\u0644\u0641 \u0627\u0644\u0645\u0634\u062a\u0631\u0643." } }],
-  pr:[{ q:"Evolution is best defined as:", o:["a ladder to perfection", "an individual adapting", "change in populations over generations", "random noise"], a:2, x:"Evolution is a change in populations across generations." },
-    { q:"Which mechanism introduces new variation?", o:["selection", "gene flow", "mutation", "drift"], a:2, x:"Mutation creates new alleles." },
-    { q:"Genetic drift is strongest in:", o:["no populations", "identical populations", "large populations", "small populations"], a:3, x:"Chance effects dominate in small populations." }]
+  pr:[{ q:"Evolution is best defined as:", o:["change in populations over generations", "a ladder to perfection", "an individual adapting", "random noise"], a: 0, x:"Evolution is a change in populations across generations." },
+    { q:"Which mechanism introduces new variation?", o:["selection", "mutation", "gene flow", "drift"], a: 1, x:"Mutation creates new alleles." },
+    { q:"Genetic drift is strongest in:", o:["no populations", "identical populations", "small populations", "large populations"], a: 2, x:"Chance effects dominate in small populations." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -233,8 +233,8 @@ PX.lectures['b40'] = {
     { t:"Symbiosis", ar:"\u062a\u0639\u0627\u064a\u0634", en:"A close and long-term interaction between species." }],
   eqs:[{ f:"energy flows one way and is lost as heat", note:{ ar:"\u0627\u0644\u0637\u0627\u0642\u0629 \u0628\u062a\u062a\u062f\u0641\u0642 \u0648\u0644\u0627 \u062a\u062f\u0648\u0631." } },
     { f:"matter cycles (carbon, nitrogen, water)", note:{ ar:"\u0627\u0644\u0645\u0627\u062f\u0629 \u0628\u062a\u062f\u0648\u0631 \u0648\u0628\u062a\u062a\u0633\u062a\u062e\u062f\u0645 \u062a\u0627\u0646\u064a." } }],
-  pr:[{ q:"Energy in an ecosystem:", o:["flows one way and is lost as heat", "is stored forever", "cycles back to the sun", "is never lost"], a:0, x:"Energy flows and is lost at each level." },
-    { q:"Carrying capacity is limited by:", o:["the number of species only", "resources such as food and space", "temperature only", "rainfall only"], a:1, x:"Resources set the limit." },
+  pr:[{ q:"Energy in an ecosystem:", o:["is stored forever", "cycles back to the sun", "is never lost", "flows one way and is lost as heat"], a: 3, x:"Energy flows and is lost at each level." },
+    { q:"Carrying capacity is limited by:", o:["resources such as food and space", "the number of species only", "temperature only", "rainfall only"], a: 0, x:"Resources set the limit." },
     { q:"Matter such as carbon:", o:["flows one way like energy", "cycles through the ecosystem", "is created by consumers", "disappears"], a:1, x:"Matter cycles." }]
 };
 
@@ -257,8 +257,8 @@ PX.lectures['ch01'] = {
     { t:"Strong nuclear force", ar:"\u0627\u0644\u0642\u0648\u0629 \u0627\u0644\u0646\u0648\u0648\u064a\u0629 \u0627\u0644\u0634\u062f\u064a\u062f\u0629", en:"A short-range attractive force between nucleons." }],
   eqs:[{ f:"A = Z + N", note:{ ar:"\u0627\u0644\u0639\u062f\u062f \u0627\u0644\u0643\u062a\u0644\u064a = \u0627\u0644\u0628\u0631\u0648\u062a\u0648\u0646\u0627\u062a + \u0627\u0644\u0646\u064a\u0648\u062a\u0631\u0648\u0646\u0627\u062a." } },
     { f:"12C: Z = 6, A = 12, N = 6", note:{ ar:"\u0645\u062b\u0627\u0644 \u0639\u0644\u0649 \u0642\u0631\u0627\u0621\u0629 \u0631\u0645\u0632 \u0627\u0644\u0646\u0638\u064a\u0631." } }],
-  pr:[{ q:"An atom has 17 protons and 18 neutrons. What is its mass number?", o:["36", "17", "18", "35"], a:3, x:"A = Z + N = 17 + 18 = 35." },
-    { q:"Two atoms have 6 protons with 6 neutrons, and 6 protons with 8 neutrons. They are:", o:["isotopes of the same element", "different elements", "molecules", "ions"], a:0, x:"Same proton number and different neutron numbers, so they are isotopes." },
+  pr:[{ q:"An atom has 17 protons and 18 neutrons. What is its mass number?", o:["36", "17", "35", "18"], a: 2, x:"A = Z + N = 17 + 18 = 35." },
+    { q:"Two atoms have 6 protons with 6 neutrons, and 6 protons with 8 neutrons. They are:", o:["different elements", "molecules", "ions", "isotopes of the same element"], a: 3, x:"Same proton number and different neutron numbers, so they are isotopes." },
     { q:"Which particle carries no charge?", o:["Neutron", "Electron", "Proton", "Ion"], a:0, x:"The neutron is neutral; the proton is positive and the electron negative." }]
 };
 
@@ -305,7 +305,7 @@ PX.lectures['ch03'] = {
     { t:"Atomic theory", ar:"\u0627\u0644\u0646\u0638\u0631\u064a\u0629 \u0627\u0644\u0630\u0631\u064a\u0629", en:"Matter is made of atoms that combine in fixed ratios." }],
   eqs:[{ f:"mass(reactants) = mass(products)", note:{ ar:"\u062d\u0641\u0638 \u0627\u0644\u0643\u062a\u0644\u0629 \u0641\u064a \u0645\u0639\u0627\u062f\u0644\u0629 \u0645\u0648\u0632\u0648\u0646\u0629." } },
     { f:"C + O2 -> CO2 : 12 g + 32 g = 44 g", note:{ ar:"\u0645\u062b\u0627\u0644 \u0628\u0627\u0644\u0623\u0631\u0642\u0627\u0645 \u0639\u0644\u0649 \u062d\u0641\u0638 \u0627\u0644\u0643\u062a\u0644\u0629." } }],
-  pr:[{ q:"12 g of carbon reacts completely with 32 g of oxygen. What mass of carbon dioxide forms?", o:["32 g", "20 g", "44 g", "12 g"], a:2, x:"Mass is conserved: 12 + 32 = 44 g." },
+  pr:[{ q:"12 g of carbon reacts completely with 32 g of oxygen. What mass of carbon dioxide forms?", o:["32 g", "44 g", "20 g", "12 g"], a: 1, x:"Mass is conserved: 12 + 32 = 44 g." },
     { q:"Water contains hydrogen and oxygen in a 1:8 mass ratio. What mass of oxygen is in 27 g of water?", o:["8 g", "18 g", "24 g", "3 g"], a:2, x:"Oxygen is 8 parts of 9, so 27 x 8/9 = 24 g." },
     { q:"Which law is shown by 2 g of hydrogen reacting with 16 g of oxygen to give exactly 18 g of water?", o:["multiple proportions", "ideal gas law", "definite proportions", "conservation of mass"], a:3, x:"The product mass equals the total reactant mass, which is conservation of mass." }]
 };
@@ -329,9 +329,9 @@ PX.lectures['ch04'] = {
     { t:"Ionisation energy", ar:"\u0637\u0627\u0642\u0629 \u0627\u0644\u062a\u0623\u064a\u0646", en:"The energy needed to remove one electron from an atom." }],
   eqs:[{ f:"Group 1: ns1   Group 17: ns2 np5", note:{ ar:"\u0627\u0644\u062a\u0648\u0632\u064a\u0639 \u0627\u0644\u062e\u0627\u0631\u062c\u064a \u0628\u064a\u062d\u062f\u062f \u0633\u0644\u0648\u0643 \u0627\u0644\u0645\u062c\u0645\u0648\u0639\u0629." } },
     { f:"Across a period: Z rises, radius falls", note:{ ar:"\u0627\u0644\u0634\u062d\u0646\u0629 \u0627\u0644\u0646\u0648\u0648\u064a\u0629 \u0628\u062a\u0632\u064a\u062f \u0648\u0627\u0644\u0645\u0633\u062a\u0648\u0649 \u062b\u0627\u0628\u062a \u0641\u0627\u0644\u062c\u0630\u0628 \u0628\u064a\u0642\u0648\u0649." } }],
-  pr:[{ q:"Elements in the same group have the same:", o:["number of neutrons", "mass number", "number of outer electrons", "atomic radius"], a:2, x:"The outer electron count repeats down a group, which is why the chemistry repeats." },
-    { q:"Which element is a non-metal?", o:["Calcium", "Sodium", "Sulfur", "Iron"], a:2, x:"Sulfur sits on the right of the table with the non-metals." },
-    { q:"Going down group 1 the elements become:", o:["more reactive", "less reactive", "non-metals", "unchanged"], a:0, x:"The outer electron is lost more easily as the atom grows, so reactivity increases." }]
+  pr:[{ q:"Elements in the same group have the same:", o:["number of outer electrons", "number of neutrons", "mass number", "atomic radius"], a: 0, x:"The outer electron count repeats down a group, which is why the chemistry repeats." },
+    { q:"Which element is a non-metal?", o:["Calcium", "Sulfur", "Sodium", "Iron"], a: 1, x:"Sulfur sits on the right of the table with the non-metals." },
+    { q:"Going down group 1 the elements become:", o:["less reactive", "non-metals", "more reactive", "unchanged"], a: 2, x:"The outer electron is lost more easily as the atom grows, so reactivity increases." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -353,9 +353,9 @@ PX.lectures['ch05'] = {
     { t:"Aufbau principle", ar:"\u0645\u0628\u062f\u0623 \u0627\u0644\u0628\u0646\u0627\u0621", en:"Electrons fill the lowest available energy level first." }],
   eqs:[{ f:"1s 2s 2p 3s 3p 4s 3d", note:{ ar:"\u062a\u0631\u062a\u064a\u0628 \u0627\u0644\u0627\u0645\u062a\u0644\u0627\u0621 \u062d\u0633\u0628 \u0627\u0644\u0637\u0627\u0642\u0629." } },
     { f:"E = h x f", note:{ ar:"\u0637\u0627\u0642\u0629 \u0627\u0644\u0641\u0648\u062a\u0648\u0646 \u0628\u062a\u0633\u0627\u0648\u064a \u0641\u0631\u0642 \u0627\u0644\u0637\u0627\u0642\u0629 \u0628\u064a\u0646 \u0627\u0644\u0645\u0633\u062a\u0648\u064a\u064a\u0646." } }],
-  pr:[{ q:"How many electrons can one orbital hold?", o:["2", "8", "6", "1"], a:0, x:"An orbital holds at most two electrons with opposite spins." },
+  pr:[{ q:"How many electrons can one orbital hold?", o:["8", "6", "1", "2"], a: 3, x:"An orbital holds at most two electrons with opposite spins." },
     { q:"An emission spectrum shows:", o:["only certain wavelengths", "only red light", "all wavelengths", "no pattern"], a:0, x:"Only certain wavelengths appear, evidence that energy levels are quantised." },
-    { q:"Which subshell fills after 3p?", o:["4s", "4p", "3d", "3s"], a:0, x:"4s lies lower in energy than 3d, so it fills first." }]
+    { q:"Which subshell fills after 3p?", o:["4p", "4s", "3d", "3s"], a: 1, x:"4s lies lower in energy than 3d, so it fills first." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -378,8 +378,8 @@ PX.lectures['ch06'] = {
   eqs:[{ f:"n = m / M", note:{ ar:"\u0627\u0644\u0645\u0648\u0644\u0627\u062a = \u0627\u0644\u0643\u062a\u0644\u0629 \u00f7 \u0627\u0644\u0643\u062a\u0644\u0629 \u0627\u0644\u0645\u0648\u0644\u064a\u0629." } },
     { f:"% yield = (actual / theoretical) x 100", note:{ ar:"\u0645\u0642\u0627\u0631\u0646\u0629 \u0627\u0644\u0646\u0627\u062a\u062c \u0627\u0644\u062d\u0642\u064a\u0642\u064a \u0628\u0627\u0644\u0646\u0638\u0631\u064a." } }],
   pr:[{ q:"How many moles are in 36 g of water? (M = 18 g/mol)", o:["0.5", "36", "2", "18"], a:2, x:"n = m/M = 36/18 = 2 mol." },
-    { q:"2 H2 + O2 -> 2 H2O. How many moles of water form from 3 mol of H2?", o:["2", "3", "6", "1.5"], a:1, x:"The ratio is 2:2, so 3 mol H2 gives 3 mol water." },
-    { q:"A reaction should give 10 g but gives 8 g. The percentage yield is:", o:["8%", "80%", "20%", "125%"], a:1, x:"8/10 x 100 = 80%." }]
+    { q:"2 H2 + O2 -> 2 H2O. How many moles of water form from 3 mol of H2?", o:["2", "6", "1.5", "3"], a: 3, x:"The ratio is 2:2, so 3 mol H2 gives 3 mol water." },
+    { q:"A reaction should give 10 g but gives 8 g. The percentage yield is:", o:["80%", "8%", "20%", "125%"], a: 0, x:"8/10 x 100 = 80%." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -401,9 +401,9 @@ PX.lectures['ch07'] = {
     { t:"Surfactant", ar:"\u0645\u0627\u062f\u0629 \u062e\u0627\u0641\u0636\u0629 \u0644\u0644\u062a\u0648\u062a\u0631 \u0627\u0644\u0633\u0637\u062d\u064a", en:"A molecule with a water-loving end and a grease-loving end, like soap." }],
   eqs:[{ f:"c = n / V", note:{ ar:"\u0627\u0644\u062a\u0631\u0643\u064a\u0632 = \u0627\u0644\u0645\u0648\u0644\u0627\u062a \u00f7 \u0627\u0644\u062d\u062c\u0645 \u0628\u0627\u0644\u062f\u064a\u0633\u064a\u0645\u062a\u0631 \u0627\u0644\u0645\u0643\u0639\u0628." } },
     { f:"NaCl(s) -> Na+(aq) + Cl-(aq)", note:{ ar:"\u0627\u0644\u0645\u0627\u0621 \u0628\u064a\u0641\u0635\u0644 \u0627\u0644\u0623\u064a\u0648\u0646\u0627\u062a \u0639\u0646 \u0627\u0644\u0634\u0628\u0643\u0629 \u0627\u0644\u0623\u064a\u0648\u0646\u064a\u0629." } }],
-  pr:[{ q:"Which solution conducts electricity?", o:["pure water", "ethanol", "sugar solution", "sodium chloride solution"], a:3, x:"Sodium chloride releases free ions, so the solution conducts." },
-    { q:"What is the concentration when 0.50 mol is dissolved in 2.0 dm3?", o:["0.50 mol/dm3", "4.0 mol/dm3", "1.0 mol/dm3", "0.25 mol/dm3"], a:3, x:"c = n/V = 0.50 / 2.0 = 0.25 mol/dm3." },
-    { q:"Soap removes grease because:", o:["one end attracts water and the other attracts grease", "it freezes the grease", "it dissolves the cloth", "it is acidic"], a:0, x:"The two ends of the molecule bridge water and grease, so the grease is lifted into the water." }]
+  pr:[{ q:"Which solution conducts electricity?", o:["pure water", "sodium chloride solution", "ethanol", "sugar solution"], a: 1, x:"Sodium chloride releases free ions, so the solution conducts." },
+    { q:"What is the concentration when 0.50 mol is dissolved in 2.0 dm3?", o:["0.50 mol/dm3", "4.0 mol/dm3", "0.25 mol/dm3", "1.0 mol/dm3"], a: 2, x:"c = n/V = 0.50 / 2.0 = 0.25 mol/dm3." },
+    { q:"Soap removes grease because:", o:["it freezes the grease", "it dissolves the cloth", "it is acidic", "one end attracts water and the other attracts grease"], a: 3, x:"The two ends of the molecule bridge water and grease, so the grease is lifted into the water." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -425,9 +425,9 @@ PX.lectures['ch08'] = {
     { t:"Strong acid", ar:"\u062d\u0645\u0636 \u0642\u0648\u064a", en:"An acid that ionises completely in water." }],
   eqs:[{ f:"H+ + OH- -> H2O", note:{ ar:"\u0627\u0644\u062a\u0639\u0627\u062f\u0644 \u0627\u0644\u0623\u0633\u0627\u0633\u064a \u0628\u064a\u0646 \u0623\u064a\u0648\u0646 \u0627\u0644\u0647\u064a\u062f\u0631\u0648\u062c\u064a\u0646 \u0648\u0627\u0644\u0647\u064a\u062f\u0631\u0648\u0643\u0633\u064a\u062f." } },
     { f:"pH = -log[H+]", note:{ ar:"\u0645\u0642\u064a\u0627\u0633 \u0644\u0648\u063a\u0627\u0631\u064a\u062a\u0645\u064a \u0644\u062a\u0631\u0643\u064a\u0632 \u0623\u064a\u0648\u0646 \u0627\u0644\u0647\u064a\u062f\u0631\u0648\u062c\u064a\u0646." } }],
-  pr:[{ q:"Which pair gives a neutralisation reaction?", o:["NaCl and water", "NaOH and water", "HCl and NaOH", "HCl and NaCl"], a:2, x:"An acid with a base neutralises to a salt and water." },
-    { q:"A solution with pH 3 compared with pH 5 has:", o:["the same concentration", "twice the concentration", "100 times the hydrogen ion concentration", "one third"], a:2, x:"Two pH units is 10^2 = 100 times." },
-    { q:"Which is a strong acid?", o:["hydrochloric acid", "acetic acid", "carbonic acid", "water"], a:0, x:"Hydrochloric acid ionises completely in water." }]
+  pr:[{ q:"Which pair gives a neutralisation reaction?", o:["HCl and NaOH", "NaCl and water", "NaOH and water", "HCl and NaCl"], a: 0, x:"An acid with a base neutralises to a salt and water." },
+    { q:"A solution with pH 3 compared with pH 5 has:", o:["the same concentration", "100 times the hydrogen ion concentration", "twice the concentration", "one third"], a: 1, x:"Two pH units is 10^2 = 100 times." },
+    { q:"Which is a strong acid?", o:["acetic acid", "carbonic acid", "hydrochloric acid", "water"], a: 2, x:"Hydrochloric acid ionises completely in water." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -449,9 +449,9 @@ PX.lectures['ch09'] = {
     { t:"Net ionic equation", ar:"\u0627\u0644\u0645\u0639\u0627\u062f\u0644\u0629 \u0627\u0644\u0623\u064a\u0648\u0646\u064a\u0629 \u0627\u0644\u0635\u0627\u0641\u064a\u0629", en:"An equation showing only the ions that actually react." }],
   eqs:[{ f:"Ag+(aq) + Cl-(aq) -> AgCl(s)", note:{ ar:"\u0645\u062b\u0627\u0644 \u0639\u0644\u0649 \u0645\u0639\u0627\u062f\u0644\u0629 \u0623\u064a\u0648\u0646\u064a\u0629 \u0635\u0627\u0641\u064a\u0629 \u0644\u0644\u062a\u0631\u0633\u064a\u0628." } },
     { f:"Na+(aq) + NO3-(aq) -> no reaction", note:{ ar:"\u0623\u064a\u0648\u0646\u0627\u062a \u0645\u062a\u0641\u0631\u062c\u0629 \u0644\u0623\u0646 \u0643\u0644 \u0646\u062a\u0631\u0627\u062a \u0627\u0644\u0635\u0648\u062f\u064a\u0648\u0645 \u0628\u062a\u0630\u0648\u0628." } }],
-  pr:[{ q:"Which mixture forms a precipitate?", o:["sodium chloride and water", "silver nitrate and sodium chloride", "sodium nitrate and potassium chloride", "potassium nitrate and water"], a:1, x:"Silver ions and chloride ions form insoluble silver chloride." },
-    { q:"Which ion is a spectator in AgNO3 + NaCl?", o:["Ag+", "Cl-", "Na+", "none"], a:2, x:"Sodium stays dissolved on both sides, so it is a spectator." },
-    { q:"Most carbonates are insoluble except those of:", o:["sodium, potassium and ammonium", "calcium and magnesium", "iron and copper", "silver and lead"], a:0, x:"The alkali metal and ammonium carbonates are soluble." }]
+  pr:[{ q:"Which mixture forms a precipitate?", o:["sodium chloride and water", "sodium nitrate and potassium chloride", "potassium nitrate and water", "silver nitrate and sodium chloride"], a: 3, x:"Silver ions and chloride ions form insoluble silver chloride." },
+    { q:"Which ion is a spectator in AgNO3 + NaCl?", o:["Na+", "Ag+", "Cl-", "none"], a: 0, x:"Sodium stays dissolved on both sides, so it is a spectator." },
+    { q:"Most carbonates are insoluble except those of:", o:["calcium and magnesium", "sodium, potassium and ammonium", "iron and copper", "silver and lead"], a: 1, x:"The alkali metal and ammonium carbonates are soluble." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -473,9 +473,9 @@ PX.lectures['ch10'] = {
     { t:"Half-equation", ar:"\u0645\u0639\u0627\u062f\u0644\u0629 \u0646\u0635\u0641\u064a\u0629", en:"An equation showing only the oxidation or only the reduction." }],
   eqs:[{ f:"Zn -> Zn2+ + 2e-   (oxidation)", note:{ ar:"\u0627\u0644\u0632\u0646\u0643 \u0628\u064a\u062f\u064a \u0625\u0644\u0643\u062a\u0631\u0648\u0646\u0627\u062a \u0641\u064a\u062a\u0623\u0643\u0633\u062f." } },
     { f:"Cu2+ + 2e- -> Cu   (reduction)", note:{ ar:"\u0627\u0644\u0646\u062d\u0627\u0633 \u0628\u064a\u0643\u0633\u0628 \u0627\u0644\u0625\u0644\u0643\u062a\u0631\u0648\u0646\u0627\u062a \u0641\u064a\u062a\u062e\u062a\u0632\u0644." } }],
-  pr:[{ q:"Oxidation is:", o:["gain of electrons", "loss of protons", "gain of neutrons", "loss of electrons"], a:3, x:"Oxidation is loss of electrons; reduction is gain." },
-    { q:"In Zn + Cu2+ -> Zn2+ + Cu, the oxidising agent is:", o:["Cu", "Zn", "Cu2+", "Zn2+"], a:2, x:"Cu2+ takes electrons and is reduced, so it is the oxidising agent." },
-    { q:"The oxidation number of sulfur in SO4 2- is:", o:["+4", "-2", "+2", "+6"], a:3, x:"Oxygen contributes -8, and the total is -2, so sulfur is +6." }]
+  pr:[{ q:"Oxidation is:", o:["gain of electrons", "loss of protons", "loss of electrons", "gain of neutrons"], a: 2, x:"Oxidation is loss of electrons; reduction is gain." },
+    { q:"In Zn + Cu2+ -> Zn2+ + Cu, the oxidising agent is:", o:["Cu", "Zn", "Zn2+", "Cu2+"], a: 3, x:"Cu2+ takes electrons and is reduced, so it is the oxidising agent." },
+    { q:"The oxidation number of sulfur in SO4 2- is:", o:["+6", "+4", "-2", "+2"], a: 0, x:"Oxygen contributes -8, and the total is -2, so sulfur is +6." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -497,7 +497,7 @@ PX.lectures['ch11'] = {
     { t:"Roman numeral", ar:"\u0631\u0642\u0645 \u0631\u0648\u0645\u0627\u0646\u064a", en:"A notation showing the charge of a metal that can take several charges." }],
   eqs:[{ f:"Ca2+ + 2 Cl- -> CaCl2", note:{ ar:"\u0627\u0644\u0634\u062d\u0646\u0627\u062a \u0628\u062a\u062a\u0644\u0627\u0634\u0649 \u0641\u064a \u0627\u0644\u0635\u064a\u063a\u0629." } },
     { f:"iron(III) oxide = Fe2O3", note:{ ar:"\u0627\u0644\u0631\u0642\u0645 \u0627\u0644\u0631\u0648\u0645\u0627\u0646\u064a \u0628\u064a\u062d\u062f\u062f \u0634\u062d\u0646\u0629 \u0627\u0644\u062d\u062f\u064a\u062f." } }],
-  pr:[{ q:"The formula of aluminium oxide (Al3+, O2-) is:", o:["Al2O3", "AlO", "Al3O2", "Al2O"], a:0, x:"Charges cancel in the ratio 2:3, so Al2O3." },
-    { q:"The name of N2O4 is:", o:["nitrate", "nitrogen dioxide", "nitrogen oxide", "dinitrogen tetroxide"], a:3, x:"Two nitrogens and four oxygens give dinitrogen tetroxide." },
-    { q:"Iron(II) chloride contains:", o:["Fe2+ and Cl2-", "Fe2+ and Cl-", "Fe3+ and Cl-", "Fe3+ and O2-"], a:1, x:"The Roman numeral II means the iron is Fe2+." }]
+  pr:[{ q:"The formula of aluminium oxide (Al3+, O2-) is:", o:["AlO", "Al2O3", "Al3O2", "Al2O"], a: 1, x:"Charges cancel in the ratio 2:3, so Al2O3." },
+    { q:"The name of N2O4 is:", o:["nitrate", "nitrogen dioxide", "dinitrogen tetroxide", "nitrogen oxide"], a: 2, x:"Two nitrogens and four oxygens give dinitrogen tetroxide." },
+    { q:"Iron(II) chloride contains:", o:["Fe2+ and Cl2-", "Fe3+ and Cl-", "Fe3+ and O2-", "Fe2+ and Cl-"], a: 3, x:"The Roman numeral II means the iron is Fe2+." }]
 };

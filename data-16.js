@@ -18,8 +18,8 @@ PX.lectures['o03'] = {
   eqs:[{ f:"\u03b6(s) = \u03a3 n^(\u2212s) = \u03a0 (1 \u2212 p^(\u2212s))^(\u22121)", note:{ ar:"\u062f\u0627\u0644\u0629 \u0632\u064a\u062a\u0627 \u0645\u062c\u0645\u0648\u0639 \u0639\u0644\u0649 \u0627\u0644\u0623\u0639\u062f\u0627\u062f \u0648\u062c\u062f\u0627\u0621 \u0639\u0644\u0649 \u0627\u0644\u0623\u0639\u062f\u0627\u062f \u0627\u0644\u0623\u0648\u0644\u064a\u0629." } },
     { f:"RH: all non-trivial zeros have Re(s) = 1/2", note:{ ar:"\u0641\u0631\u0636\u064a\u0629 \u0631\u064a\u0645\u0627\u0646: \u0643\u0644 \u0627\u0644\u0623\u0635\u0641\u0627\u0631 \u063a\u064a\u0631 \u0627\u0644\u062a\u0627\u0641\u0647\u0629 \u062c\u0632\u0621\u0647\u0627 \u0627\u0644\u062d\u0642\u064a\u0642\u064a \u0646\u0635." } }],
   pr:[{ q:"The Riemann hypothesis concerns:", o:["the zeros of the zeta function", "the size of primes", "the number of primes below ten", "the speed of computers"], a:0, x:"Zeros with real part one half." },
-    { q:"If the hypothesis is true, the primes are distributed:", o:["as evenly as possible", "randomly", "in arithmetic progression", "only in pairs"], a:0, x:"The error term is minimal." },
-    { q:"Numerical checks of many zeros:", o:["support but do not prove the hypothesis", "prove it", "disprove it", "are irrelevant"], a:0, x:"Checking is not proving." }]
+    { q:"If the hypothesis is true, the primes are distributed:", o:["randomly", "as evenly as possible", "in arithmetic progression", "only in pairs"], a: 1, x:"The error term is minimal." },
+    { q:"Numerical checks of many zeros:", o:["prove it", "disprove it", "support but do not prove the hypothesis", "are irrelevant"], a: 2, x:"Checking is not proving." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -41,9 +41,9 @@ PX.lectures['p01'] = {
     { t:"Scientific method", ar:"\u0627\u0644\u0645\u0646\u0647\u062c \u0627\u0644\u0639\u0644\u0645\u064a", en:"The practices scientists use to test and revise claims." }],
   eqs:[{ f:"evidence -> probability, not certainty", note:{ ar:"\u0627\u0644\u0623\u062f\u0644\u0629 \u0628\u062a\u062f\u064a \u0627\u062d\u062a\u0645\u0627\u0644 \u0645\u0634 \u064a\u0642\u064a\u0646." } },
     { f:"model + prediction + test -> support", note:{ ar:"\u0627\u0644\u0646\u0645\u0648\u0630\u062c \u0648\u0627\u0644\u062a\u0648\u0642\u0639 \u0648\u0627\u0644\u0627\u062e\u062a\u0628\u0627\u0631 \u0628\u064a\u062f\u0639\u0645\u0648\u0627 \u0627\u0644\u0646\u0638\u0631\u064a\u0629." } }],
-  pr:[{ q:"Achinstein argues that scientists usually work with:", o:["no evidence", "strong evidence short of proof", "pure guesses", "mathematical proof"], a:1, x:"Proof is rare; evidence is normal." },
+  pr:[{ q:"Achinstein argues that scientists usually work with:", o:["no evidence", "pure guesses", "mathematical proof", "strong evidence short of proof"], a: 3, x:"Proof is rare; evidence is normal." },
     { q:"Maxwell method relied on:", o:["models, analogies and tested predictions", "authority", "pure mathematics only", "one decisive experiment"], a:0, x:"He reasoned with models and tests." },
-    { q:"The reasonable middle is to:", o:["judge how much support a claim has", "demand proof for everything", "accept everything", "ignore evidence"], a:0, x:"Weighing support is the practical standard." }]
+    { q:"The reasonable middle is to:", o:["demand proof for everything", "judge how much support a claim has", "accept everything", "ignore evidence"], a: 1, x:"Weighing support is the practical standard." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -65,9 +65,9 @@ PX.lectures['p02'] = {
     { t:"Representation", ar:"\u0627\u0644\u062a\u0645\u062b\u064a\u0644", en:"A purposeful relation in which a model stands in for a target system for a user." }],
   eqs:[{ f:"theory = family of models", note:{ ar:"\u0627\u0644\u0646\u0638\u0631\u064a\u0629 = \u0639\u0627\u0626\u0644\u0629 \u0646\u0645\u0627\u0630\u062c\u060c \u0645\u0634 \u0645\u062c\u0645\u0648\u0639\u0629 \u062c\u0645\u0644." } },
     { f:"accept a theory -> believe it is empirically adequate", note:{ ar:"\u0627\u0644\u0642\u0628\u0648\u0644 \u0645\u0639\u0646\u0627\u0647 \u062a\u0635\u062f\u064a\u0642 \u0627\u0644\u0643\u0641\u0627\u064a\u0629 \u0627\u0644\u062a\u062c\u0631\u064a\u0628\u064a\u0629\u060c \u0645\u0634 \u062a\u0635\u062f\u064a\u0642 \u0643\u0644 \u0645\u0627 \u062a\u0642\u0648\u0644\u0647 \u0639\u0646 \u063a\u064a\u0631 \u0627\u0644\u0645\u0631\u0626\u064a." } }],
-  pr:[{ q:"In the semantic view, a theory is:", o:["a single experiment", "a laboratory method", "a list of true sentences", "a family of models"], a:3, x:"The semantic view treats theories as families of structures." },
-    { q:"Constructive empiricism says science aims at:", o:["mathematical beauty", "truth about unobservables", "empirical adequacy", "predicting only the future"], a:2, x:"Aim is adequacy to observable phenomena." },
-    { q:"A theory that is empirically adequate could still be:", o:["untestable in principle", "free of models", "unusable for prediction", "false about unobservable entities"], a:3, x:"Adequacy leaves the unobservable side open." },
+  pr:[{ q:"In the semantic view, a theory is:", o:["a single experiment", "a laboratory method", "a family of models", "a list of true sentences"], a: 2, x:"The semantic view treats theories as families of structures." },
+    { q:"Constructive empiricism says science aims at:", o:["mathematical beauty", "truth about unobservables", "predicting only the future", "empirical adequacy"], a: 3, x:"Aim is adequacy to observable phenomena." },
+    { q:"A theory that is empirically adequate could still be:", o:["false about unobservable entities", "untestable in principle", "free of models", "unusable for prediction"], a: 0, x:"Adequacy leaves the unobservable side open." },
     { q:"Representation, for van Fraassen, is:", o:["a proof", "a purposeful relation involving a user", "a perfect copy", "a measurement"], a:1, x:"Models stand in for systems for a purpose." }]
 };
 
@@ -90,9 +90,9 @@ PX.lectures['p03'] = {
     { t:"Pluralism", ar:"\u062a\u0639\u062f\u062f\u064a\u0629", en:"Allowing several approaches to coexist rather than forcing one." }],
   eqs:[{ f:"objectivity = achieved across perspectives", note:{ ar:"\u0627\u0644\u0645\u0648\u0636\u0648\u0639\u064a\u0629 \u0628\u062a\u062a\u062d\u0642\u0642 \u0639\u0628\u0631 \u0627\u0644\u0645\u0646\u0638\u0648\u0631\u0627\u062a\u060c \u0645\u0634 \u0645\u0646 \u0646\u0642\u0637\u0629 \u0645\u062d\u0627\u064a\u062f\u0629." } },
     { f:"perspectives comparable -> not relativism", note:{ ar:"\u0627\u0644\u0645\u0646\u0638\u0648\u0631\u0627\u062a \u0642\u0627\u0628\u0644\u0629 \u0644\u0644\u0645\u0642\u0627\u0631\u0646\u0629 \u0648\u0627\u0644\u062a\u0635\u062d\u064a\u062d\u060c \u0641\u0645\u0634 \u0646\u0633\u0628\u064a\u0629." } }],
-  pr:[{ q:"Perspectival realism holds that objectivity comes from:", o:["majority vote", "a single neutral viewpoint", "pure mathematics", "comparison and convergence across perspectives"], a:3, x:"Objectivity is achieved across perspectives." },
-    { q:"For Massimi a perspective is:", o:["a political party", "a situated, disciplined way of modelling", "a laboratory tool only", "a personal opinion"], a:1, x:"Perspectives are structured, not private taste." },
-    { q:"Why is her view still realism?", o:["Because all views are equal", "Because observation is theory-free", "Because theories never change", "Models are constrained by the phenomenon and converge"], a:3, x:"Constraint plus convergence grounds the realism." }]
+  pr:[{ q:"Perspectival realism holds that objectivity comes from:", o:["majority vote", "a single neutral viewpoint", "comparison and convergence across perspectives", "pure mathematics"], a: 2, x:"Objectivity is achieved across perspectives." },
+    { q:"For Massimi a perspective is:", o:["a political party", "a laboratory tool only", "a personal opinion", "a situated, disciplined way of modelling"], a: 3, x:"Perspectives are structured, not private taste." },
+    { q:"Why is her view still realism?", o:["Models are constrained by the phenomenon and converge", "Because all views are equal", "Because observation is theory-free", "Because theories never change"], a: 0, x:"Constraint plus convergence grounds the realism." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -114,9 +114,9 @@ PX.lectures['p04'] = {
     { t:"Plurality", ar:"\u062a\u0639\u062f\u062f\u064a\u0629", en:"Several approaches and questions coexisting in one field." }],
   eqs:[{ f:"objectivity = community conditions, not individual virtue", note:{ ar:"\u0627\u0644\u0645\u0648\u0636\u0648\u0639\u064a\u0629 \u0634\u0631\u0648\u0637 \u0641\u064a \u0627\u0644\u0645\u062c\u062a\u0645\u0639 \u0645\u0634 \u0641\u0636\u064a\u0644\u0629 \u0641\u0631\u062f." } },
     { f:"more criticisms survived -> stronger knowledge", note:{ ar:"\u0643\u0644 \u0645\u0627 \u0627\u0644\u0627\u062f\u0639\u0627\u0621 \u064a\u0639\u062f\u0651\u064a \u0646\u0642\u062f \u0623\u0643\u062a\u0631\u060c \u0627\u0644\u0645\u0639\u0631\u0641\u0629 \u062a\u0628\u0642\u0649 \u0623\u0642\u0648\u0649." } }],
-  pr:[{ q:"For Longino, objectivity is:", o:["a property of a critical community", "the same as certainty", "a property of one careful mind", "guaranteed by instruments"], a:0, x:"Objectivity is social in her account." },
-    { q:"Which is one of her required conditions?", o:["Uptake of criticism", "No public venues", "Silence of critics", "One shared authority"], a:0, x:"Criticism must be taken up, not ignored." },
-    { q:"Plurality of perspectives matters because it:", o:["makes results easier to publish", "guarantees truth", "widens the criticism a claim must survive", "removes the need for evidence"], a:2, x:"More perspectives means more criticism survived." }]
+  pr:[{ q:"For Longino, objectivity is:", o:["the same as certainty", "a property of a critical community", "a property of one careful mind", "guaranteed by instruments"], a: 1, x:"Objectivity is social in her account." },
+    { q:"Which is one of her required conditions?", o:["No public venues", "Silence of critics", "Uptake of criticism", "One shared authority"], a: 2, x:"Criticism must be taken up, not ignored." },
+    { q:"Plurality of perspectives matters because it:", o:["makes results easier to publish", "guarantees truth", "removes the need for evidence", "widens the criticism a claim must survive"], a: 3, x:"More perspectives means more criticism survived." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -139,8 +139,8 @@ PX.lectures['p05'] = {
   eqs:[{ f:"success + false past theories -> doubt about truth", note:{ ar:"\u0646\u062c\u0627\u062d \u0627\u0644\u0646\u0638\u0631\u064a\u0627\u062a \u0627\u0644\u0642\u062f\u064a\u0645\u0629 \u0645\u0627 \u0645\u0646\u0639\u0634 \u0625\u0646\u0647\u0627 \u062a\u0628\u0627\u0646 \u063a\u0644\u0637 \u0628\u0639\u062f\u064a\u0646." } },
     { f:"keep the structure, drop the nature", note:{ ar:"\u062e\u062f \u0627\u0644\u0628\u0646\u064a\u0629 \u0648\u0627\u0633\u064a\u0628 \u0627\u0644\u062d\u0643\u0627\u064a\u0629 \u0639\u0646 \u0627\u0644\u0637\u0628\u064a\u0639\u0629." } }],
   pr:[{ q:"Worrall answers the pessimistic argument by saying that what survives theory change is:", o:["structure", "the nature of entities", "the names of scientists", "the experiments"], a:0, x:"Structure carries over." },
-    { q:"In the Fresnel to Maxwell case, what was abandoned?", o:["The ether", "The equations", "The predictions", "The wave idea"], a:0, x:"The ether went, the structure stayed." },
-    { q:"Structural realism is realist about:", o:["relations and mathematical structure", "the ultimate nature of matter", "nothing at all", "only observables"], a:0, x:"Realism is about structure." }]
+    { q:"In the Fresnel to Maxwell case, what was abandoned?", o:["The equations", "The ether", "The predictions", "The wave idea"], a: 1, x:"The ether went, the structure stayed." },
+    { q:"Structural realism is realist about:", o:["the ultimate nature of matter", "nothing at all", "relations and mathematical structure", "only observables"], a: 2, x:"Realism is about structure." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -162,9 +162,9 @@ PX.lectures['p06'] = {
     { t:"Selective realism", ar:"\u0648\u0627\u0642\u0639\u064a\u0629 \u0627\u0646\u062a\u0642\u0627\u0626\u064a\u0629", en:"Keeping the parts of a theory responsible for its success." }],
   eqs:[{ f:"law -> explains + supports counterfactuals", note:{ ar:"\u0627\u0644\u0642\u0627\u0646\u0648\u0646 \u0628\u064a\u0641\u0633\u0651\u0631 \u0648\u0628\u064a\u062f\u0639\u0645 \u00ab\u0644\u0648 \u062d\u0635\u0644 \u0643\u0630\u0627\u00bb." } },
     { f:"success -> keep the working parts only", note:{ ar:"\u0627\u0644\u0646\u062c\u0627\u062d \u0628\u064a\u062e\u0644\u064a\u0643 \u062a\u062d\u062a\u0641\u0638 \u0628\u0627\u0644\u0623\u062c\u0632\u0627\u0621 \u0627\u0644\u0634\u063a\u0627\u0644\u0629 \u0628\u0633." } }],
-  pr:[{ q:"For Psillos, a law of nature is:", o:["more than an accidental regularity", "just a long coincidence", "a matter of taste", "unobservable by definition"], a:0, x:"Laws explain and support counterfactuals." },
+  pr:[{ q:"For Psillos, a law of nature is:", o:["just a long coincidence", "a matter of taste", "unobservable by definition", "more than an accidental regularity"], a: 3, x:"Laws explain and support counterfactuals." },
     { q:"The selective strategy keeps:", o:["the parts doing the explanatory work", "every sentence of the theory", "only the equations", "only the predictions"], a:0, x:"Selective realism keeps what works." },
-    { q:"The move from natures to laws replaced:", o:["inner natures with general statements", "experiments with theories", "maths with logic", "observation with theory"], a:0, x:"Modern science states laws instead of natures." }]
+    { q:"The move from natures to laws replaced:", o:["experiments with theories", "inner natures with general statements", "maths with logic", "observation with theory"], a: 1, x:"Modern science states laws instead of natures." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -186,8 +186,8 @@ PX.lectures['p07'] = {
     { t:"Underdetermination", ar:"\u0646\u0642\u0635 \u0627\u0644\u062a\u062d\u062f\u064a\u062f", en:"More than one theory or ontology fits the same evidence." }],
   eqs:[{ f:"know relations + detection properties, not inner nature", note:{ ar:"\u0628\u0646\u0639\u0631\u0641 \u0627\u0644\u0639\u0644\u0627\u0642\u0627\u062a \u0648\u062e\u0648\u0627\u0635 \u0627\u0644\u0643\u0634\u0641\u060c \u0645\u0634 \u0627\u0644\u0637\u0628\u064a\u0639\u0629 \u0627\u0644\u062f\u0627\u062e\u0644\u064a\u0629." } },
     { f:"same physics, more than one ontology", note:{ ar:"\u0646\u0641\u0633 \u0627\u0644\u0641\u064a\u0632\u064a\u0627\u0621 \u062a\u0642\u062f\u0631 \u062a\u0634\u064a\u0644 \u0623\u0643\u062a\u0631 \u0645\u0646 \u0623\u0646\u0637\u0648\u0644\u0648\u062c\u064a\u0627." } }],
-  pr:[{ q:"Chakravartty argues that about unobservable entities we know:", o:["their relations and detection properties", "their complete inner nature", "nothing at all", "only their names"], a:0, x:"Relations plus detection properties." },
-    { q:"Semirealism combines realism about structure with realism about:", o:["the properties responsible for detection", "mathematics only", "observable colours", "theories as a whole"], a:0, x:"Detection properties are the second half." },
+  pr:[{ q:"Chakravartty argues that about unobservable entities we know:", o:["their complete inner nature", "nothing at all", "their relations and detection properties", "only their names"], a: 2, x:"Relations plus detection properties." },
+    { q:"Semirealism combines realism about structure with realism about:", o:["mathematics only", "observable colours", "theories as a whole", "the properties responsible for detection"], a: 3, x:"Detection properties are the second half." },
     { q:"His view of scientific ontology is that physics:", o:["underdetermines which ontology to adopt", "fixes one ontology exactly", "is irrelevant to metaphysics", "proves there is no ontology"], a:0, x:"Physics constrains but does not force the choice." }]
 };
 
@@ -210,9 +210,9 @@ PX.lectures['p08'] = {
     { t:"Continuity of inquiry", ar:"\u0627\u062a\u0635\u0627\u0644 \u0627\u0644\u0628\u062d\u062b", en:"Everyday experience and science as one continuous activity." }],
   eqs:[{ f:"science good != scientism", note:{ ar:"\u0627\u062d\u062a\u0631\u0627\u0645 \u0627\u0644\u0639\u0644\u0645 \u0645\u0634 \u0639\u0644\u0645\u0648\u064a\u0629." } },
     { f:"one method for everything -> distortion", note:{ ar:"\u0637\u0631\u064a\u0642\u0629 \u0648\u0627\u062d\u062f\u0629 \u0644\u0643\u0644 \u0633\u0624\u0627\u0644 = \u062a\u0634\u0648\u064a\u0647 \u0644\u0644\u0633\u0624\u0627\u0644." } }],
-  pr:[{ q:"Scientism, for Haack, is:", o:["an over-extension of science into every question", "the same as science", "respect for evidence", "a lab technique"], a:0, x:"Scientism stretches science past its reach." },
-    { q:"One of her six signs is:", o:["using \"scientific\" as praise instead of description", "doing experiments", "publishing results", "teaching science"], a:0, x:"Honorific use is a sign." },
-    { q:"What she defends instead is:", o:["a broad, fallible, continuous picture of inquiry", "the end of science", "pure intuition", "one unified method"], a:0, x:"Inquiry is broad and fallible." }]
+  pr:[{ q:"Scientism, for Haack, is:", o:["the same as science", "an over-extension of science into every question", "respect for evidence", "a lab technique"], a: 1, x:"Scientism stretches science past its reach." },
+    { q:"One of her six signs is:", o:["doing experiments", "publishing results", "using \"scientific\" as praise instead of description", "teaching science"], a: 2, x:"Honorific use is a sign." },
+    { q:"What she defends instead is:", o:["the end of science", "pure intuition", "one unified method", "a broad, fallible, continuous picture of inquiry"], a: 3, x:"Inquiry is broad and fallible." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -235,8 +235,8 @@ PX.lectures['p09'] = {
   eqs:[{ f:"cause = difference under intervention", note:{ ar:"\u0627\u0644\u0633\u0628\u0628 = \u0641\u0631\u0642 \u0628\u064a\u062d\u0635\u0644 \u0639\u0646\u062f \u0627\u0644\u062a\u062f\u062e\u0644." } },
     { f:"invariance -> explanatory power", note:{ ar:"\u0627\u0644\u062b\u0628\u0627\u062a \u0647\u0648 \u0627\u0644\u0644\u064a \u0628\u064a\u062f\u064a \u0642\u0648\u0629 \u062a\u0641\u0633\u064a\u0631\u064a\u0629." } }],
   pr:[{ q:"For Woodward, a causal claim is a claim about:", o:["what happens under interventions", "what people believe", "the most popular model", "the past only"], a:0, x:"Causation is about interventions." },
-    { q:"What makes a generalisation explanatory is its:", o:["invariance across interventions", "simplicity", "fame", "length"], a:0, x:"Invariance carries the weight." },
-    { q:"The pragmatist part says the right explanation depends on:", o:["the question and purpose at hand", "the author", "the journal", "the length of the paper"], a:0, x:"Purpose fixes the level of explanation." }]
+    { q:"What makes a generalisation explanatory is its:", o:["simplicity", "invariance across interventions", "fame", "length"], a: 1, x:"Invariance carries the weight." },
+    { q:"The pragmatist part says the right explanation depends on:", o:["the author", "the journal", "the question and purpose at hand", "the length of the paper"], a: 2, x:"Purpose fixes the level of explanation." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -258,9 +258,9 @@ PX.lectures['p10'] = {
     { t:"Deflationary", ar:"\u0645\u062e\u0641\u0641", en:"Refusing a metaphysical verdict the science cannot settle." }],
   eqs:[{ f:"same predictions, different metaphysics", note:{ ar:"\u0646\u0641\u0633 \u0627\u0644\u062a\u0648\u0642\u0639\u0627\u062a\u060c \u0645\u064a\u062a\u0627\u0641\u064a\u0632\u064a\u0642\u0627 \u0645\u062e\u062a\u0644\u0641\u0629." } },
     { f:"no physics test -> no forced verdict", note:{ ar:"\u0645\u0641\u064a\u0634 \u0627\u062e\u062a\u0628\u0627\u0631 \u0641\u064a\u0632\u064a\u0627\u0626\u064a -> \u0645\u0641\u064a\u0634 \u062d\u0643\u0645 \u0645\u0644\u0632\u0645." } }],
-  pr:[{ q:"The ontic reading says the quantum state is:", o:["something real in the world", "just our ignorance", "a measurement device", "a classical field"], a:0, x:"Ontic means real." },
+  pr:[{ q:"The ontic reading says the quantum state is:", o:["just our ignorance", "a measurement device", "a classical field", "something real in the world"], a: 3, x:"Ontic means real." },
     { q:"The two readings differ about:", o:["what the formalism means, not what it predicts", "the predictions", "the experiments", "the maths"], a:0, x:"Predictions are the same." },
-    { q:"The deflationary move is to:", o:["ask what work the state does rather than force one verdict", "prove one reading", "ignore physics", "deny quantum mechanics"], a:0, x:"He deflates the question." }]
+    { q:"The deflationary move is to:", o:["prove one reading", "ask what work the state does rather than force one verdict", "ignore physics", "deny quantum mechanics"], a: 1, x:"He deflates the question." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -282,8 +282,8 @@ PX.lectures['p11'] = {
     { t:"Pragmatism about theory", ar:"\u0628\u0631\u0627\u063a\u0645\u0627\u062a\u064a\u0629 \u0627\u0644\u0646\u0638\u0631\u064a\u0629", en:"Treating a theory as a tool for prediction rather than a picture." }],
   eqs:[{ f:"state = relation, not absolute property", note:{ ar:"\u0627\u0644\u062d\u0627\u0644\u0629 \u0639\u0644\u0627\u0642\u0629\u060c \u0645\u0634 \u062e\u0627\u0635\u064a\u0629 \u0645\u0637\u0644\u0642\u0629." } },
     { f:"observer = any physical system", note:{ ar:"\u0627\u0644\u0645\u0631\u0627\u0642\u0628 = \u0623\u064a \u0646\u0638\u0627\u0645 \u0641\u064a\u0632\u064a\u0627\u0626\u064a." } }],
-  pr:[{ q:"In relational quantum mechanics, a quantum state is:", o:["always relative to another system", "absolute and observer-free", "a classical field", "a hidden variable"], a:0, x:"States are relational." },
-    { q:"Who can count as an observer?", o:["Any physical system", "Only a conscious mind", "Only a human", "Only a laboratory"], a:0, x:"Any interacting system." },
+  pr:[{ q:"In relational quantum mechanics, a quantum state is:", o:["absolute and observer-free", "a classical field", "always relative to another system", "a hidden variable"], a: 2, x:"States are relational." },
+    { q:"Who can count as an observer?", o:["Only a conscious mind", "Only a human", "Only a laboratory", "Any physical system"], a: 3, x:"Any interacting system." },
     { q:"The pragmatist reading treats the theory as:", o:["a tool for predicting interaction outcomes", "a final picture of reality", "a philosophy", "a mistake"], a:0, x:"Prediction is the job." }]
 };
 
@@ -306,9 +306,9 @@ PX.lectures['p12'] = {
     { t:"History as evidence", ar:"\u0627\u0644\u062a\u0627\u0631\u064a\u062e \u0643\u062f\u0644\u064a\u0644", en:"Using how a concept was built to understand what it does." }],
   eqs:[{ f:"shared structure -> best candidate for what there is", note:{ ar:"\u0627\u0644\u0628\u0646\u064a\u0629 \u0627\u0644\u0645\u0634\u062a\u0631\u0643\u0629 \u0623\u062d\u0633\u0646 \u0645\u0631\u0634\u062d \u0644\u0644\u0648\u062c\u0648\u062f." } },
     { f:"history of a concept -> what the concept does", note:{ ar:"\u062a\u0627\u0631\u064a\u062e \u0627\u0644\u0645\u0641\u0647\u0648\u0645 \u0628\u064a\u0648\u0636\u0651\u062d \u0648\u0638\u064a\u0641\u062a\u0647." } }],
-  pr:[{ q:"Brading asks whether physics is:", o:["one unified account or a patchwork", "only mathematics", "a single experiment", "finished"], a:0, x:"Unity versus patchwork is her question." },
-    { q:"When one theory replaces another, the best candidate for what the world is like is:", o:["the structure they share", "the older theory", "the newer names", "the experiments alone"], a:0, x:"Shared structure is the candidate." },
-    { q:"She treats the history of physics as:", o:["evidence about what concepts do", "decoration", "irrelevant", "a source of quotes"], a:0, x:"History explains the concept." }]
+  pr:[{ q:"Brading asks whether physics is:", o:["only mathematics", "one unified account or a patchwork", "a single experiment", "finished"], a: 1, x:"Unity versus patchwork is her question." },
+    { q:"When one theory replaces another, the best candidate for what the world is like is:", o:["the older theory", "the newer names", "the structure they share", "the experiments alone"], a: 2, x:"Shared structure is the candidate." },
+    { q:"She treats the history of physics as:", o:["decoration", "irrelevant", "a source of quotes", "evidence about what concepts do"], a: 3, x:"History explains the concept." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -334,9 +334,9 @@ PX.lectures['sh01'] = {
   ],
   eqs:[{ f:'C2H5OH + 3 O2 -> 2 CO2 + 3 H2O', note:{ en:'Complete combustion of ethanol; the water produced also helps cool the paper.', ar:'\u0627\u0644\u0627\u062d\u062a\u0631\u0627\u0642 \u0627\u0644\u0643\u0627\u0645\u0644 \u0644\u0644\u0625\u064a\u062b\u0627\u0646\u0648\u0644\u061b \u0648\u0627\u0644\u0645\u0627\u0621 \u0627\u0644\u0646\u0627\u062a\u062c \u0628\u064a\u0633\u0627\u0639\u062f \u0641\u064a \u062a\u0628\u0631\u064a\u062f \u0627\u0644\u0648\u0631\u0642\u0629.' } }],
   pr:[
-    { q:'What is actually burning during the demonstration?', o:['The paper','The alcohol vapour','The water','The ink'], a:1, x:'The visible flame is alcohol vapour; the paper stays below its ignition temperature.' },
+    { q:'What is actually burning during the demonstration?', o:['The alcohol vapour','The paper','The water','The ink'], a: 0, x:'The visible flame is alcohol vapour; the paper stays below its ignition temperature.' },
     { q:'Why does the water protect the paper?', o:['It dilutes the alcohol','It keeps the paper near 100 \u00b0C','It adds oxygen','It stops the flame colour'], a:1, x:'Evaporating water holds the paper close to its boiling point, below the ignition temperature of cellulose.' },
-    { q:'Which condition is NOT needed for combustion?', o:['Fuel','Oxygen','A temperature above ignition','A catalyst'], a:3, x:'A catalyst speeds a reaction but is not required for burning.' }
+    { q:'Which condition is NOT needed for combustion?', o:['Fuel','Oxygen','A catalyst','A temperature above ignition'], a: 2, x:'A catalyst speeds a reaction but is not required for burning.' }
   ]
 };
 
@@ -363,8 +363,8 @@ PX.lectures['sh02'] = {
   ],
   eqs:[{ f:'2 KClO3(s) -> 2 KCl(s) + 3 O2(g)', note:{ en:'Heating the chlorate releases oxygen; the sugar burns in that oxygen.', ar:'\u062a\u0633\u062e\u064a\u0646 \u0627\u0644\u0643\u0644\u0648\u0631\u0627\u062a \u0628\u064a\u062d\u0631\u0631 \u0623\u0643\u0633\u062c\u064a\u0646\u061b \u0648\u0627\u0644\u0633\u0643\u0631 \u0628\u064a\u062d\u062a\u0631\u0642 \u0641\u064a \u0627\u0644\u0623\u0643\u0633\u062c\u064a\u0646 \u062f\u0647.' } }],
   pr:[
-    { q:'What role does potassium chlorate play?', o:['Fuel','Oxidiser','Catalyst','Solvent'], a:1, x:'It supplies oxygen, so the sugar burns extremely fast.' },
-    { q:'Why does the reaction look almost instant?', o:['The sweet is cold','Fuel and oxidiser are in direct contact','Water is added','The salt is a catalyst'], a:1, x:'Because the oxygen comes from inside the mixture, there is no waiting for air to reach the fuel.' },
+    { q:'What role does potassium chlorate play?', o:['Fuel','Catalyst','Solvent','Oxidiser'], a: 3, x:'It supplies oxygen, so the sugar burns extremely fast.' },
+    { q:'Why does the reaction look almost instant?', o:['Fuel and oxidiser are in direct contact','The sweet is cold','Water is added','The salt is a catalyst'], a: 0, x:'Because the oxygen comes from inside the mixture, there is no waiting for air to reach the fuel.' },
     { q:'Which safety rule follows from this demo?', o:['Store oxidisers next to fuels','Keep oxidisers separate from fuels','Heat chlorate in a paper cup','Use sugar as an extinguisher'], a:1, x:'Oxidisers and fuels are stored apart because their contact can start a violent reaction.' }
   ]
 };
@@ -392,9 +392,9 @@ PX.lectures['sh03'] = {
   ],
   eqs:[{ f:'Zn(s) + 4 OH- -> [Zn(OH)4]2- + 2 e-   (zinc dissolves in hot alkali)', note:{ en:'The dissolved zinc is what later plates onto the coin.', ar:'\u0627\u0644\u0632\u0646\u0643 \u0627\u0644\u0645\u0630\u0627\u0628 \u0647\u0648 \u0627\u0644\u0644\u064a \u0628\u064a\u062a\u0631\u0633\u0651\u0628 \u0628\u0639\u062f\u0647\u0627 \u0639\u0644\u0649 \u0627\u0644\u0639\u0645\u0644\u0629.' } }],
   pr:[
-    { q:'Where does the gold colour come from?', o:['A thin layer of gold','Brass formed at the surface','Paint','Oxidation of copper only'], a:1, x:'Zinc diffuses into copper and forms brass, which looks gold.' },
-    { q:'The first step makes the coin look:', o:['Silver','Black','Green','Gold'], a:0, x:'A thin zinc layer is silver-grey.' },
-    { q:'The demonstration is best described as:', o:['Transmutation of elements','Formation of an alloy','A precipitation only','A combustion'], a:1, x:'No element changes; the surface becomes an alloy of copper and zinc.' }
+    { q:'Where does the gold colour come from?', o:['A thin layer of gold','Paint','Brass formed at the surface','Oxidation of copper only'], a: 2, x:'Zinc diffuses into copper and forms brass, which looks gold.' },
+    { q:'The first step makes the coin look:', o:['Black','Green','Gold','Silver'], a: 3, x:'A thin zinc layer is silver-grey.' },
+    { q:'The demonstration is best described as:', o:['Formation of an alloy','Transmutation of elements','A precipitation only','A combustion'], a: 0, x:'No element changes; the surface becomes an alloy of copper and zinc.' }
   ]
 };
 
@@ -422,8 +422,8 @@ PX.lectures['sh04'] = {
   eqs:[{ f:'2 Ag+ + RCHO + H2O -> 2 Ag(s) + RCOOH + 2 H+', note:{ en:'Silver ions are reduced to metal while the aldehyde is oxidised.', ar:'\u0623\u064a\u0648\u0646\u0627\u062a \u0627\u0644\u0641\u0636\u0629 \u0628\u062a\u062a\u062e\u062a\u0632\u0644 \u0644\u0645\u0639\u062f\u0646 \u0628\u064a\u0646\u0645\u0627 \u0627\u0644\u0623\u0644\u062f\u0647\u064a\u062f \u0628\u064a\u062a\u0623\u0643\u0633\u062f.' } }],
   pr:[
     { q:'What happens to the silver ion in this reaction?', o:['It is oxidised','It is reduced to metal','It evaporates','It becomes an acid'], a:1, x:'Ag+ gains an electron and becomes Ag(0), the mirror.' },
-    { q:'The glass must be very clean because:', o:['Dirt adds silver','Dust gives nucleation points that spoil the film','Glass absorbs water','Ammonia needs dirt'], a:1, x:'Particles cause uneven deposition, so the mirror looks patchy.' },
-    { q:'This reaction is a classic test for:', o:['Ketones','Aldehydes','Alkenes','Alcohols'], a:1, x:'Aldehydes reduce silver ions; ketones do not, which is how the two are told apart.' }
+    { q:'The glass must be very clean because:', o:['Dirt adds silver','Glass absorbs water','Dust gives nucleation points that spoil the film','Ammonia needs dirt'], a: 2, x:'Particles cause uneven deposition, so the mirror looks patchy.' },
+    { q:'This reaction is a classic test for:', o:['Ketones','Alkenes','Alcohols','Aldehydes'], a: 3, x:'Aldehydes reduce silver ions; ketones do not, which is how the two are told apart.' }
   ]
 };
 
@@ -450,8 +450,8 @@ PX.lectures['sh05'] = {
   ],
   eqs:[{ f:'HIn <=> H+ + In-      (colour A)  (colour B)', note:{ en:'Acid shifts the equilibrium left, base shifts it right.', ar:'\u0627\u0644\u062d\u0645\u0636 \u0628\u064a\u0632\u062d \u0627\u0644\u0627\u062a\u0632\u0627\u0646 \u0634\u0645\u0627\u0644\u060c \u0648\u0627\u0644\u0642\u0627\u0639\u062f\u0629 \u0628\u062a\u0632\u062d\u0647 \u064a\u0645\u064a\u0646.' } }],
   pr:[
-    { q:'Adding acid to an indicator solution mostly:', o:['Creates new atoms','Shifts an equilibrium between two coloured forms','Removes water','Raises the pH'], a:1, x:'The same indicator molecules switch form, so the colour changes.' },
-    { q:'pH = 3 is:', o:['Basic','Neutral','Acidic','Impossible'], a:2, x:'Below 7 is acidic; pH 3 means [H+] = 10^-3 mol/L.' },
-    { q:'Why does a buffer matter in blood?', o:['It adds oxygen','It keeps pH nearly constant','It makes blood red','It removes salt'], a:1, x:'Enzymes work in a narrow pH window, so buffers hold it steady.' }
+    { q:'Adding acid to an indicator solution mostly:', o:['Shifts an equilibrium between two coloured forms','Creates new atoms','Removes water','Raises the pH'], a: 0, x:'The same indicator molecules switch form, so the colour changes.' },
+    { q:'pH = 3 is:', o:['Basic','Acidic','Neutral','Impossible'], a: 1, x:'Below 7 is acidic; pH 3 means [H+] = 10^-3 mol/L.' },
+    { q:'Why does a buffer matter in blood?', o:['It adds oxygen','It makes blood red','It keeps pH nearly constant','It removes salt'], a: 2, x:'Enzymes work in a narrow pH window, so buffers hold it steady.' }
   ]
 };

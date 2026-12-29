@@ -18,8 +18,8 @@ PX.lectures['hs21'] = {
   eqs:[{ f:"fossil in a layer is as old as the layer", note:{ ar:"\u0627\u0644\u062d\u0641\u0631\u064a\u0629 \u0641\u064a \u0637\u0628\u0642\u0629 \u0639\u0645\u0631\u0647\u0627 \u0639\u0645\u0631 \u0627\u0644\u0637\u0628\u0642\u0629." } },
     { f:"magnetic stripes symmetric about ridges", note:{ ar:"\u0627\u0644\u062e\u0637\u0648\u0637 \u0627\u0644\u0645\u063a\u0646\u0627\u0637\u064a\u0633\u064a\u0629 \u0645\u062a\u0645\u0627\u062b\u0644\u0629 \u062d\u0648\u0644 \u0627\u0644\u0623\u0639\u0631\u0627\u0641." } }],
   pr:[{ q:"Stratigraphy orders rocks by:", o:["layer position and fossils", "colour", "weight", "temperature"], a:0, x:"Superposition and fossils." },
-    { q:"Wegener\u2019s idea was rejected because:", o:["he offered no mechanism", "there was no evidence", "continents are fixed", "fossils were unknown"], a:0, x:"No mechanism." },
-    { q:"The age of the Earth was settled by:", o:["radiometric dating", "philosophical argument", "biblical chronology", "telescope observations"], a:0, x:"Radiometric dating." }]
+    { q:"Wegener\u2019s idea was rejected because:", o:["there was no evidence", "he offered no mechanism", "continents are fixed", "fossils were unknown"], a: 1, x:"No mechanism." },
+    { q:"The age of the Earth was settled by:", o:["philosophical argument", "biblical chronology", "radiometric dating", "telescope observations"], a: 2, x:"Radiometric dating." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -41,9 +41,9 @@ PX.lectures['hs22'] = {
     { t:"Thermodynamics", ar:"\u0627\u0644\u062f\u064a\u0646\u0627\u0645\u064a\u0643\u0627 \u0627\u0644\u062d\u0631\u0627\u0631\u064a\u0629", en:"The study of heat, work and energy." }],
   eqs:[{ f:"efficiency = work out / heat in", note:{ ar:"\u0627\u0644\u0643\u0641\u0627\u0621\u0629 = \u0627\u0644\u0634\u063a\u0644 \u0627\u0644\u062e\u0627\u0631\u062c \u00f7 \u0627\u0644\u062d\u0631\u0627\u0631\u0629 \u0627\u0644\u062f\u0627\u062e\u0644\u0629." } },
     { f:"cheap power + machine tools + demand \u2192 industrialisation", note:{ ar:"\u0637\u0627\u0642\u0629 \u0631\u062e\u064a\u0635\u0629 + \u0622\u0644\u0627\u062a + \u0637\u0644\u0628 \u27f5 \u062a\u0635\u0646\u064a\u0639." } }],
-  pr:[{ q:"The decisive change of the industrial revolution was:", o:["cheap, portable power independent of a river", "a single invention", "more muscle", "less trade"], a:0, x:"Portable power." },
+  pr:[{ q:"The decisive change of the industrial revolution was:", o:["a single invention", "more muscle", "less trade", "cheap, portable power independent of a river"], a: 3, x:"Portable power." },
     { q:"Explanations resting on one factor usually:", o:["fail, because conditions reinforced each other", "are sufficient", "are preferred", "are proven"], a:0, x:"A cluster of conditions." },
-    { q:"Thermodynamics grew from:", o:["engineering questions about heat and work", "astronomy", "alchemy", "taxation"], a:0, x:"Engineering demand." }]
+    { q:"Thermodynamics grew from:", o:["astronomy", "engineering questions about heat and work", "alchemy", "taxation"], a: 1, x:"Engineering demand." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -65,8 +65,8 @@ PX.lectures['hs23'] = {
     { t:"Modern synthesis", ar:"\u0627\u0644\u062a\u0631\u0643\u064a\u0628 \u0627\u0644\u062d\u062f\u064a\u062b", en:"The combination of genetics with evolutionary theory." }],
   eqs:[{ f:"variation + inheritance + differential survival \u2192 change", note:{ ar:"\u062a\u0646\u0648\u0639 + \u0648\u0631\u0627\u062b\u0629 + \u0646\u062c\u0627\u0629 \u062a\u0641\u0627\u0636\u0644\u064a\u0629 \u27f5 \u062a\u063a\u064a\u0651\u0631." } },
     { f:"selection needs heritable variation", note:{ ar:"\u0627\u0644\u0627\u0646\u062a\u062e\u0627\u0628 \u0645\u062d\u062a\u0627\u062c \u062a\u0646\u0648\u0639\u064b\u0627 \u0645\u0648\u0631\u0648\u062b\u064b\u0627." } }],
-  pr:[{ q:"Natural selection requires:", o:["heritable variation and differential survival", "a guiding purpose", "blending inheritance", "a single generation"], a:0, x:"Variation plus selection." },
-    { q:"Artificial selection mattered because it showed:", o:["change can be produced by selection", "species are fixed", "fossils are irrelevant", "islands are empty"], a:0, x:"Selection produces change." },
+  pr:[{ q:"Natural selection requires:", o:["a guiding purpose", "blending inheritance", "heritable variation and differential survival", "a single generation"], a: 2, x:"Variation plus selection." },
+    { q:"Artificial selection mattered because it showed:", o:["species are fixed", "fossils are irrelevant", "islands are empty", "change can be produced by selection"], a: 3, x:"Selection produces change." },
     { q:"Darwin\u2019s main missing piece was:", o:["a mechanism of inheritance", "evidence of extinction", "time", "geography"], a:0, x:"Genetics came later." }]
 };
 
@@ -89,9 +89,9 @@ PX.lectures['hs24'] = {
     { t:"Correlation coefficient", ar:"\u0645\u0639\u0627\u0645\u0644 \u0627\u0644\u0627\u0631\u062a\u0628\u0627\u0637", en:"A number between \u22121 and 1 measuring linear association." }],
   eqs:[{ f:"heritability is within-group, not between-group", note:{ ar:"\u0642\u0627\u0628\u0644\u064a\u0629 \u0627\u0644\u062a\u0648\u0631\u064a\u062b \u062f\u0627\u062e\u0644 \u0627\u0644\u0645\u062c\u0645\u0648\u0639\u0629\u060c \u0645\u0634 \u0628\u064a\u0646 \u0627\u0644\u0645\u062c\u0645\u0648\u0639\u0627\u062a." } },
     { f:"extreme measurement \u2192 less extreme on repeat", note:{ ar:"\u0642\u064a\u0627\u0633 \u0645\u062a\u0637\u0631\u0641 \u27f5 \u0623\u0642\u0644 \u062a\u0637\u0631\u0641\u064b\u0627 \u0639\u0646\u062f \u0627\u0644\u062a\u0643\u0631\u0627\u0631." } }],
-  pr:[{ q:"Galton contributed to statistics with:", o:["regression to the mean and correlation", "the t-test", "Bayes theorem", "the periodic table"], a:0, x:"Regression and correlation." },
-    { q:"Eugenics policy in practice targeted:", o:["the poor and institutionalised", "well-defined biological groups", "volunteers only", "no one"], a:0, x:"Vulnerable groups." },
-    { q:"Heritability within a group says:", o:["nothing about differences between groups", "everything about between-group differences", "that environment is irrelevant", "that traits are simple"], a:0, x:"A key confusion." }]
+  pr:[{ q:"Galton contributed to statistics with:", o:["the t-test", "regression to the mean and correlation", "Bayes theorem", "the periodic table"], a: 1, x:"Regression and correlation." },
+    { q:"Eugenics policy in practice targeted:", o:["well-defined biological groups", "volunteers only", "the poor and institutionalised", "no one"], a: 2, x:"Vulnerable groups." },
+    { q:"Heritability within a group says:", o:["everything about between-group differences", "that environment is irrelevant", "that traits are simple", "nothing about differences between groups"], a: 3, x:"A key confusion." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -114,8 +114,8 @@ PX.lectures['hs25'] = {
   eqs:[{ f:"organism in all cases + pure culture + reproduce disease", note:{ ar:"\u0627\u0644\u0643\u0627\u0626\u0646 \u0641\u064a \u0643\u0644 \u0627\u0644\u062d\u0627\u0644\u0627\u062a + \u0645\u0632\u0631\u0639\u0629 \u0646\u0642\u064a\u0629 + \u0625\u0639\u0627\u062f\u0629 \u0625\u0646\u062a\u0627\u062c \u0627\u0644\u0645\u0631\u0636." } },
     { f:"exposure to antibiotic \u2192 selection for resistance", note:{ ar:"\u062a\u0639\u0631\u0636 \u0644\u0644\u0645\u0636\u0627\u062f \u27f5 \u0627\u0646\u062a\u062e\u0627\u0628 \u0644\u0644\u0645\u0642\u0627\u0648\u0645\u0629." } }],
   pr:[{ q:"Koch\u2019s postulates require:", o:["isolating the organism and reproducing the disease", "only seeing the organism", "a vaccine", "a microscope alone"], a:0, x:"Isolation and reproduction." },
-    { q:"Semmelweis\u2019s finding was ignored because:", o:["the explanation was unwelcome", "the data were wrong", "handwashing was unknown", "he had no evidence"], a:0, x:"Social resistance." },
-    { q:"Antibiotic resistance is an example of:", o:["evolution by selection", "spontaneous decay", "contamination", "luck"], a:0, x:"Selection under drug pressure." }]
+    { q:"Semmelweis\u2019s finding was ignored because:", o:["the data were wrong", "the explanation was unwelcome", "handwashing was unknown", "he had no evidence"], a: 1, x:"Social resistance." },
+    { q:"Antibiotic resistance is an example of:", o:["spontaneous decay", "contamination", "evolution by selection", "luck"], a: 2, x:"Selection under drug pressure." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -137,9 +137,9 @@ PX.lectures['hs26'] = {
     { t:"Crossing over", ar:"\u0627\u0644\u0639\u0628\u0648\u0631", en:"Exchange of chromosome segments that breaks linkage." }],
   eqs:[{ f:"monohybrid F2 ratio 3:1", note:{ ar:"\u0646\u0633\u0628\u0629 \u0627\u0644\u062c\u064a\u0644 \u0627\u0644\u062b\u0627\u0646\u064a \u0644\u0644\u062a\u0647\u062c\u064a\u0646 \u0627\u0644\u0623\u062d\u0627\u062f\u064a \u0663:\u0661." } },
     { f:"segregation: each gamete carries one allele", note:{ ar:"\u0627\u0644\u0627\u0646\u0641\u0635\u0627\u0644: \u0643\u0644 \u0645\u0634\u064a\u062c \u0628\u064a\u062d\u0645\u0644 \u0623\u0644\u064a\u0644\u064b\u0627 \u0648\u0627\u062d\u062f\u064b\u0627." } }],
-  pr:[{ q:"Mendel\u2019s F2 ratio for a monohybrid cross is:", o:["3:1", "1:1", "9:3:3:1", "2:1"], a:0, x:"Three to one." },
+  pr:[{ q:"Mendel\u2019s F2 ratio for a monohybrid cross is:", o:["1:1", "9:3:3:1", "2:1", "3:1"], a: 3, x:"Three to one." },
     { q:"The ratios required inheritance by:", o:["discrete units that stay intact", "blending of fluids", "acquired characters", "random mixing"], a:0, x:"Discrete units." },
-    { q:"Morgan showed that linked genes:", o:["sit on the same chromosome", "are on different chromosomes", "do not exist", "never recombine"], a:0, x:"Linkage and crossing over." }]
+    { q:"Morgan showed that linked genes:", o:["are on different chromosomes", "sit on the same chromosome", "do not exist", "never recombine"], a: 1, x:"Linkage and crossing over." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -161,8 +161,8 @@ PX.lectures['hs27'] = {
     { t:"Absolute zero", ar:"\u0627\u0644\u0635\u0641\u0631 \u0627\u0644\u0645\u0637\u0644\u0642", en:"The lowest possible temperature, approached but not reached." }],
   eqs:[{ f:"\u03b7_max = 1 \u2212 T_c / T_h", note:{ ar:"\u0623\u0642\u0635\u0649 \u0643\u0641\u0627\u0621\u0629 = \u0661 \u2212 \u062d\u0631\u0627\u0631\u0629 \u0627\u0644\u0628\u0627\u0631\u062f \u00f7 \u062d\u0631\u0627\u0631\u0629 \u0627\u0644\u0633\u0627\u062e\u0646 (\u0628\u0627\u0644\u0643\u0644\u0641\u0646)." } },
     { f:"\u0394S \u2265 0 for an isolated system", note:{ ar:"\u062a\u063a\u064a\u0651\u0631 \u0627\u0644\u0625\u0646\u062a\u0631\u0648\u0628\u064a\u0627 \u0644\u0646\u0638\u0627\u0645 \u0645\u0639\u0632\u0648\u0644 \u0644\u0627 \u064a\u0642\u0644 \u0639\u0646 \u0635\u0641\u0631." } }],
-  pr:[{ q:"Joule showed that mechanical work:", o:["produces a definite quantity of heat", "destroys energy", "creates matter", "has no effect on temperature"], a:0, x:"Work to heat." },
-    { q:"Carnot efficiency depends on:", o:["the two temperatures only", "the working fluid", "engine size", "pressure only"], a:0, x:"Only the temperatures." },
+  pr:[{ q:"Joule showed that mechanical work:", o:["destroys energy", "creates matter", "produces a definite quantity of heat", "has no effect on temperature"], a: 2, x:"Work to heat." },
+    { q:"Carnot efficiency depends on:", o:["the working fluid", "engine size", "pressure only", "the two temperatures only"], a: 3, x:"Only the temperatures." },
     { q:"Absolute zero is:", o:["approached but not reached", "easy to reach", "the same as 0 degrees Celsius", "a pressure"], a:0, x:"The third law." }]
 };
 
@@ -185,9 +185,9 @@ PX.lectures['hs28'] = {
     { t:"Transformer", ar:"\u0627\u0644\u0645\u062d\u0648\u0651\u0644", en:"A device that changes AC voltage by magnetic coupling." }],
   eqs:[{ f:"emf = \u2212d\u03a6/dt", note:{ ar:"\u0627\u0644\u0642\u0648\u0629 \u0627\u0644\u062f\u0627\u0641\u0639\u0629 = \u0633\u0627\u0644\u0628 \u0645\u0639\u062f\u0644 \u062a\u063a\u064a\u0651\u0631 \u0627\u0644\u0641\u064a\u0636 \u0627\u0644\u0645\u063a\u0646\u0627\u0637\u064a\u0633\u064a." } },
     { f:"\u03b7_max = 1 \u2212 T_c/T_h", note:{ ar:"\u062d\u062f \u0643\u0641\u0627\u0621\u0629 \u0623\u064a \u0645\u062d\u0631\u0643 \u062d\u0631\u0627\u0631\u064a." } }],
-  pr:[{ q:"A steady current was first produced by:", o:["Volta\u2019s pile", "Faraday\u2019s ring", "Maxwell\u2019s equations", "Hertz\u2019s spark"], a:0, x:"The first battery." },
-    { q:"Induction means:", o:["a changing magnetic field produces a current", "a current produces no field", "charge is destroyed", "magnetism is static"], a:0, x:"Faraday\u2019s discovery." },
-    { q:"AC won for transmission because it:", o:["can be transformed to high voltage", "is safer by definition", "travels in vacuum", "needs no wires"], a:0, x:"Transformers reduce losses." }]
+  pr:[{ q:"A steady current was first produced by:", o:["Faraday\u2019s ring", "Volta\u2019s pile", "Maxwell\u2019s equations", "Hertz\u2019s spark"], a: 1, x:"The first battery." },
+    { q:"Induction means:", o:["a current produces no field", "charge is destroyed", "a changing magnetic field produces a current", "magnetism is static"], a: 2, x:"Faraday\u2019s discovery." },
+    { q:"AC won for transmission because it:", o:["is safer by definition", "travels in vacuum", "needs no wires", "can be transformed to high voltage"], a: 3, x:"Transformers reduce losses." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -210,8 +210,8 @@ PX.lectures['hs29'] = {
   eqs:[{ f:"lower unit cost \u2192 larger market \u2192 higher volume", note:{ ar:"\u062a\u0643\u0644\u0641\u0629 \u0623\u0642\u0644 \u0644\u0644\u0648\u062d\u062f\u0629 \u27f5 \u0633\u0648\u0642 \u0623\u0643\u0628\u0631 \u27f5 \u062d\u062c\u0645 \u0623\u0639\u0644\u0649." } },
     { f:"standard parts \u2192 unskilled assembly", note:{ ar:"\u0642\u0637\u0639 \u0645\u0648\u062d\u062f\u0629 \u27f5 \u062a\u062c\u0645\u064a\u0639 \u0628\u0639\u0645\u0627\u0644\u0629 \u063a\u064a\u0631 \u0645\u0627\u0647\u0631\u0629." } }],
   pr:[{ q:"Ford\u2019s system combined:", o:["interchangeable parts and a moving line", "a new engine only", "hand fitting", "imported labour"], a:0, x:"Parts plus line." },
-    { q:"Paying higher wages was part of the system because it:", o:["stabilised workers and widened the market", "was legally required", "reduced quality", "slowed production"], a:0, x:"It fed demand." },
-    { q:"A social cost that appeared later was:", o:["air pollution and road deaths", "cheaper travel", "more factories", "higher wages"], a:0, x:"Costs appear later." }]
+    { q:"Paying higher wages was part of the system because it:", o:["was legally required", "stabilised workers and widened the market", "reduced quality", "slowed production"], a: 1, x:"It fed demand." },
+    { q:"A social cost that appeared later was:", o:["cheaper travel", "more factories", "air pollution and road deaths", "higher wages"], a: 2, x:"Costs appear later." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -233,9 +233,9 @@ PX.lectures['hs30'] = {
     { t:"Mass medium", ar:"\u0648\u0633\u064a\u0637 \u062c\u0645\u0627\u0647\u064a\u0631\u064a", en:"A channel that reaches a very large audience at once." }],
   eqs:[{ f:"frames per second \u2192 apparent motion", note:{ ar:"\u0625\u0637\u0627\u0631\u0627\u062a \u0641\u064a \u0627\u0644\u062b\u0627\u0646\u064a\u0629 \u27f5 \u062d\u0631\u0643\u0629 \u0638\u0627\u0647\u0631\u0629." } },
     { f:"amplification \u2192 long-distance radio", note:{ ar:"\u062a\u0643\u0628\u064a\u0631 \u0627\u0644\u0625\u0634\u0627\u0631\u0629 \u27f5 \u0631\u0627\u062f\u064a\u0648 \u0628\u0639\u064a\u062f \u0627\u0644\u0645\u062f\u0649." } }],
-  pr:[{ q:"Cinema depends on:", o:["a rapid sequence of still frames", "a single long exposure", "sound alone", "magnetic tape only"], a:0, x:"Apparent motion." },
+  pr:[{ q:"Cinema depends on:", o:["a single long exposure", "sound alone", "magnetic tape only", "a rapid sequence of still frames"], a: 3, x:"Apparent motion." },
     { q:"The triode mattered because it could:", o:["amplify a weak signal", "generate light", "store images", "cool circuits"], a:0, x:"Amplification." },
-    { q:"Mass media changed science communication by:", o:["making claims reach huge audiences fast", "removing the need for journals", "ending peer review", "slowing discovery"], a:0, x:"Reach and speed." }]
+    { q:"Mass media changed science communication by:", o:["removing the need for journals", "making claims reach huge audiences fast", "ending peer review", "slowing discovery"], a: 1, x:"Reach and speed." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -257,8 +257,8 @@ PX.lectures['hs31'] = {
     { t:"Representation", ar:"\u062a\u0645\u062b\u064a\u0644", en:"Information held in a form the system can use." }],
   eqs:[{ f:"lesion \u2192 deficit \u2192 inferred function", note:{ ar:"\u0625\u0635\u0627\u0628\u0629 \u27f5 \u0639\u062c\u0632 \u27f5 \u0648\u0638\u064a\u0641\u0629 \u0645\u0633\u062a\u0646\u062a\u062c\u0629." } },
     { f:"separate cells + synapses \u2192 a network", note:{ ar:"\u062e\u0644\u0627\u064a\u0627 \u0645\u0646\u0641\u0635\u0644\u0629 + \u0645\u0634\u0627\u0628\u0643 \u27f5 \u0634\u0628\u0643\u0629." } }],
-  pr:[{ q:"Broca and Wernicke showed that language:", o:["depends on specific brain regions", "is not in the brain", "is purely cultural", "has no physical basis"], a:0, x:"Localisation." },
-    { q:"Cajal\u2019s work supported:", o:["the neuron doctrine", "a continuous nerve net", "the four humours", "phrenology"], a:0, x:"Separate cells." },
+  pr:[{ q:"Broca and Wernicke showed that language:", o:["is not in the brain", "is purely cultural", "depends on specific brain regions", "has no physical basis"], a: 2, x:"Localisation." },
+    { q:"Cajal\u2019s work supported:", o:["a continuous nerve net", "the four humours", "phrenology", "the neuron doctrine"], a: 3, x:"Separate cells." },
     { q:"The computer metaphor was:", o:["productive but limiting", "completely wrong", "fully accurate", "irrelevant"], a:0, x:"Useful and imperfect." }]
 };
 
@@ -281,9 +281,9 @@ PX.lectures['hs32'] = {
     { t:"Delayed effect", ar:"\u062a\u0623\u062b\u064a\u0631 \u0645\u062a\u0623\u062e\u0631", en:"A harm that appears long after exposure." }],
   eqs:[{ f:"activity independent of compound \u2192 atomic origin", note:{ ar:"\u0627\u0644\u0646\u0634\u0627\u0637 \u0645\u0633\u062a\u0642\u0644 \u0639\u0646 \u0627\u0644\u0645\u0631\u0643\u0651\u0628 \u27f5 \u0623\u0635\u0644 \u0630\u0631\u064a." } },
     { f:"dose accumulates over time", note:{ ar:"\u0627\u0644\u062c\u0631\u0639\u0629 \u0628\u062a\u062a\u0631\u0627\u0643\u0645 \u0645\u0639 \u0627\u0644\u0632\u0645\u0646." } }],
-  pr:[{ q:"Curie showed that radioactivity:", o:["comes from the atom itself", "depends on the compound", "needs light", "is a chemical reaction"], a:0, x:"Atomic origin." },
-    { q:"The hazard was recognised slowly because:", o:["effects are delayed and the cause is invisible", "radiation does not harm tissue", "nobody was exposed", "it was illegal"], a:0, x:"Delayed, invisible." },
-    { q:"Radioactivity led to the discovery of:", o:["the nucleus and later the neutron", "the electron only", "the telescope", "the periodic table only"], a:0, x:"Nuclear structure." }]
+  pr:[{ q:"Curie showed that radioactivity:", o:["depends on the compound", "comes from the atom itself", "needs light", "is a chemical reaction"], a: 1, x:"Atomic origin." },
+    { q:"The hazard was recognised slowly because:", o:["radiation does not harm tissue", "nobody was exposed", "effects are delayed and the cause is invisible", "it was illegal"], a: 2, x:"Delayed, invisible." },
+    { q:"Radioactivity led to the discovery of:", o:["the electron only", "the telescope", "the periodic table only", "the nucleus and later the neutron"], a: 3, x:"Nuclear structure." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -306,8 +306,8 @@ PX.lectures['hs33'] = {
   eqs:[{ f:"E = mc\u00b2", note:{ ar:"\u0627\u0644\u0637\u0627\u0642\u0629 = \u0627\u0644\u0643\u062a\u0644\u0629 \u00d7 \u0645\u0631\u0628\u0639 \u0633\u0631\u0639\u0629 \u0627\u0644\u0636\u0648\u0621." } },
     { f:"\u03b3 = 1/\u221a(1 \u2212 v\u00b2/c\u00b2)", note:{ ar:"\u0645\u0639\u0627\u0645\u0644 \u0644\u0648\u0631\u0646\u062a\u0632." } }],
   pr:[{ q:"Einstein\u2019s second postulate states that:", o:["the speed of light is the same for all inertial observers", "time is absolute", "gravity is a force", "mass is constant"], a:0, x:"Constancy of c." },
-    { q:"General relativity explains gravity as:", o:["curvature of spacetime", "a force between masses", "magnetism", "pressure"], a:0, x:"Spacetime curvature." },
-    { q:"Relativity does not make Newtonian mechanics wrong because:", o:["it reduces to it at low speeds and weak gravity", "Newton was right about everything", "relativity is unproven", "they are the same theory"], a:0, x:"Correspondence principle." }]
+    { q:"General relativity explains gravity as:", o:["a force between masses", "curvature of spacetime", "magnetism", "pressure"], a: 1, x:"Spacetime curvature." },
+    { q:"Relativity does not make Newtonian mechanics wrong because:", o:["Newton was right about everything", "relativity is unproven", "it reduces to it at low speeds and weak gravity", "they are the same theory"], a: 2, x:"Correspondence principle." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -329,9 +329,9 @@ PX.lectures['hs34'] = {
     { t:"Non-proliferation", ar:"\u0645\u0646\u0639 \u0627\u0644\u0627\u0646\u062a\u0634\u0627\u0631", en:"Efforts to prevent the spread of nuclear weapons." }],
   eqs:[{ f:"U-235 + n \u2192 fragments + 2\u20133 n + \u2248 200 MeV", note:{ ar:"\u0627\u0646\u0634\u0637\u0627\u0631 \u064a\u0648\u0631\u0627\u0646\u064a\u0648\u0645-235 \u064a\u0646\u062a\u062c \u0634\u0638\u0627\u064a\u0627 \u0648\u0646\u064a\u0648\u062a\u0631\u0648\u0646\u0627\u062a \u0648\u0637\u0627\u0642\u0629." } },
     { f:"k > 1 \u2192 chain grows", note:{ ar:"\u0645\u0639\u0627\u0645\u0644 \u0627\u0644\u062a\u0636\u0627\u0639\u0641 \u0623\u0643\u0628\u0631 \u0645\u0646 \u0648\u0627\u062d\u062f \u27f5 \u0627\u0644\u0633\u0644\u0633\u0644\u0629 \u062a\u0646\u0645\u0648." } }],
-  pr:[{ q:"Fission of U-235 releases about:", o:["200 MeV", "2 MeV", "20 GeV", "200 keV"], a:0, x:"About 200 MeV." },
+  pr:[{ q:"Fission of U-235 releases about:", o:["2 MeV", "20 GeV", "200 keV", "200 MeV"], a: 3, x:"About 200 MeV." },
     { q:"A critical mass is the mass at which:", o:["production outpaces loss", "fission stops", "no neutrons are produced", "enrichment is unnecessary"], a:0, x:"Self-sustaining." },
-    { q:"The decision to use the bomb was:", o:["political, not scientific", "determined by physics", "made by physicists alone", "reversible"], a:0, x:"A political decision." }]
+    { q:"The decision to use the bomb was:", o:["determined by physics", "political, not scientific", "made by physicists alone", "reversible"], a: 1, x:"A political decision." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -353,8 +353,8 @@ PX.lectures['hs35'] = {
     { t:"Cost-effectiveness", ar:"\u0641\u0639\u0627\u0644\u064a\u0629 \u0627\u0644\u062a\u0643\u0644\u0641\u0629", en:"The benefit obtained per unit of money spent." }],
   eqs:[{ f:"randomisation removes selection bias", note:{ ar:"\u0627\u0644\u0639\u0634\u0648\u0627\u0626\u064a\u0629 \u0628\u062a\u0634\u064a\u0644 \u062a\u062d\u064a\u0651\u0632 \u0627\u0644\u0627\u062e\u062a\u064a\u0627\u0631." } },
     { f:"sensitivity = TP/(TP+FN)", note:{ ar:"\u0627\u0644\u062d\u0633\u0627\u0633\u064a\u0629 = \u0627\u0644\u062d\u0627\u0644\u0627\u062a \u0627\u0644\u0645\u0643\u062a\u0634\u0641\u0629 \u00f7 \u0643\u0644 \u0627\u0644\u062d\u0627\u0644\u0627\u062a \u0627\u0644\u062d\u0642\u064a\u0642\u064a\u0629." } }],
-  pr:[{ q:"The randomised controlled trial exists to:", o:["defeat bias, including the doctor\u2019s", "make trials cheaper", "avoid statistics", "replace imaging"], a:0, x:"Bias control." },
-    { q:"MRI depends on:", o:["nuclear magnetic resonance", "sound reflection", "X-ray absorption", "positron annihilation"], a:0, x:"NMR." },
+  pr:[{ q:"The randomised controlled trial exists to:", o:["make trials cheaper", "avoid statistics", "defeat bias, including the doctor\u2019s", "replace imaging"], a: 2, x:"Bias control." },
+    { q:"MRI depends on:", o:["sound reflection", "X-ray absorption", "positron annihilation", "nuclear magnetic resonance"], a: 3, x:"NMR." },
     { q:"Cost-effectiveness asks:", o:["what benefit per unit of money", "whether a drug is natural", "who discovered it", "how old it is"], a:0, x:"Benefit per cost." }]
 };
 
@@ -377,7 +377,7 @@ PX.lectures['hs36'] = {
     { t:"Modern synthesis", ar:"\u0627\u0644\u062a\u0631\u0643\u064a\u0628 \u0627\u0644\u062d\u062f\u064a\u062b", en:"The unification of genetics with evolutionary biology." }],
   eqs:[{ f:"p\u00b2 + 2pq + q\u00b2 = 1", note:{ ar:"\u0647\u0627\u0631\u062f\u064a-\u0641\u0627\u064a\u0646\u0628\u0631\u062c \u0644\u062a\u0643\u0631\u0627\u0631\u0627\u062a \u0627\u0644\u0623\u0646\u0645\u0627\u0637 \u0627\u0644\u062c\u064a\u0646\u064a\u0629." } },
     { f:"no selection, drift or migration \u2192 frequencies constant", note:{ ar:"\u0645\u0646 \u063a\u064a\u0631 \u0627\u0646\u062a\u062e\u0627\u0628 \u0623\u0648 \u0627\u0646\u062d\u0631\u0627\u0641 \u0623\u0648 \u0647\u062c\u0631\u0629 \u27f5 \u0627\u0644\u062a\u0643\u0631\u0627\u0631\u0627\u062a \u062b\u0627\u0628\u062a\u0629." } }],
-  pr:[{ q:"The modern synthesis combined:", o:["genetics with evolutionary biology", "physics with chemistry", "anatomy with astrology", "ecology with geology"], a:0, x:"Genetics plus evolution." },
-    { q:"Genetic drift is strongest in:", o:["small populations", "large populations", "no populations", "identical populations"], a:0, x:"Small numbers." },
-    { q:"DNA family trees matched anatomy-based trees, which is:", o:["an independent check", "a coincidence", "irrelevant", "a contradiction"], a:0, x:"Independent evidence." }]
+  pr:[{ q:"The modern synthesis combined:", o:["physics with chemistry", "genetics with evolutionary biology", "anatomy with astrology", "ecology with geology"], a: 1, x:"Genetics plus evolution." },
+    { q:"Genetic drift is strongest in:", o:["large populations", "no populations", "small populations", "identical populations"], a: 2, x:"Small numbers." },
+    { q:"DNA family trees matched anatomy-based trees, which is:", o:["a coincidence", "irrelevant", "a contradiction", "an independent check"], a: 3, x:"Independent evidence." }]
 };

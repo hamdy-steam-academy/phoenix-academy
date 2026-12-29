@@ -21,9 +21,9 @@ PX.lectures['sh06'] = {
   ],
   eqs:[{ f:'A + B -> P* -> P + photon', note:{ en:'P* is the excited product; the photon energy determines the colour.', ar:'P* \u0647\u0648 \u0627\u0644\u0646\u0627\u062a\u062c \u0627\u0644\u0645\u062b\u0627\u0631\u061b \u0648\u0637\u0627\u0642\u0629 \u0627\u0644\u0641\u0648\u062a\u0648\u0646 \u0628\u062a\u062d\u062f\u062f \u0627\u0644\u0644\u0648\u0646.' } }],
   pr:[
-    { q:'Why does a glowstick feel cold?', o:['The reaction absorbs heat','Energy leaves as light, not heat','It contains ice','The plastic insulates it'], a:1, x:'Chemiluminescence converts most of the energy into photons.' },
+    { q:'Why does a glowstick feel cold?', o:['Energy leaves as light, not heat', 'The reaction absorbs heat', 'It contains ice', 'The plastic insulates it'], a: 0, x:'Chemiluminescence converts most of the energy into photons.' },
     { q:'What sets the colour?', o:['The plastic colour','The energy gap of the emitting molecule','The room temperature','The amount of liquid'], a:1, x:'The photon energy equals the gap between excited and ground states.' },
-    { q:'Breaking the inner tube is needed because:', o:['It adds oxygen','It mixes the two reactants','It cools the liquid','It charges a battery'], a:1, x:'The reaction starts only when the two solutions meet.' }
+    { q:'Breaking the inner tube is needed because:', o:['It adds oxygen','It cools the liquid','It mixes the two reactants','It charges a battery'], a: 2, x:'The reaction starts only when the two solutions meet.' }
   ]
 };
 
@@ -50,8 +50,8 @@ PX.lectures['sh07'] = {
   ],
   eqs:[{ f:'2 H2O2 (aq) --MnO2--> 2 H2O (l) + O2 (g)', note:{ en:'The catalyst is written above the arrow because it is not consumed.', ar:'\u0627\u0644\u0643\u0627\u062a\u0627\u0644\u064a\u0632 \u0645\u0643\u062a\u0648\u0628 \u0641\u0648\u0642 \u0627\u0644\u0633\u0647\u0645 \u0644\u0623\u0646\u0647 \u0645\u0634 \u0628\u064a\u064f\u0633\u062a\u0647\u0644\u0643.' } }],
   pr:[
-    { q:'What gas pushes the foam out of the bottle?', o:['Hydrogen','Oxygen','Carbon dioxide','Nitrogen'], a:1, x:'Peroxide decomposition releases O2; the rapid gas release drives the foam.' },
-    { q:'The role of manganese dioxide is to:', o:['Add oxygen','Speed up the decomposition','Cool the mixture','Change the products'], a:1, x:'It is a catalyst: it lowers the activation barrier and is recovered unchanged.' },
+    { q:'What gas pushes the foam out of the bottle?', o:['Hydrogen','Carbon dioxide','Nitrogen','Oxygen'], a: 3, x:'Peroxide decomposition releases O2; the rapid gas release drives the foam.' },
+    { q:'The role of manganese dioxide is to:', o:['Speed up the decomposition','Add oxygen','Cool the mixture','Change the products'], a: 0, x:'It is a catalyst: it lowers the activation barrier and is recovered unchanged.' },
     { q:'Why is the foam hot?', o:['The catalyst is hot','The reaction is exothermic','The bottle was heated','Water condenses'], a:1, x:'Decomposition of peroxide releases energy as heat.' }
   ]
 };
@@ -79,9 +79,9 @@ PX.lectures['sh08'] = {
   ],
   eqs:[{ f:'>C=C< + Br2 -> >C(Br)-C(Br)<', note:{ en:'The red-brown bromine colour disappears as the double bond is used up.', ar:'\u0644\u0648\u0646 \u0627\u0644\u0628\u0631\u0648\u0645 \u0627\u0644\u0623\u062d\u0645\u0631 \u0627\u0644\u0628\u0646\u064a \u0628\u064a\u062e\u062a\u0641\u064a \u0645\u0639 \u0627\u0633\u062a\u0647\u0644\u0627\u0643 \u0627\u0644\u0631\u0627\u0628\u0637\u0629 \u0627\u0644\u0645\u0632\u062f\u0648\u062c\u0629.' } }],
   pr:[
-    { q:'What makes the bromine colour fade?', o:['Heating','Bromine adding across double bonds','Water dilution','The bacon absorbing it'], a:1, x:'Bromine is consumed in an addition reaction with C=C bonds.' },
-    { q:'A fat that leaves the colour unchanged is most likely:', o:['Unsaturated','Saturated','Rancid','An acid'], a:1, x:'With no double bonds there is nothing for bromine to add to.' },
-    { q:'Unsaturated fats spoil faster because:', o:['They melt faster','Their double bonds react with oxygen','They contain water','They are darker'], a:1, x:'Double bonds are sites of reaction with oxygen, which is oxidation and rancidity.' }
+    { q:'What makes the bromine colour fade?', o:['Heating','Water dilution','Bromine adding across double bonds','The bacon absorbing it'], a: 2, x:'Bromine is consumed in an addition reaction with C=C bonds.' },
+    { q:'A fat that leaves the colour unchanged is most likely:', o:['Unsaturated','Rancid','An acid','Saturated'], a: 3, x:'With no double bonds there is nothing for bromine to add to.' },
+    { q:'Unsaturated fats spoil faster because:', o:['Their double bonds react with oxygen','They melt faster','They contain water','They are darker'], a: 0, x:'Double bonds are sites of reaction with oxygen, which is oxidation and rancidity.' }
   ]
 };
 
@@ -109,8 +109,8 @@ PX.lectures['sh09'] = {
   eqs:[{ f:'E(photon) = h * f = E(excited) - E(ground)', note:{ en:'The energy gap fixes the colour you see.', ar:'\u0641\u0631\u0642 \u0627\u0644\u0637\u0627\u0642\u0629 \u0647\u0648 \u0627\u0644\u0644\u064a \u0628\u064a\u062d\u062f\u062f \u0627\u0644\u0644\u0648\u0646 \u0627\u0644\u0644\u064a \u0628\u062a\u0634\u0648\u0641\u0647.' } }],
   pr:[
     { q:'The colour in a flame test comes from:', o:['The salt melting','Electrons falling back to lower levels','The fuel burning','Oxidation of the metal'], a:1, x:'Light is emitted when excited electrons relax.' },
-    { q:'Why is sodium a poor choice in a mixed flame test?', o:['It burns too slowly','Its yellow light is very intense and hides other colours','It is radioactive','It does not dissolve'], a:1, x:'Strong sodium emission swamps weaker lines; a cobalt glass filter is used to block it.' },
-    { q:'Flame colours and star spectra are related because both:', o:['Use the same fuel','Depend on element-specific electron energy gaps','Need oxygen','Use lenses'], a:1, x:'Both read the quantised energy levels of the elements present.' }
+    { q:'Why is sodium a poor choice in a mixed flame test?', o:['It burns too slowly','It is radioactive','Its yellow light is very intense and hides other colours','It does not dissolve'], a: 2, x:'Strong sodium emission swamps weaker lines; a cobalt glass filter is used to block it.' },
+    { q:'Flame colours and star spectra are related because both:', o:['Use the same fuel','Need oxygen','Use lenses','Depend on element-specific electron energy gaps'], a: 3, x:'Both read the quantised energy levels of the elements present.' }
   ]
 };
 
@@ -137,9 +137,9 @@ PX.lectures['sh10'] = {
   ],
   eqs:[{ f:'[-CH2-CH(COO- Na+)-]n + water -> swollen gel', note:{ en:'Water enters, sodium ions leave the chain, the charged chain repels itself and swells.', ar:'\u0627\u0644\u0645\u0627\u0621 \u0628\u064a\u062f\u062e\u0644\u060c \u0627\u0644\u0635\u0648\u062f\u064a\u0648\u0645 \u0628\u064a\u0633\u064a\u0628 \u0627\u0644\u0633\u0644\u0633\u0644\u0629\u060c \u0648\u0627\u0644\u0633\u0644\u0633\u0644\u0629 \u0627\u0644\u0645\u0634\u062d\u0648\u0646\u0629 \u0628\u062a\u062a\u0646\u0627\u0641\u0631 \u0648\u062a\u0646\u062a\u0641\u062e.' } }],
   pr:[
-    { q:'The white powder is:', o:['Salt','Sodium polyacrylate','Sugar','Calcium carbonate'], a:1, x:'A superabsorbent polymer, the same class used in nappies.' },
+    { q:'The white powder is:', o:['Sodium polyacrylate','Salt','Sugar','Calcium carbonate'], a: 0, x:'A superabsorbent polymer, the same class used in nappies.' },
     { q:'The swelling happens because:', o:['The polymer melts','Charged groups repel and water enters','Gas is produced','The powder dissolves fully'], a:1, x:'Repulsion between carboxylate groups unwinds the chain and water fills the space.' },
-    { q:'Which statement is true?', o:['A new compound is formed','It is a physical change that can be reversed by drying','It releases heat as light','The polymer disappears'], a:1, x:'The water can be evaporated off and the polymer reused.' }
+    { q:'Which statement is true?', o:['A new compound is formed','It releases heat as light','It is a physical change that can be reversed by drying','The polymer disappears'], a: 2, x:'The water can be evaporated off and the polymer reused.' }
   ]
 };
 
@@ -166,8 +166,8 @@ PX.lectures['sh11'] = {
   ],
   eqs:[{ f:'IO3- + H2O2 + CH2(COOH)2  --H2SO4, Mn2+-->  I2 / I3- + CO2 + H2O', note:{ en:'The overall change hides many steps; the colour reports which iodine species is present.', ar:'\u0627\u0644\u062a\u063a\u064a\u0631 \u0627\u0644\u0643\u0644\u064a \u0628\u064a\u062e\u0641\u064a \u062e\u0637\u0648\u0627\u062a \u0643\u062a\u064a\u0631\u061b \u0648\u0627\u0644\u0644\u0648\u0646 \u0628\u064a\u0642\u0648\u0644 \u0623\u064a \u0646\u0648\u0639 \u064a\u0648\u062f \u0645\u0648\u062c\u0648\u062f.' } }],
   pr:[
-    { q:'The colour change repeats because:', o:['Someone stirs it','Competing reactions overshoot and reset','The acid evaporates','The catalyst is used up'], a:1, x:'Feedback between the steps keeps the system cycling.' },
-    { q:'The dark blue colour comes from:', o:['Copper ions','Triiodide with starch','Manganese dioxide','Carbon dioxide'], a:1, x:'Iodine with starch gives the deep blue complex.' },
+    { q:'The colour change repeats because:', o:['Someone stirs it','The acid evaporates','The catalyst is used up','Competing reactions overshoot and reset'], a: 3, x:'Feedback between the steps keeps the system cycling.' },
+    { q:'The dark blue colour comes from:', o:['Triiodide with starch','Copper ions','Manganese dioxide','Carbon dioxide'], a: 0, x:'Iodine with starch gives the deep blue complex.' },
     { q:'A clock reaction is useful in teaching because it:', o:['Is cheap','Makes a rate measurable as a delay before a visible change','Needs no chemicals','Never stops'], a:1, x:'The sudden colour change marks a precise moment, so rates can be timed.' }
   ]
 };
@@ -195,9 +195,9 @@ PX.lectures['sh12'] = {
   ],
   eqs:[{ f:'CO3(2-) + H2O <=> HCO3- + OH-', note:{ en:'The carbonate ion makes the solution basic, which turns phenolphthalein pink.', ar:'\u0623\u064a\u0648\u0646 \u0627\u0644\u0643\u0631\u0628\u0648\u0646\u0627\u062a \u0628\u064a\u062e\u0644\u064a \u0627\u0644\u0645\u062d\u0644\u0648\u0644 \u0642\u0627\u0639\u062f\u064a\u064b\u0627\u060c \u0641\u064a\u062a\u062d\u0648\u0644 \u0627\u0644\u0641\u064a\u0646\u0648\u0644\u0641\u062b\u0627\u0644\u064a\u0646 \u0644\u0644\u0648\u0631\u062f\u064a.' } }],
   pr:[
-    { q:'Why does the "water" turn red?', o:['It contains wine','It is basic and turns phenolphthalein pink','It is acidic','It is hot'], a:1, x:'Carbonate raises the pH above 8, where phenolphthalein is pink.' },
-    { q:'The milky glass is best explained by:', o:['Dissolving gas','Formation of an insoluble solid','Evaporation','A colour change of the indicator'], a:1, x:'A precipitate scatters light, which looks like milk.' },
-    { q:'Which statement is correct?', o:['New elements are created','The same atoms are rearranged','The liquid becomes safe to drink','The indicator is consumed permanently'], a:1, x:'These are rearrangement and phase changes, not transmutation.' }
+    { q:'Why does the "water" turn red?', o:['It contains wine','It is acidic','It is basic and turns phenolphthalein pink','It is hot'], a: 2, x:'Carbonate raises the pH above 8, where phenolphthalein is pink.' },
+    { q:'The milky glass is best explained by:', o:['Dissolving gas','Evaporation','A colour change of the indicator','Formation of an insoluble solid'], a: 3, x:'A precipitate scatters light, which looks like milk.' },
+    { q:'Which statement is correct?', o:['The same atoms are rearranged','New elements are created','The liquid becomes safe to drink','The indicator is consumed permanently'], a: 0, x:'These are rearrangement and phase changes, not transmutation.' }
   ]
 };
 
@@ -225,8 +225,8 @@ PX.lectures['sh13'] = {
   eqs:[{ f:'question -> prediction -> observation -> explanation', note:{ en:'The loop Shakhashiri keeps pointing at; it is also how this platform asks you to work.', ar:'\u0627\u0644\u062f\u0648\u0631\u0629 \u0627\u0644\u0644\u064a \u0634\u0627\u062e\u0627\u0634\u064a\u0631\u064a \u0628\u064a\u0634\u0627\u0648\u0631 \u0639\u0644\u064a\u0647\u0627\u061b \u0648\u0647\u064a \u0646\u0641\u0633 \u0637\u0631\u064a\u0642\u0629 \u0627\u0644\u0639\u0645\u0644 \u0627\u0644\u0645\u0637\u0644\u0648\u0628\u0629 \u0645\u0646\u0643 \u0647\u0646\u0627.' } }],
   pr:[
     { q:'Shakhashiri argues a demonstration is valuable mainly because it:', o:['Is entertaining','Creates a question in the audience','Shows expensive equipment','Replaces the textbook'], a:1, x:'The visible surprise is the hook; the question it creates is the teaching.' },
-    { q:'According to this lecture, the teacher\'s job is to:', o:['Deliver facts quickly','Keep curiosity running','Test memory','Avoid questions'], a:1, x:'Curiosity is described as the engine of learning.' },
-    { q:'The habit this unit recommends after each demo is:', o:['Memorise the equation','Write the question it left you with and answer it','Watch it again at 2x','Skip to the next video'], a:1, x:'Turning watching into learning requires closing the question loop.' }
+    { q:'According to this lecture, the teacher\'s job is to:', o:['Deliver facts quickly','Test memory','Keep curiosity running','Avoid questions'], a: 2, x:'Curiosity is described as the engine of learning.' },
+    { q:'The habit this unit recommends after each demo is:', o:['Memorise the equation','Watch it again at 2x','Skip to the next video','Write the question it left you with and answer it'], a: 3, x:'Turning watching into learning requires closing the question loop.' }
   ]
 };
 
@@ -249,9 +249,9 @@ PX.lectures['st01'] = {
     { t:"Scientific method", ar:"\u0627\u0644\u0645\u0646\u0647\u062c \u0627\u0644\u0639\u0644\u0645\u064a", en:"Question, hypothesis, prediction, test, revision." }],
   eqs:[{ f:"question -> hypothesis -> prediction -> test", note:{ ar:"\u062f\u0648\u0631\u0629 \u0627\u0644\u062a\u0641\u0643\u064a\u0631 \u0627\u0644\u0639\u0644\u0645\u064a." } },
     { f:"a claim that cannot fail is not testable", note:{ ar:"\u0627\u0644\u0627\u062f\u0639\u0627\u0621 \u0627\u0644\u0644\u064a \u0645\u0634 \u0645\u0645\u0643\u0646 \u064a\u0641\u0634\u0644 \u0645\u0634 \u0642\u0627\u0628\u0644 \u0644\u0644\u0627\u062e\u062a\u0628\u0627\u0631." } }],
-  pr:[{ q:"A good scientific claim must be:", o:["old", "testable", "complicated", "popular"], a:1, x:"Testability is the core requirement." },
+  pr:[{ q:"A good scientific claim must be:", o:["testable", "old", "complicated", "popular"], a: 0, x:"Testability is the core requirement." },
     { q:"The purpose of a prediction is to:", o:["prove the theory", "make the hypothesis testable", "impress readers", "avoid experiments"], a:1, x:"Predictions connect ideas to observations." },
-    { q:"This track focuses on:", o:["history dates", "exam tricks", "memorising facts", "how to think about evidence"], a:3, x:"The track is about thinking skills." }]
+    { q:"This track focuses on:", o:["history dates", "exam tricks", "how to think about evidence", "memorising facts"], a: 2, x:"The track is about thinking skills." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -275,7 +275,7 @@ PX.lectures['st02'] = {
     { f:"randomisation + blinding -> less bias", note:{ ar:"\u0627\u0644\u0639\u0634\u0648\u0627\u0626\u064a\u0629 \u0648\u0627\u0644\u062a\u0639\u0645\u064a\u0629 \u0628\u064a\u0642\u0644\u0644\u0648\u0627 \u0627\u0644\u062a\u062d\u064a\u0632." } }],
   pr:[{ q:"Confirmation bias means:", o:["forgetting information", "changing your mind easily", "being too careful", "favouring evidence that supports your belief"], a:3, x:"It favours supporting evidence." },
     { q:"Blinding is used to:", o:["reduce bias in measurement", "make results larger", "avoid statistics", "speed up experiments"], a:0, x:"Blinding hides treatment identity." },
-    { q:"Pre-registration helps because it:", o:["fixes the plan before results are known", "removes the need for controls", "increases sample size", "guarantees significance"], a:0, x:"It prevents changing the analysis after seeing data." }]
+    { q:"Pre-registration helps because it:", o:["removes the need for controls", "fixes the plan before results are known", "increases sample size", "guarantees significance"], a: 1, x:"It prevents changing the analysis after seeing data." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -297,9 +297,9 @@ PX.lectures['st03'] = {
     { t:"Confounding variable", ar:"\u0645\u062a\u063a\u064a\u0631 \u0645\u064f\u0644\u0628\u0650\u0633", en:"A third variable that explains an apparent relationship." }],
   eqs:[{ f:"larger sample -> smaller uncertainty (if unbiased)", note:{ ar:"\u062d\u062c\u0645 \u0623\u0643\u0628\u0631 \u0628\u064a\u0642\u0644\u0644 \u0639\u062f\u0645 \u0627\u0644\u064a\u0642\u064a\u0646 \u0644\u0648 \u0627\u0644\u0639\u064a\u0646\u0629 \u063a\u064a\u0631 \u0645\u062a\u062d\u064a\u0632\u0629." } },
     { f:"correlation does not imply causation", note:{ ar:"\u0627\u0644\u0627\u0631\u062a\u0628\u0627\u0637 \u0644\u0648\u062d\u062f\u0647 \u0645\u0634 \u062f\u0644\u064a\u0644 \u0633\u0628\u0628\u064a\u0629." } }],
-  pr:[{ q:"A very large biased sample gives:", o:["a perfect result", "a precise but wrong answer", "no answer", "a correct answer"], a:1, x:"Bias does not disappear with size." },
-    { q:"A p-value tells you:", o:["the size of the effect", "how surprising the data are under the null hypothesis", "the probability the hypothesis is true", "the sample size"], a:1, x:"It measures surprise under the null." },
-    { q:"A confounding variable is one that:", o:["is measured by mistake", "affects both variables being compared", "reduces the sample", "is always categorical"], a:1, x:"It explains the relationship from outside." }]
+  pr:[{ q:"A very large biased sample gives:", o:["a perfect result", "no answer", "a precise but wrong answer", "a correct answer"], a: 2, x:"Bias does not disappear with size." },
+    { q:"A p-value tells you:", o:["the size of the effect", "the probability the hypothesis is true", "the sample size", "how surprising the data are under the null hypothesis"], a: 3, x:"It measures surprise under the null." },
+    { q:"A confounding variable is one that:", o:["affects both variables being compared", "is measured by mistake", "reduces the sample", "is always categorical"], a: 0, x:"It explains the relationship from outside." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -321,9 +321,9 @@ PX.lectures['st04'] = {
     { t:"Outlier result", ar:"\u0646\u062a\u064a\u062c\u0629 \u0634\u0627\u0630\u0629", en:"A result that does not fit the existing pattern." }],
   eqs:[{ f:"one result -> check; many results -> conclusion", note:{ ar:"\u0627\u0644\u0646\u062a\u064a\u062c\u0629 \u0627\u0644\u0648\u0627\u062d\u062f\u0629 \u0645\u0634 \u062d\u0643\u0645." } },
     { f:"replication failure -> revise confidence, not accuse", note:{ ar:"\u0641\u0634\u0644 \u0627\u0644\u062a\u0643\u0631\u0627\u0631 \u0628\u064a\u0642\u0644\u0644 \u0627\u0644\u062b\u0642\u0629 \u0645\u0634 \u0628\u064a\u062b\u0628\u062a \u0627\u0644\u062a\u0632\u0648\u064a\u0631." } }],
-  pr:[{ q:"Real scientific change usually comes from:", o:["many studies pointing the same way", "a single opinion", "a popular book", "one perfect experiment"], a:0, x:"Accumulated evidence drives change." },
-    { q:"A single surprising result should be treated as:", o:["a law", "a fraud", "final proof", "a prompt to check"], a:3, x:"It needs replication first." },
-    { q:"A failed replication means:", o:["the original was certainly fake", "confidence should be revised", "the result is proven", "science is broken"], a:1, x:"Failure lowers confidence." }]
+  pr:[{ q:"Real scientific change usually comes from:", o:["a single opinion", "many studies pointing the same way", "a popular book", "one perfect experiment"], a: 1, x:"Accumulated evidence drives change." },
+    { q:"A single surprising result should be treated as:", o:["a law", "a fraud", "a prompt to check", "final proof"], a: 2, x:"It needs replication first." },
+    { q:"A failed replication means:", o:["the original was certainly fake", "the result is proven", "science is broken", "confidence should be revised"], a: 3, x:"Failure lowers confidence." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -346,8 +346,8 @@ PX.lectures['st05'] = {
   eqs:[{ f:"review -> filters obvious problems", note:{ ar:"\u0627\u0644\u0645\u0631\u0627\u062c\u0639\u0629 \u0628\u062a\u0641\u0644\u062a\u0631 \u0627\u0644\u0645\u0634\u0627\u0643\u0644 \u0627\u0644\u0648\u0627\u0636\u062d\u0629." } },
     { f:"replication -> tests the claim", note:{ ar:"\u0627\u0644\u062a\u0643\u0631\u0627\u0631 \u0647\u0648 \u0627\u0644\u0644\u064a \u0628\u064a\u062e\u062a\u0628\u0631 \u0627\u0644\u0627\u062f\u0639\u0627\u0621." } }],
   pr:[{ q:"Peer review mainly checks:", o:["whether the method and analysis are sound", "the author fame", "the writing style", "whether the topic is popular"], a:0, x:"It checks scientific soundness." },
-    { q:"A published paper is:", o:["free of bias", "never wrong", "guaranteed true", "a checked claim, not a proven fact"], a:3, x:"Publication is a filter, not proof." },
-    { q:"Retraction happens when:", o:["the author moves", "findings are shown to be unreliable", "the journal changes name", "a paper is old"], a:1, x:"Retraction follows unreliable findings." }]
+    { q:"A published paper is:", o:["free of bias", "a checked claim, not a proven fact", "never wrong", "guaranteed true"], a: 1, x:"Publication is a filter, not proof." },
+    { q:"Retraction happens when:", o:["the author moves", "the journal changes name", "findings are shown to be unreliable", "a paper is old"], a: 2, x:"Retraction follows unreliable findings." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -369,8 +369,8 @@ PX.lectures['st06'] = {
     { t:"Weight of evidence", ar:"\u0648\u0632\u0646 \u0627\u0644\u0623\u062f\u0644\u0629", en:"How much support a claim has across studies." }],
   eqs:[{ f:"many independent methods + same conclusion -> consensus", note:{ ar:"\u0627\u0644\u062a\u0648\u0627\u0641\u0642 \u0645\u0646 \u0627\u0633\u062a\u0642\u0644\u0627\u0644 \u0627\u0644\u0637\u0631\u0642." } },
     { f:"consensus is revisable, not permanent", note:{ ar:"\u0627\u0644\u062a\u0648\u0627\u0641\u0642 \u0642\u0627\u0628\u0644 \u0644\u0644\u0645\u0631\u0627\u062c\u0639\u0629." } }],
-  pr:[{ q:"Scientific consensus is:", o:["permanent", "a vote among scientists", "the state of evidence after many independent studies", "a single result"], a:2, x:"It reflects accumulated independent evidence." },
-    { q:"A meta-analysis combines:", o:["two experiments", "interviews", "opinions", "results of many studies"], a:3, x:"It pools study results statistically." },
+  pr:[{ q:"Scientific consensus is:", o:["permanent", "a vote among scientists", "a single result", "the state of evidence after many independent studies"], a: 3, x:"It reflects accumulated independent evidence." },
+    { q:"A meta-analysis combines:", o:["results of many studies", "two experiments", "interviews", "opinions"], a: 0, x:"It pools study results statistically." },
     { q:"One dissenting study usually:", o:["changes the law", "does not overturn consensus", "proves fraud", "ends the debate"], a:1, x:"Consensus needs more than one conflicting result." }]
 };
 
@@ -393,9 +393,9 @@ PX.lectures['st07'] = {
     { t:"Fact check", ar:"\u062a\u062d\u0642\u0642 \u0645\u0646 \u0627\u0644\u062d\u0642\u0627\u0626\u0642", en:"Checking a specific claim against its original evidence." }],
   eqs:[{ f:"claim -> primary source -> number checked", note:{ ar:"\u0645\u0633\u0627\u0631 \u0627\u0644\u062a\u062d\u0642\u0642." } },
     { f:"many outlets copying one source != many sources", note:{ ar:"\u0627\u0644\u062a\u0643\u0631\u0627\u0631 \u0645\u0634 \u0627\u0633\u062a\u0642\u0644\u0627\u0644." } }],
-  pr:[{ q:"The best source to check a number is:", o:["a comment thread", "the primary source", "a popular video", "a summary blog"], a:1, x:"The original holds the data." },
-    { q:"Many outlets repeating one claim means:", o:["the claim is true", "the claim has one source", "the claim is false", "many independent checks exist"], a:1, x:"Repetition is not independence." },
-    { q:"A fact check should record:", o:["the author opinion", "only the conclusion", "what was checked and where", "the date of the video"], a:2, x:"Recording the check makes it repeatable." }]
+  pr:[{ q:"The best source to check a number is:", o:["a comment thread", "a popular video", "the primary source", "a summary blog"], a: 2, x:"The original holds the data." },
+    { q:"Many outlets repeating one claim means:", o:["the claim is true", "the claim is false", "many independent checks exist", "the claim has one source"], a: 3, x:"Repetition is not independence." },
+    { q:"A fact check should record:", o:["what was checked and where", "the author opinion", "only the conclusion", "the date of the video"], a: 0, x:"Recording the check makes it repeatable." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -417,9 +417,9 @@ PX.lectures['st08'] = {
     { t:"Framing", ar:"\u062a\u0623\u0637\u064a\u0631", en:"How a message is presented, which shapes how it is received." }],
   eqs:[{ f:"more facts alone != more agreement", note:{ ar:"\u0627\u0644\u062d\u0642\u0627\u0626\u0642 \u0644\u0648\u062d\u062f\u0647\u0627 \u0645\u0634 \u0643\u0641\u0627\u064a\u0629." } },
     { f:"trust + listening -> engagement", note:{ ar:"\u0627\u0644\u062b\u0642\u0629 \u0648\u0627\u0644\u0625\u0646\u0635\u0627\u062a \u0628\u064a\u0628\u0646\u0648\u0627 \u0627\u0644\u062a\u0641\u0627\u0639\u0644." } }],
-  pr:[{ q:"The deficit model assumes disagreement is caused by:", o:["bad values", "politics only", "lack of information", "poor memory"], a:2, x:"It assumes facts are missing." },
-    { q:"Repeating facts more loudly usually:", o:["creates consensus", "does not change minds", "always convinces", "ends debate"], a:1, x:"More facts alone rarely persuade." },
-    { q:"Trust in science is built by:", o:["consistency over time", "a single paper", "a loud voice", "one strong graph"], a:0, x:"Consistency builds trust." }]
+  pr:[{ q:"The deficit model assumes disagreement is caused by:", o:["bad values", "lack of information", "politics only", "poor memory"], a: 1, x:"It assumes facts are missing." },
+    { q:"Repeating facts more loudly usually:", o:["creates consensus", "always convinces", "does not change minds", "ends debate"], a: 2, x:"More facts alone rarely persuade." },
+    { q:"Trust in science is built by:", o:["a single paper", "a loud voice", "one strong graph", "consistency over time"], a: 3, x:"Consistency builds trust." }]
 };
 
 window.PX = window.PX || {};

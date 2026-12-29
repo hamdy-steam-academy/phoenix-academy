@@ -30,11 +30,11 @@ PX.lectures['l05'] = {
     { f:'4.58 million + 3.92 million \u2248 8.5 million', note:{ en:'Estimate first, then compute.', ar:'\u0642\u062f\u0651\u0631 \u0623\u0648\u0644\u064b\u0627 \u062b\u0645 \u0627\u062d\u0633\u0628.' } }
   ],
   pr:[
-    { q:'What is the value of the digit 7 in 5,174,000?', o:['7,000','70,000','700,000','7'], a:1, x:'The 7 sits in the ten-thousands place, so it is worth 70,000.' },
-    { q:'Round 8,647 to the nearest hundred.', o:['8,600','8,650','8,700','8,000'], a:0, x:'The tens digit is 4, so round down: 8,600.' },
-    { q:'Which number is larger: 1,099,999 or 1,100,000?', o:['1,099,999','1,100,000','They are equal','Cannot tell'], a:1, x:'Compare place by place: the millions and hundred-thousands are equal, then 1 > 0 in the ten-thousands place.' },
-    { q:'Estimate 6,912 + 3,148 by rounding each to the nearest thousand.', o:['10,000','9,000','11,000','12,000'], a:0, x:'7,000 + 3,000 = 10,000, and the exact answer 10,060 is close.' },
-    { q:'How many thousands are in 2,000,000?', o:['200','2,000','20,000','2,000,000'], a:1, x:'2,000,000 \u00f7 1,000 = 2,000 thousands.' }
+    { q:'What is the value of the digit 7 in 5,174,000?', o:['70,000','7,000','700,000','7'], a: 0, x:'The 7 sits in the ten-thousands place, so it is worth 70,000.' },
+    { q:'Round 8,647 to the nearest hundred.', o:['8,650','8,600','8,700','8,000'], a: 1, x:'The tens digit is 4, so round down: 8,600.' },
+    { q:'Which number is larger: 1,099,999 or 1,100,000?', o:['1,099,999','They are equal','1,100,000','Cannot tell'], a: 2, x:'Compare place by place: the millions and hundred-thousands are equal, then 1 > 0 in the ten-thousands place.' },
+    { q:'Estimate 6,912 + 3,148 by rounding each to the nearest thousand.', o:['9,000','11,000','12,000','10,000'], a: 3, x:'7,000 + 3,000 = 10,000, and the exact answer 10,060 is close.' },
+    { q:'How many thousands are in 2,000,000?', o:['2,000','200','20,000','2,000,000'], a: 0, x:'2,000,000 \u00f7 1,000 = 2,000 thousands.' }
   ]
 };
 
@@ -71,11 +71,11 @@ PX.lectures['l06'] = {
     { f:'4.5 \u00f7 100 = 0.045', note:{ en:'Dividing by 100 moves the point two places left.', ar:'\u0627\u0644\u0642\u0633\u0645\u0629 \u0639\u0644\u0649 \u0661\u0660\u0660 \u062a\u062d\u0631\u0651\u0643 \u0627\u0644\u0639\u0644\u0627\u0645\u0629 \u062e\u0627\u0646\u062a\u064a\u0646 \u0634\u0645\u0627\u0644.' } }
   ],
   pr:[
-    { q:'What is 2.5 + 0.75?', o:['3.25','3.00','2.80','3.5'], a:0, x:'2.50 + 0.75 = 3.25.' },
-    { q:'What is 0.6 \u00d7 0.5?', o:['0.3','3.0','0.03','0.11'], a:0, x:'6 \u00d7 5 = 30, and there are two decimal places, so 0.30 = 0.3.' },
-    { q:'What is 7.2 \u00f7 10?', o:['0.72','72','0.072','7.02'], a:0, x:'Dividing by 10 moves the point one place left: 0.72.' },
+    { q:'What is 2.5 + 0.75?', o:['3.00','3.25','2.80','3.5'], a: 1, x:'2.50 + 0.75 = 3.25.' },
+    { q:'What is 0.6 \u00d7 0.5?', o:['3.0','0.03','0.3','0.11'], a: 2, x:'6 \u00d7 5 = 30, and there are two decimal places, so 0.30 = 0.3.' },
+    { q:'What is 7.2 \u00f7 10?', o:['72','0.072','7.02','0.72'], a: 3, x:'Dividing by 10 moves the point one place left: 0.72.' },
     { q:'Which is larger: 0.7 or 0.68?', o:['0.7','0.68','Equal','Cannot tell'], a:0, x:'Compare tenths: 7 tenths beats 6 tenths. Writing 0.70 makes it obvious.' },
-    { q:'A pen costs 2.35 and a notebook 4.8. What is the total?', o:['7.15','6.15','7.05','7.25'], a:0, x:'2.35 + 4.80 = 7.15.' }
+    { q:'A pen costs 2.35 and a notebook 4.8. What is the total?', o:['6.15','7.15','7.05','7.25'], a: 1, x:'2.35 + 4.80 = 7.15.' }
   ]
 };
 
@@ -112,11 +112,11 @@ PX.lectures['l07'] = {
     { f:'original = new \u00f7 multiplier', note:{ en:'For reverse percentage questions.', ar:'\u0644\u0644\u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0639\u0643\u0633\u064a\u0629.' } }
   ],
   pr:[
-    { q:'What is 20% of 150?', o:['30','20','35','45'], a:0, x:'0.20 \u00d7 150 = 30, or 10% = 15 doubled.' },
-    { q:'A 40 is increased by 25%. What is the new value?', o:['50','45','60','55'], a:0, x:'40 \u00d7 1.25 = 50.' },
-    { q:'A price falls from 80 to 60. What is the percentage decrease?', o:['20%','25%','33%','75%'], a:1, x:'(80 \u2212 60)/80 = 20/80 = 0.25 = 25%.' },
-    { q:'After a 20% discount an item costs 64. What was the original price?', o:['80','84','76','78'], a:0, x:'64 \u00f7 0.80 = 80. Adding 20% to 64 would wrongly give 76.8.' },
-    { q:'A quantity rises 10% then falls 10%. The net change is:', o:['0%','\u22121%','+1%','\u221210%'], a:1, x:'1.10 \u00d7 0.90 = 0.99, a 1% net loss.' }
+    { q:'What is 20% of 150?', o:['20','35','30','45'], a: 2, x:'0.20 \u00d7 150 = 30, or 10% = 15 doubled.' },
+    { q:'A 40 is increased by 25%. What is the new value?', o:['45','60','55','50'], a: 3, x:'40 \u00d7 1.25 = 50.' },
+    { q:'A price falls from 80 to 60. What is the percentage decrease?', o:['25%','20%','33%','75%'], a: 0, x:'(80 \u2212 60)/80 = 20/80 = 0.25 = 25%.' },
+    { q:'After a 20% discount an item costs 64. What was the original price?', o:['84','80','76','78'], a: 1, x:'64 \u00f7 0.80 = 80. Adding 20% to 64 would wrongly give 76.8.' },
+    { q:'A quantity rises 10% then falls 10%. The net change is:', o:['0%','+1%','\u22121%','\u221210%'], a: 2, x:'1.10 \u00d7 0.90 = 0.99, a 1% net loss.' }
   ]
 };
 
@@ -153,11 +153,11 @@ PX.lectures['l08'] = {
     { f:'60% = 0.6 = 3/5', note:{ en:'The same number in all three forms.', ar:'\u0646\u0641\u0633 \u0627\u0644\u0639\u062f\u062f \u0628\u0627\u0644\u062a\u0644\u0627\u062a \u0635\u0648\u0631.' } }
   ],
   pr:[
-    { q:'Write 0.6 as a fraction in simplest form.', o:['3/5','6/10','2/3','1/6'], a:0, x:'0.6 = 6/10, and dividing both by 2 gives 3/5.' },
+    { q:'Write 0.6 as a fraction in simplest form.', o:['6/10','2/3','1/6','3/5'], a: 3, x:'0.6 = 6/10, and dividing both by 2 gives 3/5.' },
     { q:'Write 5/8 as a decimal.', o:['0.625','0.58','0.85','0.375'], a:0, x:'5 \u00f7 8 = 0.625.' },
     { q:'Write 0.45 as a percentage.', o:['4.5%','45%','0.45%','450%'], a:1, x:'Multiply by 100: 45%.' },
-    { q:'Which is largest?', o:['0.7','2/3','65%','3/5'], a:0, x:'0.7 = 70%, 2/3 \u2248 66.7%, 65% = 0.65, 3/5 = 60%. The largest is 0.7.' },
-    { q:'Write 12.5% as a fraction in simplest form.', o:['1/8','1/4','5/8','12/5'], a:0, x:'12.5% = 0.125 = 125/1000 = 1/8.' }
+    { q:'Which is largest?', o:['2/3','65%','0.7','3/5'], a: 2, x:'0.7 = 70%, 2/3 \u2248 66.7%, 65% = 0.65, 3/5 = 60%. The largest is 0.7.' },
+    { q:'Write 12.5% as a fraction in simplest form.', o:['1/4','5/8','12/5','1/8'], a: 3, x:'12.5% = 0.125 = 125/1000 = 1/8.' }
   ]
 };
 
@@ -194,10 +194,10 @@ PX.lectures['l09'] = {
   ],
   pr:[
     { q:'What is 9,876 + 5,432?', o:['15,308','15,208','14,308','15,408'], a:0, x:'6+2=8; 7+3=10 write 0 carry 1; 8+4+1=13 write 3 carry 1; 9+5+1=15, giving 15,308.' },
-    { q:'What is 5,000 \u2212 2,736?', o:['2,264','2,364','3,264','2,164'], a:0, x:'Borrowing through the zeros: 5000 \u2212 2736 = 2264. Check 2264 + 2736 = 5000.' },
-    { q:'What is 1,000,000 \u2212 1?', o:['999,999','999,000','1,000,001','999,990'], a:0, x:'Borrowing cascades through every column, giving 999,999.' },
-    { q:'A warehouse has 12,450 boxes and receives 8,975 more. How many now?', o:['21,425','20,425','21,325','22,425'], a:0, x:'12,450 + 8,975 = 21,425.' },
-    { q:'Why is estimating before adding useful?', o:['It gives the exact answer','It catches answers that are wildly wrong','It replaces the calculation','It makes numbers smaller'], a:1, x:'An estimate brackets the answer, so a result far outside it signals a mistake.' }
+    { q:'What is 5,000 \u2212 2,736?', o:['2,364','2,264','3,264','2,164'], a: 1, x:'Borrowing through the zeros: 5000 \u2212 2736 = 2264. Check 2264 + 2736 = 5000.' },
+    { q:'What is 1,000,000 \u2212 1?', o:['999,000','1,000,001','999,999','999,990'], a: 2, x:'Borrowing cascades through every column, giving 999,999.' },
+    { q:'A warehouse has 12,450 boxes and receives 8,975 more. How many now?', o:['20,425','21,325','22,425','21,425'], a: 3, x:'12,450 + 8,975 = 21,425.' },
+    { q:'Why is estimating before adding useful?', o:['It catches answers that are wildly wrong','It gives the exact answer','It replaces the calculation','It makes numbers smaller'], a: 0, x:'An estimate brackets the answer, so a result far outside it signals a mistake.' }
   ]
 };
 
@@ -234,9 +234,9 @@ PX.lectures['l10'] = {
     { f:'\u202d35 + 21 = 7(5 + 3) = 56\u202c', note:{ en:'Factoring out the common factor 7.', ar:'\u0625\u062e\u0631\u0627\u062c \u0627\u0644\u0639\u0627\u0645\u0644 \u0627\u0644\u0645\u0634\u062a\u0631\u0643 \u0667.' } }
   ],
   pr:[
-    { q:'Use the distributive property: 6 \u00d7 47 = ?', o:['282','272','292','242'], a:0, x:'6 \u00d7 40 + 6 \u00d7 7 = 240 + 42 = 282.' },
-    { q:'8 \u00d7 99 = ?', o:['792','802','788','892'], a:0, x:'8 \u00d7 100 \u2212 8 = 800 \u2212 8 = 792.' },
-    { q:'Which is equal to 5(3 + 4)?', o:['15 + 4','15 + 20','5 + 12','35 + 5'], a:1, x:'5 \u00d7 3 + 5 \u00d7 4 = 15 + 20 = 35.' },
+    { q:'Use the distributive property: 6 \u00d7 47 = ?', o:['272','282','292','242'], a: 1, x:'6 \u00d7 40 + 6 \u00d7 7 = 240 + 42 = 282.' },
+    { q:'8 \u00d7 99 = ?', o:['802','788','792','892'], a: 2, x:'8 \u00d7 100 \u2212 8 = 800 \u2212 8 = 792.' },
+    { q:'Which is equal to 5(3 + 4)?', o:['15 + 4','5 + 12','35 + 5','15 + 20'], a: 3, x:'5 \u00d7 3 + 5 \u00d7 4 = 15 + 20 = 35.' },
     { q:'Factor 24 + 36 by taking out the largest common factor.', o:['12(2 + 3)','6(4 + 6)','4(6 + 9)','2(12 + 18)'], a:0, x:'The largest common factor is 12, so 12(2 + 3) = 12 \u00d7 5 = 60.' },
     { q:'Which statement is true?', o:['a(b + c) = ab + c','\u202da(b + c) = ab + ac\u202c','a + (b \u00d7 c) = (a + b) \u00d7 c','a(b + c) = a + b + c'], a:1, x:'The property distributes the multiplication over both terms inside the brackets.' }
   ]
@@ -272,11 +272,11 @@ PX.lectures['l11'] = {
     { f:'a \u00d7 (b + c) = a\u00d7b + a\u00d7c', note:{ en:'The distributive property is the reason the method works at all.', ar:'\u0627\u0644\u062e\u0627\u0635\u064a\u0629 \u0627\u0644\u062a\u0648\u0632\u064a\u0639\u064a\u0629 \u0647\u064a \u0633\u0628\u0628 \u0646\u062c\u0627\u062d \u0627\u0644\u0637\u0631\u064a\u0642\u0629 \u0645\u0646 \u0627\u0644\u0623\u0633\u0627\u0633.' } }
   ],
   pr:[
-    { q:'Compute 36 \u00d7 24.', o:['764','864','834','926'], a:1, x:'36 \u00d7 4 = 144, and 36 \u00d7 2 = 72 shifted gives 720. 144 + 720 = 864.' },
-    { q:'In the standard algorithm for 58 \u00d7 47, the row from the tens digit is written as:', o:['232','2320','23200','2032'], a:1, x:'58 \u00d7 4 = 232, and the 4 is worth 40, so the row is 2320.' },
-    { q:'Estimate 312 \u00d7 19. The closest estimate is:', o:['about 600','about 6,000','about 60,000','about 600,000'], a:1, x:'300 \u00d7 20 = 6000, so the answer is near 6000 (it is 5928).' },
-    { q:'You compute 405 \u00d7 12 and get 486. What is the most likely error?', o:['Forgot to shift the tens row','Multiplied by 12 twice','Wrote a digit wrong in the units row','Divided instead'], a:0, x:'405 \u00d7 2 = 810 and 405 \u00d7 1 shifted = 4050, total 4860. Getting 486 means the tens row was not shifted.' },
-    { q:'Which check can catch an error in a multiplication?', o:['Reading the answer backwards','Digit-sum check','Adding the digits of the top number only','Reversing the order of the digits'], a:1, x:'The digit-sum check compares the digit sums of both factors and the product; a mismatch means an error.' }
+    { q:'Compute 36 \u00d7 24.', o:['764','834','864','926'], a: 2, x:'36 \u00d7 4 = 144, and 36 \u00d7 2 = 72 shifted gives 720. 144 + 720 = 864.' },
+    { q:'In the standard algorithm for 58 \u00d7 47, the row from the tens digit is written as:', o:['232','23200','2032','2320'], a: 3, x:'58 \u00d7 4 = 232, and the 4 is worth 40, so the row is 2320.' },
+    { q:'Estimate 312 \u00d7 19. The closest estimate is:', o:['about 6,000','about 600','about 60,000','about 600,000'], a: 0, x:'300 \u00d7 20 = 6000, so the answer is near 6000 (it is 5928).' },
+    { q:'You compute 405 \u00d7 12 and get 486. What is the most likely error?', o:['Multiplied by 12 twice','Forgot to shift the tens row','Wrote a digit wrong in the units row','Divided instead'], a: 1, x:'405 \u00d7 2 = 810 and 405 \u00d7 1 shifted = 4050, total 4860. Getting 486 means the tens row was not shifted.' },
+    { q:'Which check can catch an error in a multiplication?', o:['Reading the answer backwards','Adding the digits of the top number only','Digit-sum check','Reversing the order of the digits'], a: 2, x:'The digit-sum check compares the digit sums of both factors and the product; a mismatch means an error.' }
   ]
 };
 
@@ -310,11 +310,11 @@ PX.lectures['l12'] = {
     { f:'a \u00f7 b = c  \u27fa  b \u00d7 c = a   (b \u2260 0)', note:{ en:'Division is defined as the inverse of multiplication, which is why dividing by zero is undefined.', ar:'\u0627\u0644\u0642\u0633\u0645\u0629 \u0645\u0639\u0631\u0651\u0641\u0629 \u0643\u0639\u0643\u0633 \u0627\u0644\u0636\u0631\u0628\u060c \u0648\u0644\u0647\u0630\u0627 \u0627\u0644\u0642\u0633\u0645\u0629 \u0639\u0644\u0649 \u0635\u0641\u0631 \u063a\u064a\u0631 \u0645\u0639\u0631\u0651\u0641\u0629.' } }
   ],
   pr:[
-    { q:'Compute 4,872 \u00f7 6.', o:['802','812','822','808'], a:1, x:'6 \u00d7 800 = 4800, remainder 72, and 6 \u00d7 12 = 72, so the quotient is 812. Check 812 \u00d7 6 = 4872.' },
+    { q:'Compute 4,872 \u00f7 6.', o:['802','822','808','812'], a: 3, x:'6 \u00d7 800 = 4800, remainder 72, and 6 \u00d7 12 = 72, so the quotient is 812. Check 812 \u00d7 6 = 4872.' },
     { q:'Compute 9,137 \u00f7 7. Give quotient and remainder.', o:['1,305 r 2','1,305 r 0','1,295 r 2','1,315 r 2'], a:0, x:'7 \u00d7 1305 = 9135, and 9137 \u2212 9135 = 2, so 1305 remainder 2.' },
     { q:'A remainder of 9 appears after dividing by 7. What does that mean?', o:['The answer is correct','The division stopped too early','The divisor is wrong','The dividend was odd'], a:1, x:'A remainder must be smaller than the divisor. A remainder of 9 with divisor 7 means one more group of 7 was possible.' },
     { q:'What is 5 \u00f7 0?', o:['0','5','undefined','infinity'], a:2, x:'No number multiplied by 0 gives 5, so the expression has no value. Infinity is not a number you can reach by this operation.' },
-    { q:'The check for 2,148 \u00f7 4 = 537 is:', o:['537 + 4 = 541','537 \u00d7 4 = 2148','2148 \u2212 537 = 1611','537 \u00f7 4 = 134.25'], a:1, x:'Multiplying the quotient by the divisor must return the dividend: 537 \u00d7 4 = 2148, with no remainder.' }
+    { q:'The check for 2,148 \u00f7 4 = 537 is:', o:['537 + 4 = 541','2148 \u2212 537 = 1611','537 \u00f7 4 = 134.25','537 \u00d7 4 = 2148'], a: 3, x:'Multiplying the quotient by the divisor must return the dividend: 537 \u00d7 4 = 2148, with no remainder.' }
   ]
 };
 
@@ -348,11 +348,11 @@ PX.lectures['l13'] = {
     { f:'(\u2212a) \u00d7 (\u2212b) = ab   and   (\u2212a) \u00d7 b = \u2212ab', note:{ en:'Same signs give positive, different signs give negative.', ar:'\u0627\u0644\u0625\u0634\u0627\u0631\u0627\u062a \u0627\u0644\u0645\u062a\u0634\u0627\u0628\u0647\u0629 \u0645\u0648\u062c\u0628 \u0648\u0627\u0644\u0645\u062e\u062a\u0644\u0641\u0629 \u0633\u0627\u0644\u0628.' } }
   ],
   pr:[
-    { q:'Compute 5 \u2212 (\u22123).', o:['2','\u22122','8','\u22128'], a:2, x:'Subtracting \u22123 is adding 3: 5 + 3 = 8.' },
+    { q:'Compute 5 \u2212 (\u22123).', o:['8','2','\u22122','\u22128'], a: 0, x:'Subtracting \u22123 is adding 3: 5 + 3 = 8.' },
     { q:'Compute \u22127 + 4.', o:['\u221211','\u22123','3','11'], a:1, x:'Start at \u22127 and move 4 right: \u22126, \u22125, \u22124, \u22123.' },
-    { q:'Compute (\u22126) \u00d7 (\u22124).', o:['\u221224','24','\u221210','10'], a:1, x:'Same signs give a positive product: 6 \u00d7 4 = 24.' },
-    { q:'Which statement is true?', o:['\u22129 > \u22122','\u22129 < \u22122','|\u22129| < |\u22122|','\u22129 = 9'], a:1, x:'Further left is smaller, so \u22129 is less than \u22122, although its absolute value is larger.' },
-    { q:'A bank balance is \u2212250, then a deposit of 400 is made. The new balance is:', o:['\u2212650','150','650','\u2212150'], a:1, x:'\u2212250 + 400 = 150: the deposit first clears the debt, then adds 150.' }
+    { q:'Compute (\u22126) \u00d7 (\u22124).', o:['\u221224','\u221210','24','10'], a: 2, x:'Same signs give a positive product: 6 \u00d7 4 = 24.' },
+    { q:'Which statement is true?', o:['\u22129 > \u22122','|\u22129| < |\u22122|','\u22129 = 9','\u22129 < \u22122'], a: 3, x:'Further left is smaller, so \u22129 is less than \u22122, although its absolute value is larger.' },
+    { q:'A bank balance is \u2212250, then a deposit of 400 is made. The new balance is:', o:['150','\u2212650','650','\u2212150'], a: 0, x:'\u2212250 + 400 = 150: the deposit first clears the debt, then adds 150.' }
   ]
 };
 
@@ -386,10 +386,10 @@ PX.lectures['l14'] = {
     { f:'a\u2070 = 1   (a \u2260 0)        a\u207b\u207f = 1/a\u207f', note:{ en:'Both follow from the division rule, not from a separate convention.', ar:'\u0627\u0644\u0627\u062a\u0646\u064a\u0646 \u0646\u0627\u062a\u062c\u064a\u0646 \u0645\u0646 \u0642\u0627\u0639\u062f\u0629 \u0627\u0644\u0642\u0633\u0645\u0629\u060c \u0645\u0634 \u0627\u062a\u0641\u0627\u0642 \u0645\u0646\u0641\u0635\u0644.' } }
   ],
   pr:[
-    { q:'Compute 2\u2075.', o:['10','25','32','64'], a:2, x:'Five factors of 2: 2\u00d72\u00d72\u00d72\u00d72 = 32. The exponent counts factors, it is not a multiplier.' },
-    { q:'Simplify 3\u2074 \u00d7 3\u00b2.', o:['3\u2076','3\u2078','9\u2076','6\u2076'], a:0, x:'Same base multiplied: add the exponents, 4 + 2 = 6.' },
-    { q:'What is 5\u207b\u00b2?', o:['\u221225','\u221210','1/25','25'], a:2, x:'A negative exponent gives a reciprocal: 5\u207b\u00b2 = 1/5\u00b2 = 1/25.' },
-    { q:'(4 + 1)\u00b2 equals:', o:['4\u00b2 + 1\u00b2','25','20','10'], a:1, x:'5\u00b2 = 25. Exponents do not distribute over addition: 4\u00b2 + 1\u00b2 = 17, which is wrong.' },
+    { q:'Compute 2\u2075.', o:['10','32','25','64'], a: 1, x:'Five factors of 2: 2\u00d72\u00d72\u00d72\u00d72 = 32. The exponent counts factors, it is not a multiplier.' },
+    { q:'Simplify 3\u2074 \u00d7 3\u00b2.', o:['3\u2078','9\u2076','3\u2076','6\u2076'], a: 2, x:'Same base multiplied: add the exponents, 4 + 2 = 6.' },
+    { q:'What is 5\u207b\u00b2?', o:['\u221225','\u221210','25','1/25'], a: 3, x:'A negative exponent gives a reciprocal: 5\u207b\u00b2 = 1/5\u00b2 = 1/25.' },
+    { q:'(4 + 1)\u00b2 equals:', o:['25','4\u00b2 + 1\u00b2','20','10'], a: 0, x:'5\u00b2 = 25. Exponents do not distribute over addition: 4\u00b2 + 1\u00b2 = 17, which is wrong.' },
     { q:'What is 7\u2070?', o:['0','1','7','undefined'], a:1, x:'Any non-zero base to the power zero is 1, because a\u207f \u00f7 a\u207f = 1 and the rule gives a\u2070.' }
   ]
 };
@@ -424,8 +424,8 @@ PX.lectures['l15'] = {
     { f:'20 \u00f7 5 \u00d7 2 = 4 \u00d7 2 = 8', note:{ en:'Same-rank operations run left to right; division does not come first.', ar:'\u0627\u0644\u0639\u0645\u0644\u064a\u0627\u062a \u0645\u0646 \u0646\u0641\u0633 \u0627\u0644\u0631\u062a\u0628\u0629 \u0628\u062a\u0645\u0634\u064a \u0645\u0646 \u0627\u0644\u0634\u0645\u0627\u0644 \u0644\u0644\u064a\u0645\u064a\u0646\u061b \u0627\u0644\u0642\u0633\u0645\u0629 \u0645\u0634 \u0627\u0644\u0623\u0648\u0644.' } }
   ],
   pr:[
-    { q:'Compute 6 + 2 \u00d7 5.', o:['40','16','13','30'], a:1, x:'Multiplication first: 2 \u00d7 5 = 10, then 6 + 10 = 16.' },
-    { q:'Compute 18 \u00f7 3 \u00d7 2.', o:['3','12','1','27'], a:1, x:'Same rank, left to right: 18 \u00f7 3 = 6, then 6 \u00d7 2 = 12.' },
+    { q:'Compute 6 + 2 \u00d7 5.', o:['40','13','16','30'], a: 2, x:'Multiplication first: 2 \u00d7 5 = 10, then 6 + 10 = 16.' },
+    { q:'Compute 18 \u00f7 3 \u00d7 2.', o:['3','1','27','12'], a: 3, x:'Same rank, left to right: 18 \u00f7 3 = 6, then 6 \u00d7 2 = 12.' },
     { q:'Compute 3 + 4\u00b2 \u2212 5.', o:['14','20','11','26'], a:0, x:'Exponent first: 4\u00b2 = 16, then 3 + 16 \u2212 5 = 14.' },
     { q:'Compute 2 \u00d7 (7 \u2212 3)\u00b2.', o:['8','32','64','16'], a:1, x:'Brackets: 4. Exponent: 16. Then 2 \u00d7 16 = 32.' },
     { q:'Which expression equals 20?', o:['10 \u2212 4 + 3','4 + 3 \u00d7 4','(4 + 1) \u00d7 4','2 + 3 \u00d7 5'], a:2, x:'(4 + 1) \u00d7 4 = 5 \u00d7 4 = 20. The others are 9, 16 and 17.' }
@@ -462,11 +462,11 @@ PX.lectures['l16'] = {
     { f:'n divisible by 3  \u27fa  digit sum of n is a multiple of 3', note:{ en:'The same test with 9 works for divisibility by 9.', ar:'\u0646\u0641\u0633 \u0627\u0644\u0627\u062e\u062a\u0628\u0627\u0631 \u0628\u0627\u0644\u0640\u0669 \u0628\u064a\u0634\u062a\u063a\u0644 \u0644\u0644\u0642\u0627\u0628\u0644\u064a\u0629 \u0644\u0644\u0642\u0633\u0645\u0629 \u0639\u0644\u0649 \u0669.' } }
   ],
   pr:[
-    { q:'Which number is prime?', o:['1','21','29','51'], a:2, x:'29 has only 1 and 29 as factors. 1 is not prime, 21 = 3\u00d77 and 51 = 3\u00d717.' },
+    { q:'Which number is prime?', o:['1','21','51','29'], a: 3, x:'29 has only 1 and 29 as factors. 1 is not prime, 21 = 3\u00d77 and 51 = 3\u00d717.' },
     { q:'Is 4,731 divisible by 3?', o:['Yes','No','Only by 9','Cannot tell'], a:0, x:'4+7+3+1 = 15, a multiple of 3, so yes. It is not a multiple of 9 since 15 is not.' },
-    { q:'The prime factorization of 84 is:', o:['2\u00b2 \u00d7 3 \u00d7 7','2 \u00d7 3 \u00d7 14','4 \u00d7 21','2\u00b3 \u00d7 7'], a:0, x:'84 = 2 \u00d7 42 = 2 \u00d7 2 \u00d7 21 = 2 \u00d7 2 \u00d7 3 \u00d7 7 = 2\u00b2 \u00d7 3 \u00d7 7.' },
-    { q:'Which number is divisible by 4?', o:['1,234','5,116','7,022','9,118'], a:1, x:'Look at the last two digits: 16 is a multiple of 4, so 5,116 is divisible by 4.' },
-    { q:'How many factors does 12 have?', o:['4','5','6','12'], a:2, x:'1, 2, 3, 4, 6, 12 \u2014 six factors. From 12 = 2\u00b2 \u00d7 3, the count is (2+1)(1+1) = 6.' }
+    { q:'The prime factorization of 84 is:', o:['2 \u00d7 3 \u00d7 14','2\u00b2 \u00d7 3 \u00d7 7','4 \u00d7 21','2\u00b3 \u00d7 7'], a: 1, x:'84 = 2 \u00d7 42 = 2 \u00d7 2 \u00d7 21 = 2 \u00d7 2 \u00d7 3 \u00d7 7 = 2\u00b2 \u00d7 3 \u00d7 7.' },
+    { q:'Which number is divisible by 4?', o:['1,234','7,022','5,116','9,118'], a: 2, x:'Look at the last two digits: 16 is a multiple of 4, so 5,116 is divisible by 4.' },
+    { q:'How many factors does 12 have?', o:['4','5','12','6'], a: 3, x:'1, 2, 3, 4, 6, 12 \u2014 six factors. From 12 = 2\u00b2 \u00d7 3, the count is (2+1)(1+1) = 6.' }
   ]
 };
 
@@ -489,9 +489,9 @@ PX.lectures['l17'] = {
     { t:"Denominator", ar:"\u0627\u0644\u0645\u0642\u0627\u0645", en:"The bottom number of a fraction; it names the size of the parts." }],
   eqs:[{ f:"LCM(a, b) = 2^max \u00b7 3^max \u00b7 5^max ...", note:{ ar:"\u062e\u062f \u0623\u0643\u0628\u0631 \u0623\u0633 \u0644\u0643\u0644 \u0639\u0627\u0645\u0644 \u0623\u0648\u0644 \u0638\u0647\u0631 \u0641\u064a \u0623\u064a \u0645\u0646 \u0627\u0644\u0639\u062f\u062f\u064a\u0646." } },
     { f:"LCM(a, b) \u00d7 GCF(a, b) = a \u00d7 b", note:{ ar:"\u0639\u0644\u0627\u0642\u0629 \u062f\u0627\u064a\u0645\u0629 \u0628\u064a\u0646 \u0627\u0644\u0645\u0636\u0627\u0639\u0641 \u0627\u0644\u0645\u0634\u062a\u0631\u0643 \u0627\u0644\u0623\u0635\u063a\u0631 \u0648\u0627\u0644\u0639\u0627\u0645\u0644 \u0627\u0644\u0645\u0634\u062a\u0631\u0643 \u0627\u0644\u0623\u0643\u0628\u0631." } }],
-  pr:[{ q:"Find the LCM of 6 and 8.", o:["12", "48", "24", "16"], a:2, x:"24 is the first number in both the 6 and the 8 times tables." },
-    { q:"Two bells ring every 9 and every 12 minutes. They ring together now. After how many minutes do they ring together again?", o:["21", "108", "36", "48"], a:2, x:"The LCM of 9 and 12 is 36, so the bells meet again after 36 minutes." },
-    { q:"Find the LCM of 10 and 15.", o:["60", "150", "5", "30"], a:3, x:"10 = 2\u00b75 and 15 = 3\u00b75, so the LCM is 2\u00b73\u00b75 = 30." }]
+  pr:[{ q:"Find the LCM of 6 and 8.", o:["24", "12", "48", "16"], a: 0, x:"24 is the first number in both the 6 and the 8 times tables." },
+    { q:"Two bells ring every 9 and every 12 minutes. They ring together now. After how many minutes do they ring together again?", o:["21", "36", "108", "48"], a: 1, x:"The LCM of 9 and 12 is 36, so the bells meet again after 36 minutes." },
+    { q:"Find the LCM of 10 and 15.", o:["60", "150", "30", "5"], a: 2, x:"10 = 2\u00b75 and 15 = 3\u00b75, so the LCM is 2\u00b73\u00b75 = 30." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -513,9 +513,9 @@ PX.lectures['l18'] = {
     { t:"Prime number", ar:"\u0639\u062f\u062f \u0623\u0648\u0644\u064a", en:"A whole number greater than 1 whose only factors are 1 and itself." }],
   eqs:[{ f:"GCF(a, b) = 2^min \u00b7 3^min \u00b7 5^min ...", note:{ ar:"\u062e\u062f \u0623\u0635\u063a\u0631 \u0623\u0633 \u0644\u0643\u0644 \u0639\u0627\u0645\u0644 \u0623\u0648\u0644 \u0645\u0634\u062a\u0631\u0643." } },
     { f:"a/b = (a \u00f7 GCF)/(b \u00f7 GCF)", note:{ ar:"\u0628\u0642\u0633\u0645\u0629 \u0627\u0644\u0628\u0633\u0637 \u0648\u0627\u0644\u0645\u0642\u0627\u0645 \u0639\u0644\u0649 \u0627\u0644\u0639\u0627\u0645\u0644 \u0627\u0644\u0645\u0634\u062a\u0631\u0643 \u0627\u0644\u0623\u0643\u0628\u0631 \u062a\u0637\u0644\u0639 \u0623\u0628\u0633\u0637 \u0635\u0648\u0631\u0629." } }],
-  pr:[{ q:"Find the GCF of 18 and 24.", o:["6", "2", "12", "3"], a:0, x:"18 = 2\u00b73\u00b2 and 24 = 2\u00b3\u00b73, so the shared part is 2\u00b73 = 6." },
-    { q:"Simplify 42/56 completely.", o:["7/8", "21/28", "3/4", "6/8"], a:2, x:"Dividing both parts by 14 gives 3/4." },
-    { q:"36 pencils and 48 erasers are split into identical packs with nothing left over. What is the largest number of packs?", o:["24", "6", "48", "12"], a:3, x:"12 is the GCF of 36 and 48, so 12 identical packs is the maximum." }]
+  pr:[{ q:"Find the GCF of 18 and 24.", o:["2", "12", "3", "6"], a: 3, x:"18 = 2\u00b73\u00b2 and 24 = 2\u00b3\u00b73, so the shared part is 2\u00b73 = 6." },
+    { q:"Simplify 42/56 completely.", o:["3/4", "7/8", "21/28", "6/8"], a: 0, x:"Dividing both parts by 14 gives 3/4." },
+    { q:"36 pencils and 48 erasers are split into identical packs with nothing left over. What is the largest number of packs?", o:["24", "12", "6", "48"], a: 1, x:"12 is the GCF of 36 and 48, so 12 identical packs is the maximum." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -537,7 +537,7 @@ PX.lectures['l19'] = {
     { t:"Improper fraction", ar:"\u0643\u0633\u0631 \u063a\u064a\u0631 \u062d\u0642\u064a\u0642\u064a", en:"A fraction whose numerator is larger than or equal to its denominator." }],
   eqs:[{ f:"a/c + b/c = (a + b)/c", note:{ ar:"\u0646\u0641\u0633 \u0627\u0644\u0645\u0642\u0627\u0645: \u0627\u062c\u0645\u0639 \u0627\u0644\u0628\u0633\u0637 \u0641\u0642\u0637." } },
     { f:"a/b + c/d = (a\u00b7d + c\u00b7b)/(b\u00b7d)", note:{ ar:"\u0645\u0642\u0627\u0645\u0627\u062a \u0645\u062e\u062a\u0644\u0641\u0629: \u0648\u062d\u0651\u062f \u0627\u0644\u0645\u0642\u0627\u0645\u0627\u062a \u062b\u0645 \u0627\u062c\u0645\u0639." } }],
-  pr:[{ q:"1/5 + 3/5 = ?", o:["2/5", "4/5", "3/25", "4/10"], a:1, x:"The denominators match, so add the numerators: 4/5." },
+  pr:[{ q:"1/5 + 3/5 = ?", o:["2/5", "3/25", "4/5", "4/10"], a: 2, x:"The denominators match, so add the numerators: 4/5." },
     { q:"2/3 \u2212 1/4 = ?", o:["1/1", "8/3", "1/12", "5/12"], a:3, x:"Use 12 as the common denominator: 8/12 \u2212 3/12 = 5/12." },
-    { q:"3\u00bd + 2\u00bc = ?", o:["5\u2153", "5\u00bd", "5\u00be", "6\u00bc"], a:2, x:"7/2 + 9/4 = 14/4 + 9/4 = 23/4 = 5\u00be." }]
+    { q:"3\u00bd + 2\u00bc = ?", o:["5\u00be", "5\u2153", "5\u00bd", "6\u00bc"], a: 0, x:"7/2 + 9/4 = 14/4 + 9/4 = 23/4 = 5\u00be." }]
 };

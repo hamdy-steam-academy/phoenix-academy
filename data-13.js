@@ -17,9 +17,9 @@ PX.lectures['l20'] = {
     { t:"Quotient", ar:"\u0646\u0627\u062a\u062c \u0627\u0644\u0642\u0633\u0645\u0629", en:"The result of a division." }],
   eqs:[{ f:"a/b \u00d7 c/d = (a\u00b7c)/(b\u00b7d)", note:{ ar:"\u0627\u0636\u0631\u0628 \u0627\u0644\u0628\u0633\u0637 \u0641\u064a \u0627\u0644\u0628\u0633\u0637 \u0648\u0627\u0644\u0645\u0642\u0627\u0645 \u0641\u064a \u0627\u0644\u0645\u0642\u0627\u0645." } },
     { f:"a/b \u00f7 c/d = a/b \u00d7 d/c", note:{ ar:"\u0627\u0642\u0644\u0628 \u0627\u0644\u0643\u0633\u0631 \u0627\u0644\u062b\u0627\u0646\u064a \u0648\u0627\u0636\u0631\u0628." } }],
-  pr:[{ q:"2/5 \u00d7 3/7 = ?", o:["6/12", "6/35", "5/12", "10/21"], a:1, x:"Multiply straight across: 2\u00b73 over 5\u00b77 = 6/35." },
-    { q:"3/8 \u00f7 3/4 = ?", o:["1/2", "4/8", "2", "9/32"], a:0, x:"3/8 \u00f7 3/4 = 3/8 \u00d7 4/3 = 12/24 = 1/2." },
-    { q:"A recipe needs 2/3 cup of oil per cake. How much oil for 3/4 of a batch?", o:["6/7 cup", "8/9 cup", "5/7 cup", "1/2 cup"], a:3, x:"2/3 \u00d7 3/4 = 6/12 = 1/2 cup." }]
+  pr:[{ q:"2/5 \u00d7 3/7 = ?", o:["6/35", "6/12", "5/12", "10/21"], a: 0, x:"Multiply straight across: 2\u00b73 over 5\u00b77 = 6/35." },
+    { q:"3/8 \u00f7 3/4 = ?", o:["4/8", "1/2", "2", "9/32"], a: 1, x:"3/8 \u00f7 3/4 = 3/8 \u00d7 4/3 = 12/24 = 1/2." },
+    { q:"A recipe needs 2/3 cup of oil per cake. How much oil for 3/4 of a batch?", o:["6/7 cup", "8/9 cup", "1/2 cup", "5/7 cup"], a: 2, x:"2/3 \u00d7 3/4 = 6/12 = 1/2 cup." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -41,9 +41,9 @@ PX.lectures['l21'] = {
     { t:"Range", ar:"\u0627\u0644\u0645\u062f\u0649", en:"The largest value minus the smallest value." }],
   eqs:[{ f:"mean = (x\u2081 + x\u2082 + ... + x\u2099) / n", note:{ ar:"\u0645\u062c\u0645\u0648\u0639 \u0627\u0644\u0642\u064a\u0645 \u0639\u0644\u0649 \u0639\u062f\u062f\u0647\u0627." } },
     { f:"range = max \u2212 min", note:{ ar:"\u0627\u0644\u0645\u062f\u0649 \u0628\u064a\u0642\u064a\u0633 \u062a\u0628\u0627\u0639\u062f \u0627\u0644\u0628\u064a\u0627\u0646\u0627\u062a." } }],
-  pr:[{ q:"Find the mean of 4, 6, 8, 10.", o:["28", "7", "8", "6"], a:1, x:"(4+6+8+10)/4 = 28/4 = 7." },
-    { q:"Find the median of 3, 9, 5, 7, 11.", o:["9", "6", "7", "5"], a:2, x:"Ordered: 3, 5, 7, 9, 11 \u2014 the middle value is 7." },
-    { q:"Which measure is most affected by one extremely large value?", o:["Mean", "Median", "Mode", "Range of the middle half"], a:0, x:"One extreme value pulls the mean, while the median barely moves." }]
+  pr:[{ q:"Find the mean of 4, 6, 8, 10.", o:["28", "8", "6", "7"], a: 3, x:"(4+6+8+10)/4 = 28/4 = 7." },
+    { q:"Find the median of 3, 9, 5, 7, 11.", o:["7", "9", "6", "5"], a: 0, x:"Ordered: 3, 5, 7, 9, 11 \u2014 the middle value is 7." },
+    { q:"Which measure is most affected by one extremely large value?", o:["Median", "Mean", "Mode", "Range of the middle half"], a: 1, x:"One extreme value pulls the mean, while the median barely moves." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -66,8 +66,8 @@ PX.lectures['l22'] = {
   eqs:[{ f:"a\u00b7x means a times x", note:{ ar:"\u0627\u0644\u0643\u062a\u0627\u0628\u0629 \u0627\u0644\u0645\u0644\u0627\u0635\u0642\u0629 \u0645\u0639\u0646\u0627\u0647\u0627 \u0636\u0631\u0628." } },
     { f:"3x + 2 at x = 4 \u2192 3(4) + 2 = 14", note:{ ar:"\u0639\u0648\u0651\u0636 \u062b\u0645 \u0627\u062d\u0633\u0628 \u0628\u062a\u0631\u062a\u064a\u0628 \u0627\u0644\u0639\u0645\u0644\u064a\u0627\u062a." } }],
   pr:[{ q:"\"7 more than 3 times a number\" is written as:", o:["3(x + 7)", "7x + 3", "3x + 7", "7 \u2212 3x"], a:2, x:"\"3 times a number\" is 3x, and 7 more gives 3x + 7." },
-    { q:"Evaluate 5x \u2212 4 when x = 3.", o:["11", "19", "4", "15"], a:0, x:"5(3) \u2212 4 = 15 \u2212 4 = 11." },
-    { q:"In 8y, the coefficient is:", o:["y", "1", "8", "8y"], a:2, x:"The coefficient is the number multiplying the variable: 8." }]
+    { q:"Evaluate 5x \u2212 4 when x = 3.", o:["19", "4", "15", "11"], a: 3, x:"5(3) \u2212 4 = 15 \u2212 4 = 11." },
+    { q:"In 8y, the coefficient is:", o:["8", "y", "1", "8y"], a: 0, x:"The coefficient is the number multiplying the variable: 8." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -90,7 +90,7 @@ PX.lectures['l23'] = {
   eqs:[{ f:"a(b + c) = ab + ac", note:{ ar:"\u062a\u0648\u0632\u064a\u0639 \u0627\u0644\u0636\u0631\u0628 \u0639\u0644\u0649 \u0627\u0644\u062c\u0645\u0639." } },
     { f:"a + (\u2212a) = 0 and a \u00b7 (1/a) = 1", note:{ ar:"\u0627\u0644\u0645\u0639\u0643\u0648\u0633 \u0627\u0644\u062c\u0645\u0639\u064a \u0648\u0627\u0644\u0636\u0631\u0628\u064a." } }],
   pr:[{ q:"Which operation is NOT commutative?", o:["None of them", "Subtraction", "Addition", "Multiplication"], a:1, x:"5 \u2212 3 is not the same as 3 \u2212 5, so subtraction is not commutative." },
-    { q:"Expand 4(x + 5).", o:["4x + 9", "x + 20", "4x + 5", "4x + 20"], a:3, x:"4(x + 5) = 4x + 20 by the distributive property." },
+    { q:"Expand 4(x + 5).", o:["4x + 9", "x + 20", "4x + 20", "4x + 5"], a: 2, x:"4(x + 5) = 4x + 20 by the distributive property." },
     { q:"Which property is used in 7 + 0 = 7?", o:["Distributive", "Inverse", "Associative", "Identity"], a:3, x:"Adding 0 leaves the number unchanged, which is the identity property." }]
 };
 
@@ -113,9 +113,9 @@ PX.lectures['l24'] = {
     { t:"Balance method", ar:"\u0637\u0631\u064a\u0642\u0629 \u0627\u0644\u0645\u064a\u0632\u0627\u0646", en:"Doing the same operation to both sides to keep the equation true." }],
   eqs:[{ f:"3x + 4 = 19 \u2192 3x = 15 \u2192 x = 5", note:{ ar:"\u0627\u0637\u0631\u062d \u0664 \u0645\u0646 \u0627\u0644\u0637\u0631\u0641\u064a\u0646 \u062b\u0645 \u0627\u0642\u0633\u0645 \u0639\u0644\u0649 \u0663." } },
     { f:"ax + b = c \u2192 x = (c \u2212 b)/a", note:{ ar:"\u0627\u0644\u0635\u064a\u063a\u0629 \u0627\u0644\u0639\u0627\u0645\u0629 \u0644\u062d\u0644 \u0645\u0639\u0627\u062f\u0644\u0629 \u0645\u0646 \u062e\u0637\u0648\u0629 \u0648\u0627\u062d\u062f\u0629 \u0628\u0639\u062f \u0627\u0644\u062a\u0631\u062a\u064a\u0628." } }],
-  pr:[{ q:"Solve x + 9 = 15.", o:["24", "6", "9", "-6"], a:1, x:"Subtract 9 from both sides: x = 6." },
-    { q:"Solve 4x = 28.", o:["32", "4", "7", "24"], a:2, x:"Divide both sides by 4: x = 7." },
-    { q:"Solve 2x \u2212 3 = 11.", o:["14", "7", "8", "4"], a:1, x:"Add 3 to both sides: 2x = 14, then x = 7." }]
+  pr:[{ q:"Solve x + 9 = 15.", o:["6", "24", "9", "-6"], a: 0, x:"Subtract 9 from both sides: x = 6." },
+    { q:"Solve 4x = 28.", o:["32", "7", "4", "24"], a: 1, x:"Divide both sides by 4: x = 7." },
+    { q:"Solve 2x \u2212 3 = 11.", o:["14", "8", "7", "4"], a: 2, x:"Add 3 to both sides: 2x = 14, then x = 7." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -137,9 +137,9 @@ PX.lectures['m01'] = {
     { t:"Modus tollens", ar:"\u0627\u0644\u0627\u0633\u062a\u0646\u062a\u0627\u062c \u0628\u0627\u0644\u0646\u0641\u064a", en:"From p implies q and not q, conclude not p." }],
   eqs:[{ f:"valid: premises true \u21d2 conclusion true", note:{ ar:"\u0635\u062d\u064a\u062d\u0629: \u0644\u0648 \u0627\u0644\u0645\u0642\u062f\u0645\u0627\u062a \u0635\u062d \u0641\u0627\u0644\u0646\u062a\u064a\u062c\u0629 \u0635\u062d." } },
     { f:"(p\u2192q) \u2227 \u00acq \u22a2 \u00acp", note:{ ar:"\u0634\u0643\u0644 \u0635\u062d\u064a\u062d: \u0645\u0646 p \u062a\u0624\u062f\u064a \u0625\u0644\u0649 q \u0648\u0645\u0646 \u0644\u064a\u0633 q \u0646\u0633\u062a\u0646\u062a\u062c \u0644\u064a\u0633 p." } }],
-  pr:[{ q:"An argument is valid when:", o:["the conclusion must be true if the premises are true", "the premises are true", "the conclusion is true", "everyone agrees with it"], a:0, x:"Validity is about form." },
+  pr:[{ q:"An argument is valid when:", o:["the premises are true", "the conclusion is true", "everyone agrees with it", "the conclusion must be true if the premises are true"], a: 3, x:"Validity is about form." },
     { q:"From p implies q and q, concluding p is:", o:["invalid", "valid", "sound", "a tautology"], a:0, x:"Affirming the consequent is invalid." },
-    { q:"One counterexample to an argument:", o:["proves it invalid", "proves it sound", "proves nothing", "only weakens it"], a:0, x:"One case is enough." }]
+    { q:"One counterexample to an argument:", o:["proves it sound", "proves it invalid", "proves nothing", "only weakens it"], a: 1, x:"One case is enough." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -161,8 +161,8 @@ PX.lectures['m02'] = {
     { t:"Sufficient condition", ar:"\u0634\u0631\u0637 \u0643\u0627\u0641\u064d", en:"A condition that guarantees the statement is true." }],
   eqs:[{ f:"p\u2192q \u2261 \u00acq\u2192\u00acp", note:{ ar:"\u0627\u0644\u0634\u0631\u0637 \u064a\u0643\u0627\u0641\u0626 \u0639\u0643\u0633\u0647 \u0628\u0627\u0644\u0646\u0641\u064a." } },
     { f:"\u00ac(p\u2227q) \u2261 \u00acp\u2228\u00acq", note:{ ar:"\u0642\u0627\u0646\u0648\u0646 \u062f\u064a \u0645\u0648\u0631\u062c\u0627\u0646 \u0627\u0644\u0623\u0648\u0644." } }],
-  pr:[{ q:"The contrapositive of p implies q is:", o:["not q implies not p", "q implies p", "not p implies not q", "p and not q"], a:0, x:"Swap and negate both." },
-    { q:"Being a square is, for being a rectangle:", o:["sufficient but not necessary", "necessary but not sufficient", "both", "neither"], a:0, x:"All squares are rectangles, not all rectangles are squares." },
+  pr:[{ q:"The contrapositive of p implies q is:", o:["q implies p", "not p implies not q", "not q implies not p", "p and not q"], a: 2, x:"Swap and negate both." },
+    { q:"Being a square is, for being a rectangle:", o:["necessary but not sufficient", "both", "neither", "sufficient but not necessary"], a: 3, x:"All squares are rectangles, not all rectangles are squares." },
     { q:"not (p or q) is equivalent to:", o:["not p and not q", "not p or not q", "p and q", "p or not q"], a:0, x:"De Morgan." }]
 };
 
@@ -185,9 +185,9 @@ PX.lectures['m03'] = {
     { t:"Existential quantifier", ar:"\u0645\u0643\u0645\u0645 \u0627\u0644\u0648\u062c\u0648\u062f", en:"\"There exists\", written \u2203." }],
   eqs:[{ f:"\u00ac\u2200x P(x) \u2261 \u2203x \u00acP(x)", note:{ ar:"\u0646\u0641\u064a \u00ab\u0644\u0643\u0644\u00bb \u0647\u0648 \u00ab\u064a\u0648\u062c\u062f\u00bb \u0645\u0639 \u0646\u0641\u064a \u0627\u0644\u062f\u0627\u062e\u0644." } },
     { f:"\u00ac\u2203x P(x) \u2261 \u2200x \u00acP(x)", note:{ ar:"\u0646\u0641\u064a \u00ab\u064a\u0648\u062c\u062f\u00bb \u0647\u0648 \u00ab\u0644\u0643\u0644\u00bb \u0645\u0639 \u0646\u0641\u064a \u0627\u0644\u062f\u0627\u062e\u0644." } }],
-  pr:[{ q:"The negation of \"for all x, P(x)\" is:", o:["there exists x such that not P(x)", "for all x, not P(x)", "there exists x such that P(x)", "not P(x) for one chosen x"], a:0, x:"Swap the quantifier and negate inside." },
-    { q:"\"x is prime\" on its own is:", o:["an open sentence", "a true statement", "a false statement", "a definition"], a:0, x:"Its truth depends on x." },
-    { q:"To disprove \"all primes are odd\" you need:", o:["one counterexample, namely 2", "a proof for every prime", "a new definition", "a graph"], a:0, x:"One counterexample is enough." }]
+  pr:[{ q:"The negation of \"for all x, P(x)\" is:", o:["for all x, not P(x)", "there exists x such that not P(x)", "there exists x such that P(x)", "not P(x) for one chosen x"], a: 1, x:"Swap the quantifier and negate inside." },
+    { q:"\"x is prime\" on its own is:", o:["a true statement", "a false statement", "an open sentence", "a definition"], a: 2, x:"Its truth depends on x." },
+    { q:"To disprove \"all primes are odd\" you need:", o:["a proof for every prime", "a new definition", "a graph", "one counterexample, namely 2"], a: 3, x:"One counterexample is enough." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -220,11 +220,11 @@ PX.lectures['m04'] = {
     { f:'P \u2192 Q ,  Q  \u22ac  P        (affirming the consequent, invalid)', note:{ en:'The reverse direction is not given by the implication.', ar:'\u0627\u0644\u0627\u062a\u062c\u0627\u0647 \u0627\u0644\u0639\u0643\u0633\u064a \u063a\u064a\u0631 \u0645\u0636\u0645\u0648\u0646 \u0641\u064a \u0627\u0644\u062a\u0644\u0627\u0632\u0645.' } }
   ],
   pr:[
-    { q:'"If a shape is a square, it has four sides. This shape has four sides. So it is a square." This argument is:', o:['valid','invalid: affirming the consequent','valid but unsound','invalid: denying the antecedent'], a:1, x:'Many four-sided shapes are not squares. The conclusion reverses the implication.' },
+    { q:'"If a shape is a square, it has four sides. This shape has four sides. So it is a square." This argument is:', o:['invalid: affirming the consequent','valid','valid but unsound','invalid: denying the antecedent'], a: 0, x:'Many four-sided shapes are not squares. The conclusion reverses the implication.' },
     { q:'"If she studied, she passed. She did not study. So she did not pass." This is:', o:['valid','invalid: denying the antecedent','a false dilemma','valid and sound'], a:1, x:'She might have passed without studying. Denying the antecedent does not deny the consequent.' },
-    { q:'A speaker says: "You cannot trust his view on vaccines, he is a bad driver." Which fallacy?', o:['ad hominem','slippery slope','post hoc','straw man'], a:0, x:'The attack is on the person, not on the evidence about vaccines.' },
-    { q:'"Either we ban all cars or the planet is lost." Which fallacy?', o:['false dilemma','circular reasoning','appeal to authority','straw man'], a:0, x:'Other options exist (electric cars, public transport, regulation), so the two-option frame is false.' },
-    { q:'What is the strongest way to show an argument is invalid?', o:['Say the conclusion is false','Give a case where the premises are true and the conclusion false','Cite an expert who disagrees','Show the author is biased'], a:1, x:'A single counterexample with true premises and a false conclusion settles invalidity.' }
+    { q:'A speaker says: "You cannot trust his view on vaccines, he is a bad driver." Which fallacy?', o:['slippery slope','post hoc','ad hominem','straw man'], a: 2, x:'The attack is on the person, not on the evidence about vaccines.' },
+    { q:'"Either we ban all cars or the planet is lost." Which fallacy?', o:['circular reasoning','appeal to authority','straw man','false dilemma'], a: 3, x:'Other options exist (electric cars, public transport, regulation), so the two-option frame is false.' },
+    { q:'What is the strongest way to show an argument is invalid?', o:['Give a case where the premises are true and the conclusion false','Say the conclusion is false','Cite an expert who disagrees','Show the author is biased'], a: 0, x:'A single counterexample with true premises and a false conclusion settles invalidity.' }
   ]
 };
 
@@ -259,9 +259,9 @@ PX.lectures['m05'] = {
   ],
   pr:[
     { q:'Data: 3, 4, 5, 6, 82. Which statement is honest?', o:['The average is 20, so most values are near 20','The median is 5 and it describes the group better','The mode is 82','The range is small'], a:1, x:'The mean is pulled by 82; the median 5 reflects where the data actually sit.' },
-    { q:'A headline says a food "doubles the risk" of a disease, from 1 in 100,000 to 2 in 100,000. What is missing?', o:['The brand of food','The absolute risk and the sample size','The name of the journal','The price'], a:1, x:'Doubling a tiny risk leaves a tiny risk. Without absolute numbers and sample size the claim cannot be judged.' },
-    { q:'A poll on a news site asks readers to vote. The result is presented as public opinion. The main problem is:', o:['The sample is self-selected','The sample is too large','The maths is wrong','The poll is anonymous'], a:0, x:'People who choose to answer are not a random sample of the public.' },
-    { q:'A graph of a change from 4.1% to 4.3% starts its axis at 4.0%. The graph:', o:['is correct and clear','exaggerates a small change','understates the change','has no scale'], a:1, x:'Cutting the axis makes a 0.2 point change look enormous; the absolute change is small.' },
+    { q:'A headline says a food "doubles the risk" of a disease, from 1 in 100,000 to 2 in 100,000. What is missing?', o:['The brand of food','The name of the journal','The absolute risk and the sample size','The price'], a: 2, x:'Doubling a tiny risk leaves a tiny risk. Without absolute numbers and sample size the claim cannot be judged.' },
+    { q:'A poll on a news site asks readers to vote. The result is presented as public opinion. The main problem is:', o:['The sample is too large','The maths is wrong','The poll is anonymous','The sample is self-selected'], a: 3, x:'People who choose to answer are not a random sample of the public.' },
+    { q:'A graph of a change from 4.1% to 4.3% starts its axis at 4.0%. The graph:', o:['exaggerates a small change','is correct and clear','understates the change','has no scale'], a: 0, x:'Cutting the axis makes a 0.2 point change look enormous; the absolute change is small.' },
     { q:'Two groups differ by 2 points on a test where scores naturally vary by 15. The difference is:', o:['large and important','small compared with the variation','impossible to compute','proof of causation'], a:1, x:'A difference much smaller than the natural spread carries little information.' }
   ]
 };
@@ -285,8 +285,8 @@ PX.lectures['m06'] = {
     { t:"Absolute versus relative change", ar:"\u0627\u0644\u062a\u063a\u064a\u0631 \u0627\u0644\u0645\u0637\u0644\u0642 \u0648\u0627\u0644\u0646\u0633\u0628\u064a", en:"The size of a change in units versus as a fraction of the starting value." }],
   eqs:[{ f:"relative change = (new \u2212 old) / old", note:{ ar:"\u0627\u0644\u062a\u063a\u064a\u0631 \u0627\u0644\u0646\u0633\u0628\u064a = (\u0627\u0644\u062c\u062f\u064a\u062f \u2212 \u0627\u0644\u0642\u062f\u064a\u0645) \u00f7 \u0627\u0644\u0642\u062f\u064a\u0645." } },
     { f:"a doubling of a rare event is still rare", note:{ ar:"\u0645\u0636\u0627\u0639\u0641\u0629 \u062d\u062f\u062b \u0646\u0627\u062f\u0631 \u062a\u0641\u0636\u0644 \u0646\u0627\u062f\u0631\u0629." } }],
-  pr:[{ q:"Truncating the vertical axis of a bar chart:", o:["exaggerates small differences", "changes the data", "is always dishonest", "has no effect"], a:0, x:"The baseline sets the impression." },
-    { q:"A 100 percent increase in a rare event means:", o:["the count doubled, and may still be small", "the event is now common", "the data is wrong", "the base rate is irrelevant"], a:0, x:"Check the base rate." },
+  pr:[{ q:"Truncating the vertical axis of a bar chart:", o:["changes the data", "is always dishonest", "exaggerates small differences", "has no effect"], a: 2, x:"The baseline sets the impression." },
+    { q:"A 100 percent increase in a rare event means:", o:["the event is now common", "the data is wrong", "the base rate is irrelevant", "the count doubled, and may still be small"], a: 3, x:"Check the base rate." },
     { q:"Two groups differ in age and income. A difference in outcome:", o:["may be caused by those differences", "must be caused by the named variable", "is impossible", "is a rounding error"], a:0, x:"Confounding matters." }]
 };
 
@@ -309,9 +309,9 @@ PX.lectures['nu01'] = {
     { t:"Isotope", ar:"\u0627\u0644\u0646\u0638\u064a\u0631", en:"Atoms of one element with different numbers of neutrons." }],
   eqs:[{ f:"A = Z + N", note:{ ar:"\u0627\u0644\u0639\u062f\u062f \u0627\u0644\u0643\u062a\u0644\u064a = \u0639\u062f\u062f \u0627\u0644\u0628\u0631\u0648\u062a\u0648\u0646\u0627\u062a + \u0639\u062f\u062f \u0627\u0644\u0646\u064a\u0648\u062a\u0631\u0648\u0646\u0627\u062a." } },
     { f:"^{A}_{Z}X", note:{ ar:"\u0631\u0645\u0632 \u0627\u0644\u0646\u0648\u064a\u062f\u0629: A \u0641\u0648\u0642 \u0648Z \u062a\u062d\u062a." } }],
-  pr:[{ q:"The neutron was discovered by:", o:["Chadwick in 1932", "Rutherford in 1911", "Becquerel in 1896", "Curie in 1898"], a:0, x:"Chadwick identified the neutral radiation from beryllium." },
-    { q:"Rutherford\u2019s gold foil experiment showed that:", o:["positive charge is concentrated in a small nucleus", "electrons orbit in shells", "atoms are indivisible", "the neutron exists"], a:0, x:"A few alpha particles bounced back from a tiny dense centre." },
-    { q:"A neutron can start reactions that protons cannot because it:", o:["carries no charge and is not repelled by the nucleus", "is heavier than the nucleus", "moves faster", "has a magnetic moment only"], a:0, x:"No Coulomb barrier blocks it." }]
+  pr:[{ q:"The neutron was discovered by:", o:["Rutherford in 1911", "Chadwick in 1932", "Becquerel in 1896", "Curie in 1898"], a: 1, x:"Chadwick identified the neutral radiation from beryllium." },
+    { q:"Rutherford\u2019s gold foil experiment showed that:", o:["electrons orbit in shells", "atoms are indivisible", "positive charge is concentrated in a small nucleus", "the neutron exists"], a: 2, x:"A few alpha particles bounced back from a tiny dense centre." },
+    { q:"A neutron can start reactions that protons cannot because it:", o:["is heavier than the nucleus", "moves faster", "has a magnetic moment only", "carries no charge and is not repelled by the nucleus"], a: 3, x:"No Coulomb barrier blocks it." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -334,8 +334,8 @@ PX.lectures['nu02'] = {
   eqs:[{ f:"I = I\u2080 e^(\u2212\u03bcx)", note:{ ar:"\u0634\u062f\u0629 \u0627\u0644\u0634\u0639\u0627\u0639 \u0628\u0639\u062f \u0639\u0628\u0648\u0631 \u0633\u0645\u0627\u0643\u0629 x \u0628\u062a\u0642\u0644 \u0623\u0633\u064a\u064b\u0627." } },
     { f:"N = N\u2080 e^(\u2212\u03bbt)", note:{ ar:"\u0639\u062f\u062f \u0627\u0644\u0623\u0646\u0648\u064a\u0629 \u0627\u0644\u0645\u062a\u0628\u0642\u064a\u0629 \u0628\u0639\u062f \u0632\u0645\u0646 t." } }],
   pr:[{ q:"A smoke detector commonly uses:", o:["a small alpha source", "a nuclear reactor", "an X-ray tube", "a laser"], a:0, x:"Americium-241 ionises air in the chamber." },
-    { q:"PET differs from CT because it images:", o:["function using a radioactive tracer", "only bone density", "only air spaces", "sound reflection"], a:0, x:"PET maps tracer uptake." },
-    { q:"ALARA means keeping dose:", o:["as low as reasonably achievable", "as high as needed", "constant for everyone", "zero always"], a:0, x:"Time, distance and shielding." }]
+    { q:"PET differs from CT because it images:", o:["only bone density", "function using a radioactive tracer", "only air spaces", "sound reflection"], a: 1, x:"PET maps tracer uptake." },
+    { q:"ALARA means keeping dose:", o:["as high as needed", "constant for everyone", "as low as reasonably achievable", "zero always"], a: 2, x:"Time, distance and shielding." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -357,9 +357,9 @@ PX.lectures['nu03'] = {
     { t:"Isobar", ar:"\u0645\u062a\u0633\u0627\u0648\u064a \u0627\u0644\u0643\u062a\u0644\u0629", en:"Nuclides with the same mass number A but different Z." }],
   eqs:[{ f:"1 barn = 10\u207b\u00b2\u2078 m\u00b2", note:{ ar:"\u0627\u0644\u0628\u0631\u0646 \u0648\u062d\u062f\u0629 \u0645\u0633\u0627\u062d\u0629 \u0627\u0644\u0645\u0642\u0637\u0639." } },
     { f:"^{A}_{Z}X + a \u2192 ^{A'}_{Z'}Y + b", note:{ ar:"\u062a\u0641\u0627\u0639\u0644 \u0646\u0648\u0648\u064a \u0645\u0639 \u062d\u0641\u0638 A \u0648Z." } }],
-  pr:[{ q:"In a nuclear reaction, which quantities are conserved?", o:["A and Z", "A only", "Z only", "neither"], a:0, x:"Both nucleon number and charge balance." },
+  pr:[{ q:"In a nuclear reaction, which quantities are conserved?", o:["A only", "Z only", "neither", "A and Z"], a: 3, x:"Both nucleon number and charge balance." },
     { q:"Heavy stable nuclei need more neutrons than protons because neutrons:", o:["add attraction without adding Coulomb repulsion", "are lighter", "carry charge", "decay quickly"], a:0, x:"They bind without adding charge." },
-    { q:"1 barn equals:", o:["10\u207b\u00b2\u2078 m\u00b2", "10\u207b\u00b9\u2070 m\u00b2", "1 m\u00b2", "10\u00b2\u2078 m\u00b2"], a:0, x:"The standard unit of cross section." }]
+    { q:"1 barn equals:", o:["10\u207b\u00b9\u2070 m\u00b2", "10\u207b\u00b2\u2078 m\u00b2", "1 m\u00b2", "10\u00b2\u2078 m\u00b2"], a: 1, x:"The standard unit of cross section." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -381,8 +381,8 @@ PX.lectures['nu04'] = {
     { t:"Mass parabola", ar:"\u0645\u0646\u062d\u0646\u0649 \u0627\u0644\u0643\u062a\u0644\u0629", en:"Mass against Z at fixed A; its minimum marks the stable isobar." }],
   eqs:[{ f:"E_b = \u0394m c\u00b2", note:{ ar:"\u0637\u0627\u0642\u0629 \u0627\u0644\u062a\u0631\u0627\u0628\u0637 = \u0639\u062c\u0632 \u0627\u0644\u0643\u062a\u0644\u0629 \u00d7 \u0645\u0631\u0628\u0639 \u0633\u0631\u0639\u0629 \u0627\u0644\u0636\u0648\u0621." } },
     { f:"BE/A peaks near 8.8 MeV at A \u2248 56", note:{ ar:"\u0637\u0627\u0642\u0629 \u0627\u0644\u062a\u0631\u0627\u0628\u0637 \u0644\u0643\u0644 \u0646\u064a\u0648\u0643\u0644\u064a\u0648\u0646 \u0642\u0645\u062a\u0647\u0627 \u0642\u0631\u0628 \u0627\u0644\u062d\u062f\u064a\u062f-\u0665\u0666." } }],
-  pr:[{ q:"The binding energy per nucleon is largest near:", o:["iron-56", "hydrogen-1", "uranium-238", "helium-4"], a:0, x:"The curve peaks near A = 56." },
-    { q:"Fission of a heavy nucleus releases energy because the products have:", o:["higher binding energy per nucleon", "lower binding energy per nucleon", "more protons", "no neutrons"], a:0, x:"Moving towards the peak releases energy." },
+  pr:[{ q:"The binding energy per nucleon is largest near:", o:["hydrogen-1", "uranium-238", "iron-56", "helium-4"], a: 2, x:"The curve peaks near A = 56." },
+    { q:"Fission of a heavy nucleus releases energy because the products have:", o:["lower binding energy per nucleon", "more protons", "no neutrons", "higher binding energy per nucleon"], a: 3, x:"Moving towards the peak releases energy." },
     { q:"For fixed A, the stable isobar lies:", o:["near the minimum of the mass parabola", "at the maximum", "at Z = A", "at Z = 0"], a:0, x:"Beta decay moves a nucleus towards the minimum." }]
 };
 
@@ -405,9 +405,9 @@ PX.lectures['nu05'] = {
     { t:"Becquerel", ar:"\u0627\u0644\u0628\u064a\u0643\u0631\u064a\u0644", en:"One decay per second." }],
   eqs:[{ f:"N = N\u2080 (1/2)^(t/T)", note:{ ar:"\u0627\u0644\u0639\u062f\u062f \u0627\u0644\u0628\u0627\u0642\u064a \u0628\u0639\u062f \u0627\u0644\u0632\u0645\u0646 t \u0628\u0639\u062f\u062f \u0635\u062d\u064a\u062d \u0645\u0646 \u0623\u0646\u0635\u0627\u0641 \u0627\u0644\u0623\u0639\u0645\u0627\u0631." } },
     { f:"A = \u03bb N", note:{ ar:"\u0627\u0644\u0646\u0634\u0627\u0637 = \u062b\u0627\u0628\u062a \u0627\u0644\u062a\u062d\u0644\u0644 \u00d7 \u0639\u062f\u062f \u0627\u0644\u0623\u0646\u0648\u064a\u0629." } }],
-  pr:[{ q:"After three half-lives, the fraction of nuclei remaining is:", o:["1/8", "1/3", "1/6", "1/2"], a:0, x:"Each half-life halves the remainder: 1/2, 1/4, 1/8." },
-    { q:"Half-life depends on:", o:["the nucleus itself only", "temperature", "pressure", "chemical compound"], a:0, x:"Nuclear decay is unaffected by ordinary conditions." },
-    { q:"A neutron-rich nucleus on the right of the parabola moves towards stability by:", o:["beta-minus decay", "alpha decay only", "fission", "emitting a proton"], a:0, x:"A neutron converts to a proton." }]
+  pr:[{ q:"After three half-lives, the fraction of nuclei remaining is:", o:["1/3", "1/8", "1/6", "1/2"], a: 1, x:"Each half-life halves the remainder: 1/2, 1/4, 1/8." },
+    { q:"Half-life depends on:", o:["temperature", "pressure", "the nucleus itself only", "chemical compound"], a: 2, x:"Nuclear decay is unaffected by ordinary conditions." },
+    { q:"A neutron-rich nucleus on the right of the parabola moves towards stability by:", o:["alpha decay only", "fission", "emitting a proton", "beta-minus decay"], a: 3, x:"A neutron converts to a proton." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -430,8 +430,8 @@ PX.lectures['nu06'] = {
   eqs:[{ f:"Q = (m_reactants \u2212 m_products) c\u00b2", note:{ ar:"\u0642\u064a\u0645\u0629 Q \u0645\u0646 \u0641\u0631\u0642 \u0627\u0644\u0643\u062a\u0644." } },
     { f:"Q = \u03a3KE_products \u2212 \u03a3KE_reactants", note:{ ar:"\u0642\u064a\u0645\u0629 Q \u0645\u0646 \u0641\u0631\u0648\u0642 \u0637\u0627\u0642\u0627\u062a \u0627\u0644\u062d\u0631\u0643\u0629." } }],
   pr:[{ q:"A reaction with negative Q value:", o:["needs energy supplied to happen", "releases energy", "cannot be written", "violates conservation of mass number"], a:0, x:"Negative Q means endothermic." },
-    { q:"In a balanced nuclear reaction, which are conserved?", o:["Nucleon number and charge", "mass and volume", "density and charge", "energy only"], a:0, x:"A and Z balance." },
-    { q:"Q is measured most directly from:", o:["the kinetic energies of the products and reactants", "the colour of the sample", "the half-life", "the cross section"], a:0, x:"Detectors measure kinetic energies." }]
+    { q:"In a balanced nuclear reaction, which are conserved?", o:["mass and volume", "Nucleon number and charge", "density and charge", "energy only"], a: 1, x:"A and Z balance." },
+    { q:"Q is measured most directly from:", o:["the colour of the sample", "the half-life", "the kinetic energies of the products and reactants", "the cross section"], a: 2, x:"Detectors measure kinetic energies." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -453,7 +453,7 @@ PX.lectures['nu07'] = {
     { t:"Q-value check", ar:"\u0641\u062d\u0635 \u0642\u064a\u0645\u0629 Q", en:"Using the sign of Q to test whether a calculated reaction is physically possible." }],
   eqs:[{ f:"1 u = 931.5 MeV/c\u00b2", note:{ ar:"\u0648\u062d\u062f\u0629 \u0627\u0644\u0643\u062a\u0644\u0629 \u0627\u0644\u0630\u0631\u064a\u0629 \u0645\u0643\u0627\u0641\u0626\u0629 \u0644\u0640\u0669\u0663\u0661\u066b\u0665 MeV." } },
     { f:"Q > 0 \u2192 spontaneous", note:{ ar:"\u0642\u064a\u0645\u0629 Q \u0645\u0648\u062c\u0628\u0629 \u0645\u0639\u0646\u0627\u0647\u0627 \u0627\u0644\u062a\u0641\u0627\u0639\u0644 \u062a\u0644\u0642\u0627\u0626\u064a." } }],
-  pr:[{ q:"In n + 10B -> 7Li + alpha, the nucleon number balance is:", o:["1 + 10 = 7 + 4", "1 + 10 = 7 + 3", "0 + 10 = 7 + 4", "1 + 5 = 3 + 2"], a:0, x:"A balances as 11 = 11." },
+  pr:[{ q:"In n + 10B -> 7Li + alpha, the nucleon number balance is:", o:["1 + 10 = 7 + 3", "0 + 10 = 7 + 4", "1 + 5 = 3 + 2", "1 + 10 = 7 + 4"], a: 3, x:"A balances as 11 = 11." },
     { q:"1 u of mass corresponds to about:", o:["931.5 MeV", "9.31 MeV", "93.15 MeV", "9315 MeV"], a:0, x:"The standard conversion." },
-    { q:"A calculated fission reaction gives Q = -5 MeV. The most likely explanation is:", o:["an error in the masses used", "fission is endothermic", "the reaction is impossible", "the neutron is too fast"], a:0, x:"Fission releases energy; a negative Q means a copying error." }]
+    { q:"A calculated fission reaction gives Q = -5 MeV. The most likely explanation is:", o:["fission is endothermic", "an error in the masses used", "the reaction is impossible", "the neutron is too fast"], a: 1, x:"Fission releases energy; a negative Q means a copying error." }]
 };

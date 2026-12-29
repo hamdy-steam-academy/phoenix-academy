@@ -18,8 +18,8 @@ PX.lectures['ch34'] = {
   eqs:[{ f:"diamond: 4 bonds per C, sp3", note:{ ar:"\u0643\u0644 \u0630\u0631\u0629 \u0643\u0631\u0628\u0648\u0646 \u0645\u0631\u062a\u0628\u0637\u0629 \u0628\u0623\u0631\u0628\u0639 \u0630\u0631\u0627\u062a \u0641\u064a \u0634\u0628\u0643\u0629 \u0635\u0644\u0628\u0629." } },
     { f:"graphite: 3 bonds per C + delocalised e-", note:{ ar:"\u062b\u0644\u0627\u062b \u0631\u0648\u0627\u0628\u0637 \u0648\u0625\u0644\u0643\u062a\u0631\u0648\u0646 \u062d\u0631\u060c \u0641\u0628\u064a\u0648\u0635\u0644 \u0648\u0637\u0628\u0642\u0627\u062a\u0647 \u062a\u0646\u0632\u0644\u0642." } }],
   pr:[{ q:"Graphite conducts electricity because:", o:["it has delocalised electrons between layers", "its layers are ionic", "it contains metal ions", "it is a molecular solid"], a:0, x:"The fourth electron per carbon is free to move." },
-    { q:"Diamond is hard because:", o:["each carbon is bonded to four others in a network", "it has layers", "it contains ions", "it is amorphous"], a:0, x:"The rigid three-dimensional network resists deformation." },
-    { q:"Graphene is:", o:["one layer of graphite", "a fullerene", "amorphous carbon", "a rolled nanotube"], a:0, x:"Graphene is a single atom-thick sheet." }]
+    { q:"Diamond is hard because:", o:["it has layers", "each carbon is bonded to four others in a network", "it contains ions", "it is amorphous"], a: 1, x:"The rigid three-dimensional network resists deformation." },
+    { q:"Graphene is:", o:["a fullerene", "amorphous carbon", "one layer of graphite", "a rolled nanotube"], a: 2, x:"Graphene is a single atom-thick sheet." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -42,8 +42,8 @@ PX.lectures['ch35'] = {
   eqs:[{ f:"Si + 4 bonds in a crystal lattice", note:{ ar:"\u0628\u0646\u0627\u0621 \u0628\u0644\u0648\u0631\u064a \u0632\u064a \u0627\u0644\u0623\u0644\u0645\u0627\u0633 \u0644\u0643\u0646 \u0623\u0643\u0628\u0631." } },
     { f:"n-type (P) + p-type (B) -> diode", note:{ ar:"\u0648\u0635\u0644\u0629 p-n \u0628\u062a\u0633\u0645\u062d \u0628\u0627\u0644\u062a\u064a\u0627\u0631 \u0641\u064a \u0627\u062a\u062c\u0627\u0647 \u0648\u0627\u062d\u062f." } }],
   pr:[{ q:"Adding phosphorus to silicon gives:", o:["holes (p-type)", "a gas", "an ionic solid", "extra electrons (n-type)"], a:3, x:"Phosphorus has five valence electrons, one more than silicon." },
-    { q:"Silicon dioxide is a:", o:["metal", "network solid", "molecular gas", "simple molecule"], a:1, x:"Silica is a covalent network like diamond." },
-    { q:"A diode is made from:", o:["silica", "carbon", "a p-n junction", "pure silicon only"], a:2, x:"Joining p-type and p-type silicon makes a junction that conducts one way." }]
+    { q:"Silicon dioxide is a:", o:["network solid", "metal", "molecular gas", "simple molecule"], a: 0, x:"Silica is a covalent network like diamond." },
+    { q:"A diode is made from:", o:["silica", "a p-n junction", "carbon", "pure silicon only"], a: 1, x:"Joining p-type and p-type silicon makes a junction that conducts one way." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -65,9 +65,9 @@ PX.lectures['ch36'] = {
     { t:"Electrolysis", ar:"\u0627\u0644\u062a\u062d\u0644\u064a\u0644 \u0627\u0644\u0643\u0647\u0631\u0628\u064a", en:"Using electrical energy to drive a non-spontaneous reaction." }],
   eqs:[{ f:"E(cell) = E(cathode) - E(anode)", note:{ ar:"\u062d\u0633\u0627\u0628 \u062c\u0647\u062f \u0627\u0644\u062e\u0644\u064a\u0629 \u0645\u0646 \u062c\u0647\u0648\u062f \u0627\u0644\u0623\u0646\u0635\u0627\u0641." } },
     { f:"2 H2O -> 2 H2 + O2 (electrolysis)", note:{ ar:"\u062a\u062d\u0644\u064a\u0644 \u0627\u0644\u0645\u0627\u0621 \u0628\u0627\u0644\u0643\u0647\u0631\u0628\u0627\u0621." } }],
-  pr:[{ q:"Oxidation always happens at the:", o:["wire only", "salt bridge", "cathode", "anode"], a:3, x:"Anode is the electrode where electrons are lost." },
+  pr:[{ q:"Oxidation always happens at the:", o:["wire only", "salt bridge", "anode", "cathode"], a: 2, x:"Anode is the electrode where electrons are lost." },
     { q:"A galvanic cell converts:", o:["electrical energy into chemical energy", "light into heat", "heat into light", "chemical energy into electrical energy"], a:3, x:"A spontaneous reaction drives the current." },
-    { q:"A positive cell potential means the reaction is:", o:["non-spontaneous", "impossible", "at equilibrium", "spontaneous"], a:3, x:"A positive E cell means the reaction proceeds as written." }]
+    { q:"A positive cell potential means the reaction is:", o:["spontaneous", "non-spontaneous", "impossible", "at equilibrium"], a: 0, x:"A positive E cell means the reaction proceeds as written." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -114,8 +114,8 @@ PX.lectures['ch38'] = {
   eqs:[{ f:"A -> A-4, Z -> Z-2 (alpha)", note:{ ar:"\u062a\u063a\u064a\u0651\u0631 \u0627\u0644\u0639\u062f\u062f \u0627\u0644\u0643\u062a\u0644\u064a \u0648\u0627\u0644\u0630\u0631\u064a \u0641\u064a \u062a\u062d\u0644\u0644 \u0623\u0644\u0641\u0627." } },
     { f:"N = N0 x (1/2)^n", note:{ ar:"\u0627\u0644\u0643\u0645\u064a\u0629 \u0627\u0644\u0645\u062a\u0628\u0642\u064a\u0629 \u0628\u0639\u062f n \u0623\u0646\u0635\u0627\u0641 \u0639\u0645\u0631." } }],
   pr:[{ q:"Alpha decay changes the atomic number by:", o:["-2", "+1", "-4", "0"], a:0, x:"Emitting a helium nucleus removes two protons." },
-    { q:"Beta decay changes the atomic number by:", o:["-2", "-1", "0", "+1"], a:3, x:"A neutron becomes a proton, so Z rises by one." },
-    { q:"After 3 half-lives the fraction remaining is:", o:["1/2", "1/3", "1/6", "1/8"], a:3, x:"(1/2)^3 = 1/8." }]
+    { q:"Beta decay changes the atomic number by:", o:["-2", "+1", "-1", "0"], a: 1, x:"A neutron becomes a proton, so Z rises by one." },
+    { q:"After 3 half-lives the fraction remaining is:", o:["1/2", "1/3", "1/8", "1/6"], a: 2, x:"(1/2)^3 = 1/8." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -139,7 +139,7 @@ PX.lectures['ch39'] = {
     { f:"4 H -> He + energy (stellar fusion)", note:{ ar:"\u0627\u0646\u062f\u0645\u0627\u062c \u0627\u0644\u0647\u064a\u062f\u0631\u0648\u062c\u064a\u0646 \u0641\u064a \u0627\u0644\u0646\u062c\u0648\u0645." } }],
   pr:[{ q:"Fusion releases energy because the product nucleus is:", o:["unstable", "lighter than the reactants in total", "radioactive", "more tightly bound"], a:3, x:"Energy comes from moving to a more tightly bound state." },
     { q:"Fission is used in power plants because it:", o:["works at ordinary temperatures with a critical mass", "produces no waste", "requires extreme heat", "needs no fuel"], a:0, x:"Fission needs no enormous ignition temperature." },
-    { q:"The mass defect appears as:", o:["a photon of light only", "a new element", "energy", "a neutron"], a:2, x:"Lost mass is released as energy." }]
+    { q:"The mass defect appears as:", o:["a photon of light only", "energy", "a new element", "a neutron"], a: 1, x:"Lost mass is released as energy." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -161,9 +161,9 @@ PX.lectures['ch40'] = {
     { t:"Saturated", ar:"\u0645\u0634\u0628\u0639", en:"Containing only single carbon-carbon bonds." }],
   eqs:[{ f:"CH4 + 2 O2 -> CO2 + 2 H2O", note:{ ar:"\u0627\u062d\u062a\u0631\u0627\u0642 \u0627\u0644\u0645\u064a\u062b\u0627\u0646 \u0627\u0644\u0643\u0627\u0645\u0644." } },
     { f:"CnH2n+2 (alkanes)", note:{ ar:"\u0627\u0644\u0635\u064a\u063a\u0629 \u0627\u0644\u0639\u0627\u0645\u0629 \u0644\u0644\u0623\u0644\u0643\u0627\u0646\u0627\u062a." } }],
-  pr:[{ q:"Which is an alkane?", o:["propane", "ethene", "ethyne", "benzene"], a:0, x:"Propane has only single bonds." },
+  pr:[{ q:"Which is an alkane?", o:["ethene", "ethyne", "propane", "benzene"], a: 2, x:"Propane has only single bonds." },
     { q:"Complete combustion of a hydrocarbon gives:", o:["hydrogen gas", "carbon monoxide only", "carbon and water", "carbon dioxide and water"], a:3, x:"Enough oxygen gives CO2 and H2O." },
-    { q:"Alkanes are described as:", o:["unsaturated", "saturated", "aromatic", "ionic"], a:1, x:"They contain only single bonds." }]
+    { q:"Alkanes are described as:", o:["saturated", "unsaturated", "aromatic", "ionic"], a: 0, x:"They contain only single bonds." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -185,9 +185,9 @@ PX.lectures['ch41'] = {
     { t:"Unsaturated", ar:"\u063a\u064a\u0631 \u0645\u0634\u0628\u0639", en:"Containing at least one double or triple carbon-carbon bond." }],
   eqs:[{ f:"C2H4 + Br2 -> C2H4Br2", note:{ ar:"\u0625\u0636\u0627\u0641\u0629 \u0627\u0644\u0628\u0631\u0648\u0645 \u0639\u0644\u0649 \u0627\u0644\u0625\u064a\u062b\u064a\u0646 \u062a\u0632\u064a\u0644 \u0627\u0644\u0644\u0648\u0646." } },
     { f:"CnH2n (alkenes)", note:{ ar:"\u0627\u0644\u0635\u064a\u063a\u0629 \u0627\u0644\u0639\u0627\u0645\u0629 \u0644\u0644\u0623\u0644\u0643\u064a\u0646\u0627\u062a." } }],
-  pr:[{ q:"Which decolourises bromine water?", o:["ethene", "methane", "ethane", "propane"], a:0, x:"The double bond adds bromine and removes the colour." },
+  pr:[{ q:"Which decolourises bromine water?", o:["methane", "ethene", "ethane", "propane"], a: 1, x:"The double bond adds bromine and removes the colour." },
     { q:"An alkene with 4 carbons has the formula:", o:["C4H12", "C4H6", "C4H8", "C4H10"], a:2, x:"Alkenes follow CnH2n, so C4H8." },
-    { q:"Adding hydrogen to an alkene gives:", o:["an alkane", "an alkyne", "an acid", "an alcohol"], a:0, x:"Hydrogen adds across the double bond to saturate it." }]
+    { q:"Adding hydrogen to an alkene gives:", o:["an alkyne", "an acid", "an alcohol", "an alkane"], a: 3, x:"Hydrogen adds across the double bond to saturate it." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -209,9 +209,9 @@ PX.lectures['ch42'] = {
     { t:"Cycloalkane", ar:"\u0633\u064a\u0643\u0644\u0648 \u0623\u0644\u0643\u0627\u0646", en:"A saturated ring hydrocarbon." }],
   eqs:[{ f:"C6H6 (benzene)", note:{ ar:"\u0635\u064a\u063a\u0629 \u0627\u0644\u0628\u0646\u0632\u064a\u0646 \u0645\u0639 \u062d\u0644\u0642\u062a\u0647 \u0627\u0644\u0645\u062a\u0645\u0631\u0643\u0632\u0629." } },
     { f:"benzene + Br2 -> substitution, not addition", note:{ ar:"\u0627\u0644\u0628\u0646\u0632\u064a\u0646 \u0628\u064a\u0641\u0636\u0651\u0644 \u0627\u0644\u0627\u0633\u062a\u0628\u062f\u0627\u0644 \u0644\u0644\u062d\u0641\u0627\u0638 \u0639\u0644\u0649 \u062b\u0628\u0627\u062a \u0627\u0644\u062d\u0644\u0642\u0629." } }],
-  pr:[{ q:"Benzene is more stable than expected because:", o:["it is a straight chain", "it has no double bonds", "it contains oxygen", "its electrons are delocalised over the ring"], a:3, x:"Delocalisation lowers the energy of the ring." },
-    { q:"Benzene typically undergoes:", o:["combustion only", "addition only", "polymerisation", "substitution"], a:3, x:"Substitution keeps the stable ring intact." },
-    { q:"A cycloalkane is:", o:["an aromatic ring", "a saturated ring hydrocarbon", "an alcohol", "an alkene"], a:1, x:"Cycloalkanes contain only single bonds in a ring." }]
+  pr:[{ q:"Benzene is more stable than expected because:", o:["its electrons are delocalised over the ring", "it is a straight chain", "it has no double bonds", "it contains oxygen"], a: 0, x:"Delocalisation lowers the energy of the ring." },
+    { q:"Benzene typically undergoes:", o:["combustion only", "substitution", "addition only", "polymerisation"], a: 1, x:"Substitution keeps the stable ring intact." },
+    { q:"A cycloalkane is:", o:["an aromatic ring", "an alcohol", "a saturated ring hydrocarbon", "an alkene"], a: 2, x:"Cycloalkanes contain only single bonds in a ring." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -233,9 +233,9 @@ PX.lectures['ch43'] = {
     { t:"Halogenoalkane", ar:"\u0647\u0627\u0644\u064a\u062f \u0627\u0644\u0623\u0644\u0643\u064a\u0644", en:"An alkane with a halogen atom in place of hydrogen." }],
   eqs:[{ f:"ethanol C2H5OH", note:{ ar:"\u0645\u062b\u0627\u0644 \u0639\u0644\u0649 \u0643\u062d\u0648\u0644 \u0628\u0645\u062c\u0645\u0648\u0639\u0629 \u0647\u064a\u062f\u0631\u0648\u0643\u0633\u064a\u0644." } },
     { f:"ethanoic acid CH3COOH", note:{ ar:"\u0645\u062b\u0627\u0644 \u0639\u0644\u0649 \u062d\u0645\u0636 \u0643\u0631\u0628\u0648\u0643\u0633\u064a\u0644\u064a\u0629 \u0636\u0639\u064a\u0641." } }],
-  pr:[{ q:"Which group makes a molecule a weak acid?", o:["-COOH", "-Cl", "-OH", "-NH2"], a:0, x:"Carboxylic acids donate the acid proton." },
-    { q:"Alcohols have higher boiling points than alkanes because they:", o:["contain double bonds", "are ionic", "form hydrogen bonds", "are heavier"], a:2, x:"The -OH group hydrogen bonds between molecules." },
-    { q:"An amine group is:", o:["acidic", "neutral", "basic", "an oxidiser"], a:2, x:"Amines accept protons, so they are basic." }]
+  pr:[{ q:"Which group makes a molecule a weak acid?", o:["-Cl", "-OH", "-NH2", "-COOH"], a: 3, x:"Carboxylic acids donate the acid proton." },
+    { q:"Alcohols have higher boiling points than alkanes because they:", o:["form hydrogen bonds", "contain double bonds", "are ionic", "are heavier"], a: 0, x:"The -OH group hydrogen bonds between molecules." },
+    { q:"An amine group is:", o:["acidic", "basic", "neutral", "an oxidiser"], a: 1, x:"Amines accept protons, so they are basic." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -257,7 +257,7 @@ PX.lectures['ch44'] = {
     { t:"Structural isomer", ar:"\u0645\u062a\u0634\u0627\u0628\u0647 \u0628\u0646\u064a\u0648\u064a", en:"Compounds with the same formula but different arrangements." }],
   eqs:[{ f:"butane: 4-carbon chain, no branches", note:{ ar:"\u0627\u0633\u0645 \u0627\u0644\u0623\u0644\u0643\u0627\u0646 \u0627\u0644\u0645\u0633\u062a\u0642\u064a\u0645 \u0645\u0646 \u0639\u062f\u062f \u0627\u0644\u0643\u0631\u0628\u0648\u0646." } },
     { f:"propan-2-ol: OH on carbon 2", note:{ ar:"\u0627\u0644\u0631\u0642\u0645 \u0628\u064a\u062d\u062f\u062f \u0645\u0643\u0627\u0646 \u0627\u0644\u0645\u062c\u0645\u0648\u0639\u0629." } }],
-  pr:[{ q:"The name of CH3CH2OH is:", o:["ethanoic acid", "ethane", "methanol", "ethanol"], a:3, x:"Two carbons with an -OH group give ethanol." },
+  pr:[{ q:"The name of CH3CH2OH is:", o:["ethanoic acid", "ethane", "ethanol", "methanol"], a: 2, x:"Two carbons with an -OH group give ethanol." },
     { q:"Numbering a chain starts from:", o:["the longest end", "the left end always", "the middle", "the end nearest the first branch or group"], a:3, x:"Numbering follows the nearest substituent to give the lowest numbers." },
     { q:"The suffix -oic acid indicates:", o:["a carboxylic acid", "an alcohol", "an amine", "an alkene"], a:0, x:"The -oic acid suffix marks the carboxylic acid group." }]
 };
@@ -281,9 +281,9 @@ PX.lectures['ch45'] = {
     { t:"Biodegradable", ar:"\u0642\u0627\u0628\u0644 \u0644\u0644\u062a\u062d\u0644\u0644 \u0627\u0644\u062d\u064a\u0648\u064a", en:"A material that microorganisms can break down." }],
   eqs:[{ f:"n C2H4 -> (-CH2-CH2-)n", note:{ ar:"\u0628\u0644\u0645\u0631\u0629 \u0627\u0644\u0625\u064a\u062b\u064a\u0646 \u0625\u0644\u0649 \u0628\u0648\u0644\u064a \u0625\u064a\u062b\u064a\u0644\u064a\u0646." } },
     { f:"n H2N-R-NH2 + n HOOC-R-COOH -> polyamide + water", note:{ ar:"\u0628\u0644\u0645\u0631\u0629 \u062a\u0643\u0627\u062b\u0641 \u062a\u0637\u0644\u0642 \u0645\u0627\u0621." } }],
-  pr:[{ q:"Polythene is made by:", o:["condensation polymerisation", "electrolysis", "addition polymerisation", "combustion"], a:2, x:"Ethene units join without losing atoms." },
+  pr:[{ q:"Polythene is made by:", o:["condensation polymerisation", "addition polymerisation", "electrolysis", "combustion"], a: 1, x:"Ethene units join without losing atoms." },
     { q:"Nylon is formed with the loss of:", o:["carbon dioxide", "oxygen", "water", "hydrogen"], a:2, x:"Condensation polymerisation releases a small molecule such as water." },
-    { q:"A biodegradable polymer is one that:", o:["contains metal", "conducts electricity", "microorganisms can break down", "cannot be melted"], a:2, x:"Biodegradable means it can be decomposed by living organisms." }]
+    { q:"A biodegradable polymer is one that:", o:["contains metal", "conducts electricity", "cannot be melted", "microorganisms can break down"], a: 3, x:"Biodegradable means it can be decomposed by living organisms." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -306,8 +306,8 @@ PX.lectures['ch46'] = {
   eqs:[{ f:"photosynthesis: CO2 + H2O -> glucose + O2", note:{ ar:"\u0625\u062f\u062e\u0627\u0644 \u0627\u0644\u0643\u0631\u0628\u0648\u0646 \u0644\u0644\u0645\u0627\u062f\u0629 \u0627\u0644\u062d\u064a\u0629." } },
     { f:"combustion: fuel + O2 -> CO2 + H2O", note:{ ar:"\u0625\u0631\u062c\u0627\u0639 \u0627\u0644\u0643\u0631\u0628\u0648\u0646 \u0644\u0644\u062c\u0648." } }],
   pr:[{ q:"Which process removes carbon dioxide from the atmosphere?", o:["photosynthesis", "decomposition", "combustion", "respiration"], a:0, x:"Photosynthesis fixes carbon into living matter." },
-    { q:"Burning fossil fuels returns carbon that was stored for:", o:["a few decades", "a few days", "one season", "millions of years"], a:3, x:"Fossil carbon is part of the slow geological cycle." },
-    { q:"The largest active carbon store is the:", o:["soil", "ocean", "living animals", "atmosphere"], a:1, x:"The ocean holds far more carbon than the atmosphere." }]
+    { q:"Burning fossil fuels returns carbon that was stored for:", o:["a few decades", "millions of years", "a few days", "one season"], a: 1, x:"Fossil carbon is part of the slow geological cycle." },
+    { q:"The largest active carbon store is the:", o:["soil", "living animals", "ocean", "atmosphere"], a: 2, x:"The ocean holds far more carbon than the atmosphere." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -329,9 +329,9 @@ PX.lectures['cm01'] = {
     { t:"Entropy", ar:"\u0625\u0646\u062a\u0631\u0648\u0628\u064a\u0627", en:"A measure of how many ways the energy and particles can be arranged." }],
   eqs:[{ f:"1 mol = 6.02 x 10^23 particles", note:{ ar:"\u0645\u0648\u0644 \u0648\u0627\u062d\u062f = \u0666\u066b\u0660\u0662 \u00d7 \u0661\u0660^\u0662\u0663 \u062c\u0633\u064a\u0645." } },
     { f:"delta G < 0 -> reaction is favourable", note:{ ar:"\u0644\u0648 \u062f\u0644\u062a\u0627 G \u0623\u0642\u0644 \u0645\u0646 \u0635\u0641\u0631\u060c \u0627\u0644\u062a\u0641\u0627\u0639\u0644 \u062a\u0644\u0642\u0627\u0626\u064a." } }],
-  pr:[{ q:"The main reason to start chemistry from atoms and electrons is that:", o:["a few principles explain many properties", "atoms are easy to see", "it avoids equations", "it is shorter"], a:0, x:"Principles explain the properties." },
+  pr:[{ q:"The main reason to start chemistry from atoms and electrons is that:", o:["atoms are easy to see", "it avoids equations", "it is shorter", "a few principles explain many properties"], a: 3, x:"Principles explain the properties." },
     { q:"One mole contains about:", o:["6.02 x 10^23 particles", "10^10 particles", "6.02 x 10^-23 particles", "one gram of anything"], a:0, x:"Avogadro number of particles." },
-    { q:"A reaction is favourable when it:", o:["lowers free energy or disperses energy and matter", "raises free energy", "keeps energy fixed only", "needs no particles"], a:0, x:"Energy and dispersal drive it." }]
+    { q:"A reaction is favourable when it:", o:["raises free energy", "lowers free energy or disperses energy and matter", "keeps energy fixed only", "needs no particles"], a: 1, x:"Energy and dispersal drive it." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -353,8 +353,8 @@ PX.lectures['cm02'] = {
     { t:"Nuclear model", ar:"\u0627\u0644\u0646\u0645\u0648\u0630\u062c \u0627\u0644\u0646\u0648\u0648\u064a", en:"Most of the atom is empty space with a small dense positive nucleus." }],
   eqs:[{ f:"deflection -> charge-to-mass ratio", note:{ ar:"\u0627\u0644\u0627\u0646\u062d\u0631\u0627\u0641 \u0628\u064a\u062d\u062f\u062f \u0646\u0633\u0628\u0629 \u0627\u0644\u0634\u062d\u0646\u0629 \u0644\u0644\u0643\u062a\u0644\u0629." } },
     { f:"multiples of one charge -> elementary charge", note:{ ar:"\u0627\u0644\u0645\u0636\u0627\u0639\u0641\u0627\u062a \u0628\u062a\u062f\u064a\u0643 \u0627\u0644\u0634\u062d\u0646\u0629 \u0627\u0644\u0623\u0648\u0644\u064a\u0629." } }],
-  pr:[{ q:"Thomson concluded that cathode rays are particles because they:", o:["bent in electric and magnetic fields", "looked bright", "were hot", "were invisible"], a:0, x:"Deflection shows charged particles." },
-    { q:"The key result of the gold foil experiment was that:", o:["a few alpha particles were strongly deflected", "all particles were absorbed", "nothing passed through", "the foil melted"], a:0, x:"A small dense centre explains the deflections." },
+  pr:[{ q:"Thomson concluded that cathode rays are particles because they:", o:["looked bright", "were hot", "bent in electric and magnetic fields", "were invisible"], a: 2, x:"Deflection shows charged particles." },
+    { q:"The key result of the gold foil experiment was that:", o:["all particles were absorbed", "nothing passed through", "the foil melted", "a few alpha particles were strongly deflected"], a: 3, x:"A small dense centre explains the deflections." },
     { q:"Millikan oil drop measurements gave:", o:["the charge of a single electron", "the mass of the proton", "the size of the atom", "the speed of light"], a:0, x:"Balancing charges gave the elementary charge." }]
 };
 
@@ -377,9 +377,9 @@ PX.lectures['cm03'] = {
     { t:"Line spectrum", ar:"\u0637\u064a\u0641 \u062e\u0637\u0648\u0637", en:"Light emitted only at discrete wavelengths." }],
   eqs:[{ f:"E = h nu", note:{ ar:"\u0637\u0627\u0642\u0629 \u0627\u0644\u0641\u0648\u062a\u0648\u0646 = \u062b\u0627\u0628\u062a \u0628\u0644\u0627\u0646\u0643 \u00d7 \u0627\u0644\u062a\u0631\u062f\u062f." } },
     { f:"c = lambda nu", note:{ ar:"\u0633\u0631\u0639\u0629 \u0627\u0644\u0636\u0648\u0621 = \u0627\u0644\u0637\u0648\u0644 \u0627\u0644\u0645\u0648\u062c\u064a \u00d7 \u0627\u0644\u062a\u0631\u062f\u062f." } }],
-  pr:[{ q:"Interference and diffraction are evidence that light:", o:["behaves as a wave", "is a particle only", "has no energy", "travels instantly"], a:0, x:"Only waves interfere." },
-    { q:"In the photoelectric effect, electron energy depends on:", o:["frequency", "brightness", "distance only", "the metal colour"], a:0, x:"Energy rises with frequency, not brightness." },
-    { q:"Line spectra show that atomic energy levels are:", o:["quantised", "continuous", "random", "zero"], a:0, x:"Discrete lines mean discrete levels." }]
+  pr:[{ q:"Interference and diffraction are evidence that light:", o:["is a particle only", "behaves as a wave", "has no energy", "travels instantly"], a: 1, x:"Only waves interfere." },
+    { q:"In the photoelectric effect, electron energy depends on:", o:["brightness", "distance only", "frequency", "the metal colour"], a: 2, x:"Energy rises with frequency, not brightness." },
+    { q:"Line spectra show that atomic energy levels are:", o:["continuous", "random", "zero", "quantised"], a: 3, x:"Discrete lines mean discrete levels." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -402,8 +402,8 @@ PX.lectures['cm04'] = {
   eqs:[{ f:"lambda = h / p", note:{ ar:"\u0627\u0644\u0637\u0648\u0644 \u0627\u0644\u0645\u0648\u062c\u064a = \u062b\u0627\u0628\u062a \u0628\u0644\u0627\u0646\u0643 \u00f7 \u0627\u0644\u0632\u062e\u0645." } },
     { f:"smaller mass -> larger wavelength", note:{ ar:"\u0643\u062a\u0644\u0629 \u0623\u0635\u063a\u0631 \u062a\u0639\u0646\u064a \u0637\u0648\u0644 \u0645\u0648\u062c\u064a \u0623\u0643\u0628\u0631." } }],
   pr:[{ q:"de Broglie predicted that a particle has a wavelength equal to:", o:["h/p", "hp", "p/h", "h times p squared"], a:0, x:"lambda = h/p." },
-    { q:"Electron diffraction confirmed that electrons:", o:["show wave behaviour", "are photons", "have no mass", "travel at light speed"], a:0, x:"Diffraction is wave behaviour." },
-    { q:"A practical consequence of wave behaviour is that electrons occupy:", o:["orbitals, not fixed orbits", "exact points", "nuclei", "nothing"], a:0, x:"Orbitals replace orbits." }]
+    { q:"Electron diffraction confirmed that electrons:", o:["are photons", "show wave behaviour", "have no mass", "travel at light speed"], a: 1, x:"Diffraction is wave behaviour." },
+    { q:"A practical consequence of wave behaviour is that electrons occupy:", o:["exact points", "nuclei", "orbitals, not fixed orbits", "nothing"], a: 2, x:"Orbitals replace orbits." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -425,9 +425,9 @@ PX.lectures['cm05'] = {
     { t:"Energy level", ar:"\u0645\u0633\u062a\u0648\u0649 \u0637\u0627\u0642\u0629", en:"One of the discrete energies an electron may have." }],
   eqs:[{ f:"E_n = -13.6 eV / n^2", note:{ ar:"\u0637\u0627\u0642\u0629 \u0627\u0644\u0645\u0633\u062a\u0648\u0649 = -\u0661\u0663\u066b\u0666 \u0625\u0644\u0643\u062a\u0631\u0648\u0646 \u0641\u0648\u0644\u062a \u00f7 \u0645\u0631\u0628\u0639 \u0627\u0644\u0631\u0642\u0645 \u0627\u0644\u0643\u0645\u064a." } },
     { f:"delta E = h nu", note:{ ar:"\u0641\u0631\u0642 \u0627\u0644\u0637\u0627\u0642\u0629 \u0628\u064a\u0646 \u0645\u0633\u062a\u0648\u064a\u064a\u0646 = \u0637\u0627\u0642\u0629 \u0627\u0644\u0641\u0648\u062a\u0648\u0646 \u0627\u0644\u0645\u0646\u0628\u0639\u062b." } }],
-  pr:[{ q:"The energy of the hydrogen ground state is:", o:["-13.6 eV", "0 eV", "+13.6 eV", "-3.4 eV"], a:0, x:"Ground state is -13.6 eV." },
+  pr:[{ q:"The energy of the hydrogen ground state is:", o:["0 eV", "+13.6 eV", "-3.4 eV", "-13.6 eV"], a: 3, x:"Ground state is -13.6 eV." },
     { q:"As n increases, the energy levels:", o:["get closer together", "get further apart evenly", "disappear", "stay equally spaced"], a:0, x:"They converge towards zero." },
-    { q:"A line in the emission spectrum corresponds to:", o:["a transition between two levels", "the size of the nucleus", "the mass of the electron", "the temperature only"], a:0, x:"Lines are transitions." }]
+    { q:"A line in the emission spectrum corresponds to:", o:["the size of the nucleus", "a transition between two levels", "the mass of the electron", "the temperature only"], a: 1, x:"Lines are transitions." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -449,8 +449,8 @@ PX.lectures['cm06'] = {
     { t:"Orbital", ar:"\u0623\u0648\u0631\u0628\u064a\u062a\u0627\u0644", en:"A region described by a wavefunction holding up to two electrons." }],
   eqs:[{ f:"probability ~ |psi|^2", note:{ ar:"\u0627\u0644\u0627\u062d\u062a\u0645\u0627\u0644 \u0628\u064a\u062a\u0646\u0627\u0633\u0628 \u0645\u0639 \u0645\u0631\u0628\u0639 \u0627\u0644\u062f\u0627\u0644\u0629 \u0627\u0644\u0645\u0648\u062c\u064a\u0629." } },
     { f:"n sets energy, l sets shape", note:{ ar:"n \u0644\u0644\u0637\u0627\u0642\u0629 \u0648\u0627\u0644\u062d\u062c\u0645\u060c \u0648l \u0644\u0644\u0634\u0643\u0644." } }],
-  pr:[{ q:"The square of the wavefunction gives:", o:["probability density", "the electron speed", "the charge", "the mass"], a:0, x:"|psi|^2 is probability density." },
-    { q:"Which quantum number sets the shape of an orbital?", o:["l", "n", "m", "spin"], a:0, x:"l sets shape." },
+  pr:[{ q:"The square of the wavefunction gives:", o:["the electron speed", "the charge", "probability density", "the mass"], a: 2, x:"|psi|^2 is probability density." },
+    { q:"Which quantum number sets the shape of an orbital?", o:["n", "m", "spin", "l"], a: 3, x:"l sets shape." },
     { q:"A node is a place where:", o:["the probability of finding the electron is zero", "the electron moves fastest", "the nucleus sits", "energy is infinite"], a:0, x:"Wavefunction is zero at a node." }]
 };
 
@@ -473,9 +473,9 @@ PX.lectures['cm07'] = {
     { t:"Unpaired electron", ar:"\u0625\u0644\u0643\u062a\u0631\u0648\u0646 \u0641\u0631\u062f\u064a", en:"An electron alone in an orbital, usually giving a radical or magnetic behaviour." }],
   eqs:[{ f:"p subshell = 3 orbitals, 6 electrons", note:{ ar:"\u0627\u0644\u063a\u0644\u0627\u0641 p \u0641\u064a\u0647 \u0663 \u0623\u0648\u0631\u0628\u064a\u062a\u0627\u0644\u0627\u062a \u0648\u0666 \u0625\u0644\u0643\u062a\u0631\u0648\u0646\u0627\u062a." } },
     { f:"fill singly first (Hund)", note:{ ar:"\u0627\u0645\u0644\u0627 \u0641\u0631\u062f\u064a \u0627\u0644\u0623\u0648\u0644." } }],
-  pr:[{ q:"A p subshell contains how many orbitals?", o:["3", "1", "5", "7"], a:0, x:"Three orbitals." },
-    { q:"A p orbital has how many lobes?", o:["2", "1", "4", "0"], a:0, x:"Two lobes with a nodal plane." },
-    { q:"Hund rule says electrons fill degenerate orbitals:", o:["singly first", "in pairs first", "randomly", "never"], a:0, x:"Singly first, parallel spins." }]
+  pr:[{ q:"A p subshell contains how many orbitals?", o:["1", "3", "5", "7"], a: 1, x:"Three orbitals." },
+    { q:"A p orbital has how many lobes?", o:["1", "4", "2", "0"], a: 2, x:"Two lobes with a nodal plane." },
+    { q:"Hund rule says electrons fill degenerate orbitals:", o:["in pairs first", "randomly", "never", "singly first"], a: 3, x:"Singly first, parallel spins." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -498,6 +498,6 @@ PX.lectures['cm08'] = {
   eqs:[{ f:"bond order = (bonding - antibonding) / 2", note:{ ar:"\u0631\u062a\u0628\u0629 \u0627\u0644\u0631\u0627\u0628\u0637\u0629 = (\u0625\u0644\u0643\u062a\u0631\u0648\u0646\u0627\u062a \u0631\u0627\u0628\u0637\u0629 - \u0645\u0636\u0627\u062f\u0629) \u00f7 \u0662." } },
     { f:"higher bond order -> shorter, stronger bond", note:{ ar:"\u0631\u062a\u0628\u0629 \u0623\u0639\u0644\u0649 = \u0631\u0627\u0628\u0637\u0629 \u0623\u0642\u0635\u0631 \u0648\u0623\u0642\u0648\u0649." } }],
   pr:[{ q:"Two atomic orbitals combine to give:", o:["one bonding and one antibonding orbital", "one orbital only", "three orbitals", "no orbitals"], a:0, x:"Two in, two out." },
-    { q:"Bond order is calculated as:", o:["half the difference between bonding and antibonding electrons", "the sum of all electrons", "the number of atoms", "the nuclear charge"], a:0, x:"Half the difference." },
-    { q:"O2 is paramagnetic because it has:", o:["unpaired electrons in antibonding orbitals", "no electrons", "only bonding electrons", "ionic bonds"], a:0, x:"Unpaired electrons make it paramagnetic." }]
+    { q:"Bond order is calculated as:", o:["the sum of all electrons", "half the difference between bonding and antibonding electrons", "the number of atoms", "the nuclear charge"], a: 1, x:"Half the difference." },
+    { q:"O2 is paramagnetic because it has:", o:["no electrons", "only bonding electrons", "unpaired electrons in antibonding orbitals", "ionic bonds"], a: 2, x:"Unpaired electrons make it paramagnetic." }]
 };

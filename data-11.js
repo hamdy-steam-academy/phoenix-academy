@@ -18,8 +18,8 @@ PX.lectures['hs37'] = {
   eqs:[{ f:"any effective procedure \u2261 Turing machine", note:{ ar:"\u0623\u064a \u0625\u062c\u0631\u0627\u0621 \u0641\u0639\u0651\u0627\u0644 \u064a\u0643\u0627\u0641\u0626 \u0622\u0644\u0629 \u062a\u0648\u0631\u064a\u0646\u062c." } },
     { f:"halting problem is undecidable", note:{ ar:"\u0645\u0633\u0623\u0644\u0629 \u0627\u0644\u062a\u0648\u0642\u0641 \u063a\u064a\u0631 \u0642\u0627\u0628\u0644\u0629 \u0644\u0644\u062d\u0633\u0645." } }],
   pr:[{ q:"Turing\u2019s machine defined:", o:["what can be computed", "how to build a CPU", "a programming language", "a memory chip"], a:0, x:"Computability." },
-    { q:"The stored-program idea made possible:", o:["general-purpose computers", "the transistor", "the internet", "radio"], a:0, x:"One machine, many programs." },
-    { q:"An undecidable problem is one that:", o:["no algorithm can solve for all inputs", "is very slow", "needs more memory", "has no answer in physics"], a:0, x:"No general algorithm." }]
+    { q:"The stored-program idea made possible:", o:["the transistor", "general-purpose computers", "the internet", "radio"], a: 1, x:"One machine, many programs." },
+    { q:"An undecidable problem is one that:", o:["is very slow", "needs more memory", "no algorithm can solve for all inputs", "has no answer in physics"], a: 2, x:"No general algorithm." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -41,9 +41,9 @@ PX.lectures['hs38'] = {
     { t:"Pressurisation", ar:"\u0627\u0644\u062a\u0643\u064a\u064a\u0641 \u0627\u0644\u0636\u063a\u0637\u064a", en:"Maintaining cabin pressure at altitude." }],
   eqs:[{ f:"\u0394v = v_e ln(m\u2080/m_f)", note:{ ar:"\u0645\u0639\u0627\u062f\u0644\u0629 \u0627\u0644\u0635\u0627\u0631\u0648\u062e: \u062a\u063a\u064a\u0651\u0631 \u0627\u0644\u0633\u0631\u0639\u0629 \u064a\u0639\u062a\u0645\u062f \u0639\u0644\u0649 \u0646\u0633\u0628\u0629 \u0627\u0644\u0643\u062a\u0644." } },
     { f:"momentum conservation \u2192 thrust", note:{ ar:"\u062d\u0641\u0638 \u0627\u0644\u0632\u062e\u0645 \u27f5 \u0627\u0644\u062f\u0641\u0639." } }],
-  pr:[{ q:"The Wright brothers\u2019 key contribution was:", o:["control in three axes", "a more powerful engine", "a bigger wing", "a metal body"], a:0, x:"Control." },
+  pr:[{ q:"The Wright brothers\u2019 key contribution was:", o:["a more powerful engine", "a bigger wing", "a metal body", "control in three axes"], a: 3, x:"Control." },
     { q:"Jets suit high altitude because:", o:["thin air reduces drag", "fuel is heavier there", "propellers work better", "there is no gravity"], a:0, x:"Lower drag." },
-    { q:"Staging exists because:", o:["most of the mass is propellant", "rockets are fragile", "gravity changes", "engines fail"], a:0, x:"Mass ratio." }]
+    { q:"Staging exists because:", o:["rockets are fragile", "most of the mass is propellant", "gravity changes", "engines fail"], a: 1, x:"Mass ratio." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -65,8 +65,8 @@ PX.lectures['hs39'] = {
     { t:"Keystone species", ar:"\u0646\u0648\u0639 \u0645\u0641\u062a\u0627\u062d\u064a", en:"A species whose removal changes the community disproportionately." }],
   eqs:[{ f:"energy flows, matter cycles", note:{ ar:"\u0627\u0644\u0637\u0627\u0642\u0629 \u062a\u062a\u062f\u0641\u0642 \u0648\u0627\u0644\u0645\u0627\u062f\u0629 \u062a\u062f\u0648\u0631." } },
     { f:"about 10 percent of energy passes to the next level", note:{ ar:"\u062d\u0648\u0627\u0644\u064a \u0661\u0660\u066a \u0645\u0646 \u0627\u0644\u0637\u0627\u0642\u0629 \u0628\u062a\u0646\u062a\u0642\u0644 \u0644\u0644\u0645\u0633\u062a\u0648\u0649 \u0627\u0644\u0644\u064a \u0628\u0639\u062f\u0647." } }],
-  pr:[{ q:"Energy in an ecosystem:", o:["flows and is lost as heat", "cycles unchanged", "is created by consumers", "never leaves"], a:0, x:"It flows." },
-    { q:"Matter in an ecosystem:", o:["cycles between living and non-living parts", "is destroyed", "only moves upward", "is created by plants"], a:0, x:"It cycles." },
+  pr:[{ q:"Energy in an ecosystem:", o:["cycles unchanged", "is created by consumers", "flows and is lost as heat", "never leaves"], a: 2, x:"It flows." },
+    { q:"Matter in an ecosystem:", o:["is destroyed", "only moves upward", "is created by plants", "cycles between living and non-living parts"], a: 3, x:"It cycles." },
     { q:"A keystone species is one whose removal:", o:["changes the community disproportionately", "has no effect", "only affects itself", "adds energy"], a:0, x:"Disproportionate effect." }]
 };
 
@@ -89,9 +89,9 @@ PX.lectures['hs40'] = {
     { t:"Ozone depletion", ar:"\u0627\u0633\u062a\u0646\u0641\u0627\u062f \u0627\u0644\u0623\u0648\u0632\u0648\u0646", en:"Thinning of stratospheric ozone by halogen compounds." }],
   eqs:[{ f:"CFC \u2192 chlorine radicals \u2192 ozone destruction", note:{ ar:"\u0645\u0631\u0643\u0628\u0627\u062a \u0627\u0644\u0643\u0644\u0648\u0631\u0648\u0641\u0644\u0648\u0631\u0648\u0643\u0631\u0628\u0648\u0646 \u27f5 \u062c\u0630\u0648\u0631 \u0643\u0644\u0648\u0631 \u27f5 \u062a\u062f\u0645\u064a\u0631 \u0627\u0644\u0623\u0648\u0632\u0648\u0646." } },
     { f:"nutrients in water \u2192 algae \u2192 oxygen depletion", note:{ ar:"\u0645\u063a\u0630\u064a\u0627\u062a \u0641\u064a \u0627\u0644\u0645\u0627\u0621 \u27f5 \u0637\u062d\u0627\u0644\u0628 \u27f5 \u0646\u0642\u0635 \u0623\u0643\u0633\u062c\u064a\u0646." } }],
-  pr:[{ q:"DDT overuse led to:", o:["resistant insects and accumulation in food chains", "no effects", "cleaner water", "more fish"], a:0, x:"Resistance and bioaccumulation." },
-    { q:"The ozone problem was solved because:", o:["the mechanism was clear and substitutes existed", "it was not real", "ozone recovers instantly", "CFCs were cheap"], a:0, x:"Mechanism plus substitutes." },
-    { q:"Eutrophication happens when:", o:["nutrients cause algal growth and oxygen loss", "water freezes", "fish increase", "ozone thins"], a:0, x:"Nutrient overload." }]
+  pr:[{ q:"DDT overuse led to:", o:["no effects", "resistant insects and accumulation in food chains", "cleaner water", "more fish"], a: 1, x:"Resistance and bioaccumulation." },
+    { q:"The ozone problem was solved because:", o:["it was not real", "ozone recovers instantly", "the mechanism was clear and substitutes existed", "CFCs were cheap"], a: 2, x:"Mechanism plus substitutes." },
+    { q:"Eutrophication happens when:", o:["water freezes", "fish increase", "ozone thins", "nutrients cause algal growth and oxygen loss"], a: 3, x:"Nutrient overload." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -114,8 +114,8 @@ PX.lectures['hs41'] = {
   eqs:[{ f:"PCR doubles the fragment each cycle: copies = 2^n", note:{ ar:"PCR \u0628\u064a\u0636\u0627\u0639\u0641 \u0627\u0644\u0642\u0637\u0639\u0629 \u0643\u0644 \u062f\u0648\u0631\u0629: \u0639\u062f\u062f \u0627\u0644\u0646\u0633\u062e = \u0662 \u0623\u0633 n." } },
     { f:"gene \u2192 protein: information is portable", note:{ ar:"\u062c\u064a\u0646 \u27f5 \u0628\u0631\u0648\u062a\u064a\u0646: \u0627\u0644\u0645\u0639\u0644\u0648\u0645\u0629 \u0642\u0627\u0628\u0644\u0629 \u0644\u0644\u0646\u0642\u0644." } }],
   pr:[{ q:"Insulin from bacteria showed that:", o:["a gene is portable information", "bacteria are animals", "genes are proteins", "DNA is unstable"], a:0, x:"Portability." },
-    { q:"PCR is used to:", o:["amplify a chosen DNA fragment", "edit genes", "sequence proteins", "kill bacteria"], a:0, x:"Amplification." },
-    { q:"CRISPR raised questions that are:", o:["ethical and regulatory, not technical", "purely technical", "already settled", "unimportant"], a:0, x:"Governance lags capability." }]
+    { q:"PCR is used to:", o:["edit genes", "amplify a chosen DNA fragment", "sequence proteins", "kill bacteria"], a: 1, x:"Amplification." },
+    { q:"CRISPR raised questions that are:", o:["purely technical", "already settled", "ethical and regulatory, not technical", "unimportant"], a: 2, x:"Governance lags capability." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -137,9 +137,9 @@ PX.lectures['hs42'] = {
     { t:"Rationing", ar:"\u0627\u0644\u062a\u0631\u0634\u064a\u062f", en:"Allocating limited care by price, waiting or eligibility." }],
   eqs:[{ f:"cost per QALY = cost / QALYs gained", note:{ ar:"\u0627\u0644\u062a\u0643\u0644\u0641\u0629 \u0644\u0643\u0644 \u0633\u0646\u0629 \u0645\u0639\u062f\u0651\u0644\u0629 = \u0627\u0644\u062a\u0643\u0644\u0641\u0629 \u00f7 \u0627\u0644\u0633\u0646\u0648\u0627\u062a \u0627\u0644\u0645\u0643\u062a\u0633\u0628\u0629." } },
     { f:"insurance needs healthy members to join", note:{ ar:"\u0627\u0644\u062a\u0623\u0645\u064a\u0646 \u0645\u062d\u062a\u0627\u062c \u0627\u0646\u0636\u0645\u0627\u0645 \u0627\u0644\u0623\u0635\u062d\u0627\u0621." } }],
-  pr:[{ q:"A QALY measures:", o:["a year of life weighted for quality", "the cost of a drug", "the number of patients", "hospital beds"], a:0, x:"Quality-weighted life years." },
+  pr:[{ q:"A QALY measures:", o:["the cost of a drug", "the number of patients", "hospital beds", "a year of life weighted for quality"], a: 3, x:"Quality-weighted life years." },
     { q:"Insurance pools work only if:", o:["healthy people join", "nobody joins", "prices fall", "doctors agree"], a:0, x:"Risk sharing needs the healthy." },
-    { q:"Patents affect access because they:", o:["set prices that can exclude patients", "lower prices", "have no effect", "only apply to devices"], a:0, x:"Temporary monopoly." }]
+    { q:"Patents affect access because they:", o:["lower prices", "set prices that can exclude patients", "have no effect", "only apply to devices"], a: 1, x:"Temporary monopoly." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -161,8 +161,8 @@ PX.lectures['hs43'] = {
     { t:"Variant", ar:"\u0645\u062a\u063a\u064a\u0631", en:"A difference in DNA sequence between individuals." }],
   eqs:[{ f:"\u2248 20000 protein-coding genes in humans", note:{ ar:"\u062d\u0648\u0627\u0644\u064a \u0662\u0660 \u0623\u0644\u0641 \u062c\u064a\u0646 \u0645\u0634\u0641\u0651\u0631 \u0644\u0644\u0628\u0631\u0648\u062a\u064a\u0646 \u0641\u064a \u0627\u0644\u0625\u0646\u0633\u0627\u0646." } },
     { f:"regulation, not gene count, explains much complexity", note:{ ar:"\u0627\u0644\u062a\u0646\u0638\u064a\u0645\u060c \u0645\u0634 \u0639\u062f\u062f \u0627\u0644\u062c\u064a\u0646\u0627\u062a\u060c \u0628\u064a\u0641\u0633\u0651\u0631 \u0643\u062a\u064a\u0631 \u0645\u0646 \u0627\u0644\u062a\u0639\u0642\u064a\u062f." } }],
-  pr:[{ q:"The Human Genome Project found about:", o:["20000 protein-coding genes", "200000", "2000", "2 million"], a:0, x:"Far fewer than expected." },
-    { q:"Much of the genome:", o:["does not code for protein", "codes for protein", "is identical in all species", "is protein"], a:0, x:"Non-coding." },
+  pr:[{ q:"The Human Genome Project found about:", o:["200000", "2000", "20000 protein-coding genes", "2 million"], a: 2, x:"Far fewer than expected." },
+    { q:"Much of the genome:", o:["codes for protein", "is identical in all species", "is protein", "does not code for protein"], a: 3, x:"Non-coding." },
     { q:"Common diseases are usually:", o:["multifactorial", "single-gene", "not genetic at all", "caused by one variant"], a:0, x:"Many small effects." }]
 };
 
@@ -185,9 +185,9 @@ PX.lectures['hs44'] = {
     { t:"Economies of scale", ar:"\u0627\u0642\u062a\u0635\u0627\u062f\u064a\u0627\u062a \u0627\u0644\u062d\u062c\u0645", en:"Falling unit cost as volume grows." }],
   eqs:[{ f:"packets \u2192 resilience and sharing", note:{ ar:"\u062d\u0632\u0645 \u27f5 \u062a\u062d\u0645\u0644 \u0627\u0644\u0623\u0639\u0637\u0627\u0644 \u0648\u0627\u0644\u0645\u0634\u0627\u0631\u0643\u0629." } },
     { f:"no timing guarantee \u2192 latency-sensitive apps need help", note:{ ar:"\u0645\u0641\u064a\u0634 \u0636\u0645\u0627\u0646 \u062a\u0648\u0642\u064a\u062a \u27f5 \u062a\u0637\u0628\u064a\u0642\u0627\u062a \u062d\u0633\u0627\u0633\u0629 \u0644\u0644\u062a\u0623\u062e\u064a\u0631 \u0645\u062d\u062a\u0627\u062c\u0629 \u062d\u0644\u0648\u0644." } }],
-  pr:[{ q:"The internet moves data as:", o:["independent packets", "reserved circuits only", "continuous streams only", "single files"], a:0, x:"Packet switching." },
-    { q:"Open publishing leads to:", o:["both rapid growth and structural misinformation", "only benefits", "no security issues", "slower growth"], a:0, x:"Open systems have costs." },
-    { q:"Economies of scale in data and compute tend to:", o:["concentrate power in few firms", "spread power widely", "have no effect", "reduce data quality"], a:0, x:"Concentration." }]
+  pr:[{ q:"The internet moves data as:", o:["reserved circuits only", "independent packets", "continuous streams only", "single files"], a: 1, x:"Packet switching." },
+    { q:"Open publishing leads to:", o:["only benefits", "no security issues", "both rapid growth and structural misinformation", "slower growth"], a: 2, x:"Open systems have costs." },
+    { q:"Economies of scale in data and compute tend to:", o:["spread power widely", "have no effect", "reduce data quality", "concentrate power in few firms"], a: 3, x:"Concentration." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -210,8 +210,8 @@ PX.lectures['hs45'] = {
   eqs:[{ f:"life expectancy gains came mostly from child survival", note:{ ar:"\u0645\u0643\u0627\u0633\u0628 \u0627\u0644\u0639\u0645\u0631 \u062c\u062a \u0623\u0633\u0627\u0633\u064b\u0627 \u0645\u0646 \u0646\u062c\u0627\u0629 \u0627\u0644\u0623\u0637\u0641\u0627\u0644." } },
     { f:"healthspan \u2264 lifespan", note:{ ar:"\u0633\u0646\u0648\u0627\u062a \u0627\u0644\u0635\u062d\u0629 \u0623\u0642\u0644 \u0645\u0646 \u0623\u0648 \u062a\u0633\u0627\u0648\u064a \u0627\u0644\u0639\u0645\u0631." } }],
   pr:[{ q:"Most historical gains in life expectancy came from:", o:["fewer child deaths", "hospital surgery", "antibiotics alone", "genetic change"], a:0, x:"Child survival." },
-    { q:"Healthspan means:", o:["years lived without disability", "total years lived", "years in hospital", "number of diseases"], a:0, x:"Quality years." },
-    { q:"Interventions that reliably extend healthy life include:", o:["exercise, sleep and not smoking", "telomere drugs", "gene therapy for all", "dietary supplements"], a:0, x:"Unglamorous basics." }]
+    { q:"Healthspan means:", o:["total years lived", "years lived without disability", "years in hospital", "number of diseases"], a: 1, x:"Quality years." },
+    { q:"Interventions that reliably extend healthy life include:", o:["telomere drugs", "gene therapy for all", "exercise, sleep and not smoking", "dietary supplements"], a: 2, x:"Unglamorous basics." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -233,9 +233,9 @@ PX.lectures['hs46'] = {
     { t:"Parameterisation", ar:"\u0627\u0644\u062a\u0645\u062b\u064a\u0644 \u0627\u0644\u0628\u0627\u0631\u0627\u0645\u062a\u0631\u064a", en:"Approximating processes too small or complex to simulate directly." }],
   eqs:[{ f:"\u0394F = 5.35 ln(C/C\u2080) W/m\u00b2", note:{ ar:"\u0627\u0644\u0625\u062c\u0647\u0627\u062f \u0627\u0644\u0625\u0634\u0639\u0627\u0639\u064a \u0627\u0644\u062a\u0642\u0631\u064a\u0628\u064a \u0645\u0646 \u062a\u063a\u064a\u0651\u0631 \u062b\u0627\u0646\u064a \u0623\u0643\u0633\u064a\u062f \u0627\u0644\u0643\u0631\u0628\u0648\u0646." } },
     { f:"energy in \u2212 energy out = warming", note:{ ar:"\u0637\u0627\u0642\u0629 \u062f\u0627\u062e\u0644\u0629 \u2212 \u0637\u0627\u0642\u0629 \u062e\u0627\u0631\u062c\u0629 \u27f5 \u062a\u0633\u062e\u064a\u0646." } }],
-  pr:[{ q:"The greenhouse effect was calculated in 1896 by:", o:["Arrhenius", "Einstein", "Newton", "Carnot"], a:0, x:"Arrhenius." },
+  pr:[{ q:"The greenhouse effect was calculated in 1896 by:", o:["Einstein", "Newton", "Carnot", "Arrhenius"], a: 3, x:"Arrhenius." },
     { q:"Multiple independent lines of evidence matter because:", o:["no single one would be sufficient", "they are cheap", "they replace models", "they are older"], a:0, x:"Converging evidence." },
-    { q:"Model uncertainty means:", o:["regional detail is uncertain, not the direction", "nothing is known", "the physics is wrong", "models are useless"], a:0, x:"Distinguish uncertainty from ignorance." }]
+    { q:"Model uncertainty means:", o:["nothing is known", "regional detail is uncertain, not the direction", "the physics is wrong", "models are useless"], a: 1, x:"Distinguish uncertainty from ignorance." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -257,8 +257,8 @@ PX.lectures['hs47'] = {
     { t:"Anachronism", ar:"\u0645\u0641\u0627\u0631\u0642\u0629 \u0632\u0645\u0646\u064a\u0629", en:"Judging the past by present categories." }],
   eqs:[{ f:"history explains how a claim was made, not whether it is true", note:{ ar:"\u0627\u0644\u062a\u0627\u0631\u064a\u062e \u0628\u064a\u0641\u0633\u0651\u0631 \u0625\u0632\u0627\u064a \u0627\u0644\u0627\u062f\u0639\u0627\u0621 \u0627\u062a\u0639\u0645\u0644\u060c \u0645\u0634 \u0625\u0630\u0627 \u0643\u0627\u0646 \u0635\u062d." } },
     { f:"alternatives alive at the time \u2192 guard against overconfidence", note:{ ar:"\u0627\u0644\u0628\u062f\u0627\u0626\u0644 \u0627\u0644\u062d\u064a\u0651\u0629 \u0648\u0642\u062a\u0647\u0627 \u27f5 \u062d\u0645\u0627\u064a\u0629 \u0645\u0646 \u0627\u0644\u062b\u0642\u0629 \u0627\u0644\u0632\u0627\u064a\u062f\u0629." } }],
-  pr:[{ q:"History of science can decide:", o:["how a claim was made and received", "whether a theory is true", "what the data show", "which theory will win"], a:0, x:"It explains process, not truth." },
-    { q:"Whig history is problematic because:", o:["it makes present views look inevitable", "it is too detailed", "it uses sources", "it is recent"], a:0, x:"It flattens alternatives." },
+  pr:[{ q:"History of science can decide:", o:["whether a theory is true", "what the data show", "how a claim was made and received", "which theory will win"], a: 2, x:"It explains process, not truth." },
+    { q:"Whig history is problematic because:", o:["it is too detailed", "it uses sources", "it is recent", "it makes present views look inevitable"], a: 3, x:"It flattens alternatives." },
     { q:"History helps teaching because:", o:["students stumble where the historical wrong turns were", "it shortens the syllabus", "it replaces experiments", "it is easier"], a:0, x:"Intuitive errors repeat." }]
 };
 
@@ -294,11 +294,11 @@ PX.lectures['l01'] = {
     { f:'a(b + c) = ab + ac', note:{ en:'The distributive property, the bridge from arithmetic to algebra.', ar:'\u0627\u0644\u062e\u0627\u0635\u064a\u0629 \u0627\u0644\u062a\u0648\u0632\u064a\u0639\u064a\u0629\u060c \u0627\u0644\u062c\u0633\u0631 \u0645\u0646 \u0627\u0644\u062d\u0633\u0627\u0628 \u0644\u0644\u062c\u0628\u0631.' } }
   ],
   pr:[
-    { q:'Which of these is an equation, not an expression?', o:['3 + 4 \u00d7 2','2x + 5','3 + 4 = 7','(8 \u2212 2) / 3'], a:2, x:'An equation contains an equals sign stating two things are equal. The others are expressions.' },
-    { q:'What does algebra add to arithmetic?', o:['Bigger numbers','Letters that stand for numbers','A faster calculator','Geometry'], a:1, x:'Letters let one rule cover every number at once, which is what makes general statements possible.' },
-    { q:'Why does this course start with arithmetic?', o:['Because it is easy','Because later topics depend on it','Because calculators need it','Because it is short'], a:1, x:'Mathematics is cumulative: fractions feed algebra, algebra feeds calculus.' },
-    { q:'Which statement is true for all numbers a and b?', o:['a \u2212 b = b \u2212 a','a \u00f7 b = b \u00f7 a','a + b = b + a','a \u2212 b = 0'], a:2, x:'Addition is commutative. Subtraction and division are not: 5 \u2212 3 \u2260 3 \u2212 5.' },
-    { q:'The best way to know you have learned a topic is:', o:['Reading the summary twice','Watching the video at 2\u00d7 speed','Doing problems without looking at the solution','Memorising the definitions'], a:2, x:'Producing the steps yourself is the only reliable test of understanding.' }
+    { q:'Which of these is an equation, not an expression?', o:['3 + 4 \u00d7 2','3 + 4 = 7','2x + 5','(8 \u2212 2) / 3'], a: 1, x:'An equation contains an equals sign stating two things are equal. The others are expressions.' },
+    { q:'What does algebra add to arithmetic?', o:['Bigger numbers','A faster calculator','Letters that stand for numbers','Geometry'], a: 2, x:'Letters let one rule cover every number at once, which is what makes general statements possible.' },
+    { q:'Why does this course start with arithmetic?', o:['Because it is easy','Because calculators need it','Because it is short','Because later topics depend on it'], a: 3, x:'Mathematics is cumulative: fractions feed algebra, algebra feeds calculus.' },
+    { q:'Which statement is true for all numbers a and b?', o:['a + b = b + a','a \u2212 b = b \u2212 a','a \u00f7 b = b \u00f7 a','a \u2212 b = 0'], a: 0, x:'Addition is commutative. Subtraction and division are not: 5 \u2212 3 \u2260 3 \u2212 5.' },
+    { q:'The best way to know you have learned a topic is:', o:['Reading the summary twice','Doing problems without looking at the solution','Watching the video at 2\u00d7 speed','Memorising the definitions'], a: 1, x:'Producing the steps yourself is the only reliable test of understanding.' }
   ]
 };
 
@@ -334,11 +334,11 @@ PX.lectures['l02'] = {
     { f:'a \u2212 b + b = a', note:{ en:'The check for every subtraction.', ar:'\u0627\u062e\u062a\u0628\u0627\u0631 \u0643\u0644 \u0639\u0645\u0644\u064a\u0629 \u0637\u0631\u062d.' } }
   ],
   pr:[
-    { q:'What is 68 + 27?', o:['85','95','811','84'], a:1, x:'8 + 7 = 15, write 5 carry 1; 6 + 2 + 1 = 9, so 95.' },
-    { q:'What is 84 \u2212 57?', o:['27','33','37','23'], a:0, x:'Borrow: 14 \u2212 7 = 7; 7 \u2212 5 = 2, giving 27. Check: 27 + 57 = 84.' },
-    { q:'What is 3 \u2212 11?', o:['8','\u22128','\u221214','14'], a:1, x:'Start at 3 and move 11 places left, past zero, landing on \u22128.' },
+    { q:'What is 68 + 27?', o:['85','811','95','84'], a: 2, x:'8 + 7 = 15, write 5 carry 1; 6 + 2 + 1 = 9, so 95.' },
+    { q:'What is 84 \u2212 57?', o:['33','37','23','27'], a: 3, x:'Borrow: 14 \u2212 7 = 7; 7 \u2212 5 = 2, giving 27. Check: 27 + 57 = 84.' },
+    { q:'What is 3 \u2212 11?', o:['\u22128','8','\u221214','14'], a: 0, x:'Start at 3 and move 11 places left, past zero, landing on \u22128.' },
     { q:'Which property fails for subtraction?', o:['Associativity','Commutativity','Neither','Both'], a:1, x:'5 \u2212 3 \u2260 3 \u2212 5, so subtraction is not commutative. (It is not associative either, but commutativity is the standard example.)' },
-    { q:'A shop had 250 items and sold 187. How many are left?', o:['63','73','53','137'], a:0, x:'250 \u2212 187 = 63. Check: 63 + 187 = 250.' }
+    { q:'A shop had 250 items and sold 187. How many are left?', o:['73','53','63','137'], a: 2, x:'250 \u2212 187 = 63. Check: 63 + 187 = 250.' }
   ]
 };
 
@@ -374,11 +374,11 @@ PX.lectures['l03'] = {
     { f:'a \u00f7 b = c  \u27fa  b \u00d7 c = a', note:{ en:'Use this to check every division.', ar:'\u0627\u0633\u062a\u062e\u062f\u0645\u0647\u0627 \u0644\u0644\u062a\u062d\u0642\u0642 \u0645\u0646 \u0623\u064a \u0642\u0633\u0645\u0629.' } }
   ],
   pr:[
-    { q:'What is 7 \u00d7 8?', o:['48','54','56','64'], a:2, x:'7 \u00d7 8 = 56. Remember 7 \u00d7 8 = 7 \u00d7 4 \u00d7 2 = 28 \u00d7 2 = 56.' },
+    { q:'What is 7 \u00d7 8?', o:['48','54','64','56'], a: 3, x:'7 \u00d7 8 = 56. Remember 7 \u00d7 8 = 7 \u00d7 4 \u00d7 2 = 28 \u00d7 2 = 56.' },
     { q:'What is 45 \u00f7 6?', o:['7 remainder 3','6 remainder 9','7 remainder 5','8 remainder 1'], a:0, x:'6 \u00d7 7 = 42, and 45 \u2212 42 = 3, so the answer is 7 remainder 3.' },
     { q:'Which division is impossible?', o:['0 \u00f7 5','5 \u00f7 0','0 \u00f7 0.5','5 \u00f7 1'], a:1, x:'Division by zero is undefined; 0 \u00f7 5 is simply 0.' },
-    { q:'A box holds 12 pens. How many boxes for 80 pens?', o:['6 boxes with 8 left','7 boxes with 4 left','7 boxes with 8 left','8 boxes'], a:1, x:'80 = 12 \u00d7 6 + 8, so 6 full boxes and 8 left over, needing a 7th box: 7 boxes with 4 spare places.' },
-    { q:'What is 9 \u00d7 0 + 4?', o:['4','0','13','36'], a:0, x:'9 \u00d7 0 = 0, then 0 + 4 = 4. Multiplication happens before addition.' }
+    { q:'A box holds 12 pens. How many boxes for 80 pens?', o:['6 boxes with 8 left','7 boxes with 8 left','7 boxes with 4 left','8 boxes'], a: 2, x:'80 = 12 \u00d7 6 + 8, so 6 full boxes and 8 left over, needing a 7th box: 7 boxes with 4 spare places.' },
+    { q:'What is 9 \u00d7 0 + 4?', o:['0','13','36','4'], a: 3, x:'9 \u00d7 0 = 0, then 0 + 4 = 4. Multiplication happens before addition.' }
   ]
 };
 
@@ -416,10 +416,10 @@ PX.lectures['l04'] = {
     { f:'3/4 = 3 \u00f7 4 = 0.75', note:{ en:'Every fraction is a division.', ar:'\u0643\u0644 \u0643\u0633\u0631 \u0647\u0648 \u0642\u0633\u0645\u0629.' } }
   ],
   pr:[
-    { q:'Which fraction is improper?', o:['2/7','5/8','9/4','4/9'], a:2, x:'9/4 is the only one whose numerator is larger than its denominator, so its value is more than one whole.' },
-    { q:'Write 3\u2156 as an improper fraction.', o:['17/5','11/5','15/5','32/5'], a:0, x:'(3 \u00d7 5 + 2)/5 = 17/5.' },
-    { q:'Write 23/6 as a mixed number.', o:['3\u215a','4\u2159','3\u2159','6\u00be'], a:0, x:'23 \u00f7 6 = 3 remainder 5, so 3\u215a.' },
-    { q:'Which fraction equals 2/3?', o:['3/4','4/6','6/8','5/7'], a:1, x:'Multiply top and bottom of 2/3 by 2: 4/6.' },
+    { q:'Which fraction is improper?', o:['9/4','2/7','5/8','4/9'], a: 0, x:'9/4 is the only one whose numerator is larger than its denominator, so its value is more than one whole.' },
+    { q:'Write 3\u2156 as an improper fraction.', o:['11/5','17/5','15/5','32/5'], a: 1, x:'(3 \u00d7 5 + 2)/5 = 17/5.' },
+    { q:'Write 23/6 as a mixed number.', o:['4\u2159','3\u2159','3\u215a','6\u00be'], a: 2, x:'23 \u00f7 6 = 3 remainder 5, so 3\u215a.' },
+    { q:'Which fraction equals 2/3?', o:['3/4','6/8','5/7','4/6'], a: 3, x:'Multiply top and bottom of 2/3 by 2: 4/6.' },
     { q:'A recipe needs \u00be cup of milk for one batch. How much for two batches?', o:['1\u00bd cups','1\u00bc cups','\u00be cup','2\u00be cups'], a:0, x:'\u00be + \u00be = 6/4 = 1\u00bd cups.' }
   ]
 };

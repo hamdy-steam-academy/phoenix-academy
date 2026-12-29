@@ -18,8 +18,8 @@ PX.lectures['cm30'] = {
   eqs:[{ f:"overall rate set by the slowest step", note:{ ar:"\u0627\u0644\u0633\u0631\u0639\u0629 \u0627\u0644\u0643\u0644\u064a\u0629 \u0628\u064a\u062d\u062f\u062f\u0647\u0627 \u0623\u0628\u0637\u0623 \u062e\u0637\u0648\u0629." } },
     { f:"rate law -> composition of the slow step", note:{ ar:"\u0642\u0627\u0646\u0648\u0646 \u0627\u0644\u0633\u0631\u0639\u0629 \u0628\u064a\u0639\u0643\u0633 \u062a\u0631\u0643\u064a\u0628 \u0627\u0644\u062e\u0637\u0648\u0629 \u0627\u0644\u0628\u0637\u064a\u0626\u0629." } }],
   pr:[{ q:"The overall rate of a multistep reaction is controlled by:", o:["the slowest step", "the fastest step", "the last step always", "the first step always"], a:0, x:"Slowest step controls." },
-    { q:"An intermediate is:", o:["formed then consumed", "consumed then regenerated", "never formed", "always a catalyst"], a:0, x:"Formed then consumed." },
-    { q:"A rate law usually reflects:", o:["the composition of the slow step", "the overall equation always", "the temperature only", "the catalyst mass"], a:0, x:"It reflects the slow step." }]
+    { q:"An intermediate is:", o:["consumed then regenerated", "formed then consumed", "never formed", "always a catalyst"], a: 1, x:"Formed then consumed." },
+    { q:"A rate law usually reflects:", o:["the overall equation always", "the temperature only", "the composition of the slow step", "the catalyst mass"], a: 2, x:"It reflects the slow step." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -41,9 +41,9 @@ PX.lectures['cm31'] = {
     { t:"Half-life", ar:"\u0639\u0645\u0631 \u0627\u0644\u0646\u0635\u0641", en:"The time for half the reactant to be consumed." }],
   eqs:[{ f:"rate = k[A]^n", note:{ ar:"\u0627\u0644\u0633\u0631\u0639\u0629 = \u062b\u0627\u0628\u062a \u0627\u0644\u0633\u0631\u0639\u0629 \u00d7 \u062a\u0631\u0643\u064a\u0632 A \u0645\u0631\u0641\u0648\u0639 \u0644\u0644\u0631\u062a\u0628\u0629 n." } },
     { f:"first order -> constant half-life", note:{ ar:"\u0627\u0644\u0631\u062a\u0628\u0629 \u0627\u0644\u0623\u0648\u0644\u0649 = \u0639\u0645\u0631 \u0646\u0635\u0641 \u062b\u0627\u0628\u062a." } }],
-  pr:[{ q:"For a first-order reaction, doubling [A]:", o:["doubles the rate", "quadruples the rate", "does not change the rate", "halves the rate"], a:0, x:"First order doubles." },
+  pr:[{ q:"For a first-order reaction, doubling [A]:", o:["quadruples the rate", "does not change the rate", "halves the rate", "doubles the rate"], a: 3, x:"First order doubles." },
     { q:"Reaction orders are found:", o:["experimentally", "from the balanced equation", "from the catalyst", "from temperature only"], a:0, x:"From experiment." },
-    { q:"A constant half-life indicates:", o:["first order", "zero order", "second order", "no reaction"], a:0, x:"First order has constant half-life." }]
+    { q:"A constant half-life indicates:", o:["zero order", "first order", "second order", "no reaction"], a: 1, x:"First order has constant half-life." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -65,8 +65,8 @@ PX.lectures['cm32'] = {
     { t:"Mass number", ar:"\u0627\u0644\u0639\u062f\u062f \u0627\u0644\u0643\u062a\u0644\u064a", en:"Protons plus neutrons; conserved in nuclear equations." }],
   eqs:[{ f:"nuclear: mass and charge balance", note:{ ar:"\u0641\u064a \u0627\u0644\u0646\u0648\u0648\u064a: \u0627\u0644\u0639\u062f\u062f \u0627\u0644\u0643\u062a\u0644\u064a \u0648\u0627\u0644\u0634\u062d\u0646\u0629 \u0644\u0627\u0632\u0645 \u064a\u062a\u0648\u0627\u0632\u0646\u0648\u0627." } },
     { f:"elementary step -> rate law from stoichiometry", note:{ ar:"\u062e\u0637\u0648\u0629 \u0623\u0648\u0644\u064a\u0629 = \u0642\u0627\u0646\u0648\u0646 \u0633\u0631\u0639\u0629 \u0645\u0646 \u0627\u0644\u0645\u0639\u0627\u062f\u0644\u0629." } }],
-  pr:[{ q:"A nuclear reaction changes:", o:["the nucleus", "only electrons", "only bonds", "nothing"], a:0, x:"It changes the nucleus." },
-    { q:"You may read a rate law from the equation only for:", o:["an elementary step", "any reaction", "catalysed reactions", "reversible reactions"], a:0, x:"Only elementary steps." },
+  pr:[{ q:"A nuclear reaction changes:", o:["only electrons", "only bonds", "the nucleus", "nothing"], a: 2, x:"It changes the nucleus." },
+    { q:"You may read a rate law from the equation only for:", o:["any reaction", "catalysed reactions", "reversible reactions", "an elementary step"], a: 3, x:"Only elementary steps." },
     { q:"Radioactive decay is:", o:["first order", "zero order", "second order", "not a reaction"], a:0, x:"First order decay." }]
 };
 
@@ -89,9 +89,9 @@ PX.lectures['cm33'] = {
     { t:"Catalyst", ar:"\u062d\u0641\u0627\u0632", en:"A species that opens a lower-barrier path and is regenerated." }],
   eqs:[{ f:"mechanism must predict the observed rate law", note:{ ar:"\u0627\u0644\u0622\u0644\u064a\u0629 \u0644\u0627\u0632\u0645 \u062a\u062a\u0648\u0642\u0639 \u0642\u0627\u0646\u0648\u0646 \u0627\u0644\u0633\u0631\u0639\u0629 \u0627\u0644\u0645\u0644\u0627\u062d\u0638." } },
     { f:"catalyst lowers barrier, not equilibrium position", note:{ ar:"\u0627\u0644\u062d\u0641\u0627\u0632 \u0628\u064a\u0642\u0644\u0644 \u0627\u0644\u062d\u0627\u062c\u0632 \u0645\u0634 \u0628\u064a\u063a\u064a\u0651\u0631 \u0645\u0648\u0636\u0639 \u0627\u0644\u062a\u0648\u0627\u0632\u0646." } }],
-  pr:[{ q:"A proposed mechanism must be consistent with:", o:["the observed rate law and products", "only the overall equation", "the colour of the mixture", "the container size"], a:0, x:"Rate law and products." },
-    { q:"A catalyst changes:", o:["the rate, not the equilibrium position", "the equilibrium position only", "the enthalpy", "the mass"], a:0, x:"Rate only." },
-    { q:"An inhibitor usually works by:", o:["removing radicals", "raising temperature", "adding product", "changing volume"], a:0, x:"It removes chain carriers." }]
+  pr:[{ q:"A proposed mechanism must be consistent with:", o:["only the overall equation", "the observed rate law and products", "the colour of the mixture", "the container size"], a: 1, x:"Rate law and products." },
+    { q:"A catalyst changes:", o:["the equilibrium position only", "the enthalpy", "the rate, not the equilibrium position", "the mass"], a: 2, x:"Rate only." },
+    { q:"An inhibitor usually works by:", o:["raising temperature", "adding product", "changing volume", "removing radicals"], a: 3, x:"It removes chain carriers." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -114,8 +114,8 @@ PX.lectures['cm34'] = {
   eqs:[{ f:"k = A exp(-Ea/RT)", note:{ ar:"\u062b\u0627\u0628\u062a \u0627\u0644\u0633\u0631\u0639\u0629 = A \u00d7 e \u0645\u0631\u0641\u0648\u0639 \u0644\u0633\u0627\u0644\u0628 Ea/RT." } },
     { f:"ln k vs 1/T slope = -Ea/R", note:{ ar:"\u0645\u064a\u0644 ln k \u0645\u0639 1/T = -Ea/R." } }],
   pr:[{ q:"Raising temperature increases rate mainly because it:", o:["increases the fraction of collisions with enough energy", "increases concentration", "lowers Ea", "adds catalyst"], a:0, x:"More energetic collisions." },
-    { q:"A plot of ln k against 1/T has slope:", o:["-Ea/R", "Ea/R", "-R/Ea", "zero"], a:0, x:"Slope gives activation energy." },
-    { q:"Compared with heating, a catalyst:", o:["lowers the barrier for one path only", "raises the rate of everything", "changes equilibrium", "has no effect on rate"], a:0, x:"It is selective." }]
+    { q:"A plot of ln k against 1/T has slope:", o:["Ea/R", "-Ea/R", "-R/Ea", "zero"], a: 1, x:"Slope gives activation energy." },
+    { q:"Compared with heating, a catalyst:", o:["raises the rate of everything", "changes equilibrium", "lowers the barrier for one path only", "has no effect on rate"], a: 2, x:"It is selective." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -137,9 +137,9 @@ PX.lectures['cm35'] = {
     { t:"Non-competitive inhibitor", ar:"\u0645\u062b\u0628\u0637 \u063a\u064a\u0631 \u062a\u0646\u0627\u0641\u0633\u064a", en:"Binds elsewhere and lowers the maximum rate." }],
   eqs:[{ f:"rate rises then plateaus with [S]", note:{ ar:"\u0627\u0644\u0633\u0631\u0639\u0629 \u0628\u062a\u0632\u064a\u062f \u0648\u0628\u0639\u062f\u064a\u0646 \u062a\u0633\u062a\u0642\u0631 \u0645\u0639 \u062a\u0631\u0643\u064a\u0632 \u0627\u0644\u0631\u0643\u064a\u0632\u0629." } },
     { f:"Km small -> tight binding", note:{ ar:"Km \u0635\u063a\u064a\u0631\u0629 = \u0627\u0631\u062a\u0628\u0627\u0637 \u0642\u0648\u064a." } }],
-  pr:[{ q:"At high substrate concentration the rate levels off because:", o:["all active sites are occupied", "the enzyme is destroyed", "substrate stops binding", "temperature falls"], a:0, x:"Saturation of active sites." },
+  pr:[{ q:"At high substrate concentration the rate levels off because:", o:["the enzyme is destroyed", "substrate stops binding", "temperature falls", "all active sites are occupied"], a: 3, x:"Saturation of active sites." },
     { q:"A small Km means the enzyme:", o:["binds substrate tightly", "binds weakly", "works slowly always", "has no active site"], a:0, x:"Small Km means strong binding." },
-    { q:"A competitive inhibitor can be overcome by:", o:["adding more substrate", "adding more inhibitor", "cooling", "removing the enzyme"], a:0, x:"More substrate outcompetes it." }]
+    { q:"A competitive inhibitor can be overcome by:", o:["adding more inhibitor", "adding more substrate", "cooling", "removing the enzyme"], a: 1, x:"More substrate outcompetes it." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -161,8 +161,8 @@ PX.lectures['cm36'] = {
     { t:"Hydrogen bond", ar:"\u0631\u0627\u0628\u0637\u0629 \u0647\u064a\u062f\u0631\u0648\u062c\u064a\u0646\u064a\u0629", en:"A weak directional interaction central to recognition and structure." }],
   eqs:[{ f:"ATP hydrolysis -> drives unfavourable steps", note:{ ar:"\u062a\u062d\u0644\u0644 ATP \u0628\u064a\u0634\u063a\u0651\u0644 \u062e\u0637\u0648\u0627\u062a \u063a\u064a\u0631 \u0645\u0641\u0636\u0644\u0629." } },
     { f:"weak interactions -> reversible recognition", note:{ ar:"\u062a\u0641\u0627\u0639\u0644\u0627\u062a \u0636\u0639\u064a\u0641\u0629 = \u062a\u0639\u0631\u0651\u0641 \u0642\u0627\u0628\u0644 \u0644\u0644\u0639\u0643\u0633." } }],
-  pr:[{ q:"ATP drives reactions by:", o:["transferring a phosphate group", "storing light", "binding DNA", "forming membranes"], a:0, x:"Phosphate transfer." },
-    { q:"Proteins are built from:", o:["amino acids", "nucleotides", "simple sugars", "fatty acids only"], a:0, x:"Amino acids." },
+  pr:[{ q:"ATP drives reactions by:", o:["storing light", "binding DNA", "transferring a phosphate group", "forming membranes"], a: 2, x:"Phosphate transfer." },
+    { q:"Proteins are built from:", o:["nucleotides", "simple sugars", "fatty acids only", "amino acids"], a: 3, x:"Amino acids." },
     { q:"Molecular recognition relies mainly on:", o:["weak interactions and shape complementarity", "permanent covalent bonds", "ionic lattices", "metal centres only"], a:0, x:"Weak interactions." }]
 };
 
@@ -185,9 +185,9 @@ PX.lectures['f01'] = {
     { t:"Gravitational constant G", ar:"\u062b\u0627\u0628\u062a \u0627\u0644\u062c\u0630\u0628 \u0627\u0644\u0639\u0627\u0645", en:"6.674 \u00d7 10\u207b\u00b9\u00b9 N\u00b7m\u00b2/kg\u00b2, measured by Cavendish." }],
   eqs:[{ f:"F = G m\u2081m\u2082 / r\u00b2", note:{ ar:"\u0642\u0648\u0629 \u0627\u0644\u062c\u0630\u0628 \u0628\u064a\u0646 \u0643\u062a\u0644\u062a\u064a\u0646 = G \u00d7 \u0627\u0644\u0643\u062a\u0644\u0629 \u0627\u0644\u0623\u0648\u0644\u0649 \u00d7 \u0627\u0644\u0643\u062a\u0644\u0629 \u0627\u0644\u062a\u0627\u0646\u064a\u0629 \u00f7 \u0645\u0631\u0628\u0639 \u0627\u0644\u0645\u0633\u0627\u0641\u0629." } },
     { f:"g = GM / r\u00b2", note:{ ar:"\u0634\u062f\u0629 \u0627\u0644\u0645\u062c\u0627\u0644 \u0639\u0646\u062f \u0633\u0637\u062d \u062c\u0633\u0645 \u0643\u062a\u0644\u062a\u0647 M \u0648\u0646\u0635\u0641 \u0642\u0637\u0631\u0647 r." } }],
-  pr:[{ q:"If the distance between two masses is doubled, the gravitational force between them becomes:", o:["one quarter of what it was", "half of what it was", "double", "four times bigger"], a:0, x:"The force follows an inverse-square law, so doubling r divides it by four." },
-    { q:"A student of mass 60 kg stands on the Moon, where g = 1.6 N/kg. Their weight there is:", o:["96 N", "60 N", "588 N", "37.5 N"], a:0, x:"Weight = mg = 60 \u00d7 1.6 = 96 N. The mass is still 60 kg." },
-    { q:"The gravitational field strength at a planet\u2019s surface depends on:", o:["the planet\u2019s mass and radius", "the mass of the object dropped", "the colour of the planet", "the speed of the falling object"], a:0, x:"g = GM/r\u00b2 depends only on the body creating the field, not on the falling object." }]
+  pr:[{ q:"If the distance between two masses is doubled, the gravitational force between them becomes:", o:["half of what it was", "one quarter of what it was", "double", "four times bigger"], a: 1, x:"The force follows an inverse-square law, so doubling r divides it by four." },
+    { q:"A student of mass 60 kg stands on the Moon, where g = 1.6 N/kg. Their weight there is:", o:["60 N", "588 N", "96 N", "37.5 N"], a: 2, x:"Weight = mg = 60 \u00d7 1.6 = 96 N. The mass is still 60 kg." },
+    { q:"The gravitational field strength at a planet\u2019s surface depends on:", o:["the mass of the object dropped", "the colour of the planet", "the speed of the falling object", "the planet\u2019s mass and radius"], a: 3, x:"g = GM/r\u00b2 depends only on the body creating the field, not on the falling object." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -210,8 +210,8 @@ PX.lectures['f02'] = {
   eqs:[{ f:"m x\u2033 = \u2212k x", note:{ ar:"\u0642\u0648\u0629 \u0627\u0644\u0625\u0631\u062c\u0627\u0639 = \u2212k \u00d7 \u0627\u0644\u0625\u0632\u0627\u062d\u0629\u060c \u0648\u062f\u0647 \u0623\u0635\u0644 \u0643\u0644 \u0627\u0644\u062d\u0631\u0643\u0629 \u0627\u0644\u062a\u0648\u0627\u0641\u0642\u064a\u0629." } },
     { f:"\u03c9 = \u221a(k/m),  T = 2\u03c0\u221a(m/k)", note:{ ar:"\u0627\u0644\u062a\u0631\u062f\u062f \u0627\u0644\u0632\u0627\u0648\u064a \u0648\u0627\u0644\u062f\u0648\u0631\u0629 \u0644\u0643\u062a\u0644\u0629 \u0639\u0644\u0649 \u0632\u0646\u0628\u0631\u0643." } }],
   pr:[{ q:"A mass on a spring and a small-swing pendulum share the same equation because both have:", o:["a restoring force proportional to displacement", "the same mass", "the same length", "no friction"], a:0, x:"The shared form is a linear restoring force, which is why one solution covers both." },
-    { q:"Doubling the mass on a spring, with the same spring, makes the period:", o:["longer by a factor of \u221a2", "half as long", "unchanged", "four times longer"], a:0, x:"T = 2\u03c0\u221a(m/k), so doubling m multiplies T by \u221a2." },
-    { q:"A mathematically elegant law with no experimental support is:", o:["a hypothesis still to be tested", "an established law", "a measurement", "a unit"], a:0, x:"Elegance is a guide, not evidence." }]
+    { q:"Doubling the mass on a spring, with the same spring, makes the period:", o:["half as long", "longer by a factor of \u221a2", "unchanged", "four times longer"], a: 1, x:"T = 2\u03c0\u221a(m/k), so doubling m multiplies T by \u221a2." },
+    { q:"A mathematically elegant law with no experimental support is:", o:["an established law", "a measurement", "a hypothesis still to be tested", "a unit"], a: 2, x:"Elegance is a guide, not evidence." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -233,9 +233,9 @@ PX.lectures['f03'] = {
     { t:"Electric charge", ar:"\u0627\u0644\u0634\u062d\u0646\u0629 \u0627\u0644\u0643\u0647\u0631\u0628\u064a\u0629", en:"A conserved property that comes in positive and negative amounts." }],
   eqs:[{ f:"E\u2096 = \u00bd m v\u00b2", note:{ ar:"\u0637\u0627\u0642\u0629 \u0627\u0644\u062d\u0631\u0643\u0629 = \u0646\u0635\u0641 \u0627\u0644\u0643\u062a\u0644\u0629 \u00d7 \u0645\u0631\u0628\u0639 \u0627\u0644\u0633\u0631\u0639\u0629." } },
     { f:"p = m v,  \u03a3p before = \u03a3p after", note:{ ar:"\u0627\u0644\u0632\u062e\u0645 = \u0627\u0644\u0643\u062a\u0644\u0629 \u00d7 \u0627\u0644\u0633\u0631\u0639\u0629\u060c \u0648\u0645\u062c\u0645\u0648\u0639\u0647 \u062b\u0627\u0628\u062a \u0641\u064a \u0623\u064a \u062a\u0635\u0627\u062f\u0645." } }],
-  pr:[{ q:"A ball rolls down a frictionless ramp. Its total mechanical energy:", o:["stays the same as potential energy becomes kinetic", "increases as it speeds up", "decreases because it slows down", "becomes zero at the bottom"], a:0, x:"With no friction the total is constant; only the split changes." },
+  pr:[{ q:"A ball rolls down a frictionless ramp. Its total mechanical energy:", o:["increases as it speeds up", "decreases because it slows down", "becomes zero at the bottom", "stays the same as potential energy becomes kinetic"], a: 3, x:"With no friction the total is constant; only the split changes." },
     { q:"In a collision between two carts on a track, which quantity is always conserved?", o:["Total momentum", "Total kinetic energy", "Total speed", "Total mass of each cart"], a:0, x:"Momentum is conserved in every collision; kinetic energy only in elastic ones." },
-    { q:"Saying charge is conserved locally means:", o:["a change inside a region equals the charge that crossed its boundary", "charge can vanish anywhere", "charge is always positive", "charge only exists in wires"], a:0, x:"Local conservation forbids action at a distance." }]
+    { q:"Saying charge is conserved locally means:", o:["charge can vanish anywhere", "a change inside a region equals the charge that crossed its boundary", "charge is always positive", "charge only exists in wires"], a: 1, x:"Local conservation forbids action at a distance." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -257,8 +257,8 @@ PX.lectures['f04'] = {
     { t:"Noether\u2019s theorem", ar:"\u0646\u0638\u0631\u064a\u0629 \u0646\u0648\u062b\u0631", en:"Every continuous symmetry of the laws corresponds to a conserved quantity." }],
   eqs:[{ f:"space translation \u2192 momentum conserved", note:{ ar:"\u0625\u0632\u0627\u062d\u0629 \u0627\u0644\u0645\u0643\u0627\u0646 \u27f5 \u062d\u0641\u0638 \u0627\u0644\u0632\u062e\u0645." } },
     { f:"time translation \u2192 energy conserved", note:{ ar:"\u0625\u0632\u0627\u062d\u0629 \u0627\u0644\u0632\u0645\u0646 \u27f5 \u062d\u0641\u0638 \u0627\u0644\u0637\u0627\u0642\u0629." } }],
-  pr:[{ q:"Moving a whole experiment to another city tests:", o:["translation symmetry", "parity", "charge conservation", "temperature"], a:0, x:"The laws must not depend on where the lab is." },
-    { q:"Conservation of energy is linked to:", o:["symmetry under translation in time", "rotation in space", "mirror reflection", "charge"], a:0, x:"Noether: time translation gives energy conservation." },
+  pr:[{ q:"Moving a whole experiment to another city tests:", o:["parity", "charge conservation", "translation symmetry", "temperature"], a: 2, x:"The laws must not depend on where the lab is." },
+    { q:"Conservation of energy is linked to:", o:["rotation in space", "mirror reflection", "charge", "symmetry under translation in time"], a: 3, x:"Noether: time translation gives energy conservation." },
     { q:"Parity violation was established by:", o:["Wu\u2019s experiment on beta decay in 1956", "Cavendish\u2019s torsion balance", "Galileo\u2019s inclined planes", "Young\u2019s double slit"], a:0, x:"Wu showed the weak interaction distinguishes a process from its mirror image." }]
 };
 
@@ -281,9 +281,9 @@ PX.lectures['f05'] = {
     { t:"Irreversible process", ar:"\u0639\u0645\u0644\u064a\u0629 \u063a\u064a\u0631 \u0639\u0643\u0648\u0633\u0629", en:"A process whose reverse would require a decrease in entropy." }],
   eqs:[{ f:"\u0394S \u2265 0 (isolated system)", note:{ ar:"\u062a\u063a\u064a\u0651\u0631 \u0627\u0644\u0625\u0646\u062a\u0631\u0648\u0628\u064a\u0627 \u0644\u0646\u0638\u0627\u0645 \u0645\u0639\u0632\u0648\u0644 \u0623\u0643\u0628\u0631 \u0645\u0646 \u0623\u0648 \u064a\u0633\u0627\u0648\u064a \u0635\u0641\u0631." } },
     { f:"reversible: \u0394S(total) = 0", note:{ ar:"\u0627\u0644\u0639\u0645\u0644\u064a\u0629 \u0627\u0644\u0639\u0643\u0648\u0633\u0629: \u0645\u062c\u0645\u0648\u0639 \u062a\u063a\u064a\u0651\u0631 \u0627\u0644\u0625\u0646\u062a\u0631\u0648\u0628\u064a\u0627 = \u0635\u0641\u0631." } }],
-  pr:[{ q:"A reversed film of two balls colliding is not obviously wrong, while a reversed film of a breaking cup is. The reason is:", o:["the cup involves vastly more particles and disordered arrangements", "the balls are bigger", "gravity does not work backwards", "collisions are always elastic"], a:0, x:"The arrow comes from statistics of huge numbers." },
-    { q:"The second law of thermodynamics says that for an isolated system:", o:["entropy does not decrease", "energy does not decrease", "entropy is constant", "temperature is constant"], a:0, x:"Entropy never decreases in an isolated system." },
-    { q:"A small entropy decrease in a tiny system is:", o:["unlikely but not forbidden", "impossible", "a violation of energy conservation", "proof the second law is wrong"], a:0, x:"The law is statistical." }]
+  pr:[{ q:"A reversed film of two balls colliding is not obviously wrong, while a reversed film of a breaking cup is. The reason is:", o:["the balls are bigger", "the cup involves vastly more particles and disordered arrangements", "gravity does not work backwards", "collisions are always elastic"], a: 1, x:"The arrow comes from statistics of huge numbers." },
+    { q:"The second law of thermodynamics says that for an isolated system:", o:["energy does not decrease", "entropy is constant", "entropy does not decrease", "temperature is constant"], a: 2, x:"Entropy never decreases in an isolated system." },
+    { q:"A small entropy decrease in a tiny system is:", o:["impossible", "a violation of energy conservation", "proof the second law is wrong", "unlikely but not forbidden"], a: 3, x:"The law is statistical." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -306,8 +306,8 @@ PX.lectures['f06'] = {
   eqs:[{ f:"\u0394x \u0394p \u2265 \u0127/2", note:{ ar:"\u062d\u0627\u0635\u0644 \u0636\u0631\u0628 \u0639\u062f\u0645 \u0627\u0644\u064a\u0642\u064a\u0646 \u0641\u064a \u0627\u0644\u0645\u0648\u0636\u0639 \u0648\u0627\u0644\u0632\u062e\u0645 \u0644\u0627 \u064a\u0642\u0644 \u0639\u0646 \u0646\u0635\u0641 \u062b\u0627\u0628\u062a \u0628\u0644\u0627\u0646\u0643 \u0627\u0644\u0645\u062e\u0641\u0651\u0636." } },
     { f:"E = h f", note:{ ar:"\u0637\u0627\u0642\u0629 \u0627\u0644\u0641\u0648\u062a\u0648\u0646 = \u062b\u0627\u0628\u062a \u0628\u0644\u0627\u0646\u0643 \u00d7 \u0627\u0644\u062a\u0631\u062f\u062f." } }],
   pr:[{ q:"In the double-slit experiment with single electrons, detecting which slit each electron passes through:", o:["destroys the interference pattern", "makes the pattern sharper", "changes the electron\u2019s charge", "has no effect"], a:0, x:"Which-path information removes the interference." },
-    { q:"The uncertainty principle says that:", o:["a state cannot have both a perfectly definite position and a perfectly definite momentum", "our instruments are too crude", "electrons have no mass", "energy is not conserved"], a:0, x:"It is a property of quantum states." },
-    { q:"Quantum mechanics predicts:", o:["probabilities of measurement outcomes", "nothing at all", "exact positions at all times", "only the colour of light"], a:0, x:"The theory gives probabilities, not deterministic trajectories." }]
+    { q:"The uncertainty principle says that:", o:["our instruments are too crude", "a state cannot have both a perfectly definite position and a perfectly definite momentum", "electrons have no mass", "energy is not conserved"], a: 1, x:"It is a property of quantum states." },
+    { q:"Quantum mechanics predicts:", o:["nothing at all", "exact positions at all times", "probabilities of measurement outcomes", "only the colour of light"], a: 2, x:"The theory gives probabilities, not deterministic trajectories." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -329,9 +329,9 @@ PX.lectures['f07'] = {
     { t:"Falsifiable", ar:"\u0642\u0627\u0628\u0644 \u0644\u0644\u062a\u0643\u0630\u064a\u0628", en:"Able to be shown wrong by a possible observation." }],
   eqs:[{ f:"new law \u2192 old law in the old range", note:{ ar:"\u0627\u0644\u0642\u0627\u0646\u0648\u0646 \u0627\u0644\u062c\u062f\u064a\u062f \u0644\u0627\u0632\u0645 \u064a\u0631\u062c\u0639 \u0644\u0644\u0642\u062f\u064a\u0645 \u0641\u064a \u0645\u062f\u0627\u0647." } },
     { f:"a prediction that cannot fail is not a test", note:{ ar:"\u0627\u0644\u062a\u0648\u0642\u0639 \u0627\u0644\u0644\u064a \u0645\u0634 \u0645\u0645\u0643\u0646 \u064a\u0641\u0634\u0644 \u0645\u0634 \u0627\u062e\u062a\u0628\u0627\u0631." } }],
-  pr:[{ q:"A scientific law is accepted when:", o:["its predictions survive tests that could have shown it wrong", "it is elegant", "a famous physicist proposes it", "it is complicated"], a:0, x:"Testability and survival are what count." },
+  pr:[{ q:"A scientific law is accepted when:", o:["it is elegant", "a famous physicist proposes it", "it is complicated", "its predictions survive tests that could have shown it wrong"], a: 3, x:"Testability and survival are what count." },
     { q:"A new theory must reduce to the old successful one:", o:["in the range where the old theory is already tested", "never", "only at high energies", "only in vacuum"], a:0, x:"That is the correspondence principle." },
-    { q:"Feynman\u2019s rule for guessing a new law is:", o:["guess, compute the consequences, and compare with experiment", "ask an authority", "trust intuition alone", "avoid mathematics"], a:0, x:"The test decides." }]
+    { q:"Feynman\u2019s rule for guessing a new law is:", o:["ask an authority", "guess, compute the consequences, and compare with experiment", "trust intuition alone", "avoid mathematics"], a: 1, x:"The test decides." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -353,8 +353,8 @@ PX.lectures['hs01'] = {
     { t:"Institution", ar:"\u0645\u0624\u0633\u0633\u0629", en:"An organised body such as a university, academy or observatory that shapes research." }],
   eqs:[{ f:"claim \u2192 evidence \u2192 community \u2192 accepted knowledge", note:{ ar:"\u0627\u062f\u0639\u0627\u0621 \u27f5 \u062f\u0644\u064a\u0644 \u27f5 \u0645\u062c\u062a\u0645\u0639 \u0639\u0644\u0645\u064a \u27f5 \u0645\u0639\u0631\u0641\u0629 \u0645\u0642\u0628\u0648\u0644\u0629." } },
     { f:"wrong ideas shape later questions", note:{ ar:"\u0627\u0644\u0623\u0641\u0643\u0627\u0631 \u0627\u0644\u063a\u0644\u0637 \u0628\u062a\u0634\u0643\u0651\u0644 \u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0644\u064a \u0628\u0639\u062f\u0647\u0627." } }],
-  pr:[{ q:"The history of science studies:", o:["both successful and failed attempts to understand nature", "only correct theories", "only famous scientists", "only dates"], a:0, x:"Failures are part of the record." },
-    { q:"The lone genius story is misleading because:", o:["ideas travel through networks and often arrive together", "geniuses do not exist", "science is easy", "nobody reads old work"], a:0, x:"Networks and instruments matter." },
+  pr:[{ q:"The history of science studies:", o:["only correct theories", "only famous scientists", "both successful and failed attempts to understand nature", "only dates"], a: 2, x:"Failures are part of the record." },
+    { q:"The lone genius story is misleading because:", o:["geniuses do not exist", "science is easy", "nobody reads old work", "ideas travel through networks and often arrive together"], a: 3, x:"Networks and instruments matter." },
     { q:"A primary source is:", o:["a record from the period studied", "a modern textbook", "a summary article", "an opinion"], a:0, x:"Original material." }]
 };
 
@@ -377,9 +377,9 @@ PX.lectures['hs02'] = {
     { t:"Anomaly", ar:"\u0634\u0630\u0648\u0630", en:"A result that the current framework cannot accommodate." }],
   eqs:[{ f:"normal science inside a paradigm", note:{ ar:"\u0627\u0644\u0639\u0644\u0645 \u0627\u0644\u0637\u0628\u064a\u0639\u064a \u0628\u064a\u0639\u0645\u0644 \u062c\u0648\u0647 \u0625\u0637\u0627\u0631." } },
     { f:"anomalies accumulate \u2192 framework changes", note:{ ar:"\u0627\u0644\u0634\u0630\u0648\u0630\u0627\u062a \u0628\u062a\u062a\u0631\u0627\u0643\u0645 \u27f5 \u0627\u0644\u0625\u0637\u0627\u0631 \u0628\u064a\u062a\u063a\u064a\u0651\u0631." } }],
-  pr:[{ q:"Internal history focuses on:", o:["ideas, arguments and evidence", "funding and politics", "wars only", "instruments only"], a:0, x:"It follows the reasoning." },
-    { q:"Kuhn used \"paradigm\" to describe:", o:["a framework within which normal science works", "a single experiment", "a famous scientist", "a laboratory"], a:0, x:"A shared framework." },
-    { q:"A manuscript copied repeatedly is:", o:["likely to contain errors", "always reliable", "a primary instrument", "a modern summary"], a:0, x:"Copying introduces errors." }]
+  pr:[{ q:"Internal history focuses on:", o:["funding and politics", "ideas, arguments and evidence", "wars only", "instruments only"], a: 1, x:"It follows the reasoning." },
+    { q:"Kuhn used \"paradigm\" to describe:", o:["a single experiment", "a famous scientist", "a framework within which normal science works", "a laboratory"], a: 2, x:"A shared framework." },
+    { q:"A manuscript copied repeatedly is:", o:["always reliable", "a primary instrument", "a modern summary", "likely to contain errors"], a: 3, x:"Copying introduces errors." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -402,8 +402,8 @@ PX.lectures['hs03'] = {
   eqs:[{ f:"Thales: arche = water", note:{ ar:"\u0637\u0627\u0644\u064a\u0633: \u0627\u0644\u0645\u0628\u062f\u0623 \u0627\u0644\u0623\u0648\u0644 \u0645\u0627\u0621." } },
     { f:"atomism: matter = atoms + void", note:{ ar:"\u0627\u0644\u0630\u0631\u064a\u0629: \u0627\u0644\u0645\u0627\u062f\u0629 = \u0630\u0631\u0627\u062a + \u0641\u0631\u0627\u063a." } }],
   pr:[{ q:"The lasting contribution of the Presocratics was:", o:["explaining nature without appealing to gods", "getting the elements right", "inventing experiment", "measuring accurately"], a:0, x:"Natural explanation." },
-    { q:"The atomists proposed that matter consists of:", o:["indivisible particles in void", "four elements", "water only", "mathematical points"], a:0, x:"Atoms and void." },
-    { q:"They lacked:", o:["systematic experiment and measurement", "arguments", "disagreement", "writing"], a:0, x:"Method was the gap." }]
+    { q:"The atomists proposed that matter consists of:", o:["four elements", "indivisible particles in void", "water only", "mathematical points"], a: 1, x:"Atoms and void." },
+    { q:"They lacked:", o:["arguments", "disagreement", "systematic experiment and measurement", "writing"], a: 2, x:"Method was the gap." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -425,7 +425,7 @@ PX.lectures['hs04'] = {
     { t:"Geocentric model", ar:"\u0646\u0645\u0648\u0630\u062c \u0645\u0631\u0643\u0632\u064a\u0629 \u0627\u0644\u0623\u0631\u0636", en:"A cosmology with the Earth at the centre." }],
   eqs:[{ f:"knowledge by reason vs by senses", note:{ ar:"\u0645\u0639\u0631\u0641\u0629 \u0628\u0627\u0644\u0639\u0642\u0644 \u0645\u0642\u0627\u0628\u0644 \u0645\u0639\u0631\u0641\u0629 \u0628\u0627\u0644\u062d\u0648\u0627\u0633." } },
     { f:"four causes: material, formal, efficient, final", note:{ ar:"\u0627\u0644\u0623\u0633\u0628\u0627\u0628: \u0627\u0644\u0645\u0627\u062f\u064a\u060c \u0627\u0644\u0635\u0648\u0631\u064a\u060c \u0627\u0644\u0641\u0627\u0639\u0644\u060c \u0627\u0644\u063a\u0627\u0626\u064a." } }],
-  pr:[{ q:"Plato held that real knowledge is of:", o:["eternal Forms reached by reason", "sense experience only", "experiments", "instruments"], a:0, x:"The Forms." },
+  pr:[{ q:"Plato held that real knowledge is of:", o:["sense experience only", "experiments", "instruments", "eternal Forms reached by reason"], a: 3, x:"The Forms." },
     { q:"Aristotle\u2019s final cause explains by:", o:["purpose or function", "material only", "motion only", "number"], a:0, x:"It asks what something is for." },
-    { q:"Aristotle\u2019s system lasted so long because it:", o:["explained much and fitted everyday experience", "was proved experimentally", "was simple", "was never challenged"], a:0, x:"It was useful and plausible." }]
+    { q:"Aristotle\u2019s system lasted so long because it:", o:["was proved experimentally", "explained much and fitted everyday experience", "was simple", "was never challenged"], a: 1, x:"It was useful and plausible." }]
 };

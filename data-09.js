@@ -18,8 +18,8 @@ PX.lectures['hs05'] = {
   eqs:[{ f:"place value: 305 = 3\u00d710\u00b2 + 0\u00d710 + 5", note:{ ar:"\u0627\u0644\u0642\u064a\u0645\u0629 \u0627\u0644\u0645\u0643\u0627\u0646\u064a\u0629: \u0663\u0660\u0665 = \u0663\u00d7\u0661\u0660\u0660 + \u0660\u00d7\u0661\u0660 + \u0665." } },
     { f:"sin x = x \u2212 x\u00b3/3! + x\u2075/5! \u2212 \u2026", note:{ ar:"\u0645\u062a\u0633\u0644\u0633\u0644\u0629 \u0627\u0644\u062c\u064a\u0628 \u0645\u0646 \u0645\u062f\u0631\u0633\u0629 \u0643\u064a\u0631\u0627\u0644\u0627." } }],
   pr:[{ q:"The decimal place-value system with zero made arithmetic:", o:["mechanical and easy to teach", "slower", "impossible", "purely geometric"], a:0, x:"It enabled algorithms." },
-    { q:"Aryabhata proposed that the Earth:", o:["rotates on its axis", "is flat", "is the centre of everything", "does not move"], a:0, x:"Rotation." },
-    { q:"Ancient medical traditions typically mixed:", o:["effective practice with untested theory", "only error", "only surgery", "nothing useful"], a:0, x:"Practice and theory must be judged separately." }]
+    { q:"Aryabhata proposed that the Earth:", o:["is flat", "rotates on its axis", "is the centre of everything", "does not move"], a: 1, x:"Rotation." },
+    { q:"Ancient medical traditions typically mixed:", o:["only error", "only surgery", "effective practice with untested theory", "nothing useful"], a: 2, x:"Practice and theory must be judged separately." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -41,9 +41,9 @@ PX.lectures['hs06'] = {
     { t:"Quipu", ar:"\u0643\u064a\u0628\u0648", en:"Knotted cords used by the Inca to record numbers." }],
   eqs:[{ f:"260 and 365 share 5 \u2192 realignment every 52 years", note:{ ar:"\u0662\u0666\u0660 \u0648\u0663\u0666\u0665 \u0628\u064a\u062a\u0634\u0627\u0631\u0643\u0648\u0627 \u0665 \u27f5 \u062a\u0637\u0627\u0628\u0642 \u0643\u0644 \u0665\u0662 \u0633\u0646\u0629." } },
     { f:"Maya numerals: dot = 1, bar = 5, shell = 0", note:{ ar:"\u0623\u0631\u0642\u0627\u0645 \u0627\u0644\u0645\u0627\u064a\u0627: \u0646\u0642\u0637\u0629 = \u0661\u060c \u0634\u0631\u0637\u0629 = \u0665\u060c \u0635\u062f\u0641\u0629 = \u0660." } }],
-  pr:[{ q:"Maya numerals used a shell to represent:", o:["zero", "ten", "one hundred", "a month"], a:0, x:"An explicit zero." },
+  pr:[{ q:"Maya numerals used a shell to represent:", o:["ten", "one hundred", "a month", "zero"], a: 3, x:"An explicit zero." },
     { q:"The 260-day and 365-day calendars realign every:", o:["52 years", "8 years", "260 years", "one year"], a:0, x:"They share a factor of five." },
-    { q:"The Long Count gave:", o:["absolute dates from a fixed start", "only repeating cycles", "a lunar calendar only", "a list of kings"], a:0, x:"It counted days from a start date." }]
+    { q:"The Long Count gave:", o:["only repeating cycles", "absolute dates from a fixed start", "a lunar calendar only", "a list of kings"], a: 1, x:"It counted days from a start date." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -65,8 +65,8 @@ PX.lectures['hs07'] = {
     { t:"Rule of thumb", ar:"\u0642\u0627\u0639\u062f\u0629 \u062a\u0642\u0631\u064a\u0628\u064a\u0629", en:"A practical guideline derived from experience rather than theory." }],
   eqs:[{ f:"flow driven by a maintained gradient", note:{ ar:"\u0627\u0644\u062a\u062f\u0641\u0642 \u0628\u064a\u0645\u0634\u064a \u0628\u0645\u064a\u0644 \u0645\u062d\u0627\u0641\u0638 \u0639\u0644\u064a\u0647." } },
     { f:"arch carries load in compression", note:{ ar:"\u0627\u0644\u0639\u0642\u062f \u0628\u064a\u062d\u0645\u0644 \u0628\u0627\u0644\u0636\u063a\u0637." } }],
-  pr:[{ q:"Roman aqueducts moved water by:", o:["gravity along a maintained gradient", "steam pumps", "hand pumps only", "windmills"], a:0, x:"Gravity feed." },
-    { q:"Roman concrete was special because it:", o:["sets under water", "is lighter than wood", "needs no aggregate", "resists fire only"], a:0, x:"Hydraulic setting." },
+  pr:[{ q:"Roman aqueducts moved water by:", o:["steam pumps", "hand pumps only", "gravity along a maintained gradient", "windmills"], a: 2, x:"Gravity feed." },
+    { q:"Roman concrete was special because it:", o:["is lighter than wood", "needs no aggregate", "resists fire only", "sets under water"], a: 3, x:"Hydraulic setting." },
     { q:"Roman engineering lacked:", o:["a theory of force and motion", "surveying skill", "standard components", "experience"], a:0, x:"No dynamics." }]
 };
 
@@ -89,9 +89,9 @@ PX.lectures['hs08'] = {
     { t:"Optics", ar:"\u0627\u0644\u0628\u0635\u0631\u064a\u0627\u062a", en:"The study of light, vision and image formation." }],
   eqs:[{ f:"al-jabr \u2192 algebra; al-Khwarizmi \u2192 algorithm", note:{ ar:"\u0627\u0644\u062c\u0628\u0631 \u27f5 algebra\u060c \u0648\u0627\u0644\u062e\u0648\u0627\u0631\u0632\u0645\u064a \u27f5 algorithm." } },
     { f:"light travels object \u2192 eye", note:{ ar:"\u0627\u0644\u0636\u0648\u0621 \u0628\u064a\u0646\u062a\u0642\u0644 \u0645\u0646 \u0627\u0644\u062c\u0633\u0645 \u0644\u0644\u0639\u064a\u0646." } }],
-  pr:[{ q:"The word algorithm comes from:", o:["the name al-Khwarizmi", "a Greek term", "a Latin verb", "an Indian numeral"], a:0, x:"From his name." },
-    { q:"Ibn al-Haytham is known for:", o:["testing optical claims with apparatus", "inventing algebra", "building aqueducts", "writing the Canon of Medicine"], a:0, x:"Experimental optics." },
-    { q:"The translation movement mattered because it:", o:["preserved and extended earlier works", "ended Greek science", "replaced mathematics", "was purely religious"], a:0, x:"Preservation plus extension." }]
+  pr:[{ q:"The word algorithm comes from:", o:["a Greek term", "the name al-Khwarizmi", "a Latin verb", "an Indian numeral"], a: 1, x:"From his name." },
+    { q:"Ibn al-Haytham is known for:", o:["inventing algebra", "building aqueducts", "testing optical claims with apparatus", "writing the Canon of Medicine"], a: 2, x:"Experimental optics." },
+    { q:"The translation movement mattered because it:", o:["ended Greek science", "replaced mathematics", "was purely religious", "preserved and extended earlier works"], a: 3, x:"Preservation plus extension." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -114,8 +114,8 @@ PX.lectures['hs09'] = {
   eqs:[{ f:"paper + printing \u2192 mass reproduction of texts", note:{ ar:"\u0648\u0631\u0642 + \u0637\u0628\u0627\u0639\u0629 \u27f5 \u0625\u0639\u0627\u062f\u0629 \u0625\u0646\u062a\u0627\u062c \u0627\u0644\u0646\u0635\u0648\u0635 \u0628\u0643\u0645\u064a\u0627\u062a." } },
     { f:"1054 supernova record still used today", note:{ ar:"\u0633\u062c\u0644 \u0645\u0633\u062a\u0639\u0631 \u0661\u0660\u0665\u0664 \u0644\u0633\u0647 \u0645\u0633\u062a\u062e\u062f\u0645 \u0644\u062d\u062f \u0627\u0644\u0622\u0646." } }],
   pr:[{ q:"Movable type in China was experimented with by:", o:["Bi Sheng in the eleventh century", "Su Song in the tenth", "Shen Kuo in the twelfth", "Confucius"], a:0, x:"Bi Sheng." },
-    { q:"Su Song is known for:", o:["a mechanical astronomical clock tower", "the compass", "papermaking", "the examination system"], a:0, x:"A clock tower with an escapement." },
-    { q:"The 1054 supernova record is valuable because it:", o:["gives modern astronomers a dated observation", "proves astrology", "was the first printed book", "describes a comet"], a:0, x:"A dated observation." }]
+    { q:"Su Song is known for:", o:["the compass", "a mechanical astronomical clock tower", "papermaking", "the examination system"], a: 1, x:"A clock tower with an escapement." },
+    { q:"The 1054 supernova record is valuable because it:", o:["proves astrology", "was the first printed book", "gives modern astronomers a dated observation", "describes a comet"], a: 2, x:"A dated observation." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -137,9 +137,9 @@ PX.lectures['hs10'] = {
     { t:"Prognosis", ar:"\u0627\u0644\u062a\u0646\u0628\u0624 \u0627\u0644\u0645\u0631\u0636\u064a", en:"A prediction of how a case will develop." }],
   eqs:[{ f:"health = balance of humours", note:{ ar:"\u0627\u0644\u0635\u062d\u0629 = \u062a\u0648\u0627\u0632\u0646 \u0627\u0644\u0623\u062e\u0644\u0627\u0637." } },
     { f:"quarantine worked before its mechanism was known", note:{ ar:"\u0627\u0644\u062d\u062c\u0631 \u0646\u062c\u062d \u0642\u0628\u0644 \u0645\u0627 \u0622\u0644\u064a\u0629 \u0639\u0645\u0644\u0647 \u062a\u062a\u064f\u0641\u0647\u0645." } }],
-  pr:[{ q:"Hippocratic medicine explained illness by:", o:["an imbalance of four humours", "bacteria", "vitamin deficiency", "genes"], a:0, x:"The humours." },
+  pr:[{ q:"Hippocratic medicine explained illness by:", o:["bacteria", "vitamin deficiency", "genes", "an imbalance of four humours"], a: 3, x:"The humours." },
     { q:"Galen\u2019s authority delayed anatomy because:", o:["his errors were read into observations", "he was unknown", "he wrote nothing", "his work was lost"], a:0, x:"Authority stopped correction." },
-    { q:"Quarantine during the Black Death:", o:["limited spread for reasons not then understood", "had no effect", "was based on germ theory", "cured patients"], a:0, x:"It worked before the theory." }]
+    { q:"Quarantine during the Black Death:", o:["had no effect", "limited spread for reasons not then understood", "was based on germ theory", "cured patients"], a: 1, x:"It worked before the theory." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -161,8 +161,8 @@ PX.lectures['hs11'] = {
     { t:"Secrecy", ar:"\u0627\u0644\u0633\u0631\u064a\u0629", en:"Keeping methods hidden, which blocked independent checking." }],
   eqs:[{ f:"alchemy \u2192 chemistry: apparatus survives, theory does not", note:{ ar:"\u0627\u0644\u062e\u064a\u0645\u064a\u0627\u0621 \u27f5 \u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0621: \u0627\u0644\u0623\u062c\u0647\u0632\u0629 \u0628\u062a\u0641\u0636\u0644 \u0648\u0627\u0644\u0646\u0638\u0631\u064a\u0629 \u0644\u0623." } },
     { f:"weight before and after \u2192 testable claim", note:{ ar:"\u0627\u0644\u0648\u0632\u0646 \u0642\u0628\u0644 \u0648\u0628\u0639\u062f \u27f5 \u0627\u062f\u0639\u0627\u0621 \u0642\u0627\u0628\u0644 \u0644\u0644\u0627\u062e\u062a\u0628\u0627\u0631." } }],
-  pr:[{ q:"Alchemy contributed to chemistry mainly through:", o:["apparatus and laboratory technique", "the theory of transmutation", "secrecy", "astrology"], a:0, x:"Technique survived." },
-    { q:"Secrecy limited progress because:", o:["results could not be independently checked", "it slowed apparatus making", "it cost money", "it was illegal"], a:0, x:"No replication." },
+  pr:[{ q:"Alchemy contributed to chemistry mainly through:", o:["the theory of transmutation", "secrecy", "apparatus and laboratory technique", "astrology"], a: 2, x:"Technique survived." },
+    { q:"Secrecy limited progress because:", o:["it slowed apparatus making", "it cost money", "it was illegal", "results could not be independently checked"], a: 3, x:"No replication." },
     { q:"Chemistry separated from alchemy when practitioners began to:", o:["publish and weigh", "travel", "hide methods", "use gold"], a:0, x:"Publication and measurement." }]
 };
 
@@ -185,9 +185,9 @@ PX.lectures['hs12'] = {
     { t:"Licence to teach", ar:"\u0631\u062e\u0635\u0629 \u0627\u0644\u062a\u062f\u0631\u064a\u0633", en:"Formal permission to teach, the origin of the degree." }],
   eqs:[{ f:"buttress carries thrust \u2192 thinner walls, larger windows", note:{ ar:"\u0627\u0644\u062f\u0639\u0627\u0645\u0629 \u0628\u062a\u062d\u0645\u0644 \u0627\u0644\u062f\u0641\u0639 \u27f5 \u062d\u0648\u0627\u0626\u0637 \u0623\u0631\u0641\u0639 \u0648\u0634\u0628\u0627\u0628\u064a\u0643 \u0623\u0643\u0628\u0631." } },
     { f:"degree \u2192 licence to teach", note:{ ar:"\u0627\u0644\u0634\u0647\u0627\u062f\u0629 \u27f5 \u0631\u062e\u0635\u0629 \u062a\u062f\u0631\u064a\u0633." } }],
-  pr:[{ q:"The flying buttress allowed:", o:["thinner walls and larger windows", "taller towers only", "cheaper stone", "no foundation"], a:0, x:"It carries the thrust outward." },
-    { q:"Medieval universities organised teaching around:", o:["a fixed curriculum and disputation", "laboratory research", "field work", "apprenticeship only"], a:0, x:"Curriculum and debate." },
-    { q:"Universities mattered for science because they:", o:["created a permanent community of scholars", "had instruments", "funded experiments", "ignored religion"], a:0, x:"A lasting community." }]
+  pr:[{ q:"The flying buttress allowed:", o:["taller towers only", "thinner walls and larger windows", "cheaper stone", "no foundation"], a: 1, x:"It carries the thrust outward." },
+    { q:"Medieval universities organised teaching around:", o:["laboratory research", "field work", "a fixed curriculum and disputation", "apprenticeship only"], a: 2, x:"Curriculum and debate." },
+    { q:"Universities mattered for science because they:", o:["had instruments", "funded experiments", "ignored religion", "created a permanent community of scholars"], a: 3, x:"A lasting community." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -210,8 +210,8 @@ PX.lectures['hs13'] = {
   eqs:[{ f:"claim + method + publication \u2192 checkable knowledge", note:{ ar:"\u0627\u062f\u0639\u0627\u0621 + \u0637\u0631\u064a\u0642\u0629 + \u0646\u0634\u0631 \u27f5 \u0645\u0639\u0631\u0641\u0629 \u0642\u0627\u0628\u0644\u0629 \u0644\u0644\u0641\u062d\u0635." } },
     { f:"repeatability is the norm that makes self-correction possible", note:{ ar:"\u0627\u0644\u062a\u0643\u0631\u0627\u0631 \u0647\u0648 \u0627\u0644\u0642\u0627\u0639\u062f\u0629 \u0627\u0644\u0644\u064a \u0628\u062a\u062e\u0644\u064a \u0627\u0644\u062a\u0635\u062d\u064a\u062d \u0627\u0644\u0630\u0627\u062a\u064a \u0645\u0645\u0643\u0646." } }],
   pr:[{ q:"The key social change of the scientific revolution was:", o:["requiring repeatable, published evidence", "abandoning religion", "inventing universities", "ending trade"], a:0, x:"Repeatability plus publication." },
-    { q:"Instruments mattered because they:", o:["produced observations nobody had anticipated", "were cheap", "replaced theory", "were easy to make"], a:0, x:"New observations." },
-    { q:"The revolution was uneven because:", o:["old frameworks persisted in much of the work", "it happened in one year", "nobody published", "instruments failed"], a:0, x:"Change was gradual." }]
+    { q:"Instruments mattered because they:", o:["were cheap", "produced observations nobody had anticipated", "replaced theory", "were easy to make"], a: 1, x:"New observations." },
+    { q:"The revolution was uneven because:", o:["it happened in one year", "nobody published", "old frameworks persisted in much of the work", "instruments failed"], a: 2, x:"Change was gradual." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -233,9 +233,9 @@ PX.lectures['hs14'] = {
     { t:"Phases of Venus", ar:"\u0623\u0637\u0648\u0627\u0631 \u0627\u0644\u0632\u0647\u0631\u0629", en:"The changing illuminated fraction of Venus, evidence for its orbit around the Sun." }],
   eqs:[{ f:"T\u00b2 \u221d a\u00b3", note:{ ar:"\u0645\u0631\u0628\u0639 \u0627\u0644\u062f\u0648\u0631\u0629 \u064a\u062a\u0646\u0627\u0633\u0628 \u0645\u0639 \u0645\u0643\u0639\u0628 \u0646\u0635\u0641 \u0627\u0644\u0645\u062d\u0648\u0631 \u0627\u0644\u0623\u0643\u0628\u0631." } },
     { f:"equal areas in equal times", note:{ ar:"\u0645\u0633\u0627\u062d\u0627\u062a \u0645\u062a\u0633\u0627\u0648\u064a\u0629 \u0641\u064a \u0623\u0632\u0645\u0646\u0629 \u0645\u062a\u0633\u0627\u0648\u064a\u0629." } }],
-  pr:[{ q:"Kepler showed planetary orbits are:", o:["ellipses with the Sun at one focus", "perfect circles", "parabolas", "random"], a:0, x:"Ellipses." },
+  pr:[{ q:"Kepler showed planetary orbits are:", o:["perfect circles", "parabolas", "random", "ellipses with the Sun at one focus"], a: 3, x:"Ellipses." },
     { q:"T\u00b2 proportional to a\u00b3 later supported:", o:["Newton\u2019s law of gravitation", "the four humours", "phlogiston", "the ether"], a:0, x:"It follows from gravitation." },
-    { q:"Galileo\u2019s Jupiter observations showed:", o:["not everything orbits the Earth", "the Earth is flat", "the Sun is cold", "Venus has no phases"], a:0, x:"Jupiter has its own moons." }]
+    { q:"Galileo\u2019s Jupiter observations showed:", o:["the Earth is flat", "not everything orbits the Earth", "the Sun is cold", "Venus has no phases"], a: 1, x:"Jupiter has its own moons." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -257,8 +257,8 @@ PX.lectures['hs15'] = {
     { t:"Replication", ar:"\u0627\u0644\u062a\u0643\u0631\u0627\u0631", en:"Repeating a procedure to check a reported result." }],
   eqs:[{ f:"collect cases \u2192 generalise (induction)", note:{ ar:"\u062c\u0645\u0639 \u062d\u0627\u0644\u0627\u062a \u27f5 \u062a\u0639\u0645\u064a\u0645 (\u0627\u0633\u062a\u0642\u0631\u0627\u0621)." } },
     { f:"hypothesis \u2192 deduction \u2192 test", note:{ ar:"\u0641\u0631\u0636 \u27f5 \u0627\u0633\u062a\u0646\u0628\u0627\u0637 \u27f5 \u0627\u062e\u062a\u0628\u0627\u0631." } }],
-  pr:[{ q:"Bacon argued knowledge should be built by:", o:["systematic observation and experiment", "reading ancient texts", "pure logic", "authority"], a:0, x:"Observation first." },
-    { q:"The hypothetico-deductive method works by:", o:["proposing a law and testing its consequences", "collecting data without a question", "avoiding mathematics", "trusting intuition"], a:0, x:"Guess and test." },
+  pr:[{ q:"Bacon argued knowledge should be built by:", o:["reading ancient texts", "pure logic", "systematic observation and experiment", "authority"], a: 2, x:"Observation first." },
+    { q:"The hypothetico-deductive method works by:", o:["collecting data without a question", "avoiding mathematics", "trusting intuition", "proposing a law and testing its consequences"], a: 3, x:"Guess and test." },
     { q:"The most important function of a method is to:", o:["make a claim checkable by others", "guarantee discovery", "be simple", "avoid mathematics"], a:0, x:"Checkability." }]
 };
 
@@ -281,9 +281,9 @@ PX.lectures['hs16'] = {
     { t:"Microorganism", ar:"\u0643\u0627\u0626\u0646 \u062f\u0642\u064a\u0642", en:"A living thing too small to see without magnification." }],
   eqs:[{ f:"heart output per hour > blood volume \u2192 circulation", note:{ ar:"\u0646\u062a\u0627\u062c \u0627\u0644\u0642\u0644\u0628 \u0641\u064a \u0627\u0644\u0633\u0627\u0639\u0629 \u0623\u0643\u0628\u0631 \u0645\u0646 \u062d\u062c\u0645 \u0627\u0644\u062f\u0645 \u27f5 \u062f\u0648\u0631\u0629." } },
     { f:"new instrument \u2192 new observations \u2192 new questions", note:{ ar:"\u0623\u062f\u0627\u0629 \u062c\u062f\u064a\u062f\u0629 \u27f5 \u0645\u0634\u0627\u0647\u062f\u0627\u062a \u062c\u062f\u064a\u062f\u0629 \u27f5 \u0623\u0633\u0626\u0644\u0629 \u062c\u062f\u064a\u062f\u0629." } }],
-  pr:[{ q:"Vesalius corrected anatomy by:", o:["dissecting human bodies", "reading Galen again", "asking the church", "using mathematics"], a:0, x:"The body was the authority." },
-    { q:"Harvey argued for circulation using:", o:["a quantitative argument about volume", "a microscope", "a telescope", "chemical analysis"], a:0, x:"Volume accounting." },
-    { q:"Hooke and Leeuwenhoek revealed:", o:["a microscopic world", "the moons of Jupiter", "the circulation of blood", "the periodic table"], a:0, x:"Microscopic life and cells." }]
+  pr:[{ q:"Vesalius corrected anatomy by:", o:["reading Galen again", "dissecting human bodies", "asking the church", "using mathematics"], a: 1, x:"The body was the authority." },
+    { q:"Harvey argued for circulation using:", o:["a microscope", "a telescope", "a quantitative argument about volume", "chemical analysis"], a: 2, x:"Volume accounting." },
+    { q:"Hooke and Leeuwenhoek revealed:", o:["the moons of Jupiter", "the circulation of blood", "the periodic table", "a microscopic world"], a: 3, x:"Microscopic life and cells." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -306,8 +306,8 @@ PX.lectures['hs17'] = {
   eqs:[{ f:"new species \u2192 naming problem \u2192 taxonomy", note:{ ar:"\u0623\u0646\u0648\u0627\u0639 \u062c\u062f\u064a\u062f\u0629 \u27f5 \u0645\u0634\u0643\u0644\u0629 \u062a\u0633\u0645\u064a\u0629 \u27f5 \u062a\u0635\u0646\u064a\u0641." } },
     { f:"no prior exposure \u2192 high mortality", note:{ ar:"\u0645\u0641\u064a\u0634 \u062a\u0639\u0631\u0636 \u0633\u0627\u0628\u0642 \u27f5 \u0648\u0641\u064a\u0627\u062a \u0639\u0627\u0644\u064a\u0629." } }],
   pr:[{ q:"The deadliest part of the Columbian exchange was:", o:["pathogens", "horses", "wheat", "tobacco"], a:0, x:"Disease." },
-    { q:"The exchange pushed science mainly by:", o:["creating a naming and classification problem", "ending dissection", "funding telescopes", "stopping trade"], a:0, x:"Taxonomy pressure." },
-    { q:"High mortality in the Americas was due to:", o:["lack of prior exposure to the pathogens", "weapons alone", "climate", "diet"], a:0, x:"Immunological naivety." }]
+    { q:"The exchange pushed science mainly by:", o:["ending dissection", "creating a naming and classification problem", "funding telescopes", "stopping trade"], a: 1, x:"Taxonomy pressure." },
+    { q:"High mortality in the Americas was due to:", o:["weapons alone", "climate", "lack of prior exposure to the pathogens", "diet"], a: 2, x:"Immunological naivety." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -329,9 +329,9 @@ PX.lectures['hs18'] = {
     { t:"Priority dispute", ar:"\u062e\u0644\u0627\u0641 \u0627\u0644\u0623\u0648\u0644\u0648\u064a\u0629", en:"A conflict over who first made a discovery." }],
   eqs:[{ f:"F = dp/dt", note:{ ar:"\u0627\u0644\u0642\u0648\u0629 = \u0645\u0639\u062f\u0644 \u062a\u063a\u064a\u0651\u0631 \u0627\u0644\u0632\u062e\u0645." } },
     { f:"F = Gm\u2081m\u2082/r\u00b2", note:{ ar:"\u0642\u0627\u0646\u0648\u0646 \u0627\u0644\u062c\u0630\u0628 \u0627\u0644\u0639\u0627\u0645." } }],
-  pr:[{ q:"The notation dy/dx is due to:", o:["Leibniz", "Newton", "Euler", "Kepler"], a:0, x:"Leibniz designed it for manipulation." },
+  pr:[{ q:"The notation dy/dx is due to:", o:["Newton", "Euler", "Kepler", "Leibniz"], a: 3, x:"Leibniz designed it for manipulation." },
     { q:"Principia derived orbits from:", o:["three laws of motion plus gravitation", "the four humours", "the telescope alone", "alchemy"], a:0, x:"Laws plus inverse square." },
-    { q:"The priority dispute:", o:["slowed British mathematics for a century", "had no effect", "helped both sides", "ended calculus"], a:0, x:"It cost a century of notation." }]
+    { q:"The priority dispute:", o:["had no effect", "slowed British mathematics for a century", "helped both sides", "ended calculus"], a: 1, x:"It cost a century of notation." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -353,8 +353,8 @@ PX.lectures['hs19'] = {
     { t:"Law of definite proportions", ar:"\u0642\u0627\u0646\u0648\u0646 \u0627\u0644\u0646\u0633\u0628 \u0627\u0644\u062b\u0627\u0628\u062a\u0629", en:"A compound always contains elements in fixed mass ratios." }],
   eqs:[{ f:"mass(reactants) = mass(products)", note:{ ar:"\u0643\u062a\u0644\u0629 \u0627\u0644\u0645\u062a\u0641\u0627\u0639\u0644\u0627\u062a = \u0643\u062a\u0644\u0629 \u0627\u0644\u0646\u0648\u0627\u062a\u062c." } },
     { f:"fixed mass ratios \u2192 atoms of definite weight", note:{ ar:"\u0646\u0633\u0628 \u0643\u062a\u0644\u064a\u0629 \u062b\u0627\u0628\u062a\u0629 \u27f5 \u0630\u0631\u0627\u062a \u0628\u0648\u0632\u0646 \u0645\u062d\u062f\u062f." } }],
-  pr:[{ q:"Phlogiston theory failed because:", o:["the residue weighed more than the metal", "it was never tested", "it used no apparatus", "it ignored gases entirely"], a:0, x:"Weight contradicted it." },
-    { q:"Lavoisier\u2019s key methodological move was:", o:["weighing everything including gases", "using a telescope", "dissecting bodies", "avoiding mathematics"], a:0, x:"The balance." },
+  pr:[{ q:"Phlogiston theory failed because:", o:["it was never tested", "it used no apparatus", "the residue weighed more than the metal", "it ignored gases entirely"], a: 2, x:"Weight contradicted it." },
+    { q:"Lavoisier\u2019s key methodological move was:", o:["using a telescope", "dissecting bodies", "avoiding mathematics", "weighing everything including gases"], a: 3, x:"The balance." },
     { q:"Dalton explained fixed mass ratios by:", o:["atoms of definite weight", "phlogiston", "the four elements", "vital forces"], a:0, x:"Atomic weights." }]
 };
 
@@ -377,7 +377,7 @@ PX.lectures['hs20'] = {
     { t:"Inheritance of acquired characters", ar:"\u0648\u0631\u0627\u062b\u0629 \u0627\u0644\u0635\u0641\u0627\u062a \u0627\u0644\u0645\u0643\u062a\u0633\u0628\u0629", en:"Lamarck\u2019s proposed mechanism, now rejected." }],
   eqs:[{ f:"two-part name: genus + species", note:{ ar:"\u0627\u0633\u0645 \u0645\u0646 \u062c\u0632\u0626\u064a\u0646: \u0627\u0644\u062c\u0646\u0633 + \u0627\u0644\u0646\u0648\u0639." } },
     { f:"population growth > resources \u2192 struggle", note:{ ar:"\u0646\u0645\u0648 \u0627\u0644\u062c\u0645\u0627\u0639\u0629 \u0623\u0643\u0628\u0631 \u0645\u0646 \u0627\u0644\u0645\u0648\u0627\u0631\u062f \u27f5 \u0635\u0631\u0627\u0639." } }],
-  pr:[{ q:"Linnaeus is known for:", o:["two-part species names and nested classification", "the theory of evolution", "extinction from fossils", "deep time"], a:0, x:"Nomenclature." },
-    { q:"Cuvier established that:", o:["some species have become extinct", "species never change", "the Earth is 6000 years old", "all fossils are minerals"], a:0, x:"Extinction." },
-    { q:"Lamarck\u2019s theory failed because:", o:["acquired changes are not inherited that way", "it had no mechanism", "it ignored fossils", "it denied variation"], a:0, x:"Inheritance was wrong." }]
+  pr:[{ q:"Linnaeus is known for:", o:["the theory of evolution", "two-part species names and nested classification", "extinction from fossils", "deep time"], a: 1, x:"Nomenclature." },
+    { q:"Cuvier established that:", o:["species never change", "the Earth is 6000 years old", "some species have become extinct", "all fossils are minerals"], a: 2, x:"Extinction." },
+    { q:"Lamarck\u2019s theory failed because:", o:["it had no mechanism", "it ignored fossils", "it denied variation", "acquired changes are not inherited that way"], a: 3, x:"Inheritance was wrong." }]
 };

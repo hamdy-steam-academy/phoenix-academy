@@ -18,8 +18,8 @@ PX.lectures['nu24'] = {
   eqs:[{ f:"\u03c1 = (k \u2212 1)/k", note:{ ar:"\u0627\u0644\u062a\u0641\u0627\u0639\u0644\u064a\u0629 \u0645\u0646 \u0645\u0639\u0627\u0645\u0644 \u0627\u0644\u062a\u0636\u0627\u0639\u0641." } },
     { f:"\u03b2 \u2248 0.0065 for U-235", note:{ ar:"\u0643\u0633\u0631 \u0627\u0644\u0646\u064a\u0648\u062a\u0631\u0648\u0646\u0627\u062a \u0627\u0644\u0645\u062a\u0623\u062e\u0631\u0629 \u0644\u0644\u064a\u0648\u0631\u0627\u0646\u064a\u0648\u0645-235." } }],
   pr:[{ q:"A negative Doppler coefficient means that raising fuel temperature:", o:["reduces reactivity", "increases reactivity", "has no effect", "stops fission instantly"], a:0, x:"It is the main natural brake." },
-    { q:"Delayed neutrons make control possible because they:", o:["slow the rate of power change", "increase reactivity", "stop the chain", "cool the fuel"], a:0, x:"They set the pace of the chain." },
-    { q:"Xenon-135 matters because it:", o:["absorbs neutrons strongly and builds up after operation", "is a fuel", "cools the core", "is a moderator"], a:0, x:"It is a powerful neutron poison." }]
+    { q:"Delayed neutrons make control possible because they:", o:["increase reactivity", "slow the rate of power change", "stop the chain", "cool the fuel"], a: 1, x:"They set the pace of the chain." },
+    { q:"Xenon-135 matters because it:", o:["is a fuel", "cools the core", "absorbs neutrons strongly and builds up after operation", "is a moderator"], a: 2, x:"It is a powerful neutron poison." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -41,9 +41,9 @@ PX.lectures['nu25'] = {
     { t:"Stopping power", ar:"\u0642\u062f\u0631\u0629 \u0627\u0644\u0625\u064a\u0642\u0627\u0641", en:"Energy lost per unit path by a charged particle." }],
   eqs:[{ f:"E = hf,  E = mc\u00b2,  A = \u03bbN", note:{ ar:"\u0623\u062f\u0648\u0627\u062a \u0627\u0644\u062d\u0633\u0627\u0628 \u0627\u0644\u0623\u0633\u0627\u0633\u064a\u0629 \u0641\u064a \u0627\u0644\u0643\u0648\u0631\u0633." } },
     { f:"k > 1 supercritical, k = 1 critical", note:{ ar:"k \u0623\u0643\u0628\u0631 \u0645\u0646 \u0661 \u0641\u0648\u0642 \u062d\u0631\u062c\u060c \u0648\u064a\u0633\u0627\u0648\u064a \u0661 \u062d\u0631\u062c." } }],
-  pr:[{ q:"Photon attenuation is described by:", o:["attenuation coefficients", "stopping power", "half-life", "buckling"], a:0, x:"\u03bc and \u03bc/\u03c1." },
+  pr:[{ q:"Photon attenuation is described by:", o:["stopping power", "half-life", "buckling", "attenuation coefficients"], a: 3, x:"\u03bc and \u03bc/\u03c1." },
     { q:"Charged particle energy loss is described by:", o:["stopping power", "cross section", "Q value", "buckling"], a:0, x:"dE/dx." },
-    { q:"A fission calculation giving negative Q most likely means:", o:["a mass was copied wrongly", "fission is endothermic", "the equation is right", "the neutron is too slow"], a:0, x:"Fission releases energy." }]
+    { q:"A fission calculation giving negative Q most likely means:", o:["fission is endothermic", "a mass was copied wrongly", "the equation is right", "the neutron is too slow"], a: 1, x:"Fission releases energy." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -65,8 +65,8 @@ PX.lectures['nu26'] = {
     { t:"Containment", ar:"\u0645\u0628\u0646\u0649 \u0627\u0644\u0627\u062d\u062a\u0648\u0627\u0621", en:"A structure designed to hold radioactive material in an accident." }],
   eqs:[{ f:"void forms \u2192 less absorption \u2192 reactivity up", note:{ ar:"\u0641\u0631\u0627\u063a \u0628\u062e\u0627\u0631\u064a \u27f5 \u0627\u0645\u062a\u0635\u0627\u0635 \u0623\u0642\u0644 \u27f5 \u062a\u0641\u0627\u0639\u0644\u064a\u0629 \u0623\u0639\u0644\u0649." } },
     { f:"\u03c1 = (k\u22121)/k", note:{ ar:"\u0627\u0644\u062a\u0641\u0627\u0639\u0644\u064a\u0629 \u062a\u0642\u064a\u0633 \u0627\u0644\u0628\u0639\u062f \u0639\u0646 \u0627\u0644\u062d\u0631\u062c." } }],
-  pr:[{ q:"A positive void coefficient means that boiling coolant:", o:["increases reactivity", "decreases reactivity", "has no effect", "stops the chain"], a:0, x:"Less water means less neutron absorption." },
-    { q:"The graphite-tipped control rods were dangerous because:", o:["inserting them first increased reactivity", "they absorbed too much", "they melted", "they were too short"], a:0, x:"Displacing water with graphite added reactivity." },
+  pr:[{ q:"A positive void coefficient means that boiling coolant:", o:["decreases reactivity", "has no effect", "increases reactivity", "stops the chain"], a: 2, x:"Less water means less neutron absorption." },
+    { q:"The graphite-tipped control rods were dangerous because:", o:["they absorbed too much", "they melted", "they were too short", "inserting them first increased reactivity"], a: 3, x:"Displacing water with graphite added reactivity." },
     { q:"A key organisational lesson of Chernobyl is that:", o:["operators must be able to stop a test", "tests should be secret", "rods should be faster", "containment is optional"], a:0, x:"Safety culture matters as much as design." }]
 };
 
@@ -89,9 +89,9 @@ PX.lectures['nu27'] = {
     { t:"Cladding", ar:"\u063a\u0644\u0627\u0641 \u0627\u0644\u0648\u0642\u0648\u062f", en:"The metal tube that contains fuel and fission gas." }],
   eqs:[{ f:"dpa grows with fast neutron fluence", note:{ ar:"\u0627\u0644\u0625\u0632\u0627\u062d\u0627\u062a \u0644\u0643\u0644 \u0630\u0631\u0629 \u062a\u0632\u064a\u062f \u0645\u0639 \u062a\u0639\u0631\u0636 \u0627\u0644\u0646\u064a\u0648\u062a\u0631\u0648\u0646\u0627\u062a \u0627\u0644\u0633\u0631\u064a\u0639\u0629." } },
     { f:"He bubbles at grain boundaries \u2192 cracking", note:{ ar:"\u0641\u0642\u0627\u0639\u0627\u062a \u0627\u0644\u0647\u064a\u0644\u064a\u0648\u0645 \u0639\u0644\u0649 \u0627\u0644\u062d\u062f\u0648\u062f \u27f5 \u062a\u0634\u0642\u0642." } }],
-  pr:[{ q:"A Frenkel pair consists of:", o:["a vacancy and an interstitial atom", "two vacancies", "two interstitials", "a dislocation and a crack"], a:0, x:"Knocking an atom out leaves both." },
-    { q:"Zirconium alloys are used for cladding because they:", o:["absorb very few neutrons", "are the cheapest metal", "melt at low temperature", "conduct no heat"], a:0, x:"Neutron economy matters." },
-    { q:"Helium in structural metals is a problem because it:", o:["forms bubbles that weaken grain boundaries", "absorbs neutrons", "is radioactive", "corrodes the metal"], a:0, x:"Bubbles cause cracking." }]
+  pr:[{ q:"A Frenkel pair consists of:", o:["two vacancies", "a vacancy and an interstitial atom", "two interstitials", "a dislocation and a crack"], a: 1, x:"Knocking an atom out leaves both." },
+    { q:"Zirconium alloys are used for cladding because they:", o:["are the cheapest metal", "melt at low temperature", "absorb very few neutrons", "conduct no heat"], a: 2, x:"Neutron economy matters." },
+    { q:"Helium in structural metals is a problem because it:", o:["absorbs neutrons", "is radioactive", "corrodes the metal", "forms bubbles that weaken grain boundaries"], a: 3, x:"Bubbles cause cracking." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -114,8 +114,8 @@ PX.lectures['nu28'] = {
   eqs:[{ f:"accumulated dose = dose rate \u00d7 time", note:{ ar:"\u0627\u0644\u062c\u0631\u0639\u0629 \u0627\u0644\u0645\u062a\u0631\u0627\u0643\u0645\u0629 = \u0645\u0639\u062f\u0644 \u0627\u0644\u062c\u0631\u0639\u0629 \u00d7 \u0627\u0644\u0632\u0645\u0646." } },
     { f:"A = A\u2080 (1/2)^(t/T) for Cs-137, T \u2248 30 y", note:{ ar:"\u0646\u0634\u0627\u0637 \u0627\u0644\u0633\u064a\u0632\u064a\u0648\u0645-137 \u0628\u064a\u0642\u0644 \u0644\u0644\u0646\u0635 \u0643\u0644 \u0663\u0660 \u0633\u0646\u0629 \u062a\u0642\u0631\u064a\u0628\u064b\u0627." } }],
   pr:[{ q:"The dominant long-lived external dose source today at Chernobyl is:", o:["caesium-137", "uranium-235", "plutonium-239", "iodine-131"], a:0, x:"Cs-137 has a 30 year half-life." },
-    { q:"A single survey reading cannot describe an area because contamination is:", o:["patchy", "uniform", "zero", "only indoors"], a:0, x:"Hotspots vary over metres." },
-    { q:"Accumulated dose is calculated as:", o:["dose rate times time", "dose rate divided by time", "time divided by dose rate", "dose rate squared"], a:0, x:"Multiply rate by duration." }]
+    { q:"A single survey reading cannot describe an area because contamination is:", o:["uniform", "patchy", "zero", "only indoors"], a: 1, x:"Hotspots vary over metres." },
+    { q:"Accumulated dose is calculated as:", o:["dose rate divided by time", "time divided by dose rate", "dose rate times time", "dose rate squared"], a: 2, x:"Multiply rate by duration." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -137,9 +137,9 @@ PX.lectures['nu29'] = {
     { t:"Geological disposal", ar:"\u0627\u0644\u062a\u062e\u0644\u0635 \u0627\u0644\u062c\u064a\u0648\u0644\u0648\u062c\u064a", en:"Burying waste deep in a stable rock formation with engineered barriers." }],
   eqs:[{ f:"oxide growth \u2192 local breakdown \u2192 crack initiation", note:{ ar:"\u0646\u0645\u0648 \u0627\u0644\u0623\u0643\u0633\u064a\u062f \u27f5 \u0643\u0633\u0631 \u0645\u0648\u0636\u0639\u064a \u27f5 \u0628\u062f\u0627\u064a\u0629 \u062a\u0634\u0642\u0642." } },
     { f:"barrier lifetime must exceed waste decay time", note:{ ar:"\u0639\u0645\u0631 \u0627\u0644\u062d\u0648\u0627\u062c\u0632 \u0644\u0627\u0632\u0645 \u064a\u0632\u064a\u062f \u0639\u0646 \u0632\u0645\u0646 \u062a\u062d\u0644\u0644 \u0627\u0644\u0646\u0641\u0627\u064a\u0627\u062a." } }],
-  pr:[{ q:"Stress corrosion cracking requires:", o:["stress, a corrosive environment and a susceptible microstructure", "only high temperature", "only radiation", "only vibration"], a:0, x:"All three together." },
+  pr:[{ q:"Stress corrosion cracking requires:", o:["only high temperature", "only radiation", "only vibration", "stress, a corrosive environment and a susceptible microstructure"], a: 3, x:"All three together." },
     { q:"Surveillance specimens are used to:", o:["measure how the material ages in service", "fuel the reactor", "shield operators", "cool the core"], a:0, x:"They track real ageing." },
-    { q:"High-level waste is commonly immobilised by:", o:["vitrification in glass", "dilution in water", "burning", "compaction only"], a:0, x:"Glass is chemically durable." }]
+    { q:"High-level waste is commonly immobilised by:", o:["dilution in water", "vitrification in glass", "burning", "compaction only"], a: 1, x:"Glass is chemically durable." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -161,8 +161,8 @@ PX.lectures['nu30'] = {
     { t:"Radon", ar:"\u0627\u0644\u0631\u0627\u062f\u0648\u0646", en:"A radioactive gas and usually the largest natural indoor dose contributor." }],
   eqs:[{ f:"H = w_R \u00d7 D", note:{ ar:"\u0627\u0644\u062c\u0631\u0639\u0629 \u0627\u0644\u0645\u0643\u0627\u0641\u0626\u0629 = \u0645\u0639\u0627\u0645\u0644 \u0627\u0644\u062a\u0631\u062c\u064a\u062d \u00d7 \u0627\u0644\u062c\u0631\u0639\u0629 \u0627\u0644\u0645\u0645\u062a\u0635\u0629." } },
     { f:"1 Gy = 1 J/kg", note:{ ar:"\u0627\u0644\u062c\u0631\u0627\u064a = \u062c\u0648\u0644 \u0644\u0643\u0644 \u0643\u064a\u0644\u0648\u062c\u0631\u0627\u0645." } }],
-  pr:[{ q:"Equivalent dose is measured in:", o:["sievert", "gray", "becquerel", "joule"], a:0, x:"Sievert is the weighted quantity." },
-    { q:"Alpha particles have a high weighting factor because they:", o:["deposit energy densely over a short track", "travel far", "carry no charge", "have no mass"], a:0, x:"Dense ionisation causes more damage." },
+  pr:[{ q:"Equivalent dose is measured in:", o:["gray", "becquerel", "sievert", "joule"], a: 2, x:"Sievert is the weighted quantity." },
+    { q:"Alpha particles have a high weighting factor because they:", o:["travel far", "carry no charge", "have no mass", "deposit energy densely over a short track"], a: 3, x:"Dense ionisation causes more damage." },
     { q:"The largest natural indoor dose contributor is usually:", o:["radon", "cosmic rays", "food", "building stone only"], a:0, x:"Radon accumulates indoors." }]
 };
 
@@ -185,9 +185,9 @@ PX.lectures['nu31'] = {
     { t:"Targeted therapy", ar:"\u0627\u0644\u0639\u0644\u0627\u062c \u0627\u0644\u0645\u0648\u062c\u0647", en:"Attaching a therapeutic emitter to a molecule that binds the target tissue." }],
   eqs:[{ f:"e+ + e- \u2192 2\u03b3 of 511 keV", note:{ ar:"\u0625\u0641\u0646\u0627\u0621 \u0627\u0644\u0628\u0648\u0632\u064a\u062a\u0631\u0648\u0646 \u064a\u0646\u062a\u062c \u0641\u0648\u062a\u0648\u0646\u064a\u0646 \u0628\u0637\u0627\u0642\u0629 \u0665\u0661\u0661 \u0643\u064a\u0644\u0648 \u0625\u0644\u0643\u062a\u0631\u0648\u0646 \u0641\u0648\u0644\u062a." } },
     { f:"A = A\u2080 (1/2)^(t/T) with T = 6 h for Tc-99m", note:{ ar:"\u0646\u0634\u0627\u0637 \u0627\u0644\u062a\u0643\u0646\u064a\u0634\u064a\u0648\u0645-99m \u0628\u064a\u0642\u0644 \u0644\u0644\u0646\u0635 \u0643\u0644 \u0666 \u0633\u0627\u0639\u0627\u062a." } }],
-  pr:[{ q:"Technetium-99m is useful mainly because it:", o:["has a short half-life and a clean gamma ray", "is cheap", "emits alpha particles", "is stable"], a:0, x:"Good imaging properties and manageable dose." },
-    { q:"PET detects:", o:["coincident 511 keV annihilation photons", "alpha particles", "sound waves", "magnetic resonance"], a:0, x:"Positron annihilation gives two photons." },
-    { q:"A therapeutic isotope should emit radiation that:", o:["deposits energy densely in a small volume", "escapes the body easily", "has a very long range", "is not ionising"], a:0, x:"Local dose is the aim." }]
+  pr:[{ q:"Technetium-99m is useful mainly because it:", o:["is cheap", "has a short half-life and a clean gamma ray", "emits alpha particles", "is stable"], a: 1, x:"Good imaging properties and manageable dose." },
+    { q:"PET detects:", o:["alpha particles", "sound waves", "coincident 511 keV annihilation photons", "magnetic resonance"], a: 2, x:"Positron annihilation gives two photons." },
+    { q:"A therapeutic isotope should emit radiation that:", o:["escapes the body easily", "has a very long range", "is not ionising", "deposits energy densely in a small volume"], a: 3, x:"Local dose is the aim." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -210,8 +210,8 @@ PX.lectures['nu32'] = {
   eqs:[{ f:"H = w_R D", note:{ ar:"\u0627\u0644\u062c\u0631\u0639\u0629 \u0627\u0644\u0645\u0643\u0627\u0641\u0626\u0629 \u062a\u0639\u062a\u0645\u062f \u0639\u0644\u0649 \u0646\u0648\u0639 \u0627\u0644\u0625\u0634\u0639\u0627\u0639." } },
     { f:"survival curve has a shoulder at low dose", note:{ ar:"\u0645\u0646\u062d\u0646\u0649 \u0627\u0644\u0628\u0642\u0627\u0621 \u0641\u064a\u0647 \u0643\u062a\u0641 \u0639\u0646\u062f \u0627\u0644\u062c\u0631\u0639\u0627\u062a \u0627\u0644\u0635\u063a\u064a\u0631\u0629." } }],
   pr:[{ q:"Most radiation damage in a cell is done:", o:["indirectly by radicals from water", "directly to proteins only", "by heat", "by sound"], a:0, x:"Water radiolysis dominates." },
-    { q:"Dividing cells are more radiosensitive, which is why radiotherapy is:", o:["fractionated", "given in one dose", "avoided", "used only on skin"], a:0, x:"Fractionation lets healthy tissue recover." },
-    { q:"A deterministic effect:", o:["has a threshold and rises in severity with dose", "has no threshold", "never happens", "is always fatal"], a:0, x:"Severity depends on dose." }]
+    { q:"Dividing cells are more radiosensitive, which is why radiotherapy is:", o:["given in one dose", "fractionated", "avoided", "used only on skin"], a: 1, x:"Fractionation lets healthy tissue recover." },
+    { q:"A deterministic effect:", o:["has no threshold", "never happens", "has a threshold and rises in severity with dose", "is always fatal"], a: 2, x:"Severity depends on dose." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -233,9 +233,9 @@ PX.lectures['nu33'] = {
     { t:"Life Span Study", ar:"\u062f\u0631\u0627\u0633\u0629 \u0645\u062f\u0649 \u0627\u0644\u062d\u064a\u0627\u0629", en:"The long-term study of atomic bomb survivors, the main source of risk estimates." }],
   eqs:[{ f:"risk \u2248 dose \u00d7 risk coefficient", note:{ ar:"\u0627\u0644\u062e\u0637\u0631 \u2248 \u0627\u0644\u062c\u0631\u0639\u0629 \u00d7 \u0645\u0639\u0627\u0645\u0644 \u0627\u0644\u062e\u0637\u0631." } },
     { f:"LNT: risk proportional to dose, no threshold", note:{ ar:"\u0627\u0644\u062e\u0637 \u0627\u0644\u0645\u0633\u062a\u0642\u064a\u0645 \u0628\u0644\u0627 \u0639\u062a\u0628\u0629: \u0627\u0644\u062e\u0637\u0631 \u0645\u062a\u0646\u0627\u0633\u0628 \u0645\u0639 \u0627\u0644\u062c\u0631\u0639\u0629." } }],
-  pr:[{ q:"Cancer from radiation is an effect whose:", o:["probability rises with dose", "severity rises with dose", "threshold is zero and certain", "cause is unknown"], a:0, x:"Stochastic effect." },
+  pr:[{ q:"Cancer from radiation is an effect whose:", o:["severity rises with dose", "threshold is zero and certain", "cause is unknown", "probability rises with dose"], a: 3, x:"Stochastic effect." },
     { q:"The main source of risk estimates is:", o:["the atomic bomb survivor study", "animal tests only", "theory alone", "worker surveys alone"], a:0, x:"High doses made the effect measurable." },
-    { q:"The LNT model is best described as:", o:["a conservative policy assumption", "a measured law at all doses", "an experimental result below 1 mSv", "a rejected idea"], a:0, x:"It is protective policy." }]
+    { q:"The LNT model is best described as:", o:["a measured law at all doses", "a conservative policy assumption", "an experimental result below 1 mSv", "a rejected idea"], a: 1, x:"It is protective policy." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -257,8 +257,8 @@ PX.lectures['nu34'] = {
     { t:"Linear no-threshold", ar:"\u0627\u0644\u062e\u0637 \u0627\u0644\u0645\u0633\u062a\u0642\u064a\u0645 \u0628\u0644\u0627 \u0639\u062a\u0628\u0629", en:"The protective assumption that risk is proportional to dose at all levels." }],
   eqs:[{ f:"LNT: risk \u221d dose, no threshold", note:{ ar:"\u0627\u0644\u062e\u0637 \u0627\u0644\u0645\u0633\u062a\u0642\u064a\u0645 \u0628\u0644\u0627 \u0639\u062a\u0628\u0629: \u0627\u0644\u062e\u0637\u0631 \u0645\u062a\u0646\u0627\u0633\u0628 \u0645\u0639 \u0627\u0644\u062c\u0631\u0639\u0629 \u0628\u062f\u0648\u0646 \u062d\u062f \u0623\u062f\u0646\u0649." } },
     { f:"hormesis would require a U-shaped dose-response", note:{ ar:"\u0627\u0644\u0647\u0631\u0645\u0648\u0646\u064a\u0629 \u062a\u062a\u0637\u0644\u0628 \u0645\u0646\u062d\u0646\u0649 \u0627\u0633\u062a\u062c\u0627\u0628\u0629 \u0639\u0644\u0649 \u0634\u0643\u0644 \u062d\u0631\u0641 U." } }],
-  pr:[{ q:"Hormesis claims that:", o:["very low doses may be beneficial", "all radiation is harmless", "high doses are safe", "dose has no effect"], a:0, x:"It is a low-dose hypothesis." },
-    { q:"Human evidence for hormesis is weak mainly because:", o:["the effect is smaller than natural variation and confounding", "no studies exist", "dose cannot be measured", "cancer has no causes"], a:0, x:"Confounders dominate at low dose." },
+  pr:[{ q:"Hormesis claims that:", o:["all radiation is harmless", "high doses are safe", "very low doses may be beneficial", "dose has no effect"], a: 2, x:"It is a low-dose hypothesis." },
+    { q:"Human evidence for hormesis is weak mainly because:", o:["no studies exist", "dose cannot be measured", "cancer has no causes", "the effect is smaller than natural variation and confounding"], a: 3, x:"Confounders dominate at low dose." },
     { q:"Radiation protection uses the LNT model because it is:", o:["conservative and protective", "proven at all doses", "cheaper", "required by physics"], a:0, x:"It protects the most sensitive person." }]
 };
 
@@ -281,9 +281,9 @@ PX.lectures['nu35'] = {
     { t:"Induced radioactivity", ar:"\u0627\u0644\u0646\u0634\u0627\u0637 \u0627\u0644\u0645\u0633\u062a\u062d\u062b", en:"Radioactivity created in a material by irradiation; not produced at food doses." }],
   eqs:[{ f:"dose in kGy = energy absorbed per unit mass", note:{ ar:"\u0627\u0644\u062c\u0631\u0639\u0629 \u0628\u0627\u0644\u0643\u064a\u0644\u0648\u062c\u0631\u0627\u064a = \u0627\u0644\u0637\u0627\u0642\u0629 \u0627\u0644\u0645\u0645\u062a\u0635\u0629 \u0644\u0643\u0644 \u0648\u062d\u062f\u0629 \u0643\u062a\u0644\u0629." } },
     { f:"low < 1 kGy, medium 1\u201310 kGy, high > 10 kGy", note:{ ar:"\u0645\u0646\u062e\u0641\u0636 \u0623\u0642\u0644 \u0645\u0646 \u0661\u060c \u0645\u062a\u0648\u0633\u0637 \u0661\u2013\u0661\u0660\u060c \u0639\u0627\u0644\u064a \u0623\u0643\u0628\u0631 \u0645\u0646 \u0661\u0660 \u0643\u064a\u0644\u0648\u062c\u0631\u0627\u064a." } }],
-  pr:[{ q:"Irradiated food:", o:["does not become radioactive", "becomes radioactive", "glows in the dark", "changes element"], a:0, x:"Photon energies are far below induction thresholds." },
-    { q:"A dose below 1 kGy is typically used to:", o:["inhibit sprouting and kill insects", "sterilise spices", "cook the food", "increase vitamin content"], a:0, x:"Low doses handle sprouting and insects." },
-    { q:"Irradiation cannot:", o:["make spoiled food fresh again", "reduce pathogens", "extend shelf life", "kill insects"], a:0, x:"It is not a repair process." }]
+  pr:[{ q:"Irradiated food:", o:["becomes radioactive", "does not become radioactive", "glows in the dark", "changes element"], a: 1, x:"Photon energies are far below induction thresholds." },
+    { q:"A dose below 1 kGy is typically used to:", o:["sterilise spices", "cook the food", "inhibit sprouting and kill insects", "increase vitamin content"], a: 2, x:"Low doses handle sprouting and insects." },
+    { q:"Irradiation cannot:", o:["reduce pathogens", "extend shelf life", "kill insects", "make spoiled food fresh again"], a: 3, x:"It is not a repair process." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -306,8 +306,8 @@ PX.lectures['o01'] = {
   eqs:[{ f:"proof = checkable chain from axioms to claim", note:{ ar:"\u0627\u0644\u0628\u0631\u0647\u0627\u0646 = \u0633\u0644\u0633\u0644\u0629 \u0642\u0627\u0628\u0644\u0629 \u0644\u0644\u0641\u062d\u0635 \u0645\u0646 \u0627\u0644\u0628\u062f\u064a\u0647\u064a\u0627\u062a \u0644\u0644\u0627\u062f\u0639\u0627\u0621." } },
     { f:"four colour theorem: every planar map needs \u2264 4 colours", note:{ ar:"\u0645\u0628\u0631\u0647\u0646\u0629 \u0627\u0644\u0623\u0644\u0648\u0627\u0646 \u0627\u0644\u0623\u0631\u0628\u0639\u0629: \u0623\u064a \u062e\u0631\u064a\u0637\u0629 \u0645\u0633\u062a\u0648\u064a\u0629 \u062a\u062d\u062a\u0627\u062c \u0664 \u0623\u0644\u0648\u0627\u0646 \u0639\u0644\u0649 \u0627\u0644\u0623\u0643\u062b\u0631." } }],
   pr:[{ q:"The four colour theorem was settled in 1976 by:", o:["a computer check of a large finite set of cases", "a single page argument", "an experiment", "a counterexample"], a:0, x:"Case analysis by program." },
-    { q:"A formal verification system checks a proof against:", o:["the axioms, step by step", "the author\u2019s reputation", "a referee\u2019s memory", "the length of the paper"], a:0, x:"The kernel checks each step." },
-    { q:"The debate about machines in mathematics is mainly about:", o:["what counts as a proof", "whether numbers exist", "who gets credit", "the speed of computers"], a:0, x:"The nature of proof." }]
+    { q:"A formal verification system checks a proof against:", o:["the author\u2019s reputation", "the axioms, step by step", "a referee\u2019s memory", "the length of the paper"], a: 1, x:"The kernel checks each step." },
+    { q:"The debate about machines in mathematics is mainly about:", o:["whether numbers exist", "who gets credit", "what counts as a proof", "the speed of computers"], a: 2, x:"The nature of proof." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -329,7 +329,7 @@ PX.lectures['o02'] = {
     { t:"Reaction-diffusion", ar:"\u0627\u0644\u062a\u0641\u0627\u0639\u0644 \u0648\u0627\u0644\u0627\u0646\u062a\u0634\u0627\u0631", en:"A model where reacting chemicals spread at different rates, producing patterns." }],
   eqs:[{ f:"dN/dt = rN(1 \u2212 N/K)", note:{ ar:"\u0627\u0644\u0645\u0639\u0627\u062f\u0644\u0629 \u0627\u0644\u0644\u0648\u062c\u0633\u062a\u064a\u0629: \u0627\u0644\u0646\u0645\u0648 \u0628\u064a\u0642\u0644 \u0645\u0639 \u0627\u0642\u062a\u0631\u0627\u0628 \u0627\u0644\u062c\u0645\u0627\u0639\u0629 \u0645\u0646 \u0633\u0639\u062a\u0647\u0627." } },
     { f:"predator-prey oscillations", note:{ ar:"\u0623\u0646\u0638\u0645\u0629 \u0627\u0644\u0645\u0641\u062a\u0631\u0633 \u0648\u0627\u0644\u0641\u0631\u064a\u0633\u0629 \u0628\u062a\u062a\u0630\u0628\u0630\u0628." } }],
-  pr:[{ q:"The logistic equation describes:", o:["growth that levels off at a carrying capacity", "unlimited exponential growth", "random walk", "a straight line"], a:0, x:"Limited resources set a ceiling." },
+  pr:[{ q:"The logistic equation describes:", o:["unlimited exponential growth", "random walk", "a straight line", "growth that levels off at a carrying capacity"], a: 3, x:"Limited resources set a ceiling." },
     { q:"Turing patterns arise from:", o:["reaction and diffusion at different rates", "random noise alone", "gravity", "natural selection directly"], a:0, x:"Two chemicals, two diffusion rates." },
-    { q:"A model that fits a population curve:", o:["still leaves out individuals and randomness", "explains every individual", "proves causation", "cannot be wrong"], a:0, x:"Models simplify." }]
+    { q:"A model that fits a population curve:", o:["explains every individual", "still leaves out individuals and randomness", "proves causation", "cannot be wrong"], a: 1, x:"Models simplify." }]
 };

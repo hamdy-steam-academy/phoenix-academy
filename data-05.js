@@ -17,9 +17,9 @@ PX.lectures['ch12'] = {
     { t:"Partial pressure", ar:"\u0627\u0644\u0636\u063a\u0637 \u0627\u0644\u062c\u0632\u0626\u064a", en:"The pressure a single gas would exert in a mixture." }],
   eqs:[{ f:"P V = n R T", note:{ ar:"\u0642\u0627\u0646\u0648\u0646 \u0627\u0644\u063a\u0627\u0632 \u0627\u0644\u0645\u062b\u0627\u0644\u064a \u0645\u0639 R = 8.314." } },
     { f:"P1 V1 / T1 = P2 V2 / T2", note:{ ar:"\u0627\u0644\u0635\u064a\u063a\u0629 \u0627\u0644\u0645\u0641\u064a\u062f\u0629 \u0644\u0644\u0645\u0642\u0627\u0631\u0646\u0629 \u0628\u064a\u0646 \u062d\u0627\u0644\u062a\u064a\u0646." } }],
-  pr:[{ q:"Which temperature must be used in the gas law?", o:["any scale", "fahrenheit", "kelvin", "celsius"], a:2, x:"The law needs an absolute scale, so kelvin." },
-    { q:"At constant temperature, doubling the pressure will:", o:["halve the volume", "leave the volume unchanged", "double the volume", "quadruple the volume"], a:0, x:"Boyle law: pressure and volume are inversely proportional." },
-    { q:"One mole of gas at room conditions occupies about:", o:["24 dm3", "1 dm3", "240 dm3", "2.4 dm3"], a:0, x:"Molar volume at room conditions is about 24 dm3." }]
+  pr:[{ q:"Which temperature must be used in the gas law?", o:["kelvin", "any scale", "fahrenheit", "celsius"], a: 0, x:"The law needs an absolute scale, so kelvin." },
+    { q:"At constant temperature, doubling the pressure will:", o:["leave the volume unchanged", "halve the volume", "double the volume", "quadruple the volume"], a: 1, x:"Boyle law: pressure and volume are inversely proportional." },
+    { q:"One mole of gas at room conditions occupies about:", o:["1 dm3", "240 dm3", "24 dm3", "2.4 dm3"], a: 2, x:"Molar volume at room conditions is about 24 dm3." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -41,9 +41,9 @@ PX.lectures['ch13'] = {
     { t:"Proportionality", ar:"\u0627\u0644\u062a\u0646\u0627\u0633\u0628", en:"How one quantity changes when another changes at fixed conditions." }],
   eqs:[{ f:"P1 V1 / T1 = P2 V2 / T2", note:{ ar:"\u0644\u0644\u0645\u0642\u0627\u0631\u0646\u0629 \u0628\u064a\u0646 \u062d\u0627\u0644\u062a\u064a\u0646 \u0644\u0643\u0645\u064a\u0629 \u062b\u0627\u0628\u062a\u0629." } },
     { f:"n = m / M then PV = nRT", note:{ ar:"\u062d\u0648\u0651\u0644 \u0627\u0644\u0643\u062a\u0644\u0629 \u0644\u0645\u0648\u0644\u0627\u062a \u062b\u0645 \u0627\u0633\u062a\u062e\u062f\u0645 \u0627\u0644\u0642\u0627\u0646\u0648\u0646." } }],
-  pr:[{ q:"A gas at 300 K is heated to 600 K at constant pressure. Its volume:", o:["quadruples", "halves", "doubles", "stays the same"], a:2, x:"Volume is proportional to temperature in kelvin, so it doubles." },
-    { q:"Which temperature is needed for 27 C in a gas calculation?", o:["27 K", "300 K", "246 K", "273 K"], a:1, x:"K = C + 273, so 27 + 273 = 300 K." },
-    { q:"Compressing a gas at constant temperature will:", o:["lower the pressure", "change the amount of gas", "raise the pressure", "leave the pressure unchanged"], a:2, x:"Boyle law: smaller volume means higher pressure." }]
+  pr:[{ q:"A gas at 300 K is heated to 600 K at constant pressure. Its volume:", o:["quadruples", "halves", "stays the same", "doubles"], a: 3, x:"Volume is proportional to temperature in kelvin, so it doubles." },
+    { q:"Which temperature is needed for 27 C in a gas calculation?", o:["300 K", "27 K", "246 K", "273 K"], a: 0, x:"K = C + 273, so 27 + 273 = 300 K." },
+    { q:"Compressing a gas at constant temperature will:", o:["lower the pressure", "raise the pressure", "change the amount of gas", "leave the pressure unchanged"], a: 1, x:"Boyle law: smaller volume means higher pressure." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -65,9 +65,9 @@ PX.lectures['ch14'] = {
     { t:"Intermolecular force", ar:"\u0642\u0648\u0629 \u0628\u064a\u0646 \u062c\u0632\u064a\u0626\u064a\u0629", en:"An attraction between molecules, weak compared with a chemical bond." }],
   eqs:[{ f:"Z = P V / (n R T)", note:{ ar:"Z = 1 \u0644\u0644\u063a\u0627\u0632 \u0627\u0644\u0645\u062b\u0627\u0644\u064a\u060c \u0648\u0628\u064a\u062e\u062a\u0644\u0641 \u0644\u0644\u063a\u0627\u0632 \u0627\u0644\u062d\u0642\u064a\u0642\u064a." } },
     { f:"van der Waals: (P + a n2/V2)(V - n b) = n R T", note:{ ar:"\u062a\u0635\u062d\u064a\u062d \u0644\u062d\u062c\u0645 \u0627\u0644\u062c\u0632\u064a\u0626\u0627\u062a \u0648\u062a\u062c\u0627\u0630\u0628\u0647\u0627." } }],
-  pr:[{ q:"Real gases deviate most from ideal behaviour at:", o:["high pressure and low temperature", "any conditions", "low pressure and high temperature", "standard conditions"], a:0, x:"Crowded particles and slow motion make both corrections matter." },
-    { q:"The ideal gas law assumes particles:", o:["are liquid", "have large volume", "have no volume and no attractions", "attract strongly"], a:2, x:"The model ignores particle volume and intermolecular forces." },
-    { q:"A gas closest to ideal behaviour is one at:", o:["high pressure and low temperature", "low pressure and high temperature", "low temperature only", "high pressure only"], a:1, x:"Particles are far apart and fast, so the assumptions hold best." }]
+  pr:[{ q:"Real gases deviate most from ideal behaviour at:", o:["any conditions", "low pressure and high temperature", "high pressure and low temperature", "standard conditions"], a: 2, x:"Crowded particles and slow motion make both corrections matter." },
+    { q:"The ideal gas law assumes particles:", o:["are liquid", "have large volume", "attract strongly", "have no volume and no attractions"], a: 3, x:"The model ignores particle volume and intermolecular forces." },
+    { q:"A gas closest to ideal behaviour is one at:", o:["low pressure and high temperature", "high pressure and low temperature", "low temperature only", "high pressure only"], a: 0, x:"Particles are far apart and fast, so the assumptions hold best." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -89,9 +89,9 @@ PX.lectures['ch15'] = {
     { t:"Boiling point", ar:"\u0646\u0642\u0637\u0629 \u0627\u0644\u063a\u0644\u064a\u0627\u0646", en:"The temperature at which vapour pressure equals external pressure." }],
   eqs:[{ f:"P(total) = P1 + P2 + P3", note:{ ar:"\u0642\u0627\u0646\u0648\u0646 \u062f\u0627\u0644\u062a\u0648\u0646 \u0644\u0644\u0636\u063a\u0648\u0637 \u0627\u0644\u062c\u0632\u0626\u064a\u0629." } },
     { f:"P1 = x1 x P(total)", note:{ ar:"\u0627\u0644\u0636\u063a\u0637 \u0627\u0644\u062c\u0632\u0626\u064a = \u0627\u0644\u0643\u0633\u0631 \u0627\u0644\u0645\u0648\u0644\u064a \u00d7 \u0627\u0644\u0636\u063a\u0637 \u0627\u0644\u0643\u0644\u064a." } }],
-  pr:[{ q:"A mixture has 0.2 mol of A and 0.8 mol of B at 1.0 atm. The partial pressure of A is:", o:["0.8 atm", "0.5 atm", "1.0 atm", "0.2 atm"], a:3, x:"Mole fraction of A is 0.2, so its partial pressure is 0.2 atm." },
-    { q:"Vapour pressure of a liquid rises when:", o:["the liquid is stirred faster", "the container is opened", "the volume doubles", "temperature rises"], a:3, x:"Higher temperature gives more molecules enough energy to escape." },
-    { q:"A liquid boils when its vapour pressure:", o:["equals the external pressure", "is double the external pressure", "is half the external pressure", "is zero"], a:0, x:"Boiling happens when vapour pressure matches the pressure above the liquid." }]
+  pr:[{ q:"A mixture has 0.2 mol of A and 0.8 mol of B at 1.0 atm. The partial pressure of A is:", o:["0.8 atm", "0.2 atm", "0.5 atm", "1.0 atm"], a: 1, x:"Mole fraction of A is 0.2, so its partial pressure is 0.2 atm." },
+    { q:"Vapour pressure of a liquid rises when:", o:["the liquid is stirred faster", "the container is opened", "temperature rises", "the volume doubles"], a: 2, x:"Higher temperature gives more molecules enough energy to escape." },
+    { q:"A liquid boils when its vapour pressure:", o:["is double the external pressure", "is half the external pressure", "is zero", "equals the external pressure"], a: 3, x:"Boiling happens when vapour pressure matches the pressure above the liquid." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -113,9 +113,9 @@ PX.lectures['ch16'] = {
     { t:"Graham law", ar:"\u0642\u0627\u0646\u0648\u0646 \u062c\u0631\u0627\u0647\u0627\u0645", en:"Effusion rate is inversely proportional to the square root of molar mass." }],
   eqs:[{ f:"rate1 / rate2 = sqrt(M2 / M1)", note:{ ar:"\u0642\u0627\u0646\u0648\u0646 \u062c\u0631\u0627\u0647\u0627\u0645 \u0644\u0644\u0627\u0646\u0628\u062b\u0627\u0642." } },
     { f:"KE(avg) = 3/2 k T", note:{ ar:"\u0646\u0641\u0633 \u0645\u062a\u0648\u0633\u0637 \u0627\u0644\u0637\u0627\u0642\u0629 \u0627\u0644\u062d\u0631\u0643\u064a\u0629 \u0639\u0646\u062f \u0646\u0641\u0633 \u0627\u0644\u062d\u0631\u0627\u0631\u0629." } }],
-  pr:[{ q:"Which gas effuses fastest at the same temperature?", o:["N2", "H2", "CO2", "O2"], a:1, x:"The lightest gas moves fastest, and H2 has the smallest molar mass." },
-    { q:"If the molar mass is quadrupled, the effusion rate becomes:", o:["unchanged", "one quarter", "half", "double"], a:2, x:"Rate goes as 1/sqrt(M), and sqrt(4) = 2, so the rate halves." },
-    { q:"At the same temperature, lighter molecules have:", o:["no motion", "higher average speed", "lower average speed", "the same speed"], a:1, x:"Equal kinetic energy with smaller mass means greater speed." }]
+  pr:[{ q:"Which gas effuses fastest at the same temperature?", o:["H2", "N2", "CO2", "O2"], a: 0, x:"The lightest gas moves fastest, and H2 has the smallest molar mass." },
+    { q:"If the molar mass is quadrupled, the effusion rate becomes:", o:["unchanged", "half", "one quarter", "double"], a: 1, x:"Rate goes as 1/sqrt(M), and sqrt(4) = 2, so the rate halves." },
+    { q:"At the same temperature, lighter molecules have:", o:["no motion", "lower average speed", "higher average speed", "the same speed"], a: 2, x:"Equal kinetic energy with smaller mass means greater speed." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -139,7 +139,7 @@ PX.lectures['ch17'] = {
     { f:"dH = energy to break bonds - energy released forming bonds", note:{ ar:"\u0635\u0627\u0641\u064a \u0627\u0644\u062a\u063a\u064a\u0651\u0631 \u0641\u064a \u0627\u0644\u0625\u0646\u062b\u0627\u0644\u0628\u064a\u0629." } }],
   pr:[{ q:"A reaction that feels cold to the touch is:", o:["neutral", "catalytic", "endothermic", "exothermic"], a:2, x:"It takes energy from the surroundings, so it is endothermic." },
     { q:"Breaking bonds:", o:["releases heat only", "does nothing", "releases energy", "requires energy"], a:3, x:"Energy must be supplied to break a bond." },
-    { q:"Water of mass 100 g rises by 5 C. Using c = 4.18, q is about:", o:["418 J", "20,900 J", "2,090 J", "209 J"], a:2, x:"q = 100 x 4.18 x 5 = 2,090 J." }]
+    { q:"Water of mass 100 g rises by 5 C. Using c = 4.18, q is about:", o:["418 J", "20,900 J", "209 J", "2,090 J"], a: 3, x:"q = 100 x 4.18 x 5 = 2,090 J." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -162,7 +162,7 @@ PX.lectures['ch18'] = {
   eqs:[{ f:"dH(reaction) = sum dHf(products) - sum dHf(reactants)", note:{ ar:"\u062d\u0633\u0627\u0628 dH \u0645\u0646 \u0625\u0646\u062b\u0627\u0644\u0628\u064a\u0629 \u0627\u0644\u062a\u0643\u0648\u064a\u0646." } },
     { f:"dH < 0 exothermic; dH > 0 endothermic", note:{ ar:"\u0625\u0634\u0627\u0631\u0629 dH \u0628\u062a\u062d\u062f\u062f \u0646\u0648\u0639 \u0627\u0644\u062a\u0641\u0627\u0639\u0644." } }],
   pr:[{ q:"A reaction with dH = -450 kJ/mol is:", o:["exothermic", "at equilibrium", "endothermic", "not a reaction"], a:0, x:"A negative enthalpy change means heat is released." },
-    { q:"Hess law works because enthalpy is:", o:["a state function", "a rate", "a catalyst", "an equilibrium constant"], a:0, x:"State functions depend only on the start and end states." },
+    { q:"Hess law works because enthalpy is:", o:["a rate", "a state function", "a catalyst", "an equilibrium constant"], a: 1, x:"State functions depend only on the start and end states." },
     { q:"For an exothermic reaction, the products have:", o:["no enthalpy", "the same enthalpy", "lower enthalpy than the reactants", "higher enthalpy"], a:2, x:"Energy is released, so the products sit lower in enthalpy." }]
 };
 
@@ -209,9 +209,9 @@ PX.lectures['ch20'] = {
     { t:"Gibbs free energy", ar:"\u0637\u0627\u0642\u0629 \u062c\u064a\u0628\u0633 \u0627\u0644\u062d\u0631\u0629", en:"A quantity combining enthalpy and entropy to decide if a change is spontaneous." }],
   eqs:[{ f:"dS(universe) = dS(system) + dS(surroundings) > 0", note:{ ar:"\u0634\u0631\u0637 \u0627\u0644\u062a\u0644\u0642\u0627\u0626\u064a\u0629 \u0641\u064a \u0627\u0644\u0642\u0627\u0646\u0648\u0646 \u0627\u0644\u062a\u0627\u0646\u064a." } },
     { f:"dG = dH - T dS", note:{ ar:"\u0627\u0644\u062a\u063a\u064a\u0651\u0631 \u0627\u0644\u062a\u0644\u0642\u0627\u0626\u064a \u0639\u0646\u062f dG \u0633\u0627\u0644\u0628\u0629." } }],
-  pr:[{ q:"Which change increases entropy?", o:["gas to solid", "gas to liquid", "solid to gas", "liquid to solid"], a:2, x:"Particles become far more spread out, so entropy rises." },
-    { q:"A spontaneous change always increases:", o:["the temperature", "the enthalpy", "the total entropy of the universe", "the mass"], a:2, x:"The second law concerns the entropy of the universe." },
-    { q:"Ice melting above 0 C happens although it is:", o:["reversible only below 0 C", "exothermic", "endothermic", "not a change"], a:2, x:"Melting absorbs heat but is driven by the entropy increase." }]
+  pr:[{ q:"Which change increases entropy?", o:["gas to solid", "gas to liquid", "liquid to solid", "solid to gas"], a: 3, x:"Particles become far more spread out, so entropy rises." },
+    { q:"A spontaneous change always increases:", o:["the total entropy of the universe", "the temperature", "the enthalpy", "the mass"], a: 0, x:"The second law concerns the entropy of the universe." },
+    { q:"Ice melting above 0 C happens although it is:", o:["reversible only below 0 C", "endothermic", "exothermic", "not a change"], a: 1, x:"Melting absorbs heat but is driven by the entropy increase." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -234,8 +234,8 @@ PX.lectures['ch21'] = {
   eqs:[{ f:"read the meniscus at eye level", note:{ ar:"\u0642\u0631\u0627\u0621\u0629 \u0627\u0644\u0633\u0637\u062d \u0627\u0644\u0645\u0646\u062d\u0646\u064a \u0645\u0646 \u0645\u0633\u062a\u0648\u0649 \u0627\u0644\u0639\u064a\u0646 \u062a\u062a\u062c\u0646\u0628 \u062e\u0637\u0623 \u0627\u0644\u062a\u0632\u064a\u064a\u0641." } },
     { f:"volume = final - initial reading", note:{ ar:"\u062d\u062c\u0645 \u0627\u0644\u0633\u062d\u0627\u062d\u0629 = \u0627\u0644\u0642\u0631\u0627\u0621\u0629 \u0627\u0644\u0646\u0647\u0627\u0626\u064a\u0629 \u0646\u0627\u0642\u0635 \u0627\u0644\u0627\u0628\u062a\u062f\u0627\u0626\u064a\u0629." } }],
   pr:[{ q:"Which instrument gives the most accurate volume?", o:["beaker", "test tube", "burette", "measuring cylinder"], a:2, x:"A burette is graduated finely and delivers accurate volumes." },
-    { q:"Reading a meniscus from above the line will give:", o:["the same reading", "no reading", "a volume that is too high", "a volume that is too low"], a:2, x:"Viewing from above gives a parallax error that makes the reading too high." },
-    { q:"Waste organic solvent should go:", o:["back into the bottle", "down the sink", "into the bin", "into a labelled waste container"], a:3, x:"Organic waste is collected separately for safe disposal." }]
+    { q:"Reading a meniscus from above the line will give:", o:["the same reading", "no reading", "a volume that is too low", "a volume that is too high"], a: 3, x:"Viewing from above gives a parallax error that makes the reading too high." },
+    { q:"Waste organic solvent should go:", o:["into a labelled waste container", "back into the bottle", "down the sink", "into the bin"], a: 0, x:"Organic waste is collected separately for safe disposal." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -257,9 +257,9 @@ PX.lectures['ch22'] = {
     { t:"Delocalised electron", ar:"\u0625\u0644\u0643\u062a\u0631\u0648\u0646 \u063a\u064a\u0631 \u0645\u062a\u0645\u0631\u0643\u0632", en:"An electron not tied to one atom, free to move through a lattice." }],
   eqs:[{ f:"Na -> Na+ + e-  and  Cl + e- -> Cl-", note:{ ar:"\u0646\u0642\u0644 \u0625\u0644\u0643\u062a\u0631\u0648\u0646 \u0641\u064a \u0627\u0644\u0631\u0627\u0628\u0637\u0629 \u0627\u0644\u0623\u064a\u0648\u0646\u064a\u0629." } },
     { f:"H + H -> H2 (shared pair)", note:{ ar:"\u0645\u0634\u0627\u0631\u0643\u0629 \u0632\u0648\u062c \u0625\u0644\u0643\u062a\u0631\u0648\u0646\u0627\u062a \u0641\u064a \u0627\u0644\u0631\u0627\u0628\u0637\u0629 \u0627\u0644\u062a\u0633\u0627\u0647\u0645\u064a\u0629." } }],
-  pr:[{ q:"A bond formed between a metal and a non-metal is usually:", o:["hydrogen", "covalent", "metallic", "ionic"], a:3, x:"Electrons are transferred, giving ions held by attraction." },
-    { q:"Metals conduct electricity because they have:", o:["free protons", "delocalised electrons", "ionic bonds", "shared pairs"], a:1, x:"The delocalised electrons can move through the lattice." },
-    { q:"Simple covalent substances usually have:", o:["ionic lattices", "free ions in solution", "low melting points", "high melting points"], a:2, x:"Weak forces between molecules mean low melting points." }]
+  pr:[{ q:"A bond formed between a metal and a non-metal is usually:", o:["hydrogen", "ionic", "covalent", "metallic"], a: 1, x:"Electrons are transferred, giving ions held by attraction." },
+    { q:"Metals conduct electricity because they have:", o:["free protons", "ionic bonds", "delocalised electrons", "shared pairs"], a: 2, x:"The delocalised electrons can move through the lattice." },
+    { q:"Simple covalent substances usually have:", o:["ionic lattices", "free ions in solution", "high melting points", "low melting points"], a: 3, x:"Weak forces between molecules mean low melting points." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -281,9 +281,9 @@ PX.lectures['ch23'] = {
     { t:"Like dissolves like", ar:"\u0627\u0644\u0645\u062a\u0634\u0627\u0628\u0647 \u064a\u0630\u064a\u0628 \u0627\u0644\u0645\u062a\u0634\u0627\u0628\u0647", en:"Polar solvents dissolve polar substances and non-polar dissolve non-polar." }],
   eqs:[{ f:"CO2: O=C=O (dipoles cancel)", note:{ ar:"\u062e\u0637\u064a \u0648\u0645\u062a\u0645\u0627\u062b\u0644 \u0641\u0627\u0644\u062c\u0632\u064a\u0621 \u063a\u064a\u0631 \u0642\u0637\u0628\u064a." } },
     { f:"H2O: bent, dipoles add", note:{ ar:"\u0645\u0646\u062d\u0646\u064a \u0641\u0627\u0644\u0639\u0632\u0648\u0645 \u0628\u062a\u062a\u062c\u0645\u0639 \u0648\u0627\u0644\u062c\u0632\u064a\u0621 \u0642\u0637\u0628\u064a." } }],
-  pr:[{ q:"Which molecule is polar?", o:["CCl4", "H2O", "CH4", "CO2"], a:1, x:"Water is bent so its bond dipoles do not cancel." },
-    { q:"CO2 is non-polar because:", o:["its bond dipoles cancel out", "its bonds are non-polar", "it has no electrons", "it is a gas"], a:0, x:"The molecule is linear and symmetrical, so the dipoles cancel." },
-    { q:"Salt dissolves in water but not in oil because:", o:["oil is colder", "water is polar and oil is not", "salt is an acid", "oil has no molecules"], a:1, x:"Polar solvents dissolve polar and ionic substances." }]
+  pr:[{ q:"Which molecule is polar?", o:["H2O", "CCl4", "CH4", "CO2"], a: 0, x:"Water is bent so its bond dipoles do not cancel." },
+    { q:"CO2 is non-polar because:", o:["its bonds are non-polar", "its bond dipoles cancel out", "it has no electrons", "it is a gas"], a: 1, x:"The molecule is linear and symmetrical, so the dipoles cancel." },
+    { q:"Salt dissolves in water but not in oil because:", o:["oil is colder", "salt is an acid", "water is polar and oil is not", "oil has no molecules"], a: 2, x:"Polar solvents dissolve polar and ionic substances." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -305,8 +305,8 @@ PX.lectures['ch24'] = {
     { t:"Resonance", ar:"\u0627\u0644\u0631\u0646\u064a\u0646", en:"Describing a molecule as several structures with the real one in between." }],
   eqs:[{ f:"total valence e- = sum of group numbers", note:{ ar:"\u0639\u062f\u0651 \u0625\u0644\u0643\u062a\u0631\u0648\u0646\u0627\u062a \u0627\u0644\u062a\u0643\u0627\u0641\u0624 \u0642\u0628\u0644 \u0627\u0644\u0631\u0633\u0645." } },
     { f:"formal charge = valence e- - (dots + bonds)", note:{ ar:"\u062d\u0633\u0627\u0628 \u0627\u0644\u0634\u062d\u0646\u0629 \u0627\u0644\u0634\u0643\u0644\u064a\u0629 \u0644\u0644\u062a\u062d\u0642\u0642 \u0645\u0646 \u0627\u0644\u0628\u0646\u064a\u0629." } }],
-  pr:[{ q:"How many valence electrons does a water molecule have?", o:["10", "6", "8", "4"], a:2, x:"Oxygen contributes 6 and each hydrogen 1, giving 8." },
-    { q:"A lone pair is:", o:["a single electron", "a proton pair", "a shared pair", "a pair of electrons not used in bonding"], a:3, x:"Lone pairs sit on one atom and are not shared." },
+  pr:[{ q:"How many valence electrons does a water molecule have?", o:["10", "6", "4", "8"], a: 3, x:"Oxygen contributes 6 and each hydrogen 1, giving 8." },
+    { q:"A lone pair is:", o:["a pair of electrons not used in bonding", "a single electron", "a proton pair", "a shared pair"], a: 0, x:"Lone pairs sit on one atom and are not shared." },
     { q:"Lewis structures cannot show:", o:["how many valence electrons exist", "the true three-dimensional shape", "which electrons are shared", "single bonds"], a:1, x:"Shape needs a model such as VSEPR; Lewis structures are flat." }]
 };
 
@@ -330,8 +330,8 @@ PX.lectures['ch25'] = {
   eqs:[{ f:"2n2 = maximum electrons in shell n", note:{ ar:"\u0623\u0642\u0635\u0649 \u0639\u062f\u062f \u0625\u0644\u0643\u062a\u0631\u0648\u0646\u0627\u062a \u0641\u064a \u0645\u0633\u062a\u0648\u0649 n." } },
     { f:"1s2 2s2 2p6 3s2 3p6 4s2 3d10", note:{ ar:"\u062a\u0631\u062a\u064a\u0628 \u0627\u0644\u0627\u0645\u062a\u0644\u0627\u0621 \u0628\u0627\u0644\u0637\u0627\u0642\u0629." } }],
   pr:[{ q:"How many electrons can a p subshell hold?", o:["10", "2", "6", "8"], a:2, x:"Three p orbitals, two electrons each, give six." },
-    { q:"The shape of an s orbital is:", o:["spherical", "a ring", "two lobes", "four lobes"], a:0, x:"s orbitals are spherical around the nucleus." },
-    { q:"Which fills first?", o:["3d", "4d", "4p", "4s"], a:3, x:"4s lies lower in energy than 3d, so it fills first." }]
+    { q:"The shape of an s orbital is:", o:["a ring", "two lobes", "four lobes", "spherical"], a: 3, x:"s orbitals are spherical around the nucleus." },
+    { q:"Which fills first?", o:["4s", "3d", "4d", "4p"], a: 0, x:"4s lies lower in energy than 3d, so it fills first." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -354,7 +354,7 @@ PX.lectures['ch26'] = {
   eqs:[{ f:"stronger forces -> higher boiling point", note:{ ar:"\u0627\u0644\u0642\u0648\u0649 \u0627\u0644\u0623\u0642\u0648\u0649 \u0628\u062a\u062d\u062a\u0627\u062c \u0637\u0627\u0642\u0629 \u0623\u0643\u062a\u0631 \u0644\u0644\u062a\u0628\u062e\u0631." } },
     { f:"vapour pressure = external pressure at boiling", note:{ ar:"\u0634\u0631\u0637 \u0627\u0644\u063a\u0644\u064a\u0627\u0646." } }],
   pr:[{ q:"Which liquid has the highest boiling point?", o:["the lightest one", "the one with the strongest intermolecular forces", "the one with the lowest surface tension", "the least viscous one"], a:1, x:"Stronger attractions need more energy to overcome." },
-    { q:"Surface tension exists because surface molecules:", o:["are pulled inwards", "move faster", "have no forces", "are heavier"], a:0, x:"The unbalanced inward pull creates tension." },
+    { q:"Surface tension exists because surface molecules:", o:["move faster", "have no forces", "are pulled inwards", "are heavier"], a: 2, x:"The unbalanced inward pull creates tension." },
     { q:"Boiling point on a mountain is lower because:", o:["water is colder", "the liquid is different", "gravity is weaker", "external pressure is lower"], a:3, x:"Lower external pressure means vapour pressure is reached at a lower temperature." }]
 };
 
@@ -379,7 +379,7 @@ PX.lectures['ch27'] = {
     { f:"molality = mol solute / kg solvent", note:{ ar:"\u0645\u0642\u064a\u0627\u0633 \u062a\u0631\u0643\u064a\u0632 \u0644\u0627 \u064a\u0639\u062a\u0645\u062f \u0639\u0644\u0649 \u0627\u0644\u062d\u062c\u0645." } }],
   pr:[{ q:"Diluting a solution with water keeps which quantity constant?", o:["moles of solute", "concentration", "volume", "molarity"], a:0, x:"The amount of solute does not change, only the volume." },
     { q:"Solubility of most solids in water:", o:["becomes zero when heated", "rises with temperature", "falls with temperature", "does not change"], a:1, x:"Higher temperature usually allows more solid to dissolve." },
-    { q:"0.25 mol in 500 cm3 gives a molarity of:", o:["0.25 mol/dm3", "0.50 mol/dm3", "1.0 mol/dm3", "0.125 mol/dm3"], a:1, x:"500 cm3 = 0.5 dm3, so 0.25/0.5 = 0.50 mol/dm3." }]
+    { q:"0.25 mol in 500 cm3 gives a molarity of:", o:["0.25 mol/dm3", "1.0 mol/dm3", "0.50 mol/dm3", "0.125 mol/dm3"], a: 2, x:"500 cm3 = 0.5 dm3, so 0.25/0.5 = 0.50 mol/dm3." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -401,9 +401,9 @@ PX.lectures['ch28'] = {
     { t:"Position of equilibrium", ar:"\u0645\u0648\u0636\u0639 \u0627\u0644\u0627\u062a\u0632\u0627\u0646", en:"Whether products or reactants dominate at equilibrium." }],
   eqs:[{ f:"N2 + 3 H2 <=> 2 NH3", note:{ ar:"\u062a\u0641\u0627\u0639\u0644 \u0627\u0646\u0639\u0643\u0627\u0633\u064a \u0646\u0645\u0648\u0630\u062c\u064a." } },
     { f:"rate(forward) = rate(reverse) at equilibrium", note:{ ar:"\u062a\u0639\u0631\u064a\u0641 \u0627\u0644\u0627\u062a\u0632\u0627\u0646 \u0627\u0644\u062f\u064a\u0646\u0627\u0645\u064a\u0643\u064a." } }],
-  pr:[{ q:"At equilibrium:", o:["only products exist", "forward and reverse rates are equal", "no reaction occurs", "reaction has stopped"], a:1, x:"Both reactions continue at equal rates." },
+  pr:[{ q:"At equilibrium:", o:["only products exist", "no reaction occurs", "reaction has stopped", "forward and reverse rates are equal"], a: 3, x:"Both reactions continue at equal rates." },
     { q:"Adding more reactant to a system at equilibrium will:", o:["shift the equilibrium forward", "stop the reaction", "change nothing", "shift it backward"], a:0, x:"The system opposes the change by using up the added reactant." },
-    { q:"Raising the pressure shifts an equilibrium towards:", o:["no change ever", "the solid side", "more gas molecules", "fewer gas molecules"], a:3, x:"Higher pressure favours the side with fewer gas molecules." }]
+    { q:"Raising the pressure shifts an equilibrium towards:", o:["no change ever", "fewer gas molecules", "the solid side", "more gas molecules"], a: 1, x:"Higher pressure favours the side with fewer gas molecules." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -425,9 +425,9 @@ PX.lectures['ch29'] = {
     { t:"Kc and Kp", ar:"\u062b\u0627\u0628\u062a\u0627 \u0627\u0644\u062a\u0631\u0643\u064a\u0632 \u0648\u0627\u0644\u0636\u063a\u0637", en:"Equilibrium constants written with concentrations or with partial pressures." }],
   eqs:[{ f:"Kc = [C]c [D]d / [A]a [B]b", note:{ ar:"\u062b\u0627\u0628\u062a \u0627\u0644\u0627\u062a\u0632\u0627\u0646 \u0644\u062a\u0641\u0627\u0639\u0644 aA + bB <=> cC + dD." } },
     { f:"Q < K forward, Q > K reverse", note:{ ar:"\u0645\u0642\u0627\u0631\u0646\u0629 Q \u0628\u0627\u0644\u062b\u0627\u0628\u062a \u062a\u062d\u062f\u062f \u0627\u0644\u0627\u062a\u062c\u0627\u0647." } }],
-  pr:[{ q:"A very large K means:", o:["no reaction occurs", "the reaction is slow", "reactants dominate", "products dominate at equilibrium"], a:3, x:"Large K means the product side is favoured." },
-    { q:"K changes when you change:", o:["temperature", "pressure", "concentration", "volume"], a:0, x:"Only temperature changes the value of K." },
-    { q:"If Q is greater than K, the reaction:", o:["is at equilibrium", "stops", "runs forward", "runs in reverse"], a:3, x:"Too much product means the reverse reaction dominates." }]
+  pr:[{ q:"A very large K means:", o:["no reaction occurs", "the reaction is slow", "products dominate at equilibrium", "reactants dominate"], a: 2, x:"Large K means the product side is favoured." },
+    { q:"K changes when you change:", o:["pressure", "concentration", "volume", "temperature"], a: 3, x:"Only temperature changes the value of K." },
+    { q:"If Q is greater than K, the reaction:", o:["runs in reverse", "is at equilibrium", "stops", "runs forward"], a: 0, x:"Too much product means the reverse reaction dominates." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -451,7 +451,7 @@ PX.lectures['ch30'] = {
     { f:"[H+] = 10^-pH", note:{ ar:"\u0627\u0644\u062a\u062d\u0648\u064a\u0644 \u0627\u0644\u0639\u0643\u0633\u064a \u0645\u0646 pH \u0625\u0644\u0649 \u0627\u0644\u062a\u0631\u0643\u064a\u0632." } }],
   pr:[{ q:"A solution with pH 2 has [H+] equal to:", o:["2 mol/dm3", "1 x 10^-2 mol/dm3", "1 x 10^-12 mol/dm3", "0.2 mol/dm3"], a:1, x:"[H+] = 10^-pH = 10^-2 mol/dm3." },
     { q:"If pOH is 4, the pH is:", o:["14", "7", "10", "4"], a:2, x:"pH = 14 - pOH = 10." },
-    { q:"A weak acid has a pH that is:", o:["always 7", "the same", "higher than a strong acid of the same concentration", "lower"], a:2, x:"Less ionisation means fewer hydrogen ions, so a higher pH." }]
+    { q:"A weak acid has a pH that is:", o:["always 7", "the same", "lower", "higher than a strong acid of the same concentration"], a: 3, x:"Less ionisation means fewer hydrogen ions, so a higher pH." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -473,9 +473,9 @@ PX.lectures['ch31'] = {
     { t:"Acid rain", ar:"\u0645\u0637\u0631 \u062d\u0645\u0636\u064a", en:"Rain made acidic by dissolved sulfur and nitrogen oxides." }],
   eqs:[{ f:"CH3COOH <=> CH3COO- + H+", note:{ ar:"\u062a\u0648\u0627\u0632\u0646 \u0627\u0644\u062d\u0645\u0636 \u0627\u0644\u0636\u0639\u064a\u0641 \u0627\u0644\u0644\u064a \u0628\u064a\u0628\u0646\u064a \u0627\u0644\u0645\u0646\u0638\u0645." } },
     { f:"pH = pKa + log([A-]/[HA])", note:{ ar:"\u0645\u0639\u0627\u062f\u0644\u0629 \u0647\u0646\u062f\u0631son-\u0647\u0627\u0633\u0644\u0628\u0627\u0644\u062e \u0644\u062d\u0633\u0627\u0628 pH \u0627\u0644\u0645\u0646\u0638\u0645." } }],
-  pr:[{ q:"A buffer resists pH change because it contains:", o:["a salt only", "pure water", "a weak acid and its conjugate base", "a strong acid"], a:2, x:"Both parts are needed to absorb added acid or base." },
+  pr:[{ q:"A buffer resists pH change because it contains:", o:["a weak acid and its conjugate base", "a salt only", "pure water", "a strong acid"], a: 0, x:"Both parts are needed to absorb added acid or base." },
     { q:"Adding a small amount of acid to a buffer will:", o:["destroy the buffer at once", "change the pH only slightly", "lower the pH to 1", "raise the pH"], a:1, x:"The base part consumes the added acid." },
-    { q:"Blood is buffered near pH:", o:["7.4", "7.0", "9.0", "5.5"], a:0, x:"Blood pH is tightly controlled around 7.4." }]
+    { q:"Blood is buffered near pH:", o:["7.0", "9.0", "7.4", "5.5"], a: 2, x:"Blood pH is tightly controlled around 7.4." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -497,9 +497,9 @@ PX.lectures['ch32'] = {
     { t:"Collision theory", ar:"\u0646\u0638\u0631\u064a\u0629 \u0627\u0644\u062a\u0635\u0627\u062f\u0645", en:"Particles must collide with enough energy and the right orientation to react." }],
   eqs:[{ f:"rate = change in concentration / time", note:{ ar:"\u062d\u0633\u0627\u0628 \u0627\u0644\u0645\u0639\u062f\u0644 \u0627\u0644\u0645\u062a\u0648\u0633\u0637." } },
     { f:"higher temperature -> more collisions above Ea", note:{ ar:"\u0627\u0644\u062d\u0631\u0627\u0631\u0629 \u0628\u062a\u0632\u064a\u062f \u0646\u0633\u0628\u0629 \u0627\u0644\u062a\u0635\u0627\u062f\u0645\u0627\u062a \u0627\u0644\u0646\u0627\u062c\u062d\u0629." } }],
-  pr:[{ q:"Which change speeds up a reaction?", o:["raising the temperature", "cooling the mixture", "diluting the solution", "reducing the surface area"], a:0, x:"Higher temperature means more collisions with enough energy." },
-    { q:"A catalyst works by:", o:["raising the temperature", "changing the products", "lowering the activation energy", "increasing the concentration"], a:2, x:"A lower energy barrier means more successful collisions." },
-    { q:"The rate of a reaction usually:", o:["falls as reactants are used up", "rises steadily to the end", "becomes zero at the start", "stays constant"], a:0, x:"Fewer reactant particles means fewer collisions." }]
+  pr:[{ q:"Which change speeds up a reaction?", o:["cooling the mixture", "diluting the solution", "reducing the surface area", "raising the temperature"], a: 3, x:"Higher temperature means more collisions with enough energy." },
+    { q:"A catalyst works by:", o:["lowering the activation energy", "raising the temperature", "changing the products", "increasing the concentration"], a: 0, x:"A lower energy barrier means more successful collisions." },
+    { q:"The rate of a reaction usually:", o:["rises steadily to the end", "falls as reactants are used up", "becomes zero at the start", "stays constant"], a: 1, x:"Fewer reactant particles means fewer collisions." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -521,7 +521,7 @@ PX.lectures['ch33'] = {
     { t:"Unit cell", ar:"\u062e\u0644\u064a\u0629 \u0648\u062d\u062f\u0629", en:"The smallest repeating unit of a crystal lattice." }],
   eqs:[{ f:"network solid -> very high melting point", note:{ ar:"\u0627\u0644\u0631\u0648\u0627\u0628\u0637 \u0627\u0644\u062a\u0633\u0627\u0647\u0645\u064a\u0629 \u0627\u0644\u0645\u0645\u062a\u062f\u0629 \u0628\u062a\u062d\u062a\u0627\u062c \u0637\u0627\u0642\u0629 \u0643\u0628\u064a\u0631\u0629 \u0644\u0644\u0643\u0633\u0631." } },
     { f:"molecular solid -> low melting point", note:{ ar:"\u0627\u0644\u0642\u0648\u0649 \u0628\u064a\u0646 \u0627\u0644\u062c\u0632\u064a\u0626\u0627\u062a \u0636\u0639\u064a\u0641\u0629 \u0641\u0628\u062a\u0646\u0643\u0633\u0631 \u0628\u0633\u0647\u0648\u0644\u0629." } }],
-  pr:[{ q:"Which solid has the highest melting point?", o:["a covalent network solid", "an ionic solid", "a molecular solid", "a metal"], a:0, x:"Network solids are held by covalent bonds throughout the lattice." },
+  pr:[{ q:"Which solid has the highest melting point?", o:["an ionic solid", "a molecular solid", "a covalent network solid", "a metal"], a: 2, x:"Network solids are held by covalent bonds throughout the lattice." },
     { q:"Glass is best described as:", o:["a molecular gas", "a liquid", "a crystalline solid", "an amorphous solid"], a:3, x:"Glass has no long-range order, so it is amorphous." },
-    { q:"Metals conduct because they have:", o:["free ions", "no particles", "delocalised electrons", "covalent bonds"], a:2, x:"The delocalised electrons carry charge through the lattice." }]
+    { q:"Metals conduct because they have:", o:["delocalised electrons", "free ions", "no particles", "covalent bonds"], a: 0, x:"The delocalised electrons carry charge through the lattice." }]
 };

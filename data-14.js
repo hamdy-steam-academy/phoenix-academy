@@ -18,8 +18,8 @@ PX.lectures['nu08'] = {
   eqs:[{ f:"alpha: A \u2192 A\u22124, Z \u2192 Z\u22122", note:{ ar:"\u0623\u0644\u0641\u0627: \u0627\u0644\u0639\u062f\u062f \u0627\u0644\u0643\u062a\u0644\u064a \u064a\u0642\u0644 \u0664 \u0648\u0627\u0644\u0630\u0631\u064a \u0662." } },
     { f:"beta-minus: A \u2192 A, Z \u2192 Z+1", note:{ ar:"\u0628\u064a\u062a\u0627 \u0627\u0644\u0633\u0627\u0644\u0628: \u0627\u0644\u0639\u062f\u062f \u0627\u0644\u0630\u0631\u064a \u064a\u0632\u064a\u062f \u0648\u0627\u062d\u062f \u0648\u0627\u0644\u0643\u062a\u0644\u064a \u062b\u0627\u0628\u062a." } }],
   pr:[{ q:"After alpha decay, the mass number of the daughter is:", o:["A - 4", "A - 2", "A + 4", "unchanged"], a:0, x:"Alpha removes four nucleons." },
-    { q:"Beta-minus decay changes the nucleus by:", o:["raising Z by one", "lowering Z by one", "lowering A by four", "changing neither"], a:0, x:"A neutron becomes a proton." },
-    { q:"A nucleus with too many neutrons for its Z will most likely:", o:["beta-minus decay", "beta-plus decay", "emit gamma only", "fission immediately"], a:0, x:"It converts a neutron into a proton." }]
+    { q:"Beta-minus decay changes the nucleus by:", o:["lowering Z by one", "raising Z by one", "lowering A by four", "changing neither"], a: 1, x:"A neutron becomes a proton." },
+    { q:"A nucleus with too many neutrons for its Z will most likely:", o:["beta-plus decay", "emit gamma only", "beta-minus decay", "fission immediately"], a: 2, x:"It converts a neutron into a proton." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -41,9 +41,9 @@ PX.lectures['nu10'] = {
     { t:"Becquerel", ar:"\u0627\u0644\u0628\u064a\u0643\u0631\u064a\u0644", en:"One decay per second; the SI unit of activity." }],
   eqs:[{ f:"N = N\u2080 e^(\u2212\u03bbt)", note:{ ar:"\u0627\u0644\u0639\u062f\u062f \u0627\u0644\u0645\u062a\u0628\u0642\u064a \u0628\u0639\u062f \u0632\u0645\u0646 t." } },
     { f:"t\u00bd = ln2/\u03bb", note:{ ar:"\u0639\u0645\u0631 \u0627\u0644\u0646\u0635\u0641 = \u0660\u066b\u0666\u0669\u0663 \u00f7 \u062b\u0627\u0628\u062a \u0627\u0644\u062a\u062d\u0644\u0644." } }],
-  pr:[{ q:"Activity is given by:", o:["A = \u03bbN", "A = N/\u03bb", "A = \u03bb/N", "A = N\u00b2"], a:0, x:"Activity is the decay constant times the number of atoms." },
+  pr:[{ q:"Activity is given by:", o:["A = N/\u03bb", "A = \u03bb/N", "A = N\u00b2", "A = \u03bbN"], a: 3, x:"Activity is the decay constant times the number of atoms." },
     { q:"A material with a very long half-life has:", o:["a low activity per gram", "a high activity per gram", "no activity", "a fixed activity regardless of mass"], a:0, x:"Few decays per second per atom." },
-    { q:"A sample containing two independent isotopes shows:", o:["a sum of two exponentials", "one perfect exponential", "a straight line in activity", "no decay"], a:0, x:"Each isotope decays with its own \u03bb." }]
+    { q:"A sample containing two independent isotopes shows:", o:["one perfect exponential", "a sum of two exponentials", "a straight line in activity", "no decay"], a: 1, x:"Each isotope decays with its own \u03bb." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -65,8 +65,8 @@ PX.lectures['nu11'] = {
     { t:"Radon", ar:"\u0627\u0644\u0631\u0627\u062f\u0648\u0646", en:"A radioactive noble gas produced in the uranium and thorium chains." }],
   eqs:[{ f:"A_daughter \u2248 A_parent (secular)", note:{ ar:"\u0641\u064a \u0627\u0644\u0627\u062a\u0632\u0627\u0646 \u0627\u0644\u0645\u0633\u062a\u0642\u0631 \u0646\u0634\u0627\u0637 \u0627\u0644\u0628\u0646\u062a \u064a\u0633\u0627\u0648\u064a \u0646\u0634\u0627\u0637 \u0627\u0644\u0623\u0628." } },
     { f:"\u03bb_parent \u226a \u03bb_daughter", note:{ ar:"\u0634\u0631\u0637 \u0627\u0644\u0627\u062a\u0632\u0627\u0646 \u0627\u0644\u0645\u0633\u062a\u0642\u0631: \u0627\u0644\u0623\u0628 \u0623\u0637\u0648\u0644 \u0639\u0645\u0631\u064b\u0627 \u0628\u0643\u062b\u064a\u0631." } }],
-  pr:[{ q:"In secular equilibrium the activities of parent and daughter are:", o:["equal", "zero", "the daughter much larger", "unrelated"], a:0, x:"Production and removal balance." },
-    { q:"A long-lived parent with a short-lived daughter gives a sample whose activity:", o:["stays roughly constant for a long time", "falls with the daughter half-life", "is zero", "doubles"], a:0, x:"The parent replenishes the daughter." },
+  pr:[{ q:"In secular equilibrium the activities of parent and daughter are:", o:["zero", "the daughter much larger", "equal", "unrelated"], a: 2, x:"Production and removal balance." },
+    { q:"A long-lived parent with a short-lived daughter gives a sample whose activity:", o:["falls with the daughter half-life", "is zero", "doubles", "stays roughly constant for a long time"], a: 3, x:"The parent replenishes the daughter." },
     { q:"Radon in buildings comes mainly from:", o:["radium in soil and building materials", "cosmic rays", "the sun", "food"], a:0, x:"Radium decays to radon gas." }]
 };
 
@@ -89,9 +89,9 @@ PX.lectures['nu12'] = {
     { t:"Sievert", ar:"\u0627\u0644\u0633\u064a\u0641\u0631\u062a", en:"Equivalent dose: absorbed dose weighted for biological effect." }],
   eqs:[{ f:"N = m N_A / M", note:{ ar:"\u0639\u062f\u062f \u0627\u0644\u0630\u0631\u0627\u062a \u0645\u0646 \u0627\u0644\u0643\u062a\u0644\u0629 \u0648\u0627\u0644\u0643\u062a\u0644\u0629 \u0627\u0644\u0645\u0648\u0644\u064a\u0629." } },
     { f:"1 Ci = 3.7\u00d710\u00b9\u2070 Bq", note:{ ar:"\u0627\u0644\u0643\u0648\u0631\u064a = \u0663\u066b\u0667\u00d7\u0661\u0660\u00b9\u2070 \u0628\u064a\u0643\u0631\u064a\u0644." } }],
-  pr:[{ q:"1 curie equals:", o:["3.7\u00d710\u00b9\u2070 Bq", "10\u00b3 Bq", "3.7\u00d710\u2076 Bq", "1 Bq"], a:0, x:"The historical definition." },
-    { q:"Gray and sievert differ because sievert:", o:["weights for biological effect", "measures activity", "counts decays", "measures mass"], a:0, x:"Sievert is a weighted dose." },
-    { q:"Doubling the mass of a pure isotope, with the same half-life:", o:["doubles the activity", "halves it", "leaves it unchanged", "quadruples it"], a:0, x:"A = \u03bbN and N doubles." }]
+  pr:[{ q:"1 curie equals:", o:["10\u00b3 Bq", "3.7\u00d710\u00b9\u2070 Bq", "3.7\u00d710\u2076 Bq", "1 Bq"], a: 1, x:"The historical definition." },
+    { q:"Gray and sievert differ because sievert:", o:["measures activity", "counts decays", "weights for biological effect", "measures mass"], a: 2, x:"Sievert is a weighted dose." },
+    { q:"Doubling the mass of a pure isotope, with the same half-life:", o:["halves it", "leaves it unchanged", "quadruples it", "doubles the activity"], a: 3, x:"A = \u03bbN and N doubles." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -114,8 +114,8 @@ PX.lectures['nu13'] = {
   eqs:[{ f:"\u03c3 = \u221aN", note:{ ar:"\u0627\u0644\u0627\u0646\u062d\u0631\u0627\u0641 \u0627\u0644\u0645\u0639\u064a\u0627\u0631\u064a \u0644\u0639\u062f\u062f \u0627\u0644\u0639\u062f\u0651\u0627\u062a = \u062c\u0630\u0631 N." } },
     { f:"net rate = N_s/t_s \u2212 N_b/t_b", note:{ ar:"\u0645\u0639\u062f\u0644 \u0627\u0644\u0639\u064a\u0646\u0629 \u0627\u0644\u0635\u0627\u0641\u064a = \u0645\u0639\u062f\u0644 \u0627\u0644\u0639\u064a\u0646\u0629 \u2212 \u0645\u0639\u062f\u0644 \u0627\u0644\u062e\u0644\u0641\u064a\u0629." } }],
   pr:[{ q:"A measurement of 10000 counts has a relative uncertainty of about:", o:["1%", "10%", "0.1%", "100%"], a:0, x:"\u221a10000 = 100, so 100/10000 = 1%." },
-    { q:"A Geiger tube is poor at:", o:["measuring particle energy", "counting events", "detecting beta particles", "working without cooling"], a:0, x:"It counts but does not resolve energy." },
-    { q:"Long background runs are useful because they:", o:["reduce the uncertainty in the background rate", "increase the source activity", "remove dead time", "change the efficiency"], a:0, x:"Longer counting lowers the background uncertainty." }]
+    { q:"A Geiger tube is poor at:", o:["counting events", "measuring particle energy", "detecting beta particles", "working without cooling"], a: 1, x:"It counts but does not resolve energy." },
+    { q:"Long background runs are useful because they:", o:["increase the source activity", "remove dead time", "reduce the uncertainty in the background rate", "change the efficiency"], a: 2, x:"Longer counting lowers the background uncertainty." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -137,9 +137,9 @@ PX.lectures['nu14'] = {
     { t:"Photopeak", ar:"\u0642\u0645\u0629 \u0627\u0644\u0627\u0645\u062a\u0635\u0627\u0635 \u0627\u0644\u0643\u0627\u0645\u0644", en:"The spectrum peak from total absorption of a photon." }],
   eqs:[{ f:"E_\u03b3 = 1.022 MeV threshold for pair production", note:{ ar:"\u0639\u062a\u0628\u0629 \u0625\u0646\u062a\u0627\u062c \u0627\u0644\u0632\u0648\u062c \u0661\u066b\u0660\u0662\u0662 MeV." } },
     { f:"photopeak energy identifies the isotope", note:{ ar:"\u0637\u0627\u0642\u0629 \u0642\u0645\u0629 \u0627\u0644\u0627\u0645\u062a\u0635\u0627\u0635 \u0627\u0644\u0643\u0627\u0645\u0644 \u062a\u0639\u0631\u0651\u0641 \u0627\u0644\u0646\u0638\u064a\u0631." } }],
-  pr:[{ q:"Pair production requires a photon energy of at least:", o:["1.022 MeV", "0.511 MeV", "2.044 MeV", "10 keV"], a:0, x:"The rest energy of an electron plus a positron." },
+  pr:[{ q:"Pair production requires a photon energy of at least:", o:["0.511 MeV", "2.044 MeV", "10 keV", "1.022 MeV"], a: 3, x:"The rest energy of an electron plus a positron." },
     { q:"At low photon energy and high atomic number the dominant interaction is:", o:["the photoelectric effect", "Compton scattering", "pair production", "nuclear fission"], a:0, x:"Photoelectric absorption dominates there." },
-    { q:"The Compton continuum in a spectrum comes from:", o:["photons that scattered and deposited only part of their energy", "full absorption", "pair production", "detector noise"], a:0, x:"Partial energy deposition smears the spectrum." }]
+    { q:"The Compton continuum in a spectrum comes from:", o:["full absorption", "photons that scattered and deposited only part of their energy", "pair production", "detector noise"], a: 1, x:"Partial energy deposition smears the spectrum." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -161,8 +161,8 @@ PX.lectures['nu15'] = {
     { t:"Mass attenuation coefficient", ar:"\u0645\u0639\u0627\u0645\u0644 \u0627\u0644\u062a\u0648\u0647\u064a\u0646 \u0627\u0644\u0643\u062a\u0644\u064a", en:"\u03bc/\u03c1, allowing comparison between materials." }],
   eqs:[{ f:"I = I\u2080 e^(\u2212\u03bcx)", note:{ ar:"\u0634\u062f\u0629 \u0627\u0644\u0634\u0639\u0627\u0639 \u0628\u0639\u062f \u0633\u0645\u0627\u0643\u0629 x." } },
     { f:"HVL = ln2/\u03bc", note:{ ar:"\u0646\u0635\u0641 \u0627\u0644\u0633\u0645\u0627\u0643\u0629 \u0645\u0646 \u0645\u0639\u0627\u0645\u0644 \u0627\u0644\u062a\u0648\u0647\u064a\u0646." } }],
-  pr:[{ q:"The half-value layer equals:", o:["ln2/\u03bc", "\u03bc/ln2", "2\u03bc", "1/\u03bc\u00b2"], a:0, x:"From the exponential attenuation law." },
-    { q:"Ignoring the buildup factor when designing a shield:", o:["underestimates the dose behind it", "overestimates it", "has no effect", "removes scattering"], a:0, x:"Scattered photons add to the dose." },
+  pr:[{ q:"The half-value layer equals:", o:["\u03bc/ln2", "2\u03bc", "ln2/\u03bc", "1/\u03bc\u00b2"], a: 2, x:"From the exponential attenuation law." },
+    { q:"Ignoring the buildup factor when designing a shield:", o:["overestimates it", "has no effect", "removes scattering", "underestimates the dose behind it"], a: 3, x:"Scattered photons add to the dose." },
     { q:"Compared with lead, concrete shielding is:", o:["cheaper and thicker", "cheaper and thinner", "more expensive and thinner", "equally dense"], a:0, x:"Lower density needs more thickness." }]
 };
 
@@ -185,9 +185,9 @@ PX.lectures['nu16'] = {
     { t:"Delayed neutrons", ar:"\u0627\u0644\u0646\u064a\u0648\u062a\u0631\u0648\u0646\u0627\u062a \u0627\u0644\u0645\u062a\u0623\u062e\u0631\u0629", en:"Neutrons emitted seconds after fission, essential for controllability." }],
   eqs:[{ f:"k = 1 \u2192 steady power", note:{ ar:"k = \u0661 \u0645\u0639\u0646\u0627\u0647\u0627 \u0642\u062f\u0631\u0629 \u062b\u0627\u0628\u062a\u0629 (\u062d\u0631\u062c)." } },
     { f:"decay heat continues after shutdown", note:{ ar:"\u062d\u0631\u0627\u0631\u0629 \u0627\u0644\u062a\u062d\u0644\u0644 \u062a\u0633\u062a\u0645\u0631 \u0628\u0639\u062f \u0627\u0644\u0625\u063a\u0644\u0627\u0642." } }],
-  pr:[{ q:"A reactor is critical when:", o:["k = 1", "k = 0", "k > 1", "k < 1"], a:0, x:"Steady power at k = 1." },
-    { q:"The moderator is there to:", o:["slow neutrons", "absorb neutrons", "cool the core only", "shield the operators"], a:0, x:"Slower neutrons fission uranium-235 more readily." },
-    { q:"Delayed neutrons matter because they:", o:["make power changes slow enough to control", "increase the power", "stop the chain", "cool the fuel"], a:0, x:"They give the control system time to respond." }]
+  pr:[{ q:"A reactor is critical when:", o:["k = 0", "k = 1", "k > 1", "k < 1"], a: 1, x:"Steady power at k = 1." },
+    { q:"The moderator is there to:", o:["absorb neutrons", "cool the core only", "slow neutrons", "shield the operators"], a: 2, x:"Slower neutrons fission uranium-235 more readily." },
+    { q:"Delayed neutrons matter because they:", o:["increase the power", "stop the chain", "cool the fuel", "make power changes slow enough to control"], a: 3, x:"They give the control system time to respond." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -210,8 +210,8 @@ PX.lectures['nu17'] = {
   eqs:[{ f:"\u2212dE/dx \u221d z\u00b2 / v\u00b2", note:{ ar:"\u0641\u0642\u062f \u0627\u0644\u0637\u0627\u0642\u0629 \u0644\u0643\u0644 \u0648\u062d\u062f\u0629 \u0645\u0633\u0627\u0641\u0629 \u064a\u062a\u0646\u0627\u0633\u0628 \u0645\u0639 \u0645\u0631\u0628\u0639 \u0627\u0644\u0634\u062d\u0646\u0629 \u0648\u0639\u0643\u0633 \u0645\u0631\u0628\u0639 \u0627\u0644\u0633\u0631\u0639\u0629." } },
     { f:"dose peaks just before the particle stops", note:{ ar:"\u0627\u0644\u062c\u0631\u0639\u0629 \u062a\u0628\u0644\u063a \u0642\u0645\u062a\u0647\u0627 \u0642\u0628\u0644 \u062a\u0648\u0642\u0641 \u0627\u0644\u062c\u0633\u064a\u0645." } }],
   pr:[{ q:"The stopping power of a heavy charged particle is largest when it is:", o:["slow", "fast", "neutral", "at rest"], a:0, x:"It varies as 1/v\u00b2." },
-    { q:"The Bragg peak is used in proton therapy because it:", o:["concentrates dose at a chosen depth", "spreads dose evenly", "removes neutrons", "increases range"], a:0, x:"Dose peaks just before the protons stop." },
-    { q:"Straggling means that particles of equal initial energy:", o:["stop at slightly different depths", "never stop", "all stop at exactly the same depth", "gain energy"], a:0, x:"Statistical energy losses spread the range." }]
+    { q:"The Bragg peak is used in proton therapy because it:", o:["spreads dose evenly", "concentrates dose at a chosen depth", "removes neutrons", "increases range"], a: 1, x:"Dose peaks just before the protons stop." },
+    { q:"Straggling means that particles of equal initial energy:", o:["never stop", "all stop at exactly the same depth", "stop at slightly different depths", "gain energy"], a: 2, x:"Statistical energy losses spread the range." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -233,9 +233,9 @@ PX.lectures['nu18'] = {
     { t:"Radiative loss", ar:"\u0641\u0642\u062f \u0625\u0634\u0639\u0627\u0639\u064a", en:"Energy lost by radiation rather than by collisions." }],
   eqs:[{ f:"\u03bb_min = hc / eV", note:{ ar:"\u0623\u0642\u0635\u0631 \u0637\u0648\u0644 \u0645\u0648\u062c\u064a \u0641\u064a \u0637\u064a\u0641 \u0625\u0634\u0639\u0629 \u0625\u0643\u0633." } },
     { f:"P_brems \u221d Z\u00b2 z\u00b2 / m\u00b2", note:{ ar:"\u0642\u062f\u0631\u0629 \u0625\u0634\u0639\u0627\u0639 \u0627\u0644\u0641\u0631\u0645\u0644\u0629 \u062a\u0632\u064a\u062f \u0645\u0639 \u0645\u0631\u0628\u0639 Z \u0648\u0645\u0631\u0628\u0639 \u0627\u0644\u0634\u062d\u0646\u0629 \u0648\u062a\u0642\u0644 \u0645\u0639 \u0645\u0631\u0628\u0639 \u0627\u0644\u0643\u062a\u0644\u0629." } }],
-  pr:[{ q:"The continuous X-ray spectrum comes from:", o:["bremsstrahlung", "characteristic transitions", "nuclear decay", "Compton scattering only"], a:0, x:"Deceleration of electrons produces the continuum." },
+  pr:[{ q:"The continuous X-ray spectrum comes from:", o:["characteristic transitions", "nuclear decay", "Compton scattering only", "bremsstrahlung"], a: 3, x:"Deceleration of electrons produces the continuum." },
     { q:"The shortest wavelength in an X-ray tube spectrum is set by:", o:["the accelerating voltage", "the target density", "the tube current", "the target colour"], a:0, x:"\u03bb_min = hc/eV." },
-    { q:"A beta source is best shielded first with:", o:["a low-Z material", "lead", "concrete", "water only"], a:0, x:"Low Z reduces bremsstrahlung production." }]
+    { q:"A beta source is best shielded first with:", o:["lead", "a low-Z material", "concrete", "water only"], a: 1, x:"Low Z reduces bremsstrahlung production." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -257,8 +257,8 @@ PX.lectures['nu19'] = {
     { t:"Non-destructive", ar:"\u063a\u064a\u0631 \u0645\u062a\u0644\u0641", en:"A technique that leaves the sample usable afterwards." }],
   eqs:[{ f:"E_characteristic depends on Z", note:{ ar:"\u0637\u0627\u0642\u0629 \u0623\u0634\u0639\u0629 \u0625\u0643\u0633 \u0627\u0644\u0645\u0645\u064a\u0632\u0629 \u062a\u0639\u062a\u0645\u062f \u0639\u0644\u0649 \u0627\u0644\u0639\u062f\u062f \u0627\u0644\u0630\u0631\u064a." } },
     { f:"RBS yield depends on mass and depth", note:{ ar:"\u0646\u062a\u0627\u062c \u0627\u0644\u0627\u0631\u062a\u062f\u0627\u062f \u064a\u0639\u062a\u0645\u062f \u0639\u0644\u0649 \u0627\u0644\u0643\u062a\u0644\u0629 \u0648\u0627\u0644\u0639\u0645\u0642." } }],
-  pr:[{ q:"XRF identifies elements by:", o:["the energies of characteristic X-rays", "the mass of the sample", "its colour", "its density"], a:0, x:"Each element has its own line energies." },
-    { q:"Neutron activation analysis is very sensitive because it:", o:["counts radiation from nuclei made radioactive", "weighs the sample precisely", "uses visible light", "requires no detector"], a:0, x:"Trace elements become measurable." },
+  pr:[{ q:"XRF identifies elements by:", o:["the mass of the sample", "its colour", "the energies of characteristic X-rays", "its density"], a: 2, x:"Each element has its own line energies." },
+    { q:"Neutron activation analysis is very sensitive because it:", o:["weighs the sample precisely", "uses visible light", "requires no detector", "counts radiation from nuclei made radioactive"], a: 3, x:"Trace elements become measurable." },
     { q:"Rutherford backscattering is best at:", o:["depth profiles of thin films", "trace organics", "living tissue imaging", "measuring temperature"], a:0, x:"Ion scattering reveals depth and mass." }]
 };
 
@@ -281,9 +281,9 @@ PX.lectures['nu20'] = {
     { t:"Energy density", ar:"\u0643\u062b\u0627\u0641\u0629 \u0627\u0644\u0637\u0627\u0642\u0629", en:"Energy released per unit mass of fuel." }],
   eqs:[{ f:"U-235 fission \u2248 200 MeV", note:{ ar:"\u0627\u0646\u0634\u0637\u0627\u0631 \u064a\u0648\u0631\u0627\u0646\u064a\u0648\u0645-235 \u064a\u0637\u0644\u0642 \u062d\u0648\u0627\u0644\u064a \u0662\u0660\u0660 MeV." } },
     { f:"k = production / loss", note:{ ar:"\u0645\u0639\u0627\u0645\u0644 \u0627\u0644\u062a\u0636\u0627\u0639\u0641 = \u0646\u0633\u0628\u0629 \u0627\u0644\u0646\u064a\u0648\u062a\u0631\u0648\u0646\u0627\u062a \u0627\u0644\u0645\u0646\u062a\u064e\u062c\u0629 \u0625\u0644\u0649 \u0627\u0644\u0645\u0641\u0642\u0648\u062f\u0629." } }],
-  pr:[{ q:"U-235 fission releases about:", o:["200 MeV", "2 MeV", "20 MeV", "2000 MeV"], a:0, x:"About 200 MeV per fission." },
-    { q:"Slow neutrons are used because they:", o:["fission U-235 more readily", "travel further", "carry more charge", "are easier to shield"], a:0, x:"The fission cross section is larger at low energy." },
-    { q:"After shutdown, a reactor still needs cooling because of:", o:["decay heat", "fission continuing", "the moderator", "steam pressure only"], a:0, x:"Radioactive decay keeps producing heat." }]
+  pr:[{ q:"U-235 fission releases about:", o:["2 MeV", "200 MeV", "20 MeV", "2000 MeV"], a: 1, x:"About 200 MeV per fission." },
+    { q:"Slow neutrons are used because they:", o:["travel further", "carry more charge", "fission U-235 more readily", "are easier to shield"], a: 2, x:"The fission cross section is larger at low energy." },
+    { q:"After shutdown, a reactor still needs cooling because of:", o:["fission continuing", "the moderator", "steam pressure only", "decay heat"], a: 3, x:"Radioactive decay keeps producing heat." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -306,8 +306,8 @@ PX.lectures['nu21'] = {
   eqs:[{ f:"\u03bb = 1/\u03a3", note:{ ar:"\u0627\u0644\u0645\u0633\u0627\u0631 \u0627\u0644\u062d\u0631 \u0627\u0644\u0645\u062a\u0648\u0633\u0637 = \u0645\u0642\u0644\u0648\u0628 \u0627\u0644\u0645\u0642\u0637\u0639 \u0627\u0644\u0639\u064a\u0627\u0646\u064a." } },
     { f:"critical when production = absorption + leakage", note:{ ar:"\u0627\u0644\u062d\u0631\u062c\u064a\u0629 \u0644\u0645\u0627 \u0627\u0644\u0625\u0646\u062a\u0627\u062c \u064a\u0633\u0627\u0648\u064a \u0627\u0644\u0627\u0645\u062a\u0635\u0627\u0635 + \u0627\u0644\u062a\u0633\u0631\u0651\u0628." } }],
   pr:[{ q:"The mean free path of a neutron equals:", o:["1/\u03a3", "\u03a3", "\u03a3\u00b2", "ln2/\u03a3"], a:0, x:"The reciprocal of the macroscopic cross section." },
-    { q:"Reducing the size of a core increases:", o:["leakage", "absorption in fuel", "moderation", "the multiplication factor"], a:0, x:"More neutrons escape through the boundary." },
-    { q:"The diffusion approximation fails near:", o:["boundaries and strong absorbers", "the centre of a large core", "uniform fuel", "low flux regions"], a:0, x:"It assumes slow, smooth variation." }]
+    { q:"Reducing the size of a core increases:", o:["absorption in fuel", "leakage", "moderation", "the multiplication factor"], a: 1, x:"More neutrons escape through the boundary." },
+    { q:"The diffusion approximation fails near:", o:["the centre of a large core", "uniform fuel", "boundaries and strong absorbers", "low flux regions"], a: 2, x:"It assumes slow, smooth variation." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -329,9 +329,9 @@ PX.lectures['nu22'] = {
     { t:"Buckling", ar:"\u0627\u0644\u0627\u0646\u0628\u0639\u0627\u062c", en:"A measure of how strongly the flux curves in space, set by core geometry." }],
   eqs:[{ f:"J = \u2212D d\u03c6/dx", note:{ ar:"\u0642\u0627\u0646\u0648\u0646 \u0641\u064a\u0643: \u0627\u0644\u062a\u062f\u0641\u0642 \u0639\u0643\u0633 \u062a\u062f\u0631\u062c \u0627\u0644\u0641\u064a\u0636." } },
     { f:"D \u2248 \u03bb_tr / 3", note:{ ar:"\u0645\u0639\u0627\u0645\u0644 \u0627\u0644\u0627\u0646\u062a\u0634\u0627\u0631 \u062d\u0648\u0627\u0644\u064a \u062b\u0644\u062b \u0627\u0644\u0645\u0633\u0627\u0631 \u0627\u0644\u062d\u0631 \u0627\u0644\u0627\u0646\u062a\u0642\u0627\u0644\u064a." } }],
-  pr:[{ q:"The diffusion approximation works best:", o:["in the interior of a large homogeneous core", "at the core boundary", "near control rods", "in a small core"], a:0, x:"It assumes slow, smooth variation." },
+  pr:[{ q:"The diffusion approximation works best:", o:["at the core boundary", "near control rods", "in a small core", "in the interior of a large homogeneous core"], a: 3, x:"It assumes slow, smooth variation." },
     { q:"Fick\u2019s law states that the net neutron flow is:", o:["opposite to the flux gradient", "along the gradient", "independent of the gradient", "zero everywhere"], a:0, x:"J = \u2212D d\u03c6/dx." },
-    { q:"A material that scatters strongly and absorbs weakly has:", o:["a large diffusion coefficient", "a small diffusion coefficient", "no diffusion", "infinite absorption"], a:0, x:"D grows with the transport mean free path." }]
+    { q:"A material that scatters strongly and absorbs weakly has:", o:["a small diffusion coefficient", "a large diffusion coefficient", "no diffusion", "infinite absorption"], a: 1, x:"D grows with the transport mean free path." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -353,7 +353,7 @@ PX.lectures['nu23'] = {
     { t:"Reflector saving", ar:"\u062a\u0648\u0641\u064a\u0631 \u0627\u0644\u0639\u0627\u0643\u0633", en:"The reduction in critical size obtained by surrounding the core with a reflector." }],
   eqs:[{ f:"k_eff = k\u221e / (1 + B\u00b2 L\u00b2)", note:{ ar:"\u0645\u0639\u0627\u0645\u0644 \u0627\u0644\u062a\u0636\u0627\u0639\u0641 \u0627\u0644\u0641\u0639\u0644\u064a \u0645\u0639 \u0627\u0644\u062a\u0633\u0631\u0651\u0628." } },
     { f:"critical: material buckling = geometric buckling", note:{ ar:"\u0627\u0644\u062d\u0631\u062c\u064a\u0629 \u0644\u0645\u0627 \u0627\u0644\u0627\u0646\u0628\u0639\u0627\u062c \u0627\u0644\u0645\u0627\u062f\u064a \u064a\u0633\u0627\u0648\u064a \u0627\u0644\u0647\u0646\u062f\u0633\u064a." } }],
-  pr:[{ q:"In k_eff = k\u221e/(1+B\u00b2L\u00b2), increasing the core size:", o:["decreases B\u00b2 and raises k_eff", "increases B\u00b2", "has no effect", "lowers k\u221e"], a:0, x:"Bigger core means less curvature and less leakage." },
-    { q:"A reflector makes a core critical at:", o:["a smaller size", "a larger size", "the same size always", "any size"], a:0, x:"It returns escaping neutrons." },
+  pr:[{ q:"In k_eff = k\u221e/(1+B\u00b2L\u00b2), increasing the core size:", o:["increases B\u00b2", "has no effect", "decreases B\u00b2 and raises k_eff", "lowers k\u221e"], a: 2, x:"Bigger core means less curvature and less leakage." },
+    { q:"A reflector makes a core critical at:", o:["a larger size", "the same size always", "any size", "a smaller size"], a: 3, x:"It returns escaping neutrons." },
     { q:"Geometric buckling depends on:", o:["core size and shape", "fuel enrichment only", "temperature only", "control rod position"], a:0, x:"It is set by geometry." }]
 };

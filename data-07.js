@@ -18,8 +18,8 @@ PX.lectures['cm09'] = {
   eqs:[{ f:"across a period -> smaller, higher ionisation energy", note:{ ar:"\u0639\u0628\u0631 \u0627\u0644\u062f\u0648\u0631\u0629: \u062d\u062c\u0645 \u0623\u0635\u063a\u0631 \u0648\u0637\u0627\u0642\u0629 \u062a\u0623\u064a\u0646 \u0623\u0639\u0644\u0649." } },
     { f:"down a group -> larger, lower ionisation energy", note:{ ar:"\u0646\u0627\u0632\u0644 \u0627\u0644\u0645\u062c\u0645\u0648\u0639\u0629: \u062d\u062c\u0645 \u0623\u0643\u0628\u0631 \u0648\u0637\u0627\u0642\u0629 \u062a\u0623\u064a\u0646 \u0623\u0642\u0644." } }],
   pr:[{ q:"Ionisation energy generally increases:", o:["across a period", "down a group", "with atomic radius", "with shielding"], a:0, x:"Across a period." },
-    { q:"Atomic radius increases:", o:["down a group", "across a period", "as nuclear charge rises", "when electrons are removed"], a:0, x:"Down a group." },
-    { q:"Electronegativity is highest for:", o:["elements that hold shared electrons most tightly", "the largest atoms", "the heaviest elements", "noble gases only"], a:0, x:"Tight electron holding." }]
+    { q:"Atomic radius increases:", o:["across a period", "down a group", "as nuclear charge rises", "when electrons are removed"], a: 1, x:"Down a group." },
+    { q:"Electronegativity is highest for:", o:["the largest atoms", "the heaviest elements", "elements that hold shared electrons most tightly", "noble gases only"], a: 2, x:"Tight electron holding." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -41,9 +41,9 @@ PX.lectures['cm10'] = {
     { t:"Electron domain", ar:"\u0646\u0637\u0627\u0642 \u0625\u0644\u0643\u062a\u0631\u0648\u0646\u064a", en:"A bonding or lone pair region around a central atom." }],
   eqs:[{ f:"more shared pairs -> shorter, stronger bond", note:{ ar:"\u0623\u0632\u0648\u0627\u062c \u0645\u0634\u062a\u0631\u0643\u0629 \u0623\u0643\u062a\u0631 = \u0631\u0627\u0628\u0637\u0629 \u0623\u0642\u0635\u0631 \u0648\u0623\u0642\u0648\u0649." } },
     { f:"domains count -> shape", note:{ ar:"\u0639\u062f\u062f \u0627\u0644\u0646\u0637\u0627\u0642\u0627\u062a \u0628\u064a\u062d\u062f\u062f \u0627\u0644\u0634\u0643\u0644." } }],
-  pr:[{ q:"A covalent bond is:", o:["a shared pair of electrons", "a transfer of electrons", "a metal lattice", "a hydrogen bond"], a:0, x:"Shared pair." },
+  pr:[{ q:"A covalent bond is:", o:["a transfer of electrons", "a metal lattice", "a hydrogen bond", "a shared pair of electrons"], a: 3, x:"Shared pair." },
     { q:"Comparing single, double and triple bonds between the same atoms, the triple bond is:", o:["shortest and strongest", "longest and weakest", "the same length", "not a bond"], a:0, x:"More shared pairs, shorter and stronger." },
-    { q:"Molecular shape is predicted by counting:", o:["electron domains around the central atom", "protons", "neutrons", "bonds only"], a:0, x:"Domains decide shape." }]
+    { q:"Molecular shape is predicted by counting:", o:["protons", "electron domains around the central atom", "neutrons", "bonds only"], a: 1, x:"Domains decide shape." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -65,8 +65,8 @@ PX.lectures['cm11'] = {
     { t:"Equivalent structures", ar:"\u0628\u0646\u0649 \u0645\u062a\u0643\u0627\u0641\u0626\u0629", en:"Structures of the same energy that differ only in electron placement." }],
   eqs:[{ f:"real structure = weighted average of resonance forms", note:{ ar:"\u0627\u0644\u0628\u0646\u064a\u0629 \u0627\u0644\u062d\u0642\u064a\u0642\u064a\u0629 \u0645\u062a\u0648\u0633\u0637 \u0645\u0631\u062c\u0651\u062d \u0644\u0628\u0646\u0649 \u0627\u0644\u0631\u0646\u064a\u0646." } },
     { f:"best structure -> small formal charges", note:{ ar:"\u0623\u062d\u0633\u0646 \u0628\u0646\u064a\u0629 = \u0634\u062d\u0646\u0627\u062a \u0634\u0643\u0644\u064a\u0629 \u0635\u063a\u064a\u0631\u0629." } }],
-  pr:[{ q:"Resonance means the molecule:", o:["has a delocalised electron distribution", "switches between structures", "has two different forms", "is unstable"], a:0, x:"It is delocalised." },
-    { q:"In ozone, both bonds are the same length because:", o:["the electron distribution is delocalised", "the molecule is linear", "oxygen is a metal", "there is no bonding"], a:0, x:"Delocalisation equalises them." },
+  pr:[{ q:"Resonance means the molecule:", o:["switches between structures", "has two different forms", "has a delocalised electron distribution", "is unstable"], a: 2, x:"It is delocalised." },
+    { q:"In ozone, both bonds are the same length because:", o:["the molecule is linear", "oxygen is a metal", "there is no bonding", "the electron distribution is delocalised"], a: 3, x:"Delocalisation equalises them." },
     { q:"Formal charge helps you:", o:["choose between candidate structures", "measure mass", "count protons", "find the colour"], a:0, x:"It ranks structures." }]
 };
 
@@ -89,9 +89,9 @@ PX.lectures['cm12'] = {
     { t:"Electrolyte", ar:"\u0643\u0647\u0631\u0644", en:"A substance whose melt or solution conducts because of free ions." }],
   eqs:[{ f:"large electronegativity difference -> ionic", note:{ ar:"\u0641\u0631\u0642 \u0643\u0647\u0631\u0648\u0633\u0644\u0628\u064a\u0629 \u0643\u0628\u064a\u0631 = \u0631\u0627\u0628\u0637\u0629 \u0634\u0627\u0631\u062f\u064a\u0629." } },
     { f:"lattice energy up -> melting point up", note:{ ar:"\u0637\u0627\u0642\u0629 \u0634\u0628\u0643\u0629 \u0623\u0639\u0644\u0649 = \u0627\u0646\u0635\u0647\u0627\u0631 \u0623\u0639\u0644\u0649." } }],
-  pr:[{ q:"An ionic bond forms when:", o:["electrons are transferred between atoms", "electrons are shared equally", "nuclei fuse", "nothing happens"], a:0, x:"Transfer of electrons." },
-    { q:"Ionic solids do not conduct because:", o:["ions are fixed in the lattice", "they have no charge", "they are metals", "they contain no electrons"], a:0, x:"Ions cannot move." },
-    { q:"The formula of an ionic compound gives:", o:["the ratio of ions", "the size of one molecule", "the number of protons", "the colour"], a:0, x:"A ratio, not a molecule." }]
+  pr:[{ q:"An ionic bond forms when:", o:["electrons are shared equally", "electrons are transferred between atoms", "nuclei fuse", "nothing happens"], a: 1, x:"Transfer of electrons." },
+    { q:"Ionic solids do not conduct because:", o:["they have no charge", "they are metals", "ions are fixed in the lattice", "they contain no electrons"], a: 2, x:"Ions cannot move." },
+    { q:"The formula of an ionic compound gives:", o:["the size of one molecule", "the number of protons", "the colour", "the ratio of ions"], a: 3, x:"A ratio, not a molecule." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -114,8 +114,8 @@ PX.lectures['cm13'] = {
   eqs:[{ f:"4 domains + 2 lone pairs -> bent ~104.5", note:{ ar:"\u0664 \u0646\u0637\u0627\u0642\u0627\u062a \u0648\u0632\u0648\u062c\u064a\u0646 \u063a\u064a\u0631 \u0631\u0627\u0628\u0637\u064a\u0646 = \u0634\u0643\u0644 \u0645\u0646\u062d\u0646\u064a \u0661\u0660\u0664\u066b\u0665." } },
     { f:"symmetric + equal dipoles -> nonpolar", note:{ ar:"\u0645\u062a\u0645\u0627\u062b\u0644 \u0628\u062b\u0646\u0627\u0626\u064a\u0627\u062a \u0645\u062a\u0633\u0627\u0648\u064a\u0629 = \u063a\u064a\u0631 \u0642\u0637\u0628\u064a." } }],
   pr:[{ q:"The shape of a molecule with four electron domains and no lone pairs is:", o:["tetrahedral", "linear", "bent", "trigonal planar"], a:0, x:"Four domains, no lone pairs: tetrahedral." },
-    { q:"A lone pair compared with a bonding pair repels:", o:["more strongly", "less strongly", "equally", "not at all"], a:0, x:"Lone pairs repel more." },
-    { q:"CO2 is nonpolar because its two bond dipoles:", o:["cancel in a linear molecule", "add together", "are zero", "point the same way"], a:0, x:"Linear symmetry cancels them." }]
+    { q:"A lone pair compared with a bonding pair repels:", o:["less strongly", "more strongly", "equally", "not at all"], a: 1, x:"Lone pairs repel more." },
+    { q:"CO2 is nonpolar because its two bond dipoles:", o:["add together", "are zero", "cancel in a linear molecule", "point the same way"], a: 2, x:"Linear symmetry cancels them." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -137,9 +137,9 @@ PX.lectures['cm14'] = {
     { t:"HOMO and LUMO", ar:"\u0627\u0644\u0645\u0634\u063a\u0648\u0644 \u0627\u0644\u0623\u0639\u0644\u0649 \u0648\u0627\u0644\u0641\u0631\u0627\u063a \u0627\u0644\u0623\u062f\u0646\u0649", en:"The highest occupied and lowest unoccupied molecular orbitals." }],
   eqs:[{ f:"bond order = (nb - na) / 2", note:{ ar:"\u0631\u062a\u0628\u0629 \u0627\u0644\u0631\u0627\u0628\u0637\u0629 = (\u0625\u0644\u0643\u062a\u0631\u0648\u0646\u0627\u062a \u0631\u0627\u0628\u0637\u0629 - \u0645\u0636\u0627\u062f\u0629) \u00f7 \u0662." } },
     { f:"antibonding has a node between nuclei", note:{ ar:"\u0627\u0644\u0623\u0648\u0631\u0628\u064a\u062a\u0627\u0644 \u0627\u0644\u0645\u0636\u0627\u062f \u0641\u064a\u0647 \u0639\u0642\u062f\u0629 \u0628\u064a\u0646 \u0627\u0644\u0646\u0648\u0627\u062a\u064a\u0646." } }],
-  pr:[{ q:"An antibonding orbital has:", o:["a node between the nuclei", "no nodes", "more density between nuclei", "no electrons ever"], a:0, x:"A node between nuclei." },
+  pr:[{ q:"An antibonding orbital has:", o:["no nodes", "more density between nuclei", "no electrons ever", "a node between the nuclei"], a: 3, x:"A node between nuclei." },
     { q:"O2 is paramagnetic because it has:", o:["two unpaired electrons in pi antibonding orbitals", "no electrons", "only sigma bonds", "ionic character"], a:0, x:"Unpaired electrons." },
-    { q:"A bond order of zero means the molecule:", o:["is not stable as drawn", "is very stable", "is ionic", "is polar"], a:0, x:"Zero bond order means no net bond." }]
+    { q:"A bond order of zero means the molecule:", o:["is very stable", "is not stable as drawn", "is ionic", "is polar"], a: 1, x:"Zero bond order means no net bond." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -161,8 +161,8 @@ PX.lectures['cm15'] = {
     { t:"Pi bond", ar:"\u0631\u0627\u0628\u0637\u0629 \u0628\u0627\u064a", en:"Side-on overlap of p orbitals, above and below the bond axis." }],
   eqs:[{ f:"4 domains -> sp3, 3 -> sp2, 2 -> sp", note:{ ar:"\u0664 \u0646\u0637\u0627\u0642\u0627\u062a sp3\u060c \u0648\u062a\u0644\u0627\u062a\u0629 sp2\u060c \u0648\u0627\u062a\u0646\u064a\u0646 sp." } },
     { f:"pi bond = side-on p overlap", note:{ ar:"\u0631\u0627\u0628\u0637\u0629 \u0628\u0627\u064a = \u062a\u062f\u0627\u062e\u0644 \u062c\u0627\u0646\u0628\u064a \u0644\u0623\u0648\u0631\u0628\u064a\u062a\u0627\u0644\u0627\u062a p." } }],
-  pr:[{ q:"Methane is tetrahedral because carbon is:", o:["sp3 hybridised", "sp2 hybridised", "sp hybridised", "unhybridised"], a:0, x:"Four domains means sp3." },
-    { q:"A carbon with a double bond is typically:", o:["sp2 hybridised", "sp3 hybridised", "sp hybridised", "ionic"], a:0, x:"Three domains: sp2." },
+  pr:[{ q:"Methane is tetrahedral because carbon is:", o:["sp2 hybridised", "sp hybridised", "sp3 hybridised", "unhybridised"], a: 2, x:"Four domains means sp3." },
+    { q:"A carbon with a double bond is typically:", o:["sp3 hybridised", "sp hybridised", "ionic", "sp2 hybridised"], a: 3, x:"Three domains: sp2." },
     { q:"A pi bond forms by:", o:["side-on overlap of p orbitals", "end-on overlap of s orbitals", "electron transfer", "hydrogen bonding"], a:0, x:"Side-on p overlap." }]
 };
 
@@ -185,9 +185,9 @@ PX.lectures['cm16'] = {
     { t:"Free energy", ar:"\u0637\u0627\u0642\u0629 \u062d\u0631\u0629", en:"delta G = delta H - T delta S; negative means favourable." }],
   eqs:[{ f:"delta U = q + w", note:{ ar:"\u062a\u063a\u064a\u0631 \u0627\u0644\u0637\u0627\u0642\u0629 \u0627\u0644\u062f\u0627\u062e\u0644\u064a\u0629 = \u062d\u0631\u0627\u0631\u0629 + \u0634\u063a\u0644." } },
     { f:"delta G = delta H - T delta S", note:{ ar:"\u0627\u0644\u0637\u0627\u0642\u0629 \u0627\u0644\u062d\u0631\u0629 = \u0625\u0646\u062b\u0627\u0644\u0628\u064a - (\u062d\u0631\u0627\u0631\u0629 \u00d7 \u0625\u0646\u062a\u0631\u0648\u0628\u064a\u0627)." } }],
-  pr:[{ q:"Which is a state function?", o:["enthalpy", "heat", "work", "path length"], a:0, x:"Enthalpy depends only on state." },
-    { q:"A negative delta G means the process is:", o:["favourable", "impossible", "at equilibrium always", "endothermic"], a:0, x:"Negative free energy is favourable." },
-    { q:"At constant pressure, the heat exchanged equals:", o:["the enthalpy change", "the entropy change", "the work done", "zero"], a:0, x:"Constant pressure heat is delta H." }]
+  pr:[{ q:"Which is a state function?", o:["heat", "enthalpy", "work", "path length"], a: 1, x:"Enthalpy depends only on state." },
+    { q:"A negative delta G means the process is:", o:["impossible", "at equilibrium always", "favourable", "endothermic"], a: 2, x:"Negative free energy is favourable." },
+    { q:"At constant pressure, the heat exchanged equals:", o:["the entropy change", "the work done", "zero", "the enthalpy change"], a: 3, x:"Constant pressure heat is delta H." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -210,8 +210,8 @@ PX.lectures['cm17'] = {
   eqs:[{ f:"delta S_universe > 0 for a spontaneous process", note:{ ar:"\u0625\u0646\u062a\u0631\u0648\u0628\u064a\u0627 \u0627\u0644\u0643\u0648\u0646 \u0628\u062a\u0632\u064a\u062f \u0641\u064a \u0627\u0644\u0639\u0645\u0644\u064a\u0629 \u0627\u0644\u062a\u0644\u0642\u0627\u0626\u064a\u0629." } },
     { f:"more arrangements -> higher entropy", note:{ ar:"\u062a\u0631\u062a\u064a\u0628\u0627\u062a \u0623\u0643\u062a\u0631 = \u0625\u0646\u062a\u0631\u0648\u0628\u064a\u0627 \u0623\u0639\u0644\u0649." } }],
   pr:[{ q:"Entropy is a measure of:", o:["the number of accessible arrangements", "the total energy only", "the temperature", "the pressure"], a:0, x:"It counts arrangements." },
-    { q:"Heat flows from hot to cold because that:", o:["increases the entropy of the universe", "lowers the enthalpy", "keeps energy constant", "is a convention"], a:0, x:"It raises total entropy." },
-    { q:"Entropy increases most sharply when:", o:["a liquid boils", "a gas cools", "a solid is compressed slightly", "a crystal is cooled"], a:0, x:"Boiling gives a large entropy jump." }]
+    { q:"Heat flows from hot to cold because that:", o:["lowers the enthalpy", "increases the entropy of the universe", "keeps energy constant", "is a convention"], a: 1, x:"It raises total entropy." },
+    { q:"Entropy increases most sharply when:", o:["a gas cools", "a solid is compressed slightly", "a liquid boils", "a crystal is cooled"], a: 2, x:"Boiling gives a large entropy jump." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -233,9 +233,9 @@ PX.lectures['cm18'] = {
     { t:"ATP hydrolysis", ar:"\u062a\u062d\u0644\u064a\u0644 ATP", en:"A strongly favourable reaction cells use to drive other work." }],
   eqs:[{ f:"delta G = delta H - T delta S", note:{ ar:"\u0627\u0644\u0637\u0627\u0642\u0629 \u0627\u0644\u062d\u0631\u0629 = \u0625\u0646\u062b\u0627\u0644\u0628\u064a - (\u062d\u0631\u0627\u0631\u0629 \u00d7 \u0625\u0646\u062a\u0631\u0648\u0628\u064a\u0627)." } },
     { f:"delta G < 0 -> spontaneous", note:{ ar:"\u062f\u0644\u062a\u0627 G \u0633\u0627\u0644\u0628\u0629 = \u062a\u0644\u0642\u0627\u0626\u064a." } }],
-  pr:[{ q:"A process is spontaneous when delta G is:", o:["negative", "positive", "zero", "undefined"], a:0, x:"Negative free energy." },
+  pr:[{ q:"A process is spontaneous when delta G is:", o:["positive", "zero", "undefined", "negative"], a: 3, x:"Negative free energy." },
     { q:"If delta H is positive and delta S is negative, the process is:", o:["never spontaneous", "always spontaneous", "spontaneous only when hot", "at equilibrium"], a:0, x:"Both terms oppose it." },
-    { q:"Cells drive unfavourable reactions by:", o:["coupling them to ATP hydrolysis", "raising the temperature", "lowering pressure", "adding water only"], a:0, x:"Coupling to a favourable reaction." }]
+    { q:"Cells drive unfavourable reactions by:", o:["raising the temperature", "coupling them to ATP hydrolysis", "lowering pressure", "adding water only"], a: 1, x:"Coupling to a favourable reaction." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -257,8 +257,8 @@ PX.lectures['cm19'] = {
     { t:"Standard free energy", ar:"\u0627\u0644\u0637\u0627\u0642\u0629 \u0627\u0644\u062d\u0631\u0629 \u0627\u0644\u0642\u064a\u0627\u0633\u064a\u0629", en:"delta G standard, linked to K." }],
   eqs:[{ f:"K = [products]^n / [reactants]^m", note:{ ar:"K = \u062a\u0631\u0643\u064a\u0632\u0627\u062a \u0627\u0644\u0646\u0648\u0627\u062a\u062c \u00f7 \u062a\u0631\u0643\u064a\u0632\u0627\u062a \u0627\u0644\u0645\u062a\u0641\u0627\u0639\u0644\u0627\u062a." } },
     { f:"Q < K -> reaction goes forward", note:{ ar:"\u0644\u0648 Q \u0623\u0642\u0644 \u0645\u0646 K \u0627\u0644\u062a\u0641\u0627\u0639\u0644 \u0628\u064a\u0645\u0634\u064a \u0644\u0644\u0623\u0645\u0627\u0645." } }],
-  pr:[{ q:"At equilibrium the forward and reverse reactions:", o:["continue at equal rates", "both stop", "have different rates", "do not exist"], a:0, x:"Equal rates, not stopped." },
-    { q:"A large K means the mixture is mostly:", o:["products", "reactants", "solvent", "catalyst"], a:0, x:"Large K favours products." },
+  pr:[{ q:"At equilibrium the forward and reverse reactions:", o:["both stop", "have different rates", "continue at equal rates", "do not exist"], a: 2, x:"Equal rates, not stopped." },
+    { q:"A large K means the mixture is mostly:", o:["reactants", "solvent", "catalyst", "products"], a: 3, x:"Large K favours products." },
     { q:"If Q is less than K the reaction:", o:["shifts towards products", "shifts towards reactants", "is at equilibrium", "stops"], a:0, x:"Q < K goes forward." }]
 };
 
@@ -281,9 +281,9 @@ PX.lectures['cm20'] = {
     { t:"Yield", ar:"\u0627\u0644\u0645\u062d\u0635\u0648\u0644", en:"The amount of product obtained." }],
   eqs:[{ f:"raise pressure -> side with fewer gas moles", note:{ ar:"\u0631\u0641\u0639 \u0627\u0644\u0636\u063a\u0637 = \u0627\u0644\u062c\u0647\u0629 \u0627\u0644\u0644\u064a \u0641\u064a\u0647\u0627 \u0645\u0648\u0644\u0627\u062a \u063a\u0627\u0632 \u0623\u0642\u0644." } },
     { f:"raise T in exothermic -> K falls", note:{ ar:"\u0631\u0641\u0639 \u0627\u0644\u062d\u0631\u0627\u0631\u0629 \u0641\u064a \u0627\u0644\u0637\u0627\u0631\u062f = K \u062a\u0642\u0644." } }],
-  pr:[{ q:"Adding more reactant shifts the equilibrium:", o:["towards products", "towards reactants", "nowhere", "to a stop"], a:0, x:"It consumes the added reactant." },
-    { q:"Raising pressure favours:", o:["the side with fewer gas molecules", "the side with more gas molecules", "neither side", "only solids"], a:0, x:"Fewer gas moles." },
-    { q:"For an exothermic reaction, raising the temperature:", o:["lowers K", "raises K", "does not change K", "stops the reaction"], a:0, x:"K falls for exothermic reactions." }]
+  pr:[{ q:"Adding more reactant shifts the equilibrium:", o:["towards reactants", "towards products", "nowhere", "to a stop"], a: 1, x:"It consumes the added reactant." },
+    { q:"Raising pressure favours:", o:["the side with more gas molecules", "neither side", "the side with fewer gas molecules", "only solids"], a: 2, x:"Fewer gas moles." },
+    { q:"For an exothermic reaction, raising the temperature:", o:["raises K", "does not change K", "stops the reaction", "lowers K"], a: 3, x:"K falls for exothermic reactions." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -306,8 +306,8 @@ PX.lectures['cm21'] = {
   eqs:[{ f:"Ka = [H+][A-]/[HA]", note:{ ar:"Ka = \u062d\u0627\u0635\u0644 \u0636\u0631\u0628 \u062a\u0631\u0643\u064a\u0632\u064a \u0627\u0644\u0623\u064a\u0648\u0646\u064a\u0646 \u00f7 \u062a\u0631\u0643\u064a\u0632 \u0627\u0644\u062d\u0645\u0636." } },
     { f:"pH = pKa + log([A-]/[HA])", note:{ ar:"pH = pKa + \u0644\u0648\u063a\u0627\u0631\u064a\u062a\u0645 \u0646\u0633\u0628\u0629 \u0627\u0644\u0642\u0627\u0639\u062f\u0629 \u0644\u0644\u062d\u0645\u0636." } }],
   pr:[{ q:"A weak acid at equilibrium is described by:", o:["Ka", "Ksp", "Kf", "Kw only"], a:0, x:"Ka describes the dissociation." },
-    { q:"A buffer resists pH change because:", o:["it contains a weak acid and its conjugate base", "it has a high pH", "it is dilute", "it contains a strong acid"], a:0, x:"The conjugate pair absorbs change." },
-    { q:"Diluting a weak acid solution:", o:["raises the fraction ionised", "lowers it", "does not change it", "makes it a strong acid"], a:0, x:"Dilution increases ionisation fraction." }]
+    { q:"A buffer resists pH change because:", o:["it has a high pH", "it contains a weak acid and its conjugate base", "it is dilute", "it contains a strong acid"], a: 1, x:"The conjugate pair absorbs change." },
+    { q:"Diluting a weak acid solution:", o:["lowers it", "does not change it", "raises the fraction ionised", "makes it a strong acid"], a: 2, x:"Dilution increases ionisation fraction." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -329,9 +329,9 @@ PX.lectures['cm22'] = {
     { t:"Physiological pH", ar:"\u0627\u0644\u0623\u0633 \u0627\u0644\u0647\u064a\u062f\u0631\u0648\u062c\u064a\u0646\u064a \u0627\u0644\u0641\u0633\u064a\u0648\u0644\u0648\u062c\u064a", en:"The narrow pH range in which living systems function." }],
   eqs:[{ f:"best buffering near pH = pKa", note:{ ar:"\u0623\u062d\u0633\u0646 \u062a\u0646\u0638\u064a\u0645 \u062d\u0648\u0644 pH = pKa." } },
     { f:"higher total concentration -> higher capacity", note:{ ar:"\u062a\u0631\u0643\u064a\u0632 \u0623\u0639\u0644\u0649 = \u0633\u0639\u0629 \u0623\u0639\u0644\u0649." } }],
-  pr:[{ q:"A buffer works best when pH is:", o:["close to its pKa", "far above its pKa", "exactly 7", "below 1"], a:0, x:"Near pKa." },
+  pr:[{ q:"A buffer works best when pH is:", o:["far above its pKa", "exactly 7", "below 1", "close to its pKa"], a: 3, x:"Near pKa." },
     { q:"Buffer capacity increases with:", o:["the total concentration of the pair", "dilution", "temperature only", "adding strong acid"], a:0, x:"More of the pair, more capacity." },
-    { q:"Blood pH is controlled mainly by:", o:["the bicarbonate system", "sodium chloride", "glucose", "urea"], a:0, x:"Bicarbonate buffering." }]
+    { q:"Blood pH is controlled mainly by:", o:["sodium chloride", "the bicarbonate system", "glucose", "urea"], a: 1, x:"Bicarbonate buffering." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -353,8 +353,8 @@ PX.lectures['cm23'] = {
     { t:"Indicator", ar:"\u0645\u0634\u0639\u0631", en:"A weak acid or base whose colour depends on pH." }],
   eqs:[{ f:"c1V1 / n1 = c2V2 / n2", note:{ ar:"\u0627\u0644\u062a\u0631\u0643\u064a\u0632 \u0648\u0627\u0644\u062d\u062c\u0645 \u0628\u064a\u062a\u0646\u0627\u0633\u0628\u0648\u0627 \u0645\u0639 \u0645\u0639\u0627\u0645\u0644\u0627\u062a \u0627\u0644\u062a\u0641\u0627\u0639\u0644." } },
     { f:"strong acid + strong base -> equivalence at pH 7", note:{ ar:"\u062d\u0645\u0636 \u0642\u0648\u064a + \u0642\u0627\u0639\u062f\u0629 \u0642\u0648\u064a\u0629 = \u0627\u0644\u062a\u0643\u0627\u0641\u0624 \u0639\u0646\u062f pH \u0667." } }],
-  pr:[{ q:"At the equivalence point:", o:["acid and base have reacted in exact stoichiometric amounts", "the indicator changes colour always", "pH is always 7", "no reaction has happened"], a:0, x:"Stoichiometric amounts have reacted." },
-    { q:"For a weak acid titrated with a strong base, the equivalence point pH is:", o:["above 7", "exactly 7", "below 7", "undefined"], a:0, x:"The conjugate base hydrolyses." },
+  pr:[{ q:"At the equivalence point:", o:["the indicator changes colour always", "pH is always 7", "acid and base have reacted in exact stoichiometric amounts", "no reaction has happened"], a: 2, x:"Stoichiometric amounts have reacted." },
+    { q:"For a weak acid titrated with a strong base, the equivalence point pH is:", o:["exactly 7", "below 7", "undefined", "above 7"], a: 3, x:"The conjugate base hydrolyses." },
     { q:"An indicator should change colour:", o:["over the steep part of the curve", "at the start", "after the endpoint", "anywhere"], a:0, x:"It must match the jump." }]
 };
 
@@ -377,9 +377,9 @@ PX.lectures['cm24'] = {
     { t:"Standard reduction potential", ar:"\u062c\u0647\u062f \u0627\u0644\u0627\u062e\u062a\u0632\u0627\u0644 \u0627\u0644\u0642\u064a\u0627\u0633\u064a", en:"The voltage of a half reaction under standard conditions." }],
   eqs:[{ f:"electrons lost = electrons gained", note:{ ar:"\u0627\u0644\u0625\u0644\u0643\u062a\u0631\u0648\u0646\u0627\u062a \u0627\u0644\u0645\u0641\u0642\u0648\u062f\u0629 = \u0627\u0644\u0625\u0644\u0643\u062a\u0631\u0648\u0646\u0627\u062a \u0627\u0644\u0645\u0643\u062a\u0633\u0628\u0629." } },
     { f:"E_cell = E_cathode - E_anode", note:{ ar:"\u062c\u0647\u062f \u0627\u0644\u062e\u0644\u064a\u0629 = \u062c\u0647\u062f \u0627\u0644\u0643\u0627\u062b\u0648\u062f - \u062c\u0647\u062f \u0627\u0644\u0623\u0646\u0648\u062f." } }],
-  pr:[{ q:"Oxidation means:", o:["loss of electrons", "gain of electrons", "gain of protons", "no change"], a:0, x:"Oxidation is electron loss." },
-    { q:"When balancing in basic solution you neutralise H+ with:", o:["OH-", "water only", "Na+", "electrons"], a:0, x:"OH- neutralises H+." },
-    { q:"A positive cell potential means the reaction is:", o:["favourable under standard conditions", "never spontaneous", "at equilibrium", "endothermic only"], a:0, x:"Positive E means favourable." }]
+  pr:[{ q:"Oxidation means:", o:["gain of electrons", "loss of electrons", "gain of protons", "no change"], a: 1, x:"Oxidation is electron loss." },
+    { q:"When balancing in basic solution you neutralise H+ with:", o:["water only", "Na+", "OH-", "electrons"], a: 2, x:"OH- neutralises H+." },
+    { q:"A positive cell potential means the reaction is:", o:["never spontaneous", "at equilibrium", "endothermic only", "favourable under standard conditions"], a: 3, x:"Positive E means favourable." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -402,8 +402,8 @@ PX.lectures['cm25'] = {
   eqs:[{ f:"E_cell = E_cathode - E_anode", note:{ ar:"\u062c\u0647\u062f \u0627\u0644\u062e\u0644\u064a\u0629 = \u062c\u0647\u062f \u0627\u0644\u0643\u0627\u062b\u0648\u062f - \u062c\u0647\u062f \u0627\u0644\u0623\u0646\u0648\u062f." } },
     { f:"positive E_cell -> spontaneous", note:{ ar:"\u062c\u0647\u062f \u0645\u0648\u062c\u0628 = \u062a\u0641\u0627\u0639\u0644 \u062a\u0644\u0642\u0627\u0626\u064a." } }],
   pr:[{ q:"Oxidation happens at the:", o:["anode", "cathode", "salt bridge", "voltmeter"], a:0, x:"Anode is where oxidation occurs." },
-    { q:"A positive cell potential means the reaction is:", o:["spontaneous", "impossible", "at equilibrium", "endothermic only"], a:0, x:"Positive E means favourable." },
-    { q:"Electrolysis requires:", o:["an external power supply", "only a salt bridge", "a catalyst only", "nothing extra"], a:0, x:"It drives a non-spontaneous reaction." }]
+    { q:"A positive cell potential means the reaction is:", o:["impossible", "spontaneous", "at equilibrium", "endothermic only"], a: 1, x:"Positive E means favourable." },
+    { q:"Electrolysis requires:", o:["only a salt bridge", "a catalyst only", "an external power supply", "nothing extra"], a: 2, x:"It drives a non-spontaneous reaction." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -425,9 +425,9 @@ PX.lectures['cm26'] = {
     { t:"Sacrificial metal", ar:"\u0641\u0644\u0632 \u062a\u0636\u062d\u064a\u0629", en:"A more reactive metal used to protect another from corrosion." }],
   eqs:[{ f:"electron flow -> proton pumping -> ATP", note:{ ar:"\u062a\u062f\u0641\u0642 \u0627\u0644\u0625\u0644\u0643\u062a\u0631\u0648\u0646\u0627\u062a = \u0636\u062e \u0628\u0631\u0648\u062a\u0648\u0646\u0627\u062a = \u062a\u0643\u0648\u064a\u0646 ATP." } },
     { f:"more reactive metal oxidises first", note:{ ar:"\u0627\u0644\u0641\u0644\u0632 \u0627\u0644\u0623\u0646\u0634\u0637 \u0628\u064a\u062a\u0623\u0643\u0633\u062f \u0627\u0644\u0623\u0648\u0644." } }],
-  pr:[{ q:"In respiration, the final electron acceptor is:", o:["oxygen", "water", "ATP", "glucose"], a:0, x:"Oxygen accepts the electrons." },
+  pr:[{ q:"In respiration, the final electron acceptor is:", o:["water", "ATP", "glucose", "oxygen"], a: 3, x:"Oxygen accepts the electrons." },
     { q:"Salt water speeds up rusting because it:", o:["carries ions and completes the circuit", "removes oxygen", "cools the metal", "adds electrons"], a:0, x:"Ions complete the circuit." },
-    { q:"A sacrificial metal works by:", o:["being oxidised instead of the protected metal", "blocking oxygen", "adding electrons", "lowering temperature"], a:0, x:"It oxidises first." }]
+    { q:"A sacrificial metal works by:", o:["blocking oxygen", "being oxidised instead of the protected metal", "adding electrons", "lowering temperature"], a: 1, x:"It oxidises first." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -449,8 +449,8 @@ PX.lectures['cm27'] = {
     { t:"Variable oxidation state", ar:"\u0631\u0642\u0645 \u0623\u0643\u0633\u062f\u0629 \u0645\u062a\u063a\u064a\u0631", en:"The metal can exist in more than one oxidation state." }],
   eqs:[{ f:"ligand field splitting -> colour", note:{ ar:"\u0627\u0646\u0641\u0635\u0627\u0644 \u0627\u0644\u0644\u064a\u062c\u0646\u062f = \u0644\u0648\u0646." } },
     { f:"two oxidation states -> catalytic cycle", note:{ ar:"\u0631\u0642\u0645\u064a\u0646 \u0623\u0643\u0633\u062f\u0629 = \u062f\u0648\u0631\u0629 \u062d\u0641\u0632\u064a\u0629." } }],
-  pr:[{ q:"Transition metals are coloured because:", o:["d orbitals are split and absorb visible light", "they are heavy", "they are magnetic", "they are hard"], a:0, x:"d-d transitions absorb light." },
-    { q:"A ligand is:", o:["an ion or molecule bound to a metal", "a free electron", "a proton", "a catalyst poison only"], a:0, x:"It binds the metal." },
+  pr:[{ q:"Transition metals are coloured because:", o:["they are heavy", "they are magnetic", "d orbitals are split and absorb visible light", "they are hard"], a: 2, x:"d-d transitions absorb light." },
+    { q:"A ligand is:", o:["a free electron", "a proton", "a catalyst poison only", "an ion or molecule bound to a metal"], a: 3, x:"It binds the metal." },
     { q:"Variable oxidation states matter because they allow:", o:["electron transfer in catalysis", "higher melting points", "lower density", "colourless compounds"], a:0, x:"They enable catalytic cycles." }]
 };
 
@@ -473,9 +473,9 @@ PX.lectures['cm28'] = {
     { t:"Spectrochemical series", ar:"\u0627\u0644\u0633\u0644\u0633\u0644\u0629 \u0627\u0644\u0637\u064a\u0641\u064a\u0629 \u0627\u0644\u0643\u064a\u0645\u064a\u0627\u0626\u064a\u0629", en:"The empirical ordering of ligands by splitting strength." }],
   eqs:[{ f:"large splitting -> low spin", note:{ ar:"\u0627\u0646\u0641\u0635\u0627\u0644 \u0643\u0628\u064a\u0631 = \u0633\u0628\u064a\u0646 \u0645\u0646\u062e\u0641\u0636." } },
     { f:"splitting energy -> colour absorbed", note:{ ar:"\u0637\u0627\u0642\u0629 \u0627\u0644\u0627\u0646\u0641\u0635\u0627\u0644 = \u0627\u0644\u0636\u0648\u0621 \u0627\u0644\u0645\u0645\u062a\u0635." } }],
-  pr:[{ q:"Crystal field theory treats ligands as:", o:["point charges that repel d electrons", "covalent partners only", "neutral atoms", "protons"], a:0, x:"Point charges." },
-    { q:"Strong field ligands give:", o:["large splitting and low spin", "small splitting and high spin", "no splitting", "no colour"], a:0, x:"Large splitting, low spin." },
-    { q:"A limitation of the model is that it ignores:", o:["covalent character of the metal-ligand bond", "the metal charge", "the number of ligands", "temperature"], a:0, x:"It ignores covalency." }]
+  pr:[{ q:"Crystal field theory treats ligands as:", o:["covalent partners only", "point charges that repel d electrons", "neutral atoms", "protons"], a: 1, x:"Point charges." },
+    { q:"Strong field ligands give:", o:["small splitting and high spin", "no splitting", "large splitting and low spin", "no colour"], a: 2, x:"Large splitting, low spin." },
+    { q:"A limitation of the model is that it ignores:", o:["the metal charge", "the number of ligands", "temperature", "covalent character of the metal-ligand bond"], a: 3, x:"It ignores covalency." }]
 };
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
@@ -498,6 +498,6 @@ PX.lectures['cm29'] = {
   eqs:[{ f:"metal centre -> electron transfer or polarisation", note:{ ar:"\u0645\u0631\u0643\u0632 \u0645\u0639\u062f\u0646\u064a = \u0646\u0642\u0644 \u0625\u0644\u0643\u062a\u0631\u0648\u0646\u0627\u062a \u0623\u0648 \u0627\u0633\u062a\u0642\u0637\u0627\u0628." } },
     { f:"free metal ions -> unwanted catalysis", note:{ ar:"\u0623\u064a\u0648\u0646\u0627\u062a \u062d\u0631\u0629 = \u062d\u0641\u0632 \u063a\u064a\u0631 \u0645\u0631\u063a\u0648\u0628." } }],
   pr:[{ q:"Iron in haemoglobin works because it can:", o:["bind oxygen reversibly", "dissolve in water", "form ionic bonds with water", "change colour only"], a:0, x:"Reversible oxygen binding." },
-    { q:"Zinc in enzymes usually:", o:["polarises a bond without changing oxidation state", "carries oxygen", "absorbs light", "stores energy"], a:0, x:"Zinc acts as a Lewis acid." },
-    { q:"Cells keep metal ions bound because free ions:", o:["catalyse unwanted reactions", "are too small", "cannot dissolve", "are neutral"], a:0, x:"Free ions are dangerous." }]
+    { q:"Zinc in enzymes usually:", o:["carries oxygen", "polarises a bond without changing oxidation state", "absorbs light", "stores energy"], a: 1, x:"Zinc acts as a Lewis acid." },
+    { q:"Cells keep metal ions bound because free ions:", o:["are too small", "cannot dissolve", "catalyse unwanted reactions", "are neutral"], a: 2, x:"Free ions are dangerous." }]
 };
