@@ -16,7 +16,8 @@
     play:'<svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>',
     dl:'<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4v10"/><path d="M7 11l5 5 5-5"/><path d="M5 20h14"/></svg>',
     print:'<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 9V3h10v6"/><rect x="4" y="9" width="16" height="8" rx="2"/><path d="M7 17h10v4H7z"/></svg>',
-    arrow:'<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 6l-6 6 6 6"/></svg>'
+    arrow:'<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 6l-6 6 6 6"/></svg>',
+    book:'<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M8 7h8"/></svg>',
   };
   P.ico=function(n){ return ICONS[n]||''; };
 
@@ -41,6 +42,8 @@
   function units(){ return P.plan.units; }
   function byId(id){ return units().filter(function(u){return u.id===id;})[0]||null; }
   function lec(id){ return P.lectures[id]||null; }
+  function isRead(u){ var L=u&&lec(u.id); return !!(L&&L.kind==='read'); }
+  function openLabel(u,started){ return isRead(u) ? (started?'\u0643\u0645\u0651\u0644 \u0627\u0644\u062f\u0631\u0633':'\u0627\u0641\u062a\u062d \u0627\u0644\u062f\u0631\u0633') : (started?'\u0643\u0645\u0651\u0644 \u0645\u0646 \u062d\u064a\u062b \u0648\u0642\u0641\u062a':'\u0627\u062d\u0636\u0631 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629'); }
   function title(u){ var L=lec(u.id); return L? L.t : u.t; }
   function subj(id){ return P.subjects.filter(function(s){return s.id===id;})[0]||P.subjects[0]; }
   function subUnits(id){ return units().filter(function(u){ return u.sub===id; }); }
@@ -131,7 +134,7 @@
       h+='<section class="card hero"><div class="kicker">\u0645\u062d\u0627\u0636\u0631\u0629 \u0627\u0644\u064a\u0648\u0645 \u00b7 '+esc(fmtDate(todayISO()))+'</div>';
       h+='<h1 class="title ltr">'+esc(tuL.t.en)+'<span class="ar">'+esc(tuL.t.ar)+'</span></h1>';
       h+='<div class="meta"><span class="tag">'+esc(subj(byId(tu.id).sub).name.ar)+'</span><span class="tag">'+tuL.mins+' \u062f\u0642\u064a\u0642\u0629</span></div>';
-      h+='<a class="btn primary" target="_blank" rel="noopener" href="'+esc(tuL.yt)+'">'+P.ico('play')+' \u0627\u062d\u0636\u0631 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629</a>';
+      h+='<a class="btn primary" target="_blank" rel="noopener" href="'+esc(tuL.yt)+'">'+P.ico(isRead(tu)?'book':'play')+' '+openLabel(tu,false)+'</a>';
       h+='<a class="btn" href="#/lecture/'+tu.id+'">\u0627\u0644\u0645\u0644\u062e\u0635 \u0648\u0627\u0644\u062a\u062f\u0631\u064a\u0628\u0627\u062a</a></section>';
     }
     h+='<div class="sechead"><span class="bar"></span><div><h2>\u0627\u0644\u0645\u0648\u0627\u062f</h2><div class="en">Subjects \u2014 \u0627\u0628\u062f\u0623 \u0645\u0646 \u0623\u064a \u0645\u0627\u062f\u0629</div></div></div>';
@@ -148,7 +151,7 @@
       if(nx){ h+='<div class="subnext ltr">'+esc(title(nx).ar)+' \u00b7 <span class="muted">'+esc(title(nx).en)+'</span></div>'; }
       else { h+='<div class="subnext muted">'+(n? '\u062e\u0644\u0635\u062a \u0627\u0644\u0645\u0627\u062f\u0629 \u2713' : '\u0627\u0644\u0645\u062d\u062a\u0648\u0649 \u0642\u064a\u062f \u0627\u0644\u0625\u0639\u062f\u0627\u062f')+'</div>'; }
       h+='<div class="btnrow">';
-      if(nx) h+='<a class="btn primary" target="_blank" rel="noopener" href="'+esc(nx.yt)+'">'+P.ico('play')+' '+(started?'\u0643\u0645\u0651\u0644 \u0645\u0646 \u062d\u064a\u062b \u0648\u0642\u0641\u062a':'\u0627\u062d\u0636\u0631 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629')+'</a>';
+      if(nx) h+='<a class="btn primary" target="_blank" rel="noopener" href="'+esc(nx.yt)+'">'+P.ico(isRead(nx)?'book':'play')+' '+openLabel(nx,started)+'</a>';
       else h+='<span class="btn primary disabled">'+(n?'\u062e\u0644\u0635\u062a':'\u0642\u0631\u064a\u0628\u064b\u0627')+'</span>';
       h+='<a class="btn ghost" href="#/subject/'+s.id+'">'+(n?'\u0643\u0644 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0627\u062a':'\u0627\u0644\u062e\u0631\u064a\u0637\u0629')+'</a>';
       h+='</div>';
@@ -167,7 +170,7 @@
     if(hsi){ h+='<div class="heroimg" style="background-image:url(\'img/'+esc(hsi)+'.webp\')"></div>'; }
     h+='<div class="kicker">'+esc(s.name.en)+'</div><h1 class="title">'+esc(s.name.ar)+'<span class="ar">'+us.length+' \u0645\u062d\u0627\u0636\u0631\u0629 \u00b7 '+pc+'% \u0645\u0643\u062a\u0645\u0644</span></h1>';
     h+='<div class="progbar"><i style="width:'+pc+'%"></i></div>';
-    if(nx) h+='<a class="btn primary" style="margin-top:12px" target="_blank" rel="noopener" href="'+esc(nx.yt)+'">'+P.ico('play')+' \u0627\u062d\u0636\u0631 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629 \u0627\u0644\u062a\u0627\u0644\u064a\u0629</a>';
+    if(nx) h+='<a class="btn primary" style="margin-top:12px" target="_blank" rel="noopener" href="'+esc(nx.yt)+'">'+P.ico(isRead(nx)?'book':'play')+' '+(isRead(nx)?'\u0627\u0641\u062a\u062d \u0627\u0644\u062f\u0631\u0633 \u0627\u0644\u062a\u0627\u0644\u064a':'\u0627\u062d\u0636\u0631 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629 \u0627\u0644\u062a\u0627\u0644\u064a\u0629')+'</a>';
     h+='</section>';
     if(!us.length){ h+='<div class="card"><p class="muted">\u0627\u0644\u0645\u062d\u062a\u0648\u0649 \u0628\u064a\u062a\u0636\u0627\u0641 \u0642\u0631\u064a\u0628\u064b\u0627.</p></div>'; return h; }
     if(s.srcNote){ h+='<section class="card tight"><div class="small muted" style="line-height:1.75">'+esc(s.srcNote.ar)+'</div></section>'; }
@@ -182,7 +185,13 @@
       'CrashCourse History of Science':{id:'hs',ar:'History of Science',en:'from the presocratics',desc:'\u0664\u0667 \u062d\u0644\u0642\u0629 \u0641\u064a \u062a\u0627\u0631\u064a\u062e \u0627\u0644\u0639\u0644\u0645'},
       'Professor Dave Explains':{id:'pd',ar:'Professor Dave',en:'core',desc:'\u0627\u0644\u0623\u0633\u0627\u0633 \u0633\u0647\u0644 \u2192 \u0635\u0639\u0628'},
       'Stanford \u00b7 Mathematical Thinking':{id:'stan',ar:'Stanford \u2014 Mathematical Thinking',en:'in parallel',desc:'\u0628\u0627\u0644\u062a\u0648\u0627\u0632\u064a \u0645\u0639 \u0627\u0644\u0623\u0633\u0627\u0633'},
-      'Oxford Public Lectures':{id:'ox',ar:'\u0645\u062d\u0627\u0636\u0631\u0627\u062a \u0623\u0648\u0643\u0633\u0641\u0648\u0631\u062f',en:'monthly',desc:'\u0645\u062d\u0627\u0636\u0631\u0629 \u0634\u0647\u0631\u064a\u0629 \u0644\u0644\u0639\u0627\u0645\u0629'}
+      'Oxford Public Lectures':{id:'ox',ar:'\u0645\u062d\u0627\u0636\u0631\u0627\u062a \u0623\u0648\u0643\u0633\u0641\u0648\u0631\u062f',en:'monthly',desc:'\u0645\u062d\u0627\u0636\u0631\u0629 \u0634\u0647\u0631\u064a\u0629 \u0644\u0644\u0639\u0627\u0645\u0629'},
+      '\u0627\u0644\u0623\u0633\u0627\u0633\u064a\u0627\u062a':{id:'ai-basics',ar:'\u0627\u0644\u0623\u0633\u0627\u0633\u064a\u0627\u062a',en:'start here',desc:'\u0643\u0644\u0648\u062f \u0625\u064a\u0647\u060c \u0625\u0632\u0627\u064a \u0628\u064a\u0634\u062a\u063a\u0644\u060c \u0648\u062d\u062f\u0648\u062f\u0647'},
+      '\u0627\u0644\u0640Prompting':{id:'ai-prompt',ar:'\u0627\u0644\u0640Prompting',en:'core skill',desc:'\u0627\u0644\u0637\u0644\u0628 \u0648\u0627\u0644\u0633\u064a\u0627\u0642 \u0648\u0627\u0644\u0634\u0643\u0644 \u0648\u0627\u0644\u062a\u062d\u0642\u0642'},
+      '\u0627\u0644\u0645\u0634\u0627\u0631\u064a\u0639 \u0648\u0627\u0644\u0645\u0644\u0641\u0627\u062a':{id:'ai-files',ar:'\u0627\u0644\u0645\u0634\u0627\u0631\u064a\u0639 \u0648\u0627\u0644\u0645\u0644\u0641\u0627\u062a',en:'workspace',desc:'Projects \u0648\u0627\u0644\u0631\u0641\u0639 \u0648\u0627\u0644\u0640Artifacts'},
+      'Skills':{id:'ai-skills',ar:'Skills',en:'the core',desc:'\u0628\u0646\u0627\u0621 \u0645\u0647\u0627\u0631\u0627\u062a \u0645\u0646 \u0627\u0644\u0635\u0641\u0631'},
+      '\u0627\u0633\u062a\u062e\u062f\u0627\u0645\u0627\u062a \u0627\u0644\u0645\u0639\u0644\u0645':{id:'ai-uses',ar:'\u0627\u0633\u062a\u062e\u062f\u0627\u0645\u0627\u062a \u0627\u0644\u0645\u0639\u0644\u0645',en:'in class',desc:'\u062a\u062e\u0637\u064a\u0637 \u0648\u062a\u0642\u064a\u064a\u0645 \u0648\u062a\u0648\u0627\u0635\u0644'},
+      '\u0627\u0644\u0623\u0645\u0627\u0646 \u0648\u0627\u0644\u062e\u0635\u0648\u0635\u064a\u0629':{id:'ai-safety',ar:'\u0627\u0644\u0623\u0645\u0627\u0646 \u0648\u0627\u0644\u062e\u0635\u0648\u0635\u064a\u0629',en:'non-negotiable',desc:'\u0628\u064a\u0627\u0646\u0627\u062a \u0627\u0644\u0637\u0644\u0628\u0629 \u0648\u0627\u0644\u0625\u0641\u0635\u0627\u062d \u0648\u0627\u0644\u062d\u062f\u0648\u062f'}
     };
     var groups=[], order=[];
     us.forEach(function(u){

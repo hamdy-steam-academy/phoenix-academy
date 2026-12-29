@@ -30,7 +30,7 @@
     h+='<div class="meta"><span class="tag">'+L.mins+' \u062f\u0642\u064a\u0642\u0629</span><span class="tag">'+(done?'\u062e\u0644\u0635\u062a\u0647\u0627 \u2713':'\u0644\u0633\u0647')+'</span></div>';
     var pdfp=(P.pdfmap&&P.pdfmap[id])||null;
     h+='<div class="btnrow">';
-    h+='<a class="btn primary" target="_blank" rel="noopener" href="'+esc(L.yt)+'">'+P.ico('play')+' \u0627\u062d\u0636\u0631 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629</a>';
+    h+='<a class="btn primary" target="_blank" rel="noopener" href="'+esc(L.yt)+'">'+P.ico(L.kind==='read'?'book':'play')+' '+(L.kind==='read'?'\u0627\u0641\u062a\u062d \u0627\u0644\u062f\u0631\u0633':'\u0627\u062d\u0636\u0631 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629')+'</a>';
     h+=(pdfp? '<a class="btn" href="pdf/'+esc(pdfp)+'" download>'+P.ico('dl')+' \u062d\u0645\u0651\u0644 PDF \u0627\u0644\u0645\u0644\u062e\u0635</a>' : '<button class="btn" onclick="window.print()">'+P.ico('dl')+' \u062d\u0641\u0638 \u0645\u0644\u062e\u0635 PDF</button>');
     if(P.bank2&&P.bank2[id]) h+='<a class="btn ghost" href="#/bank/'+id+'">\u0628\u0646\u0643 \u0627\u0644\u0623\u0633\u0626\u0644\u0629</a>';
     h+='<button class="btn ghost" id="watchBtn" data-id="'+id+'">'+((S.watched&&S.watched[id])?'\u2713 \u0634\u0641\u062a\u0647\u0627':'\u0634\u0641\u062a \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629')+'</button>';
@@ -116,6 +116,17 @@
         h+='<a class="linkbox" target="_blank" rel="noopener" href="'+esc(r.url)+'"><b>'+esc(r.name)+' \u2197</b><span>'+esc(l.task.ar)+'</span></a>';
       });
       h+='<div class="checkline"><input type="checkbox" id="todayTask" '+(S.today[id]?'checked':'')+'><label for="todayTask"><b>\u062a\u0645\u0631\u064a\u0646 \u0627\u0644\u0646\u0647\u0627\u0631\u062f\u0629</b> \u2014 '+esc(tr.today.ar)+'</label></div>';
+      h+='</section>';
+    }
+
+
+    /* sources + availability */
+    if(L.sources && L.sources.length){
+      var AV={'free':'\u0645\u062c\u0627\u0646\u064a \u0644\u0644\u062c\u0645\u064a\u0639','paid':'\u062e\u0637\u0637 \u0645\u062f\u0641\u0648\u0639\u0629','us':'\u0623\u0645\u0631\u064a\u0643\u0627 \u0641\u0642\u0637'};
+      h+='<section class="card"><div class="sechead"><span class="bar"></span><div><h2>\u0627\u0644\u0645\u0635\u062f\u0631</h2><div class="en">source &middot; \u0645\u062a\u0627\u062d \u0644\u0645\u064a\u0646</div></div></div>';
+      L.sources.forEach(function(s){
+        h+='<a class="linkbox" target="_blank" rel="noopener" href="'+esc(s.u)+'"><b>'+esc(s.t)+' \u2197</b><span>\u0645\u062a\u0627\u062d \u0644\u0645\u064a\u0646: '+esc(AV[s.avail]||s.avail)+' \u2014 Anthropic</span></a>';
+      });
       h+='</section>';
     }
 
