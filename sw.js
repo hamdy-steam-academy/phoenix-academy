@@ -1,5 +1,5 @@
 /* Phoenix Academy service worker - build-scoped cache, network-first for HTML and data. */
-var BUILD = 'v170';
+var BUILD = 'v171';
 var CACHE = 'phoenix-' + BUILD;
 var SHELL = ['./','./index.html','./styles.css','./app.js','./app2.js','./app3.js','./app4.js',
   './manifest.webmanifest','./img/icon-192.png','./img/icon-512.png','./img/chem.webp','./img/flame.webp',
@@ -17,6 +17,7 @@ SHELL.push('./data-interview-3.js');
 SHELL.push('./data-interview-bank.js');
 SHELL.push('./app-interview.js');
 SHELL.push('./app-hour.js');
+SHELL.push('./app-plan.js');
 SHELL.push('./app-ielts.js');
 SHELL.push('./app-gclaude.js');
 SHELL.push('./app-fix.js');

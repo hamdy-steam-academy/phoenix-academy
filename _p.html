@@ -1,0 +1,23 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"></head><body><pre id="out">…</pre><script>
+var f=document.createElement('iframe');f.style.cssText='width:430px;height:1000px;position:absolute;left:-9999px';f.src='index.html?t='+Math.random()+'#/';
+var log={},d,w,PX;
+function step(fn,ms){return new Promise(function(r){setTimeout(function(){try{fn();}catch(e){(log.err=log.err||[]).push(e.message);}r();},ms);});}
+f.onload=function(){d=f.contentDocument;w=f.contentWindow;PX=w.PX;
+(async function(){
+ await step(function(){},1800);
+ // scenario A: a normal new day
+ await step(function(){ var st=PX.__plan.state(); log.A={total:st.total,done:st.done,today:st.todays.length,quota:st.quota,leftDays:st.leftDays,behind:st.behind,endISO:st.p.endISO,proj:st.projISO}; },200);
+ await step(function(){ var t=d.body.innerText.replace(/\s+/g,' '); log.A.card=/خطة اليوم/.test(t); log.A.top=d.body.innerText.trim().slice(0,60); },200);
+ // mark one done
+ await step(function(){ var b=d.querySelector('button.planDone'); log.A.firstBtn=!!b; if(b) b.click(); },600);
+ await step(function(){ log.A.afterDone={done:PX.__plan.state().done, doneKeys:Object.keys(PX.S.done||{}).length}; },400);
+ // scenario B: a missed day — pretend the plan started 5 days ago with nothing done
+ await step(function(){ var p=PX.S.plan; var d0=new Date(); d0.setDate(d0.getDate()-5); p.startISO=d0.toISOString().slice(0,10); PX.save(); PX.route(); },600);
+ await step(function(){ var st=PX.__plan.state(); log.B={today:st.todays.length,quota:st.quota,behind:st.behind,expected:st.expected,leftDays:st.leftDays}; },400);
+ // change the end date: plan recalculates
+ await step(function(){ PX.S.plan.endISO='2027-01-15'; PX.save(); PX.route(); },600);
+ await step(function(){ var st=PX.__plan.state(); log.C={endISO:st.p.endISO,leftDays:st.leftDays,quota:st.quota,today:st.todays.length}; },400);
+ document.getElementById('out').textContent=JSON.stringify(log,null,1);document.title='DONE';
+})();};
+document.body.appendChild(f);
+</script></body></html>

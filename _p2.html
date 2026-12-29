@@ -1,0 +1,20 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"></head><body><pre id="out">…</pre><script>
+var f=document.createElement('iframe');f.style.cssText='width:430px;height:1000px;position:absolute;left:-9999px';f.src='index.html?t='+Math.random()+'#/';
+var log={},d,w,PX;
+function step(fn,ms){return new Promise(function(r){setTimeout(function(){try{fn();}catch(e){(log.err=log.err||[]).push(e.message);}r();},ms);});}
+f.onload=function(){d=f.contentDocument;w=f.contentWindow;PX=w.PX;
+(async function(){
+ await step(function(){},1800);
+ await step(function(){ var st=PX.__plan.state(); log.A={today:st.todays.length,quota:st.quota,behind:st.behind,leftDays:st.leftDays,endISO:st.p.endISO,total:st.total}; },200);
+ await step(function(){ var b=d.querySelector('button.planDone'); if(b) b.click(); },600);
+ await step(function(){ log.A.done=PX.__plan.state().done; },300);
+ // missed 5 days, nothing done
+ await step(function(){ var d0=new Date(); d0.setDate(d0.getDate()-5); PX.S.plan.startISO=d0.getFullYear()+'-'+('0'+(d0.getMonth()+1)).slice(-2)+'-'+('0'+d0.getDate()).slice(-2); PX.S.done={}; PX.save(); PX.route(); },600);
+ await step(function(){ var st=PX.__plan.state(); log.B={today:st.todays.length,quota:st.quota,behind:st.behind,expected:st.expected}; },400);
+ // user catches up: mark 36 done -> behind should fall
+ await step(function(){ var q=PX.__plan.queue(); PX.S.done={}; q.slice(0,36).forEach(function(u){PX.S.done[u.id]=new Date().toISOString();}); PX.save(); PX.route(); },700);
+ await step(function(){ var st=PX.__plan.state(); log.C={done:st.done,today:st.todays.length,behind:st.behind,ahead:st.ahead,proj:st.projISO}; },400);
+ document.getElementById('out').textContent=JSON.stringify(log,null,1);document.title='DONE';
+})();};
+document.body.appendChild(f);
+</script></body></html>
