@@ -58,7 +58,19 @@
     }
 
     /* prerequisites chain */
-    var uu=u, pre=uu.pre?P.byId(uu.pre):null, us=P.subUnits(uu.sub), idx=us.map(function(x){return x.id;}).indexOf(uu.id), nxt=us[idx+1]||null;
+    var uu=u, pre=uu.pre?P.byId(uu.pre):null, us=P.subUnits(uu.sub), idx=us.map(function(x){return x.id;}).indexOf(uu.id), nxt=null;
+    (function(){ /* next = same track first, then the next track in the subject (matrix order is not track order) */
+      var track=uu.track||'', same=[], tracks=[], i;
+      for(i=0;i<us.length;i++){ var tk=us[i].track||''; if(tracks.indexOf(tk)<0) tracks.push(tk); }
+      var ti=tracks.indexOf(track);
+      for(i=idx+1;i<us.length;i++){ if((us[i].track||'')===track){ nxt=us[i]; break; } }
+      if(!nxt && ti>=0){
+        for(var t=ti+1;t<tracks.length && !nxt;t++){
+          for(i=0;i<us.length;i++){ if((us[i].track||'')===tracks[t]){ nxt=us[i]; break; } }
+        }
+      }
+      if(!nxt){ for(i=idx+1;i<us.length;i++){ nxt=us[i]; break; } }
+    })();
     if(pre||nxt){
       h+='<section class="card tight"><div class="small muted" style="margin-bottom:6px">\u0633\u0644\u0633\u0644\u0629 \u0627\u0644\u0645\u062a\u0637\u0644\u0628\u0627\u062a</div>';
       if(pre) h+='<a class="linkbox" href="#/lecture/'+pre.id+'"><b>\u0642\u0628\u0644\u0647\u0627 \u00b7 '+esc(pre.t.en)+'</b><span>'+esc(pre.t.ar)+(S.done[pre.id]?' \u00b7 \u062e\u0644\u0635\u062a\u0647\u0627 \u2713':' \u00b7 \u0644\u0633\u0647')+'</span></a>';
