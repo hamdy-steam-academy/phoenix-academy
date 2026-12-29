@@ -1,0 +1,18 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"></head><body><pre id="out">…</pre>
+<script>
+var f=document.createElement('iframe'); f.style.cssText='width:400px;height:700px;position:absolute;left:-9999px';
+f.src='index.html?t='+Math.random();
+f.onload=function(){ setTimeout(function(){
+  var w=f.contentWindow,d=f.contentDocument,PX=w.PX,out={};
+  PX.hourMins=0.03;             // 1.8s per block, to exercise the timer path
+  w.location.hash='#/hour';
+  setTimeout(function(){ out.b1=(d.querySelector('.card.hero .kicker')||{}).innerText||''; },700);
+  setTimeout(function(){
+    out.b2=(d.querySelector('.card.hero .kicker')||{}).innerText||'';
+    out.clock=(d.getElementById('hourClock')||{}).textContent||'';
+    out.state=JSON.stringify(PX.S.hour.blocks.map(function(b){return b.id+':'+(b.done?'done':b.skipped?'skip':'-')}));
+    document.getElementById('out').textContent=JSON.stringify(out); document.title='DONE';
+  },3000);
+},1200); };
+document.body.appendChild(f);
+</script></body></html>

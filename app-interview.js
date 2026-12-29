@@ -224,6 +224,7 @@
 
   /* ---------- home card ---------- */
   function homeCard() {
+    if (P.hourHome) return;
     var app = document.getElementById('app'); if (!app) return;
     if (document.getElementById('ivCard')) return;
     var nd = nextDay(), p = dayOf(nd);

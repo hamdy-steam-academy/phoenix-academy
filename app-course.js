@@ -144,6 +144,7 @@
 
   /* ---------- home card ---------- */
   function homeCard() {
+    if (P.hourHome) return;
     var app = document.getElementById('app'); if (!app) return;
     if (document.getElementById('courseCard')) return;
     var list = P.courseList ? P.courseList() : []; if (!list.length) return;

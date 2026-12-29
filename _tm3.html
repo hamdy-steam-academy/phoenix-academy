@@ -1,0 +1,24 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"></head><body><pre id="out">start</pre>
+<script>
+var f=document.createElement('iframe'); f.style.cssText='width:400px;height:700px;position:absolute;left:-9999px';
+f.src='index.html?t='+Math.random()+'#/mission';
+var log=[];
+f.onload=function(){ setTimeout(function(){
+  var d=f.contentDocument, w=f.contentWindow, PX=w.PX;
+  d.getElementById('hourSkip').click();
+  setTimeout(function(){
+    var n=0; var t=setInterval(function(){
+      var dn=d.getElementById('hourDone');
+      if(dn && n<6){ n++; dn.click(); } else { clearInterval(t);
+        setTimeout(function(){
+          log.push('sum='+((d.body.innerText.match(/خلصت مهمة[\s\S]{0,80}/)||[''])[0]).replace(/\s+/g,' '));
+          log.push('again='+!!d.getElementById('hourAgain'));
+          log.push('done='+JSON.stringify(PX.S.mission.done));
+          document.getElementById('out').textContent=log.join(' || '); document.title='DONE';
+        },400);
+      }
+    },250);
+  },500);
+},1200); };
+document.body.appendChild(f);
+</script></body></html>
