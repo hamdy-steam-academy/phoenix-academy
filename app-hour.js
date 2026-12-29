@@ -188,6 +188,14 @@
     return unitBody(it.id);
   }
 
+  function blockClock() {
+    var rs = (S.mission && S.mission.run) || null;
+    var total = Math.round((P.hourMins || BLOCK_MINS) * 60);
+    var left = total;
+    if (rs && rs.blockAt && rs.blockI === rs.i) left = Math.max(0, total - Math.round((Date.now() - rs.blockAt) / 1000));
+    return ('0' + Math.floor(left / 60)).slice(-2) + ':' + ('0' + (left % 60)).slice(-2);
+  }
+
   P.viewMission = function () {
     var ms = missionState();
     if (ms.showSummary) return missionSummary(ms.showSummary);
@@ -196,7 +204,7 @@
     var label = it.type === 'iv' ? { ar: 'مقابلات', en: 'Interview' } : (subj(it.sub) ? subj(it.sub).name : { ar: it.sub, en: it.sub });
     var h = '<section class="card hero"><div class="kicker">' + 'مهمة ' + arNum(rs.n) + ' من ' + arNum(totalMissions()) + ' · بلوك ' + arNum(rs.i + 1) + ' من ' + arNum(m.items.length) + '</div>';
     h += '<h1 class="title" style="font-size:20px">' + esc(label.ar) + ' <span class="ar">' + arNum(BLOCK_MINS) + ' دقيقة</span></h1>';
-    h += '<div class="row" style="justify-content:space-between;align-items:center;margin-top:6px"><div class="timer" id="hourClock" style="font-size:30px">15:00</div><div class="tiny muted">' + 'بيتنقل لوحده لما الوقت يخلص' + '</div></div>';
+    h += '<div class="row" style="justify-content:space-between;align-items:center;margin-top:6px"><div class="timer" id="hourClock" style="font-size:30px">' + blockClock() + '</div><div class="tiny muted">' + 'بيتنقل لوحده لما الوقت يخلص' + '</div></div>';
     h += '<div class="progbar" style="margin-top:8px"><i id="hourBar" style="width:100%"></i></div></section>';
     h += '<section class="card">' + itemBody(it) + '</section>';
     h += '<section class="card"><div class="btnrow"><button class="btn primary" id="hourDone">' + 'خلصت' + '</button><button class="btn ghost" id="hourSkip">' + 'تخطي' + '</button><button class="btn ghost" id="hourStop">' + 'خروج' + '</button></div></section>';
@@ -235,8 +243,11 @@
     if (ms.showSummary) return;
     var rs = runState(), m = missionOf(rs.n);
     if (!rs.startedAt) { rs.startedAt = Date.now(); P.save(); }
+    if (!rs.blockAt || rs.blockI !== rs.i) { rs.blockAt = Date.now(); rs.blockI = rs.i; P.save(); }
     var mins = (P.hourMins || BLOCK_MINS);
-    var left = Math.round(mins * 60), total = left;
+    var total = Math.round(mins * 60);
+    var spent = Math.max(0, Math.round((Date.now() - rs.blockAt) / 1000));
+    var left = Math.max(0, total - spent);
     var clock = document.getElementById('hourClock'), bar = document.getElementById('hourBar');
     function paint() {
       if (clock) clock.textContent = ('0' + Math.floor(left / 60)).slice(-2) + ':' + ('0' + (left % 60)).slice(-2);

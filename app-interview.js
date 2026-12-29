@@ -107,11 +107,16 @@
 
   P.bindIVDay = function (n) {
     Array.prototype.forEach.call(document.querySelectorAll('textarea.ivans'), function (t) {
-      t.addEventListener('change', function () {
+      var pending = null;
+      function stash() {
         var d = t.getAttribute('data-d'), i = t.getAttribute('data-i');
         if (!S.iv.answers[d]) S.iv.answers[d] = {};
         S.iv.answers[d][i] = t.value; P.save();
-      });
+      }
+      t.addEventListener('input', function () { clearTimeout(pending); pending = setTimeout(stash, 400); });
+      t.addEventListener('change', stash);
+      t.addEventListener('blur', stash);
+      t.addEventListener('keyup', function (e) { if (e.key === 'Tab') stash(); });
     });
     var clock = document.getElementById('ivClock'), h = null, left = 120;
     function paint() { if (clock) clock.textContent = ('0' + Math.floor(left / 60)).slice(-2) + ':' + ('0' + (left % 60)).slice(-2); }
@@ -207,9 +212,16 @@
       }
       function run() { clearInterval(tick); tick = setInterval(function () { left--; paint(); if (left <= 0) { clearInterval(tick); if (P.toast) P.toast('خلصت دقيقتين — انتقل للسؤال اللي بعده'); } }, 1000); }
       showQ(); run();
-      document.getElementById('ivNext').addEventListener('click', function () {
-        if (idx < 4) { idx++; showQ(); run(); }
-        else if (P.toast) P.toast('دي آخر الأسئلة — قيّم نفسك');
+      var nextBtn = document.getElementById('ivNext');
+      function paintNext() {
+        if (!nextBtn) return;
+        var last = idx >= picked.length - 1;
+        nextBtn.textContent = last ? 'دي آخر سؤال — قيّم نفسك تحت' : 'السؤال التالي';
+        nextBtn.disabled = last;
+      }
+      paintNext();
+      nextBtn.addEventListener('click', function () {
+        if (idx < picked.length - 1) { idx++; showQ(); run(); paintNext(); }
       });
       document.getElementById('ivFullScore').addEventListener('click', function () {
         var n = 0;

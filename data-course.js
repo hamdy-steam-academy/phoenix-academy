@@ -110,7 +110,7 @@
   function scheme(sub, rubric) {
     var items = [];
     for (var i = 1; i <= 8; i++) {
-      items.push({ id: 'ps' + i, kind: 'ps', week: Math.ceil(i / 1), weight: 2.5, due: 'الخميس ٢٢:٠٠',
+      items.push({ id: 'ps' + i, kind: 'ps', week: i, weight: 2.5, due: 'الأسبوع ' + i + ' · الخميس ٢٢:٠٠',
         title: { en: 'Problem set ' + i, ar: 'مسألة ' + i } });
     }
     items.push({ id: 'midterm', kind: 'midterm', week: 4, weight: 20, due: 'آخر الأسبوع ٤', title: { en: 'Midterm', ar: 'امتحان نصف الفصل' } });

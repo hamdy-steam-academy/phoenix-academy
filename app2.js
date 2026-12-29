@@ -5,12 +5,17 @@
 
   function md(){ return ''; }
 
+  function planHref(u) {
+    var sub = u && u.sub ? u.sub : '';
+    if (sub && P.courseOf && P.courseOf(sub)) return '#/syllabus/' + sub;
+    return '#/course';
+  }
   P.viewLecture=function(id){
     var u=P.plan.units.filter(function(x){return x.id===id;})[0];
     var L=P.lectures[id];
     if(!u) return '<div class="card">\u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629 \u063a\u064a\u0631 \u0645\u0648\u062c\u0648\u062f\u0629. <a href="#/course">\u0627\u0631\u062c\u0639 \u0644\u0644\u062e\u0637\u0629</a></div>';
     if(!L){
-      return '<a class="backlink" href="#/course">\u2192 \u0627\u0644\u062e\u0637\u0629</a>'+
+      return '<a class="backlink" href="'+planHref(u)+'">\u2192 \u0627\u0644\u062e\u0637\u0629</a>'+
         '<section class="card"><div class="kicker">Lecture '+u.n+'</div><h1 class="title ltr">'+esc(u.t.en)+'<span class="ar">'+esc(u.t.ar)+'</span></h1>'+
         '<p class="muted">\u0627\u0644\u0645\u0644\u062e\u0635 \u0648\u0627\u0644\u062a\u062f\u0631\u064a\u0628\u0627\u062a \u0644\u0633\u0647 \u0628\u062a\u062a\u0636\u0627\u0641. \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629 \u0645\u062a\u0627\u062d\u0629 \u0627\u0644\u0622\u0646 \u0639\u0644\u0649 \u064a\u0648\u062a\u064a\u0648\u0628:</p>'+
         '<a class="btn primary" target="_blank" rel="noopener" href="'+esc(u.yt)+'">\u25b6 \u0627\u062d\u0636\u0631 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629</a>'+
@@ -23,7 +28,7 @@
           return x; })();
     }
     var done=!!S.done[id], th=(P.think&&P.think[id])||null, tr=(P.try&&P.try[id])||null;
-    var h='<a class="backlink" href="#/course">\u2192 \u0627\u0644\u062e\u0637\u0629</a>';
+    var h='<a class="backlink" href="'+planHref(u)+'">\u2192 \u0627\u0644\u062e\u0637\u0629</a>';
     h+='<section class="card hero">';
     h+='<div class="kicker">Lecture '+L.n+' \u00b7 '+esc((P.subjects.filter(function(x){return x.id===u.sub;})[0]||{name:{en:""}}).name.en)+'</div>';
     h+='<h1 class="title ltr">'+esc(L.t.en)+'<span class="ar">'+esc(L.t.ar)+'</span></h1>';

@@ -242,7 +242,8 @@
       h += '</section>';
       h += '<section class="card"><div class="btnrow"><button class="btn primary" data-sess="toquiz">كمّل للأسئلة</button>';
       h += '<button class="btn ghost" data-sess="watch">شفتها قبل كده؟ سجّلها</button></div>';
-      h += '<div class="small muted" style="margin-top:8px"><a href="#/lecture/' + id + '">افتح الدرس كامل بالبنك والـPDF</a></div></section>';
+      var lhref = id ? '#/lecture/' + encodeURIComponent(id) : '#/course';
+      h += '<div class="small muted" style="margin-top:8px"><a href="' + lhref + '">افتح الدرس كامل بالبنك والـPDF</a></div></section>';
       return h;
     }
     if (s.step === 'quiz' || s.step === 'review') {

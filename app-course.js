@@ -28,16 +28,25 @@
     var v = s[item.id];
     return (v == null || v === '') ? null : Number(v);
   }
+  function submission(c, it) {
+    if (it.kind !== 'ps') return null;
+    var sb = (S.course.subs && S.course.subs[c.sub]) || {};
+    return sb[String(it.id.replace('ps', ''))] || null;
+  }
   function weighted(c) {
     var A = P.ASSESS[c.sub]; if (!A) return null;
-    var total = 0, got = 0, missing = [];
+    var total = 0, got = 0, missing = [], awaiting = 0;
     A.items.forEach(function (it) {
       var v = score(c, it);
-      total += it.weight;
-      if (v == null) missing.push(it.id);
-      else got += (Math.max(0, Math.min(100, v)) / 100) * it.weight;
+      if (v == null) {
+        if (submission(c, it)) { awaiting++; total += it.weight; }
+        else missing.push(it.id);
+      } else {
+        total += it.weight;
+        got += (Math.max(0, Math.min(100, v)) / 100) * it.weight;
+      }
     });
-    return { pct: total ? Math.round((got / total) * 100) : 0, missing: missing };
+    return { pct: total ? Math.round((got / total) * 100) : 0, missing: missing, awaiting: awaiting };
   }
   function grade(pct) {
     var g = [[90, 'A'], [80, 'B'], [70, 'C'], [60, 'D'], [0, 'F']];
@@ -99,15 +108,20 @@
       var A = P.ASSESS[c.sub]; if (!A) return;
       var w = weighted(c);
       h += '<section class="card"><div class="sechead"><span class="bar"></span><div><h2>' + esc(c.title.ar) + '</h2><div class="en">' + esc(c.code) + '</div></div></div>';
-      h += '<div class="meta"><span class="tag">المجموع: ' + w.pct + '%</span><span class="tag">التقدير: ' + grade(w.pct) + '</span><span class="tag">ناقص: ' + w.missing.length + '</span></div>';
+      h += '<div class="meta"><span class="tag">المجموع: ' + w.pct + '%</span><span class="tag">التقدير: ' + grade(w.pct) + '</span><span class="tag">ناقص: ' + w.missing.length + '</span>' + (w.awaiting ? '<span class="tag">بانتظار التصحيح: ' + w.awaiting + '</span>' : '') + '</div>';
+      h += '<div class="btnrow" style="margin-top:6px"><button class="btn ghost small gmark" data-sub="' + esc(c.sub) + '">' + (S.course.markMode ? 'اقفل وضع التصحيح' : 'وضع التصحيح') + '</button></div>';
       h += '<div class="progbar"><i style="width:' + w.pct + '%"></i></div>';
       h += '<table style="width:100%;border-collapse:collapse;margin-top:8px">';
       h += '<tr class="small muted"><td>البند</td><td>الوزن</td><td>الموعد</td><td>الدرجة</td></tr>';
       A.items.forEach(function (it) {
         var v = score(c, it);
         var cell = it.kind === 'ps' ? '<a href="#/ps/' + esc(c.sub) + '/' + String(it.id.replace('ps', '')) + '">' + esc(it.title.ar) + '</a>' : esc(it.title.ar);
-        h += '<tr class="small" style="border-top:1px solid rgba(255,255,255,.06)"><td>' + cell + '</td><td>' + it.weight + '%</td><td>' + esc(it.due) + '</td>' +
-          '<td><input class="gs" data-sub="' + esc(c.sub) + '" data-item="' + esc(it.id) + '" inputmode="numeric" value="' + (v == null ? '' : v) + '" placeholder="—" style="width:58px;background:rgba(255,255,255,.05);color:inherit;border:1px solid rgba(255,255,255,.14);border-radius:8px;padding:4px 6px;text-align:center"></td></tr>';
+        var sub = submission(c, it);
+        var state = v != null ? (v + '%') : (sub ? ('تم التسليم · ' + sub.words + ' كلمة') : '—');
+        var input = S.course.markMode
+          ? '<input class="gs" data-sub="' + esc(c.sub) + '" data-item="' + esc(it.id) + '" inputmode="numeric" value="' + (v == null ? '' : v) + '" placeholder="—" style="width:58px;background:rgba(255,255,255,.05);color:inherit;border:1px solid rgba(255,255,255,.14);border-radius:8px;padding:4px 6px;text-align:center">'
+          : '<span class="tiny">' + state + '</span>';
+        h += '<tr class="small" style="border-top:1px solid rgba(255,255,255,.06)"><td>' + cell + '</td><td>' + it.weight + '%</td><td>' + esc(it.due) + '</td><td>' + input + '</td></tr>';
       });
       h += '</table></section>';
     });
@@ -164,6 +178,13 @@
     else app.insertBefore(box, app.firstChild);
   }
   /* ---------- problem set submission ---------- */
+  function resolvePS(sub, n) {
+    var list = (P.PS && P.PS[sub]) || [];
+    if (!list.length) return null;
+    var want = String(n == null ? '' : n);
+    for (var i = 0; i < list.length; i++) if (String(list[i].n) === want) return list[i];
+    return list[0];
+  }
   function psOf(sub, n) {
     var list = (P.PS && P.PS[sub]) || [];
     for (var i = 0; i < list.length; i++) if (String(list[i].n) === String(n)) return list[i];
@@ -174,7 +195,7 @@
 
   P.viewPS = function (sub, n) {
     var c = P.courseOf(sub) || P.courseOf('ielts'); if (!c) return '<div class="card">لا يوجد مقرر.</div>';
-    var ps = psOf(c.sub, n); if (!ps) return '<div class="card">مفيش المسألة دي.</div>';
+    var ps = resolvePS(c.sub, n); if (!ps) return '<div class="card">مفيش المسألة دي.</div>';
     var A = P.ASSESS[c.sub], a = answers(c.sub), sb = subs(c.sub);
     var key = String(ps.n), done = sb[key];
     var h = '<a class="backlink" href="#/syllabus/' + esc(c.sub) + '">→ خطة المقرر</a>';
@@ -198,20 +219,29 @@
     h += '<section class="card"><div class="sechead"><span class="bar"></span><div><h2>تسليمك</h2><div class="en">Your submission</div></div></div>';
     h += '<textarea id="psAnswer" class="ltr" style="width:100%;min-height:180px;background:rgba(255,255,255,.04);color:inherit;border:1px solid rgba(255,255,255,.12);border-radius:10px;padding:10px;font-size:14px" placeholder="Write your answer here…">' + esc(a[key] || '') + '</textarea>';
     h += '<div class="btnrow" style="margin-top:8px"><button class="btn primary" id="psSave">احفظ</button><button class="btn ghost" id="psSubmit">سلّم</button></div>';
+    h += '<div class="tiny muted" style="margin-top:6px">الحد الأدنى ' + minWords(ps) + ' كلمة قبل التسليم.</div>';
     h += '<div class="tiny muted" style="margin-top:6px">الكتابة بتتحفظ تلقائيًا مع كل حفظ. التسليم بيسجل التاريخ والساعة.</div></section>';
     return h;
   };
 
+  function minWords(ps) { return ps && ps.minWords ? ps.minWords : 150; }
+
   P.bindPS = function (sub, n) {
     var ta = document.getElementById('psAnswer'); if (!ta) return;
     var c = P.courseOf(sub) || P.courseOf('ielts');
-    var key = String(n), a = answers(c.sub), sb = subs(c.sub);
+    var ps = resolvePS(c.sub, n); if (!ps) return;
+    var key = String(ps.n), a = answers(c.sub), sb = subs(c.sub);
     function save() { a[key] = ta.value; P.save(); if (P.toast) P.toast('اتحفظ'); }
     var sv = document.getElementById('psSave'); if (sv) sv.addEventListener('click', save);
     var su = document.getElementById('psSubmit');
     if (su) su.addEventListener('click', function () {
       a[key] = ta.value;
       var words = (ta.value.trim().split(/\s+/).filter(Boolean)).length;
+      var need = minWords(ps);
+      if (words < need) {
+        if (P.toast) P.toast('محتاج ' + need + ' كلمة على الأقل — إنت كتبت ' + words);
+        return;
+      }
       sb[key] = { at: P.fmtDate ? P.fmtDate(P.todayISO()) : P.todayISO(), words: words, iso: P.todayISO() };
       P.save();
       if (P.toast) P.toast('اتسلّمت · ' + words + ' كلمة');
@@ -263,6 +293,11 @@
   };
 
   P.bindGradebook = function () {
+    Array.prototype.forEach.call(document.querySelectorAll('button.gmark'), function (b) {
+      b.addEventListener('click', function () {
+        S.course.markMode = !S.course.markMode; P.save(); P.route();
+      });
+    });
     Array.prototype.forEach.call(document.querySelectorAll('input.gs'), function (inp) {
       inp.addEventListener('change', function () {
         var sub = inp.getAttribute('data-sub'), it = inp.getAttribute('data-item');

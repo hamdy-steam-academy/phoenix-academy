@@ -40,14 +40,14 @@
   P.viewExams=function(){
     var h='<div class="kicker">Exams</div><h1 class="title">\u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a<span class="ar">\u0623\u0633\u0626\u0644\u0629 \u0645\u0646 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0627\u062a \u0627\u0644\u0644\u064a \u062e\u0644\u0635\u062a\u0647\u0627 \u0628\u0633</span></h1>';
     var c=completed().length;
-    h+='<div class="card tight"><div class="row"><div class="grow small muted">\u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0627\u062a \u0627\u0644\u0645\u0643\u062a\u0645\u0644\u0629: <b>'+c+'</b> \u2014 \u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0628\u062a\u062a\u0633\u062d\u0628 \u0645\u0646\u0647\u0627.</div></div></div>';
+    h+='<div class="card tight"><div class="row"><div class="grow small muted">\u0645\u062d\u0627\u0636\u0631\u0627\u062a \u062e\u0644\u0651\u0635\u062a\u0647\u0627: <b>'+c+'</b> \u2014 \u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0628\u062a\u062a\u0633\u062d\u0628 \u0645\u0646\u0647\u0627.</div></div></div>';
     Object.keys(EXAMS).forEach(function(k){
       var e=EXAMS[k], r=S.exams[k];
       h+='<section class="card"><div class="kicker">'+esc(e.title.en)+'</div><h2 style="font-size:17px">'+esc(e.title.ar)+'</h2>';
       var avail=pool(k).filter(function(q){ return completed().indexOf(q.lec)>-1; });
       var useN=(avail.length>=5?avail:pool(k)).length, takeN=Math.min(e.n, useN);
       h+='<p class="small muted">'+esc(e.desc.ar)+'</p>';
-      h+='<div class="meta"><span class="tag">\u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0645\u062a\u0627\u062d\u0629: '+useN+'</span><span class="tag">\u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646: '+takeN+' \u0633\u0624\u0627\u0644</span><span class="tag">'+e.mins+' \u062f\u0642\u064a\u0642\u0629</span></div>';
+      h+='<div class="meta"><span class="tag">\u0623\u0633\u0626\u0644\u0629 \u062c\u0627\u0647\u0632\u0629 \u0645\u0646 \u0645\u062d\u0627\u0636\u0631\u0627\u062a\u0643: '+useN+'</span><span class="tag">\u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646: '+takeN+' \u0633\u0624\u0627\u0644</span><span class="tag">'+e.mins+' \u062f\u0642\u064a\u0642\u0629</span></div>';
       if(r) h+='<div class="meta"><span class="tag">\u0623\u0641\u0636\u0644 \u062f\u0631\u062c\u0629 '+r.score+'/'+r.total+'</span><span class="tag">'+Math.round(100*r.score/r.total)+'%</span><span class="tag">'+esc(P.fmtDate(r.at))+'</span></div>';
       h+='<a class="btn '+(r?'ghost':'primary')+'" href="#/exam/'+k+'">'+(r?'\u0623\u0639\u062f \u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646':'\u0627\u0628\u062f\u0623 \u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646')+'</a></section>';
     });
