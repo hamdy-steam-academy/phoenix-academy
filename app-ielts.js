@@ -30,6 +30,7 @@
   /* ---------- timed writing pad ---------- */
   function padHTML(id, w) {
     var saved = (P.S.ieltsW && P.S.ieltsW[id]) || null;
+    var official = w.mins >= 40 ? 250 : 150;
     var h = '';
     h += '<section class="card wp" id="writePad">';
     h += '<div class="sechead"><span class="bar"></span><div><h2>Writing pad</h2><div class="en">مؤقت وعدّاد كلمات ومعايير التقييم</div></div></div>';
@@ -39,7 +40,7 @@
     h += '<div class="wp-bar"><div class="wp-clock" id="wpClock">' + pad2(w.mins * 60) + '</div>';
     h += '<button class="btn small primary" id="wpStart">ابدأ</button>';
     h += '<button class="btn small ghost" id="wpReset">تصفير</button>';
-    h += '<div class="wp-count" id="wpCount">0 / ' + w.words + ' كلمة</div></div>';
+    h += '<div class="wp-count" id="wpCount">0 / ' + official + ' كلمة</div><span class="small muted">الهدف ' + w.words + '</span></div>';
     h += '<textarea id="wpText" rows="12" dir="ltr" placeholder="Write here...">' + esc(saved ? saved.text : '') + '</textarea>';
     h += '<div class="btnrow"><button class="btn small" id="wpSave">حفظ</button><span class="small muted" id="wpSaved">' + (saved ? 'محفوظ · ' + (saved.words || 0) + ' كلمة' : 'لسه مش محفوظ') + '</span></div>';
     h += '<div class="wp-crit"><b>معايير التقييم</b><ul>';
@@ -57,14 +58,17 @@
     var box = document.getElementById('writePad'); if (!box) return;
     var clockEl = document.getElementById('wpClock'), countEl = document.getElementById('wpCount');
     var ta = document.getElementById('wpText'), startBtn = document.getElementById('wpStart');
-    var left = w.mins * 60, timer = null, running = false;
+    var official = w.mins >= 40 ? 250 : 150;
+    var saved = (P.S.ieltsW && P.S.ieltsW[id]) || null;
+    var used = saved && saved.used ? Math.min(saved.used, w.mins * 60) : 0;
+    var left = w.mins * 60 - used, timer = null, running = false;
 
     function paint() {
       clockEl.textContent = clock(left);
       clockEl.className = 'wp-clock' + (left <= 60 ? ' low' : '');
       var n = words(ta.value);
-      countEl.textContent = n + ' / ' + w.words + ' كلمة';
-      countEl.className = 'wp-count' + (n >= w.words ? ' ok' : '');
+      countEl.textContent = n + ' / ' + official + ' كلمة';
+      countEl.className = 'wp-count' + (n >= official ? ' ok' : '');
     }
     function tick() {
       left--;
@@ -79,7 +83,9 @@
       timer = setInterval(tick, 1000); paint();
     });
     document.getElementById('wpReset').addEventListener('click', function () {
-      stop(); left = w.mins * 60; paint();
+      if (ta.value.trim() && !confirm('تصفير المؤقت والنص مع بعض؟')) return;
+      stop(); left = w.mins * 60; ta.value = ''; paint();
+      if (P.S.ieltsW) delete P.S.ieltsW[id]; P.save();
     });
     ta.addEventListener('input', paint);
     document.getElementById('wpSave').addEventListener('click', function () {
@@ -88,8 +94,8 @@
       P.S.ieltsW[id] = { text: ta.value, words: n, at: P.todayISO(), used: w.mins * 60 - left };
       P.save();
       document.getElementById('wpSaved').textContent = 'محفوظ · ' + n + ' كلمة';
-      P.toast(n >= w.words ? 'محفوظ ✓ (' + n + ' كلمة)' : 'محفوظ — لسه ناقص ' + (w.words - n) + ' كلمة');
-      if (n >= w.words) P.touchStreak();
+      P.toast(n >= official ? 'محفوظ ✓ (' + n + ' كلمة)' : 'محفوظ — الحد الرسمي ' + official + ' كلمة، وانت كتبت ' + n);
+      if (n >= official) P.touchStreak();
     });
     paint();
   }
