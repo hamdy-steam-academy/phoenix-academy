@@ -14,10 +14,17 @@
     });
     return out;
   }
+  var OWN_SUBS=['ielts','chem','phys','lab','ai','gclaude','teaching'];
+  var SUBMAP=null;
+  function subOf(lec){
+    if(!SUBMAP){ SUBMAP={}; ((P.plan&&P.plan.units)||[]).forEach(function(u){ SUBMAP[u.id]=u.sub; }); }
+    return SUBMAP[lec]||null;
+  }
+  function isOwnLec(lec){ return OWN_SUBS.indexOf(subOf(lec))>=0; }
   function pool(scope){
     var base=bankPool();
     if(!base.length) base=(P.bank||[]);
-    return base.filter(function(q){ return !!q.o && q.o.length>1; });
+    return base.filter(function(q){ return !!q.o && q.o.length>1 && isOwnLec(q.lec); });
   }
   function completed(){ return Object.keys(S.done||{}); }
   function shuf(a){ a=a.slice(); for(var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var t=a[i]; a[i]=a[j]; a[j]=t; } return a; }
