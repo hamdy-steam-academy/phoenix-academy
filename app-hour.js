@@ -8,6 +8,12 @@
   var S = P.S, esc = P.esc;
 
   P.hourHome = true;
+  /* the home hub is a single column: every card is a full-width row */
+  (function () {
+    var st = document.createElement('style');
+    st.textContent = '#app.p-home{display:block!important}#app.p-home>.card{width:100%;margin-bottom:12px}';
+    (document.head || document.documentElement).appendChild(st);
+  })();
 
   var ORDER = ['interview', 'ielts', 'chem', 'phys', 'lab', 'ai', 'gclaude', 'teaching'];
   var PLAN_SUBS = ['ielts', 'chem', 'phys', 'lab', 'ai', 'gclaude', 'teaching'];
