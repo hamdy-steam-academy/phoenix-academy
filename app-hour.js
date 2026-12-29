@@ -142,7 +142,7 @@
   function runState() {
     var ms = missionState(), n = currentMissionNo();
     if (!ms.run || ms.run.n !== n) {
-      ms.run = { n: n, i: 0, startedAt: null, marks: missionOf(n).items.map(function () { return { done: false, skipped: false }; }) };
+      ms.run = { n: n, i: 0, startedAt: null, marks: missionOf(n).items.map(function () { return { done: false, skipped: false }; }), answers: {}, acks: {} };
       P.save();
     }
     return ms.run;
@@ -182,6 +182,7 @@
         h += '<div style="border-top:1px solid rgba(255,255,255,.08);padding:8px 0"><div class="small ltr" style="text-align:left">' + (i + 1) + '. ' + esc(q.q) + '</div>';
         h += '<details><summary class="tiny" style="cursor:pointer;color:var(--gold)">إجابة STAR</summary><div class="tiny" style="line-height:1.8;margin-top:6px">S — ' + esc(q.star.s) + '<br>T — ' + esc(q.star.t) + '<br>A — ' + esc(q.star.a) + '<br>R — ' + esc(q.star.r) + '</div></details></div>';
       });
+      h += '<label class="row small" style="gap:8px;padding:8px 0"><input type="checkbox" id="ivAck"><span>أجبت الأسئلة الثلاثة بصوت عالي</span></label>';
       return h + '<div class="btnrow" style="margin-top:6px"><a class="btn ghost small" href="#/iv/' + day.d + '">افتح اليوم كامل</a></div>';
     }
     return unitBody(it.id);
@@ -241,12 +242,41 @@
       if (clock) clock.textContent = ('0' + Math.floor(left / 60)).slice(-2) + ':' + ('0' + (left % 60)).slice(-2);
       if (bar) bar.style.width = Math.max(0, Math.round(left / total * 100)) + '%';
     }
-    var tick = setInterval(function () { left--; paint(); if (left <= 0) { clearInterval(tick); advance(false); } }, 1000);
+    var tick = setInterval(function () { left--; paint(); if (left <= 0) { clearInterval(tick); advance(true); if (P.toast) P.toast('خلص الوقت — البلوك اتحسب فات'); } }, 1000);
     paint();
+    function record(it, ok, n) {
+      if (!S.unit) S.unit = {};
+      if (!S.events) S.events = [];
+      var prev = S.unit[it.id] || {};
+      var need = Math.ceil(0.8 * n);
+      S.unit[it.id] = { st: ok >= need ? 'mastered' : 'practiced', seen: prev.seen || P.todayISO(), last: ok, n: n, tries: (prev.tries || 0) + 1, best: Math.max(prev.best || 0, ok) };
+      S.done[it.id] = new Date().toISOString();
+      S.events.push({ t: 'mission_unit', at: new Date().toISOString(), unit: it.id, ok: ok, n: n, mission: rs.n });
+      if (S.events.length > 300) S.events = S.events.slice(-300);
+    }
     function advance(skip) {
       clearInterval(tick);
+      var it = m.items[rs.i];
       var mk = rs.marks[rs.i] || { done: false, skipped: false };
-      if (skip) mk.skipped = true; else mk.done = true;
+      var valid = false;
+      if (!skip) {
+        if (it.type === 'iv') {
+          var ack = document.getElementById('ivAck');
+          valid = !!(ack && ack.checked);
+          if (valid) { if (!S.iv) S.iv = { done: {}, self: {}, answers: {} }; if (!S.iv.done) S.iv.done = {}; S.iv.done[String(it.d)] = P.todayISO(); }
+        } else {
+          var ans = rs.answers[rs.i] || {};
+          var qs = ((P.lectures && P.lectures[it.id] && P.lectures[it.id].pr) || []).slice(0, 3);
+          var answered = Object.keys(ans).length;
+          if (qs.length && answered >= qs.length) {
+            var ok = 0;
+            qs.forEach(function (q, qi) { if (ans[qi] === q.a) ok++; });
+            record(it, ok, qs.length);
+            valid = true;
+          }
+        }
+      }
+      if (valid) mk.done = true; else mk.skipped = true;
       rs.marks[rs.i] = mk;
       rs.i = rs.i + 1;
       if (rs.i >= m.items.length) {
@@ -265,6 +295,9 @@
         var qi = btn.getAttribute('data-qi'), oi = +btn.getAttribute('data-oi'), a = +btn.getAttribute('data-a');
         var fb = document.querySelector('.mfb[data-qi="' + qi + '"]');
         if (fb) fb.innerHTML = (oi === a) ? '<span style="color:var(--ok)">✓ صح</span>' : '<span style="color:var(--bad)">✗ الصح: ' + esc(btn.parentNode.querySelectorAll('button')[a].textContent) + '</span>';
+        if (!rs.answers[rs.i]) rs.answers[rs.i] = {};
+        rs.answers[rs.i][qi] = oi;
+        P.save();
       });
     });
   };

@@ -1,0 +1,21 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"></head><body><pre id="out">…</pre>
+<script>
+var f=document.createElement('iframe'); f.style.cssText='width:420px;height:800px;position:absolute;left:-9999px';
+f.src='index.html?t='+Math.random();
+f.onload=function(){ setTimeout(function(){
+  var d=f.contentDocument, w=f.contentWindow, PX=w.PX, log={};
+  try{
+    PX.hourMins=0.02;   // ~1.2s per block
+    w.location.hash='#/mission';
+    setTimeout(function(){
+      log.doneAfter=Object.keys(PX.S.done).length;
+      log.summary=(d.body.innerText.match(/خلصت مهمة[\s\S]{0,70}/)||[''])[0].replace(/\s+/g,' ');
+      log.marks=JSON.stringify(PX.S.mission.showSummary?PX.S.mission.showSummary.marks:'-');
+      log.events=(PX.S.events||[]).length;
+      w.location.hash='#/';
+      setTimeout(function(){ log.cov=(d.body.innerText.match(/تغطية ([٠-٩]+)%/)||[])[1]; document.getElementById('out').textContent=JSON.stringify(log); document.title='DONE'; },1000);
+    },7000);
+  }catch(e){ document.getElementById('out').textContent='ERR '+e.message; }
+},1400); };
+document.body.appendChild(f);
+</script></body></html>

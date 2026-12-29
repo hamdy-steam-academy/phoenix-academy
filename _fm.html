@@ -1,0 +1,62 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"></head><body><pre id="out">…</pre>
+<script>
+var f=document.createElement('iframe'); f.style.cssText='width:420px;height:800px;position:absolute;left:-9999px';
+f.src='index.html?t='+Math.random();
+var log={};
+f.onload=function(){ setTimeout(function(){
+  var d=f.contentDocument, w=f.contentWindow, PX=w.PX;
+  function cov(){ var t=d.body.innerText.match(/تغطية ([٠-٩]+)%/); return t?t[1]:null; }
+  try{
+    w.location.hash='#/';
+    setTimeout(function(){
+      log.covBefore=(d.body.innerText.match(/تغطية ([٠-٩]+)%/)||[])[1];
+      log.doneBefore=Object.keys(PX.S.done).length;
+      w.location.hash='#/mission';
+      setTimeout(function(){
+        // block 1 = interview: tick the ack, then done
+        var ack=d.getElementById('ivAck'); log.hasAck=!!ack; if(ack) ack.checked=true;
+        d.getElementById('hourDone').click();
+        setTimeout(function(){
+          // block 2 = unit: answer all three questions correctly by reading data-a
+          var n=0;
+          function answerAll(){
+            var btns=[].slice.call(d.querySelectorAll('button.mopt'));
+            if(!btns.length) return false;
+            var groups={};
+            btns.forEach(function(b){ var qi=b.getAttribute('data-qi'); if(!groups[qi]) groups[qi]=b; });
+            Object.keys(groups).forEach(function(qi){
+              var a=+groups[qi].getAttribute('data-a');
+              var same=[].slice.call(d.querySelectorAll('button.mopt[data-qi="'+qi+'"]'));
+              if(same[a]) same[a].click();
+            });
+            return true;
+          }
+          var ok2=answerAll(); log.answered=ok2;
+          d.getElementById('hourDone').click();
+          setTimeout(function(){
+            // blocks 3 and 4: finish without answering -> must be "فات"
+            d.getElementById('hourDone').click();
+            setTimeout(function(){
+              d.getElementById('hourDone').click();
+              setTimeout(function(){
+                log.summary=(d.body.innerText.match(/خلصت مهمة[\s\S]{0,80}/)||[''])[0].replace(/\s+/g,' ');
+                log.doneAfter=Object.keys(PX.S.done).length;
+                log.unitKeys=Object.keys(PX.S.unit||{}).length;
+                log.events=(PX.S.events||[]).length;
+                log.marks=JSON.stringify(PX.S.mission.showSummary?PX.S.mission.showSummary.marks:'-');
+                w.location.hash='#/';
+                setTimeout(function(){
+                  log.covAfter=(d.body.innerText.match(/تغطية ([٠-٩]+)%/)||[])[1];
+                  log.streak=PX.S.streak.n;
+                  document.getElementById('out').textContent=JSON.stringify(log); document.title='DONE';
+                },1200);
+              },400);
+            },400);
+          },400);
+        },500);
+      },900);
+    },1200);
+  }catch(e){ document.getElementById('out').textContent='ERR '+e.message+' :: '+JSON.stringify(log); }
+},1400); };
+document.body.appendChild(f);
+</script></body></html>
