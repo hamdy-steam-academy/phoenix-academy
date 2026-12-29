@@ -99,10 +99,39 @@
       h += '<section class="card"><div class="sechead"><span class="bar"></span><div><h2>السيمينار والمناقشة</h2><div class="en">Seminar, viva, calendar, report</div></div></div>';
       h += '<div class="btnrow"><a class="btn ghost" href="#/seminar/' + esc(c.sub) + '">السيمينار الأسبوعي</a>';
       h += '<a class="btn ghost" href="#/viva/' + esc(c.sub) + '">مناقشة المشروع (viva)</a></div>';
-      h += '<div class="btnrow" style="margin-top:8px"><a class="btn ghost" href="#/ical">مواعيد التسليم + ملف iCal</a>';
+      h += '<div class="btnrow" style="margin-top:8px"><a class="btn ghost" href="#/week">لوحة الأسبوع</a><a class="btn ghost" href="#/ical">مواعيد التسليم + ملف iCal</a>';
       h += '<a class="btn ghost" href="#/report">التقرير الأسبوعي</a>';
       h += '<a class="btn ghost" href="#/gradebook">سجل الدرجات</a></div></section>';
     }
+    return h;
+  };
+
+
+  /* ---------- course hub: the front door to syllabus, gradebook, week board ---------- */
+  P.viewCourses = function () {
+    var list = P.courseList ? P.courseList() : [];
+    var h = '<div class="kicker">Courses</div><h1 class="title">المقررات<span class="ar">Two courses, eight weeks each</span></h1>';
+    if (!list.length) return h + '<div class="card">لا يوجد مقرر بعد.</div>';
+    h += '<p class="small muted">كل مقرر له خطة كاملة بمخرجات مرقّمة وجدول أسابيع وقراءات، ومسائل أسبوعية بمواعيد، وسجل درجات بيحسب التقدير.</p>';
+    list.forEach(function (c) {
+      var A = P.ASSESS[c.sub] || { items: [] };
+      var psN = A.items.filter(function (it) { return it.kind === 'ps'; }).length;
+      h += '<section class="card"><div class="row" style="justify-content:space-between;align-items:flex-start">' +
+        '<div class="grow"><div class="kicker">' + esc(c.code) + '</div>' +
+        '<h2 style="font-size:19px;margin:2px 0 4px">' + esc(c.title.ar) + '</h2>' +
+        '<div class="small muted ltr" style="text-align:left">' + esc(c.title.en) + '</div></div>' +
+        '<span class="pill">' + c.weeks + ' أسابيع</span></div>';
+      h += '<div class="meta" style="margin-top:8px"><span class="tag">' + psN + ' مسألة أسبوعية</span>' +
+        '<span class="tag">ميدتيرم + مشروع + نهائي</span><span class="tag">' + esc(c.credits) + ' ساعات</span></div>';
+      h += '<div class="btnrow" style="margin-top:10px">' +
+        '<a class="btn primary" href="#/syllabus/' + esc(c.sub) + '">الخطة الكاملة (Syllabus)</a>' +
+        '<a class="btn ghost" href="#/gradebook">سجل الدرجات</a></div>';
+      h += '<div class="btnrow" style="margin-top:8px">' +
+        '<a class="btn ghost" href="#/week">لوحة الأسبوع</a>' +
+        '<a class="btn ghost" href="#/ps/' + esc(c.sub) + '/1">المسألة الأولى</a>' +
+        '<a class="btn ghost" href="#/ical">المواعيد + iCal</a></div></section>';
+    });
+    h += '<section class="card"><div class="small muted">التقدير: A من ٩٠، B من ٨٠، C من ٧٠. الدرجة النهائية = مسائل ٢٠٪ + ميدتيرم ٢٠٪ + مشروع ٢٠٪ + نهائي ٤٠٪.</div></section>';
     return h;
   };
 

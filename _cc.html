@@ -1,0 +1,18 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"></head><body><pre id="out">…</pre><script>
+var f=document.createElement('iframe');f.style.cssText='width:430px;height:900px;position:absolute;left:-9999px';f.src='index.html?t='+Math.random()+'#/';
+var log={},d,w;
+function step(fn,ms){return new Promise(function(r){setTimeout(function(){try{fn();}catch(e){(log.err=log.err||[]).push(e.message);}r();},ms);});}
+f.onload=function(){d=f.contentDocument;w=f.contentWindow;
+(async function(){
+ await step(function(){},1600);
+ await step(function(){ var t=d.body.innerText.replace(/\s+/g,' '); log.homeCourseStrip=/ENG 101/.test(t)&&/CHEM 111/.test(t); log.tab=Array.prototype.some.call(d.querySelectorAll('.tabbar a'),function(a){return a.getAttribute('href')==='#/courses';}); },400);
+ await step(function(){ w.location.hash='#/courses'; },250);
+ await step(function(){ var t=d.body.innerText.replace(/\s+/g,' '); log.coursesPage={eng:/ENG 101/.test(t), chem:/CHEM 111/.test(t), syllabus:/Syllabus/.test(t), gradebook:/سجل الدرجات/.test(t), week:/لوحة الأسبوع/.test(t)}; log.links=Array.prototype.map.call(d.querySelectorAll('a'),function(a){return a.getAttribute('href')||'';}).filter(function(h){return /#\/(syllabus|gradebook|week)/.test(h);}).slice(0,6); },900);
+ await step(function(){ w.location.hash='#/syllabus/ielts'; },250);
+ await step(function(){ var t=d.body.innerText.replace(/\s+/g,' '); log.syllabus={hasPlan:/خطة|Syllabus|أسبوع/.test(t), len:t.length}; },900);
+ await step(function(){ w.location.hash='#/week'; },250);
+ await step(function(){ var t=d.body.innerText.replace(/\s+/g,' '); log.week={len:t.length, head:t.slice(60,140)}; },900);
+ document.getElementById('out').textContent=JSON.stringify(log,null,1);document.title='DONE';
+})();};
+document.body.appendChild(f);
+</script></body></html>

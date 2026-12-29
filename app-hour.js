@@ -127,6 +127,15 @@
     h += '<div class="progbar" style="margin-top:8px"><i style="width:' + pct + '%"></i></div>';
     h += '<div class="btnrow" style="margin-top:10px"><a class="btn primary" href="#/mission" style="font-size:16px;padding:12px 18px">' + '▶ ابدأ مهمة ' + arNum(mn) + '</a><a class="btn ghost" href="#/session">' + 'جلسة اليوم العادية' + '</a></div></section>';
 
+    /* course front door: always visible on the home page */
+    var courses = (P.courseList ? P.courseList() : []);
+    if (courses.length) {
+      h += '<section class="card"><div class="sechead"><span class="bar"></span><div><h2>' + 'المقررات' + '</h2><div class="en">Syllabus · gradebook · week board</div></div><a class="tag" href="#/courses">' + 'الكل' + '</a></div>';
+      courses.forEach(function (c) {
+        h += '<div class="row small" style="justify-content:space-between;padding:6px 0;border-top:1px solid rgba(255,255,255,.06)"><span><b>' + esc(c.code) + '</b> · ' + esc(c.title.ar) + '</span><span><a class="tag" href="#/syllabus/' + esc(c.sub) + '">' + 'الخطة' + '</a> <a class="tag" href="#/gradebook">' + 'الدرجات' + '</a> <a class="tag" href="#/week">' + 'الأسبوع' + '</a></span></div>';
+      });
+      h += '</section>';
+    }
     h += '<section class="card"><div class="sechead"><span class="bar"></span><div><h2>' + 'التغطية' + '</h2><div class="en">' + 'Units passed with their questions, not pages opened' + '</div></div></div>';
     ORDER.forEach(function (id) {
       var s = subj(id); if (!s) return;

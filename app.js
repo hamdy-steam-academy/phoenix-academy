@@ -123,7 +123,7 @@
     var r=(location.hash||'#/').replace('#/','').split('/')[0]||'home';
     Array.prototype.forEach.call(document.querySelectorAll('.tabbar a'),function(a){
       var t=a.getAttribute('data-tab');
-      var on = t===r || (t==='home'&&(r==='subject'||r==='lecture')) || (t==='sets'&&(r==='sets'||r==='set')) || (t==='portfolio'&&(r==='portfolio'||r==='certificate'||r==='project'));
+      var on = t===r || (t==='home'&&(r==='subject'||r==='lecture') || (t==='courses'&&(r==='syllabus'||r==='gradebook'||r==='week'||r==='ps'||r==='report'||r==='seminar'||r==='viva'||r==='ical'))) || (t==='sets'&&(r==='sets'||r==='set')) || (t==='portfolio'&&(r==='portfolio'||r==='certificate'||r==='project'));
       a.classList.toggle('on',!!on);
       if(on) a.setAttribute('aria-current','page'); else a.removeAttribute('aria-current');
     });
@@ -307,6 +307,7 @@
         case 'map': h=viewMap(); break;
         case 'course': h=viewSubject('math'); break;
         case 'syllabus': h=P.viewSyllabus? P.viewSyllabus(parts[1]||'ielts') : ''; break;
+        case 'courses': h=P.viewCourses? P.viewCourses() : ''; break;
         case 'gradebook': h=P.viewGradebook? P.viewGradebook() : ''; break;
         case 'week': h=P.viewWeek? P.viewWeek() : ''; break;
         case 'ps': h=P.viewPS? P.viewPS(parts[1]||'ielts', parts[2]||'1') : ''; break;
