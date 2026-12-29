@@ -105,7 +105,9 @@
       h += '<tr class="small muted"><td>البند</td><td>الوزن</td><td>الموعد</td><td>الدرجة</td></tr>';
       A.items.forEach(function (it) {
         var v = score(c, it);
-        h += '<tr class="small" style="border-top:1px solid rgba(255,255,255,.06)"><td>' + esc(it.title.ar) + '</td><td>' + it.weight + '%</td><td class="ltr">' + esc(it.due) + '</td><td>' + (v == null ? '<span class="muted">—</span>' : v + '%') + '</td></tr>';
+        var cell = it.kind === 'ps' ? '<a href="#/ps/' + esc(c.sub) + '/' + String(it.id.replace('ps', '')) + '">' + esc(it.title.ar) + '</a>' : esc(it.title.ar);
+        h += '<tr class="small" style="border-top:1px solid rgba(255,255,255,.06)"><td>' + cell + '</td><td>' + it.weight + '%</td><td>' + esc(it.due) + '</td>' +
+          '<td><input class="gs" data-sub="' + esc(c.sub) + '" data-item="' + esc(it.id) + '" inputmode="numeric" value="' + (v == null ? '' : v) + '" placeholder="—" style="width:58px;background:rgba(255,255,255,.05);color:inherit;border:1px solid rgba(255,255,255,.14);border-radius:8px;padding:4px 6px;text-align:center"></td></tr>';
       });
       h += '</table></section>';
     });
@@ -130,7 +132,9 @@
       }
       due.forEach(function (it) {
         var v = score(c, it);
-        h += '<div class="row small" style="justify-content:space-between;padding:4px 0"><span>' + esc(it.title.ar) + ' · <span class="ltr">' + esc(it.due) + '</span></span><b>' + (v == null ? 'مستني' : v + '%') + '</b></div>';
+        var psn = it.kind === 'ps' ? String(it.id.replace('ps', '')) : null;
+        var label = psn ? '<a href="#/ps/' + esc(c.sub) + '/' + psn + '">' + esc(it.title.ar) + '</a>' : esc(it.title.ar);
+        h += '<div class="row small" style="justify-content:space-between;padding:4px 0"><span>' + label + ' · ' + esc(it.due) + '</span><b>' + (v == null ? 'مستني' : v + '%') + '</b></div>';
       });
       h += '<div class="btnrow" style="margin-top:8px"><a class="btn ghost" href="#/syllabus/' + esc(c.sub) + '">الخطة الكاملة</a><a class="btn ghost" href="#/gradebook">سجل الدرجات</a></div>';
       h += '</section>';
@@ -158,6 +162,134 @@
     if (hero && hero.parentNode === app) app.insertBefore(box, hero.nextSibling);
     else app.insertBefore(box, app.firstChild);
   }
+  /* ---------- problem set submission ---------- */
+  function psOf(sub, n) {
+    var list = (P.PS && P.PS[sub]) || [];
+    for (var i = 0; i < list.length; i++) if (String(list[i].n) === String(n)) return list[i];
+    return null;
+  }
+  function answers(sub) { if (!S.course.answers) S.course.answers = {}; if (!S.course.answers[sub]) S.course.answers[sub] = {}; return S.course.answers[sub]; }
+  function subs(sub) { if (!S.course.subs) S.course.subs = {}; if (!S.course.subs[sub]) S.course.subs[sub] = {}; return S.course.subs[sub]; }
+
+  P.viewPS = function (sub, n) {
+    var c = P.courseOf(sub) || P.courseOf('ielts'); if (!c) return '<div class="card">لا يوجد مقرر.</div>';
+    var ps = psOf(c.sub, n); if (!ps) return '<div class="card">مفيش المسألة دي.</div>';
+    var A = P.ASSESS[c.sub], a = answers(c.sub), sb = subs(c.sub);
+    var key = String(ps.n), done = sb[key];
+    var h = '<a class="backlink" href="#/syllabus/' + esc(c.sub) + '">→ خطة المقرر</a>';
+    h += '<section class="card hero"><div class="kicker">' + esc(c.code) + ' · Problem set ' + ps.n + '</div>';
+    h += '<h1 class="title" style="font-size:19px">مسألة ' + ps.n + '<span class="ar">' + (done ? 'تم التسليم ' + esc(done.at) : 'لسه متسلّمتش') + '</span></h1>';
+    h += '<div class="meta"><span class="tag">الموعد: الخميس ٢٢:٠٠</span><span class="tag">' + ps.minutes + ' دقيقة</span><span class="tag">الوزن: ٢٫٥٪</span></div></section>';
+
+    h += '<section class="card"><div class="sechead"><span class="bar"></span><div><h2>المطلوب</h2><div class="en">The task</div></div></div>';
+    h += '<p class="small">' + esc(ps.task.ar) + '</p><p class="small muted ltr" style="text-align:left">' + esc(ps.task.en) + '</p></section>';
+
+    h += '<section class="card"><div class="sechead"><span class="bar"></span><div><h2>قبل ما تسلّم</h2><div class="en">Checklist</div></div></div>';
+    ps.checklist.forEach(function (x) { h += '<div class="row small" style="gap:8px;padding:3px 0"><span>□</span><span>' + esc(x.ar) + '</span></div>'; });
+    h += '</section>';
+
+    if (A) {
+      h += '<section class="card"><div class="sechead"><span class="bar"></span><div><h2>معايير التصحيح</h2><div class="en">Rubric</div></div></div>';
+      A.rubric.forEach(function (r) { h += '<div class="row small" style="justify-content:space-between"><span>' + esc(r.ar) + '</span><b>' + r.w + '%</b></div>'; });
+      h += '</section>';
+    }
+
+    h += '<section class="card"><div class="sechead"><span class="bar"></span><div><h2>تسليمك</h2><div class="en">Your submission</div></div></div>';
+    h += '<textarea id="psAnswer" class="ltr" style="width:100%;min-height:180px;background:rgba(255,255,255,.04);color:inherit;border:1px solid rgba(255,255,255,.12);border-radius:10px;padding:10px;font-size:14px" placeholder="Write your answer here…">' + esc(a[key] || '') + '</textarea>';
+    h += '<div class="btnrow" style="margin-top:8px"><button class="btn primary" id="psSave">احفظ</button><button class="btn ghost" id="psSubmit">سلّم</button></div>';
+    h += '<div class="tiny muted" style="margin-top:6px">الكتابة بتتحفظ تلقائيًا مع كل حفظ. التسليم بيسجل التاريخ والساعة.</div></section>';
+    return h;
+  };
+
+  P.bindPS = function (sub, n) {
+    var ta = document.getElementById('psAnswer'); if (!ta) return;
+    var c = P.courseOf(sub) || P.courseOf('ielts');
+    var key = String(n), a = answers(c.sub), sb = subs(c.sub);
+    function save() { a[key] = ta.value; P.save(); if (P.toast) P.toast('اتحفظ'); }
+    var sv = document.getElementById('psSave'); if (sv) sv.addEventListener('click', save);
+    var su = document.getElementById('psSubmit');
+    if (su) su.addEventListener('click', function () {
+      a[key] = ta.value;
+      var words = (ta.value.trim().split(/\s+/).filter(Boolean)).length;
+      sb[key] = { at: P.fmtDate ? P.fmtDate(P.todayISO()) : P.todayISO(), words: words, iso: P.todayISO() };
+      P.save();
+      if (P.toast) P.toast('اتسلّمت · ' + words + ' كلمة');
+      P.route();
+    });
+  };
+
+  /* ---------- weekly report (10 lines, Arabic) ---------- */
+  P.viewReport = function () {
+    var list = P.courseList ? P.courseList() : [];
+    var lines = [];
+    var streak = (S.streak && S.streak.n) || 0;
+    var mastered = 0, units = (P.plan && P.plan.units) || [];
+    units.forEach(function (u) { var m = S.unit && S.unit[u.id]; if (m && m.st === 'mastered') mastered++; });
+    lines.push('تقرير الأسبوع — ' + (P.fmtDate ? P.fmtDate(P.todayISO()) : P.todayISO()));
+    lines.push('السلسلة: ' + streak + ' يوم · الوحدات المتقنة: ' + mastered + ' من ' + units.length + '.');
+    list.forEach(function (c) {
+      var wn = weekNo(c), w = weighted(c), A = P.ASSESS[c.sub], sb = subs(c.sub);
+      var psDone = A ? A.items.filter(function (it) { return it.kind === 'ps' && sb[String(it.id.replace('ps', ''))]; }).length : 0;
+      var wk = (c.weeksPlan || []).filter(function (x) { return x.w === wn; })[0];
+      lines.push(c.title.ar + ' — الأسبوع ' + wn + ' من ' + c.weeks + (wk ? ' · ' + wk.theme.ar : '') + '.');
+      lines.push('  المسائل المسلّمة: ' + psDone + ' من ٨ · المجموع المرجّح: ' + w.pct + '% (' + grade(w.pct) + ').');
+      var next = A ? A.items.filter(function (it) { return it.week >= wn && score(c, it) == null; })[0] : null;
+      if (next) lines.push('  القادم: ' + next.title.ar + ' — ' + next.due + '.');
+    });
+    var totalPs = 0, donePs = 0;
+    list.forEach(function (c) {
+      var A = P.ASSESS[c.sub], sb = subs(c.sub);
+      if (!A) return;
+      A.items.forEach(function (it) { if (it.kind === 'ps') { totalPs++; if (sb[String(it.id.replace('ps', ''))]) donePs++; } });
+    });
+    lines.push('التسليمات: ' + donePs + ' من ' + totalPs + ' مسألة اتسلّمت.');
+    var weakest = null;
+    list.forEach(function (c) { var w = weighted(c); if (!weakest || w.pct < weakest.pct) weakest = { c: c, pct: w.pct }; });
+    lines.push(weakest ? ('التوصية: الأسبوع الجاي ركّز على ' + weakest.c.title.ar + ' — سلّم مسألته الأولى قبل الخميس ٢٢:٠٠.') : 'التوصية: ابدأ أول مسألة قبل الخميس ٢٢:٠٠.');
+    var last = lines.slice(0, 10);
+    var h = '<div class="kicker">Weekly report</div><h1 class="title">التقرير الأسبوعي</h1>';
+    h += '<section class="card"><div class="small" style="line-height:2">' + last.map(function (l) { return esc(l); }).join('<br>') + '</div></section>';
+    h += '<section class="card"><div class="btnrow"><button class="btn ghost" id="copyReport">انسخ التقرير</button><a class="btn ghost" href="#/gradebook">سجل الدرجات</a></div></section>';
+    return h;
+  };
+  P.bindReport = function () {
+    var b = document.getElementById('copyReport'); if (!b) return;
+    b.addEventListener('click', function () {
+      var txt = document.querySelector('.card .small').innerText;
+      if (navigator.clipboard) navigator.clipboard.writeText(txt).then(function () { if (P.toast) P.toast('اتنسخ'); });
+      else if (P.toast) P.toast('مش متاح النسخ هنا');
+    });
+  };
+
+  P.bindGradebook = function () {
+    Array.prototype.forEach.call(document.querySelectorAll('input.gs'), function (inp) {
+      inp.addEventListener('change', function () {
+        var sub = inp.getAttribute('data-sub'), it = inp.getAttribute('data-item');
+        var v = inp.value.trim();
+        if (!S.course.scores[sub]) S.course.scores[sub] = {};
+        if (v === '') delete S.course.scores[sub][it];
+        else {
+          var num = Math.max(0, Math.min(100, Number(v)));
+          if (isNaN(num)) { inp.value = ''; return; }
+          S.course.scores[sub][it] = num;
+          inp.value = num;
+        }
+        P.save();
+        if (P.toast) P.toast('اتحفظت الدرجة');
+        P.route();
+      });
+    });
+  };
+
+  var _after = P.afterRender;
+  P.afterRender = function (parts) {
+    if (_after) { try { _after(parts); } catch (e) {} }
+    var r = (parts && parts[0]) || '';
+    if (r === 'ps') P.bindPS(parts[1], parts[2]);
+    else if (r === 'gradebook') P.bindGradebook();
+    else if (r === 'report') P.bindReport();
+  };
+
   function maybe() {
     var h = location.hash || '#/';
     if (h === '#/' || h === '' || h === '#') setTimeout(homeCard, 200);

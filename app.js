@@ -304,6 +304,8 @@
         case 'syllabus': h=P.viewSyllabus? P.viewSyllabus(parts[1]||'ielts') : ''; break;
         case 'gradebook': h=P.viewGradebook? P.viewGradebook() : ''; break;
         case 'week': h=P.viewWeek? P.viewWeek() : ''; break;
+        case 'ps': h=P.viewPS? P.viewPS(parts[1]||'ielts', parts[2]||'1') : ''; break;
+        case 'report': h=P.viewReport? P.viewReport() : ''; break;
         case 'lecture': h=P.viewLecture(parts[1]); break;
         case 'bank': h=P.viewBank? P.viewBank(parts[1]) : ''; break;
         case 'search': h=P.viewSearch? P.viewSearch() : ''; break;
