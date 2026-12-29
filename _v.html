@@ -1,0 +1,19 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"></head><body><pre id="out">…</pre><script>
+var f=document.createElement('iframe');f.style.cssText='width:420px;height:900px;position:absolute;left:-9999px';f.src='index.html?t='+Math.random()+'#/lecture/ielts06';
+var log={},d,w;
+function step(fn,ms){return new Promise(function(r){setTimeout(function(){try{fn();}catch(e){(log.err=log.err||[]).push(e.message);}r();},ms);});}
+f.onload=function(){d=f.contentDocument;w=f.contentWindow;
+(async function(){
+ await step(function(){},1600);
+ await step(function(){ var t=d.body.innerText.replace(/\s+/g,' ');
+  log.ielts06en=/291 words/.test(t); log.ielts06arCard=/المقال النموذجي كامل \(مناقشة/.test(t); },400);
+ await step(function(){ w.location.hash='#/lecture/ielts07'; },250);
+ await step(function(){ var t=d.body.innerText.replace(/\s+/g,' '); log.ielts07en=/271 words/.test(t); log.ielts07arCard=/المقال النموذجي كامل \(رأي/.test(t); },900);
+ await step(function(){ w.location.hash='#/lecture/ielts05'; },250);
+ await step(function(){ var t=d.body.innerText.replace(/\s+/g,' '); log.ielts05=/184 words/.test(t)&&/١٨٤ كلمة/.test(t); },900);
+ await step(function(){ w.location.hash='#/bank/gc06'; },250);
+ await step(function(){ var t=d.body.innerText.replace(/\s+/g,' '); log.gc06=/four parts of the 4D framework/.test(t); log.unitTotal=w.PX.unitTotal(); },900);
+ document.getElementById('out').textContent=JSON.stringify(log,null,1);document.title='DONE';
+})();};
+document.body.appendChild(f);
+</script></body></html>

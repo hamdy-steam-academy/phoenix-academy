@@ -40,6 +40,8 @@
   function fmtDate(iso){ if(!iso) return ''; var d=new Date(iso.length>10?iso:iso+'T00:00:00');
     try{ return d.toLocaleDateString('ar-SA-u-ca-gregory',{day:'numeric',month:'long',year:'numeric'}); }catch(e){ return iso; } }
   function units(){ return P.plan.units; }
+  /* single source of truth for "how many units exist" — every counter reads this */
+  P.unitTotal = function(){ return (P.plan && P.plan.units) ? P.plan.units.length : 0; };
   function byId(id){ return units().filter(function(u){return u.id===id;})[0]||null; }
   function lec(id){ return P.lectures[id]||null; }
   function isRead(u){ var L=u&&lec(u.id); return !!(L&&L.kind==='read'); }

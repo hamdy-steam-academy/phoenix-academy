@@ -181,7 +181,7 @@
     h += '<div class="small muted" style="margin-top:10px">' + esc(streakLine()) + '</div>';
     h += '<div class="small muted" style="margin-top:6px">الأولوية: آيلتس ← كيمياء ← فيزياء ← معمل ← الباقي · النهاردة: ' + esc(subName(id)) + '</div>';
     h += '<div class="small muted" style="margin-top:4px">بعد الآيلتس في الأسبوع: ' + esc(weekPlan()) + '</div>';
-    h += '<div class="small muted" style="margin-top:6px">متقن ' + ar(masteredAll()) + ' من ' + ar((P.plan.units || []).length) + '</div>';
+    h += '<div class="small muted" style="margin-top:6px">متقن ' + ar(masteredAll()) + ' من ' + ar(P.unitTotal()) + '</div>';
     h += '<div class="btnrow" style="margin-top:10px"><a class="btn ghost" href="#/subjects">المواد →</a></div>';
     h += '</section>';
     return h;

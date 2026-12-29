@@ -186,7 +186,7 @@
 
   /* ---------- portfolio ---------- */
   P.viewPortfolio=function(){
-    var dc=Object.keys(S.done).length, tot=P.plan.units.length, pc=Math.round(100*dc/tot), avg=P.psAvg();
+    var dc=Object.keys(S.done).length, tot=P.unitTotal(), pc=Math.round(100*dc/tot), avg=P.psAvg();
     var mins=0; P.plan.units.forEach(function(u){ if(S.done[u.id]) mins+=(P.lectures[u.id]?P.lectures[u.id].mins:u.mins)||50; });
     var hours=Math.round(mins/60*10)/10;
     var b=P.badges(), on=b.filter(function(x){return x.on;}).length;

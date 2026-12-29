@@ -264,7 +264,7 @@
     var mastered = 0, units = (P.plan && P.plan.units) || [];
     units.forEach(function (u) { var m = S.unit && S.unit[u.id]; if (m && m.st === 'mastered') mastered++; });
     lines.push('تقرير الأسبوع — ' + (P.fmtDate ? P.fmtDate(P.todayISO()) : P.todayISO()));
-    lines.push('السلسلة: ' + streak + ' يوم · الوحدات المتقنة: ' + mastered + ' من ' + units.length + '.');
+    lines.push('السلسلة: ' + streak + ' يوم · الوحدات المتقنة: ' + mastered + ' من ' + (P.unitTotal ? P.unitTotal() : units.length) + '.');
     list.forEach(function (c) {
       var wn = weekNo(c), w = weighted(c), A = P.ASSESS[c.sub], sb = subs(c.sub);
       var psDone = A ? A.items.filter(function (it) { return it.kind === 'ps' && sb[String(it.id.replace('ps', ''))]; }).length : 0;
