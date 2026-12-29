@@ -1,5 +1,5 @@
 /* Phoenix Academy service worker - build-scoped cache, network-first for HTML and data. */
-var BUILD = 'v138';
+var BUILD = 'v139';
 var CACHE = 'phoenix-' + BUILD;
 var SHELL = ['./','./index.html','./styles.css','./app.js','./app2.js','./app3.js','./app4.js',
   './manifest.webmanifest','./img/icon-192.png','./img/icon-512.png','./img/chem.webp','./img/flame.webp',
@@ -36,7 +36,7 @@ self.addEventListener('fetch', function (e) {
   if (req.method !== 'GET' || u.origin !== location.origin) return;
   if (/\.pdf$/.test(u.pathname)) return;
   var isHTML = req.mode === 'navigate' || /\/$|\/index\.html$/.test(u.pathname);
-  var isData = /\/data-\d+\.js$/.test(u.pathname) || /\/data\/.*\.js$/.test(u.pathname);
+  var isData = /\/data-[a-z0-9-]+\.js$/.test(u.pathname) || /\/data\/.*\.js$/.test(u.pathname) || /\/app-[a-z0-9-]+\.js$/.test(u.pathname);
   if (isHTML || isData) {
     e.respondWith(caches.match(req).then(function (hit) { return netFirst(req, hit); }));
     return;

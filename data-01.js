@@ -2348,7 +2348,7 @@ PX.plan = {
    "id": "nu01",
    "n": "N1",
    "sub": "phys",
-   "pre": "l24",
+   "pre": "f07",
    "mins": 75,
    "track": "mit2201",
    "yt": "https://www.youtube.com/watch?v=7LyvAVjQUR8",
