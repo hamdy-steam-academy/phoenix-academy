@@ -135,6 +135,7 @@
     h+='<div class="sechead"><span class="bar"></span><div><h2>\u0627\u0644\u0645\u0648\u0627\u062f</h2><div class="en">Subjects \u2014 \u0627\u0628\u062f\u0623 \u0645\u0646 \u0623\u064a \u0645\u0627\u062f\u0629</div></div></div>';
     P.subjects.forEach(function(s){
       var n=subUnits(s.id).length, nx=nextIn(s.id), pc=pctOf(s.id), dn=doneIn(s.id);
+      if(!n) return; /* 4C: empty placeholder subjects (e.g. Robotics) are not shown */
       var started=dn>0;
       h+='<section class="card subcard accent-'+esc(s.id)+(s.soon?' soon':'')+'">';
       var si=(P.subjectImgs&&P.subjectImgs[s.id])||null, sc=si&&P.imgcredits?P.imgcredits[si]:null;
