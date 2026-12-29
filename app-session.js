@@ -233,7 +233,7 @@
 
     if (s.step === 'lecture') {
       var vid = videoId(L.yt);
-      if (vid) h += '<section class="card"><div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/' + vid + '?rel=0" title="" allowfullscreen loading="lazy"></iframe></div></section>';
+      if (vid) h += '<section class="card"><div class="vid" id="vidBox" data-vid="' + vid + '"><button class="btn ghost" data-loadvid="1">\u25b6 \u0634\u063a\u0651\u0644 \u0627\u0644\u0641\u064a\u062f\u064a\u0648</button></div></section>';
       h += '<section class="card"><div class="sechead"><span class="bar"></span><div><h2>Summary</h2><div class="en">English first</div></div></div>';
       (L.s && L.s.en || []).forEach(function (b) { h += '<div class="sumh ltr" style="text-align:left">' + esc(b.h) + '</div><p class="ltr" style="text-align:left">' + esc(b.p) + '</p>'; });
       h += '</section>';
@@ -397,6 +397,11 @@
     });
     on('[data-sess="tothink"]', function () { finishQuiz(); s.step = 'think'; P.save(); rerender(); });
     on('[data-sess="toreview"]', function () { s.step = 'review'; ev('step_done', { step: 'think' }); P.save(); rerender(); });
+    on('[data-loadvid]', function () {
+      var box = document.getElementById('vidBox'); if (!box) return;
+      var v = box.getAttribute('data-vid');
+      box.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/' + v + '?rel=0&autoplay=1" title="" allowfullscreen></iframe>';
+    });
     on('[data-sess="finish"]', function () { finishQuiz(); complete(); rerender(); });
     on('[data-sess="model"]', function () {
       var box = document.getElementById('modelBox'); if (!box) return;
@@ -458,6 +463,9 @@
     ev('session_done', { unit: s.unit });
     P.save();
   }
+
+  /* internal hooks for the 4C protection tests */
+  P.__t = { bumpStreak: bumpStreak, complete: complete, pickUnit: pickUnit, todaySubject: todaySubject, weekPlan: weekPlan, finishQuiz: finishQuiz, qList: qList };
 
   try {
     if (P.subjects && P.subjects.length) {
