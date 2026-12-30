@@ -242,10 +242,13 @@
     });
     steps.forEach(function (x) { totalMins += x.mins; if (x.done) { doneSteps++; doneMins += x.mins; } });
     /* the hour: take steps in order until the session budget is filled */
-    var BUDGET = 60, hourMins = 0, inHour = [];
-    steps.forEach(function (x) {
-      if (hourMins < BUDGET) { inHour.push(x); hourMins += x.mins; }
-    });
+    var BUDGET = 60, SLACK = 12, hourMins = 0, inHour = [];
+    for (var si = 0; si < steps.length; si++) {
+      var sx = steps[si];
+      if (hourMins >= BUDGET) break;
+      if (hourMins + sx.mins > BUDGET + SLACK) break;  /* a long problem set starts the next block */
+      inHour.push(sx); hourMins += sx.mins;
+    }
     var laterMins = Math.max(0, totalMins - hourMins);
     var hourSteps = inHour.filter(function (x) { return x.done; }).length;
     var pc = inHour.length ? Math.round(100 * hourSteps / inHour.length) : 0;
