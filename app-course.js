@@ -90,7 +90,12 @@
 
     if (A) {
       h += '<section class="card"><div class="sechead"><span class="bar"></span><div><h2>التقييم</h2><div class="en">Assessment</div></div></div>';
-      h += '<div class="small muted">الدرجة النهائية = مسائل ٢٠٪ + نصف الفصل ٢٠٪ + مشروع ٢٠٪ + نهائي ٤٠٪. مسائل المشكلة بتتسلّم كل خميس الساعة ٢٢:٠٠.</div>';
+      var wsum = {};
+      A.items.forEach(function (it) { wsum[it.kind] = (wsum[it.kind] || 0) + it.weight; });
+      var NAME = { ps: 'المسائل الأسبوعية', midterm: 'نصف الفصل', project: 'المشروع', final: 'النهائي' };
+      var parts = ['ps', 'midterm', 'project', 'final'].filter(function (k) { return wsum[k]; }).map(function (k) { return NAME[k] + ' ' + wsum[k] + '٪'; });
+      var psDue = (A.items.filter(function (it) { return it.kind === 'ps'; })[0] || {}).due || '';
+      h += '<div class="small muted">الدرجة النهائية = ' + parts.join(' + ') + '. المسائل بتتسلّم: ' + esc(psDue) + '.</div>';
       h += '<div class="meta">' + A.items.map(function (it) { return '<span class="tag">' + esc(it.title.ar) + ' · ' + it.weight + '%</span>'; }).join(' ') + '</div>';
       h += '<div class="sechead" style="margin-top:10px"><span class="bar"></span><div><h2>معايير التصحيح</h2><div class="en">Rubric</div></div></div>';
       A.rubric.forEach(function (r) { h += '<div class="row small" style="justify-content:space-between"><span>' + esc(r.ar) + '</span><b>' + r.w + '%</b></div>'; });
@@ -122,7 +127,7 @@
         '<div class="small muted ltr" style="text-align:left">' + esc(c.title.en) + '</div></div>' +
         '<span class="pill">' + c.weeks + ' أسابيع</span></div>';
       h += '<div class="meta" style="margin-top:8px"><span class="tag">' + psN + ' مسألة أسبوعية</span>' +
-        '<span class="tag">ميدتيرم + مشروع + نهائي</span><span class="tag">' + esc(c.credits) + ' ساعات</span></div>';
+        '<span class="tag">'+(A.items.some(function(it){return it.kind==='midterm';})?'ميدتيرم + مشروع + نهائي':'مسائل أسبوعية + مشروع')+'</span><span class="tag">' + esc(c.credits) + ' ساعات</span></div>';
       var hwc = hwFor(c), hsc = hwStatus(hwc);
       h += '<div class="row" style="justify-content:space-between;align-items:center;gap:8px;margin-top:10px;padding:8px 10px;border-radius:10px;background:rgba(255,255,255,.04)">' +
         '<div style="flex:1;min-width:0"><b class="small">واجب الأسبوع ' + hwc.wn + '</b>' +
@@ -136,7 +141,7 @@
         '<a class="btn ghost" href="#/ps/' + esc(c.sub) + '/1">المسألة الأولى</a>' +
         '<a class="btn ghost" href="#/ical">المواعيد + iCal</a></div></section>';
     });
-    h += '<section class="card"><div class="small muted">التقدير: A من ٩٠، B من ٨٠، C من ٧٠. الدرجة النهائية = مسائل ٢٠٪ + ميدتيرم ٢٠٪ + مشروع ٢٠٪ + نهائي ٤٠٪.</div></section>';
+    h += '<section class="card"><div class="small muted">التقدير: A من ٩٠، B من ٨٠، C من ٧٠، D من ٦٠. أوزان كل مقرر مكتوبة في صفحة خطته.</div></section>';
     return h;
   };
 

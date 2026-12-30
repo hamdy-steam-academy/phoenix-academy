@@ -181,26 +181,93 @@
       { w: 1, theme: { en: 'Numbers and the four operations', ar: 'الأعداد والعمليات الأربع' }, units: ['l01', 'l02', 'l03', 'l04'], deliverable: { en: 'Problem set 1', ar: 'مسألة ١' } },
       { w: 2, theme: { en: 'Place value, decimals and percentages', ar: 'القيمة المكانية والعشريات والنسب' }, units: ['l05', 'l06', 'l07', 'l08'], deliverable: { en: 'Problem set 2', ar: 'مسألة ٢' } },
       { w: 3, theme: { en: 'Large numbers, distribution and signed numbers', ar: 'الأعداد الكبيرة والتوزيع والأعداد السالبة' }, units: ['l09', 'l10', 'l11', 'l12', 'l13'], deliverable: { en: 'Problem set 3', ar: 'مسألة ٣' } },
-      { w: 4, theme: { en: 'Exponents, order of operations, factors; midterm', ar: 'الأسس وترتيب العمليات والعوامل؛ نصف الفصل' }, units: ['l14', 'l15', 'l16', 'l17'], deliverable: { en: 'Problem set 4 + midterm (weeks 1–4)', ar: 'مسألة ٤ + امتحان نصف الفصل (أسابيع ١–٤)' } },
+      { w: 4, theme: { en: 'Exponents, order of operations, factors', ar: 'الأسس وترتيب العمليات والعوامل' }, units: ['l14', 'l15', 'l16', 'l17'], deliverable: { en: 'Problem set 4 + mid-course review', ar: 'مسألة ٤ + مراجعة منتصف المقرر' } },
       { w: 5, theme: { en: 'Factors, fraction operations and validity of arguments', ar: 'العوامل وعمليات الكسور وصحة الحجج' }, units: ['l18', 'l19', 'l20', 'm01', 'm02'], deliverable: { en: 'Problem set 5', ar: 'مسألة ٥' } },
       { w: 6, theme: { en: 'Data sets, algebra and statements', ar: 'مجموعات البيانات والجبر والعبارات' }, units: ['l21', 'l22', 'l23', 'm03', 'm04'], deliverable: { en: 'Problem set 6', ar: 'مسألة ٦' } },
       { w: 7, theme: { en: 'Equations, statistics in the media, a public lecture', ar: 'المعادلات والإحصاء في الإعلام ومحاضرة عامة' }, units: ['l24', 'm05', 'm06', 'o01'], deliverable: { en: 'Problem set 7 + project', ar: 'مسألة ٧ + المشروع' } },
-      { w: 8, theme: { en: 'Two public lectures and the final', ar: 'محاضرتان عامتان والامتحان النهائي' }, units: ['o02', 'o03'], deliverable: { en: 'Problem set 8 + final exam', ar: 'مسألة ٨ + الامتحان النهائي' } }
+      { w: 8, theme: { en: 'Two public lectures and the close of the course', ar: 'محاضرتان عامتان وخِتام المقرر' }, units: ['o02', 'o03'], deliverable: { en: 'Problem set 8', ar: 'مسألة ٨' } }
     ]
   });
 
+  /* subjects the exam engine does not draw from yet: weekly work + project only,
+     no midterm or final is advertised until the exam scope is settled. */
+  function schemeNoExam(sub, rubric) {
+    var items = [];
+    for (var i = 1; i <= 8; i++) {
+      items.push({ id: 'ps' + i, kind: 'ps', week: i, weight: 10, due: 'الأسبوع ' + i + ' · الجمعة ٢٣:٥٩',
+        title: { en: 'Problem set ' + i, ar: 'مسألة ' + i } });
+    }
+    items.push({ id: 'project', kind: 'project', week: 7, weight: 20, due: 'آخر الأسبوع ٧', title: { en: 'Project', ar: 'المشروع' } });
+    return { sub: sub, items: items, rubric: rubric, pass: 60, grades: [[90, 'A'], [80, 'B'], [70, 'C'], [60, 'D'], [0, 'F']] };
+  }
+
   P.ASSESS = P.ASSESS || {};
-  P.ASSESS.math = scheme('math', RUBRIC_C);
+  P.ASSESS.math = schemeNoExam('math', RUBRIC_C);
+  P.ASSESS.bio = schemeNoExam('bio', RUBRIC_C);
   P.PS = P.PS || {};
   P.PS.math = [
     { n: 1, minutes: 35, task: { en: 'Evaluate six expressions that mix brackets, multiplication and addition, then rewrite one of them using the distributive property and show the two results are equal.', ar: 'احسب ستة تعبيرات فيها أقواس وضرب وجمع، وبعدين أعد كتابة واحد منهم بخاصية التوزيع وأثبت إن الناتجين متساويين.' }, checklist: [{ ar: 'ترتيب العمليات مطبّق في الستة' }, { ar: 'خاصية التوزيع مكتوبة صريحة' }, { ar: 'إثبات التساوي بخطوات' }] },
     { n: 2, minutes: 35, task: { en: 'Take one price rise of your choice and express it as a fraction, a decimal and a percentage; say which form you would use to explain it to a parent and why.', ar: 'خد زيادة سعر من اختيارك واكتبها كسرًا وعشريًا ونسبة مئوية، وقول أنهي صورة تستخدمها لشرحها لولي أمر وليه.' }, checklist: [{ ar: 'التلات صيغ صحيحة' }, { ar: 'تحويل مبرر' }, { ar: 'اختيار الصورة له سبب' }] },
     { n: 3, minutes: 40, task: { en: 'Compute with two negative numbers and one large number in a single expression, then explain each sign in the result.', ar: 'احسب تعبير فيه عددين سالبين وعدد كبير، وبعدين اشرح إشارة كل ناتج.' }, checklist: [{ ar: 'الإشارات صحيحة' }, { ar: 'شرح لكل إشارة' }, { ar: 'فحص معقولية الناتج' }] },
-    { n: 4, minutes: 45, task: { en: 'Factor two numbers into primes, find their LCM and GCF, and use the GCF to simplify a fraction. This set is submitted with the midterm.', ar: 'حلّل عددين لعوامل أولية، وطلع المضاعف المشترك والعامل المشترك، واستخدم العامل المشترك لتبسيط كسر. المسألة دي بتتسلّم مع امتحان نصف الفصل.' }, checklist: [{ ar: 'التحليل لعوامل صحيح' }, { ar: 'LCM وGCF صح' }, { ar: 'التبسيط مبني على GCF' }] },
+    { n: 4, minutes: 45, task: { en: 'Factor two numbers into primes, find their LCM and GCF, and use the GCF to simplify a fraction. Submit it as one file with the week-4 review.', ar: 'حلّل عددين لعوامل أولية، وطلع المضاعف المشترك والعامل المشترك، واستخدم العامل المشترك لتبسيط كسر. المسألة دي بتتسلّم مع مراجعة الأسبوع ٤.' }, checklist: [{ ar: 'التحليل لعوامل صحيح' }, { ar: 'LCM وGCF صح' }, { ar: 'التبسيط مبني على GCF' }] },
     { n: 5, minutes: 45, task: { en: 'Take one short argument from a news item, write its premises and conclusion, and say whether it is valid and why (conditionals, negation or De Morgan).', ar: 'خد حجة قصيرة من خبر، واكتب مقدماتها ونتيجتها، وقول هل هي صحيحة وليه (شرط أو نفي أو دي مورجان).' }, checklist: [{ ar: 'المقدمات والنتيجة مفصولة' }, { ar: 'الحكم على الصحة مبرر' }, { ar: 'قاعدة منطقية مسمّاة' }] },
     { n: 6, minutes: 45, task: { en: 'Solve three linear equations and next to each step write the property you used (commutative, associative, distributive, inverse).', ar: 'حل تلات معادلات خطية واكتب جنب كل خطوة الخاصية المستخدمة (إبدال، دمج، توزيع، معكوس).' }, checklist: [{ ar: 'الحل صحيح للتلاتة' }, { ar: 'خاصية مسمّاة لكل خطوة' }, { ar: 'التحقق بالتعويض' }] },
     { n: 7, minutes: 60, task: { en: 'Project: take one media claim built on an average, recompute the mean and median from the numbers given, and write 150 words on whether the claim holds.', ar: 'مشروع: خد ادعاء إعلامي مبني على متوسط، وأعد حساب المتوسط والوسيط من الأرقام المعطاة، واكتب ١٥٠ كلمة عن مدى صحة الادعاء.' }, checklist: [{ ar: 'المتوسط والوسيط محسوبين' }, { ar: 'الفرق بينهم مفسّر' }, { ar: 'الحكم مبني على الأرقام' }] },
-    { n: 8, minutes: 40, task: { en: 'Write a full solution to one problem from the term: definitions, the claim, the steps, and a check. This set is submitted with the final.', ar: 'اكتب حل كامل لمسألة من الترم: تعريفات، الادعاء، الخطوات، وفحص. المسألة دي بتتسلّم مع الامتحان النهائي.' }, checklist: [{ ar: 'تعريفات قبل الحل' }, { ar: 'خطوات مرتبة' }, { ar: 'فحص في الآخر' }] }
+    { n: 8, minutes: 40, task: { en: 'Write a full solution to one problem from the term: definitions, the claim, the steps, and a check. Submit it as the closing piece of the course.', ar: 'اكتب حل كامل لمسألة من الترم: تعريفات، الادعاء، الخطوات، وفحص. المسألة دي بتتسلّم كختام المقرر.' }, checklist: [{ ar: 'تعريفات قبل الحل' }, { ar: 'خطوات مرتبة' }, { ar: 'فحص في الآخر' }] }
+  ];
+
+  /* ---------------- BIO 101 (course 4) ---------------- */
+  C({
+    id: 'bio',
+    sub: 'bio',
+    code: 'BIO 101 · Cell and Molecular Biology',
+    title: { en: 'Cell and Molecular Biology — from carbon to ecosystems', ar: 'الأحياء الجزيئية والخلوية — من الكربون إلى النظم البيئية' },
+    weeks: 8,
+    credits: 3,
+    start: '2026-12-29',
+    level: { en: 'First year university', ar: 'سنة أولى جامعة' },
+    outcomes: [
+      { n: 1, en: 'Explain how the bonding of carbon and the polarity of water set the chemistry of life.', ar: 'تشرح إزاي روابط الكربون وقطبية الماء بتحدد كيمياء الحياة.' },
+      { n: 2, en: 'Relate the four classes of biological molecules to the cellular job each one does.', ar: 'تربط الأربع عائلات من الجزيئات الحيوية بالوظيفة اللي بتعملها في الخلية.' },
+      { n: 3, en: 'Describe eukaryotic cell organisation and how the membrane controls what enters and leaves.', ar: 'توصف تنظيم الخلية حقيقية النواة وإزاي الغشاء بيتحكم في الداخل والخارج.' },
+      { n: 4, en: 'Trace energy flow in respiration and photosynthesis: inputs, outputs, and where each step happens.', ar: 'تتبع مسار الطاقة في التنفس والبناء الضوئي: المدخلات والمخرجات ومكان كل خطوة.' },
+      { n: 5, en: 'Apply Mendelian heredity to predict offspring ratios and name the exceptions that break the simple model.', ar: 'تطبق وراثة مندل لتوقع نسب الأبناء وتذكر الاستثناءات اللي بتكسر النموذج البسيط.' },
+      { n: 6, en: 'Explain DNA structure, replication, and the path from gene to protein.', ar: 'تشرح تركيب DNA وتضاعفه والمسار من الجين إلى البروتين.' },
+      { n: 7, en: 'Compare mitosis and meiosis and say exactly what each produces and why the difference matters.', ar: 'تقارن الميتوزا والميوزا وتقول كل واحدة بتنتج إيه وليه الفرق مهم.' },
+      { n: 8, en: 'Explain natural selection and evolution as mechanisms, and read the rules that govern an ecosystem.', ar: 'تشرح الانتخاب الطبيعي والتطور كآليات، وتقرأ القواعد اللي بتحكم نظام بيئي.' }
+    ],
+    readings: [
+      { w: 1, title: 'OpenStax Biology 2e — the chemical foundation of life', src: 'OpenStax', url: 'https://openstax.org/details/books/biology-2e' },
+      { w: 2, title: 'OpenStax Biology 2e — biological macromolecules and cell structure', src: 'OpenStax', url: 'https://openstax.org/details/books/biology-2e' },
+      { w: 3, title: 'OpenStax Biology 2e — structure and function of plasma membranes; cellular respiration', src: 'OpenStax', url: 'https://openstax.org/details/books/biology-2e' },
+      { w: 4, title: 'OpenStax Biology 2e — photosynthesis', src: 'OpenStax', url: 'https://openstax.org/details/books/biology-2e' },
+      { w: 5, title: 'OpenStax Biology 2e — Mendel and the gene idea', src: 'OpenStax', url: 'https://openstax.org/details/books/biology-2e' },
+      { w: 6, title: 'OpenStax Biology 2e — DNA structure and replication; genes and proteins', src: 'OpenStax', url: 'https://openstax.org/details/books/biology-2e' },
+      { w: 7, title: 'OpenStax Biology 2e — the cell cycle, mitosis and meiosis', src: 'OpenStax', url: 'https://openstax.org/details/books/biology-2e' },
+      { w: 8, title: 'OpenStax Biology 2e — evolution and ecology', src: 'OpenStax', url: 'https://openstax.org/details/books/biology-2e' }
+    ],
+    weeksPlan: [
+      { w: 1, theme: { en: 'Carbon and water: the chemistry of life', ar: 'الكربون والماء: كيمياء الحياة' }, units: ['b01', 'b02'], deliverable: { en: 'Problem set 1', ar: 'مسألة ١' } },
+      { w: 2, theme: { en: 'Biological molecules and the eukaryotic cell', ar: 'الجزيئات الحيوية والخلية حقيقية النواة' }, units: ['b03', 'b04'], deliverable: { en: 'Problem set 2', ar: 'مسألة ٢' } },
+      { w: 3, theme: { en: 'Membranes, transport and respiration', ar: 'الأغشية والنقل والتنفس' }, units: ['b05', 'b07'], deliverable: { en: 'Problem set 3', ar: 'مسألة ٣' } },
+      { w: 4, theme: { en: 'Photosynthesis', ar: 'البناء الضوئي' }, units: ['b08'], deliverable: { en: 'Problem set 4 + mid-course review', ar: 'مسألة ٤ + مراجعة منتصف المقرر' } },
+      { w: 5, theme: { en: 'Heredity', ar: 'الوراثة' }, units: ['b09'], deliverable: { en: 'Problem set 5', ar: 'مسألة ٥' } },
+      { w: 6, theme: { en: 'DNA structure, replication and gene expression', ar: 'تركيب DNA وتضاعفه وتعبير الجين' }, units: ['b10', 'b11'], deliverable: { en: 'Problem set 6', ar: 'مسألة ٦' } },
+      { w: 7, theme: { en: 'Mitosis, meiosis and the project', ar: 'الميتوزا والميوزا والمشروع' }, units: ['b12', 'b13'], deliverable: { en: 'Problem set 7 + project', ar: 'مسألة ٧ + المشروع' } },
+      { w: 8, theme: { en: 'Natural selection, evolution and ecology', ar: 'الانتخاب الطبيعي والتطور والبيئة' }, units: ['b14', 'b20', 'b40'], deliverable: { en: 'Problem set 8', ar: 'مسألة ٨' } }
+    ]
+  });
+
+
+  P.PS.bio = [
+    { n: 1, minutes: 35, task: { en: 'Explain in 150 words why water is a solvent for salts but not for oil, naming the property responsible and one consequence for a cell.', ar: 'اشرح في ١٥٠ كلمة ليه الماء مذيب للأملاح ومش مذيب للزيت، وسمّي الخاصية المسؤولة ونتيجة واحدة على الخلية.' }, checklist: [{ ar: 'الخاصية مسمّاة (قطبية/روابط هيدروجينية)' }, { ar: 'تفسير على مستوى الجزيء' }, { ar: 'نتيجة خلوية محددة' }] },
+    { n: 2, minutes: 40, task: { en: 'Build a table of the four classes of biological molecules: monomer, polymer, one function, one food source.', ar: 'اعمل جدول بالأربع عائلات الجزيئات الحيوية: المونومر، البوليمر، وظيفة واحدة، مصدر غذائي واحد.' }, checklist: [{ ar: 'الأربع عائلات موجودة' }, { ar: 'المونومر/البوليمر صح' }, { ar: 'وظيفة لكل واحدة' }] },
+    { n: 3, minutes: 45, task: { en: 'Compare diffusion, facilitated diffusion and active transport on one table, then explain why a cell would pay ATP for transport.', ar: 'قارن الانتشار والانتشار الميسّر والنقل النشط في جدول واحد، وبعدين اشرح ليه الخلية تدفع ATP في النقل.' }, checklist: [{ ar: 'التلاتة مقارنين' }, { ar: 'اتجاه التدرج مذكور' }, { ar: 'سبب دفع ATP واضح' }] },
+    { n: 4, minutes: 45, task: { en: 'Draw the inputs and outputs of respiration and photosynthesis side by side and say where each stage happens. Submit it as one file with the week-4 review.', ar: 'ارسم مدخلات ومخرجات التنفس والبناء الضوئي جنب بعض وقول كل مرحلة بتحصل فين. بتتسلّم مع مراجعة الأسبوع ٤.' }, checklist: [{ ar: 'المدخلات والمخرجات صح' }, { ar: 'مكان كل مرحلة' }, { ar: 'العلاقة بين العمليتين' }] },
+    { n: 5, minutes: 40, task: { en: 'Cross two heterozygotes for one trait: give the expected ratio, then name one reason real results differ.', ar: 'اعمل تزاوج بين فردين مختلطين لصفة واحدة: ادي النسبة المتوقعة، وبعدين اذكر سبب واحد يخلي النتائج الحقيقية تختلف.' }, checklist: [{ ar: 'مربع بانيت صح' }, { ar: 'النسبة صحيحة' }, { ar: 'استثناء مسمّى' }] },
+    { n: 6, minutes: 45, task: { en: 'Write the path from a gene to a working protein in five numbered steps, naming the molecule that does each job.', ar: 'اكتب المسار من الجين لبروتين شغّال في خمس خطوات مرقّمة، وسمّي الجزيء اللي بيعمل كل خطوة.' }, checklist: [{ ar: 'خمس خطوات مرتبة' }, { ar: 'الجزيئات مسمّاة' }, { ar: 'اتجاه المعلومات واضح' }] },
+    { n: 7, minutes: 60, task: { en: 'Project: pick one inherited condition, and write 200 words on what mitosis and meiosis each contribute to how it appears in a family.', ar: 'مشروع: اختر حالة وراثية واحدة، واكتب ٢٠٠ كلمة عن دور الميتوزا والميوزا في ظهورها في عائلة.' }, checklist: [{ ar: 'الحالة محددة' }, { ar: 'الفرق بين الميتوزا والميوزا مستخدم' }, { ar: 'الشرح مبني على الآلية' }] },
+    { n: 8, minutes: 40, task: { en: 'Give one concrete example of natural selection acting now, with the variation, the pressure and the result. Submit it as the closing piece of the course.', ar: 'ادي مثال محدد للانتخاب الطبيعي بيحصل دلوقتي، مع التنوع والضغط والنتيجة. بتتسلّم كختام المقرر.' }, checklist: [{ ar: 'التنوع مذكور' }, { ar: 'الضغط محدد' }, { ar: 'النتيجة مرتبطة بالضغط' }] }
   ];
 
   P.courseList = function () { return Object.keys(P.COURSES).map(function (k) { return P.COURSES[k]; }); };
