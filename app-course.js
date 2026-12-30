@@ -123,6 +123,11 @@
         '<span class="pill">' + c.weeks + ' أسابيع</span></div>';
       h += '<div class="meta" style="margin-top:8px"><span class="tag">' + psN + ' مسألة أسبوعية</span>' +
         '<span class="tag">ميدتيرم + مشروع + نهائي</span><span class="tag">' + esc(c.credits) + ' ساعات</span></div>';
+      var hwc = hwFor(c), hsc = hwStatus(hwc);
+      h += '<div class="row" style="justify-content:space-between;align-items:center;gap:8px;margin-top:10px;padding:8px 10px;border-radius:10px;background:rgba(255,255,255,.04)">' +
+        '<div style="flex:1;min-width:0"><b class="small">واجب الأسبوع ' + hwc.wn + '</b>' +
+        '<div class="tiny muted">' + esc(hwWhen(hwc.due)) + ' · <span style="color:' + (hsc.tone === 'bad' ? 'var(--bad)' : (hsc.tone === 'soon' ? 'var(--gold)' : (hsc.tone === 'ok' ? 'var(--ok)' : 'inherit'))) + '">' + esc(hsc.txt) + '</span></div></div>' +
+        '<a class="btn small" style="flex:none" href="' + hwLink(c, hwc) + '">' + (hwc.done ? 'راجع' : 'سلّم') + '</a></div>';
       h += '<div class="btnrow" style="margin-top:10px">' +
         '<a class="btn primary" href="#/syllabus/' + esc(c.sub) + '">الخطة الكاملة (Syllabus)</a>' +
         '<a class="btn ghost" href="#/gradebook">سجل الدرجات</a></div>';
@@ -223,7 +228,7 @@
     if (h.done) return { txt: 'تم التسليم ✓', tone: 'ok' };
     if (h.late) return { txt: 'متأخر بـ ' + Math.max(1, Math.ceil(-h.ms / 86400000)) + ' يوم', tone: 'bad' };
     if (h.ms < 86400000) return { txt: 'آخر يوم · فاضل ' + Math.max(1, Math.floor(h.ms / 3600000)) + ' ساعة', tone: 'soon' };
-    return { txt: 'فاضل ' + Math.ceil(h.ms / 86400000) + ' يوم', tone: 'open' };
+    return { txt: 'فاضل ' + Math.max(1, Math.floor(h.ms / 86400000)) + ' يوم', tone: 'open' };
   }
   function hwLink(c, h) {
     if (h.psn) return '#/ps/' + encodeURIComponent(c.sub) + '/' + h.psn;
