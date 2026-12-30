@@ -68,6 +68,14 @@
     return out;
   }
   function need(n) { return Math.ceil(0.8 * n); }
+  /* the idea a question tests: its own concept label, else the unit's first summary section */
+  function conceptOf(it) {
+    if (!it) return '';
+    if (it.q && it.q.c) return it.q.c;
+    var L = P.lectures && P.lectures[it.unit];
+    var sec = L && L.s && L.s.en && L.s.en[0];
+    return sec ? sec.h : '';
+  }
   function sessionQs(id) {
     var list = pracQ(id).map(function (q, i) { return id + ':p' + i; });
     var b = bankQ(id).map(function (q, i) { return id + ':b' + i; });
@@ -289,9 +297,18 @@
         if (picked != null) { if (j === q.a) cls2 = ' correct'; else if (j === picked) cls2 = ' wrong'; }
         h += '<button class="opt' + cls2 + '" dir="auto" data-opt="' + j + '"' + (picked != null ? ' disabled' : '') + '>' + String.fromCharCode(65 + j) + '. ' + esc(o) + '</button>';
       });
+      var cnc = conceptOf(item);
+      if (picked == null && cnc) {
+        h += '<div class="btnrow" style="margin-top:8px"><button class="btn ghost small" data-qhint="1">تلميح</button></div>';
+        h += '<div class="hint" id="qHint" style="display:none">السؤال ده على فكرة «' + esc(cnc) + '» — دوّر عليها في ملخص المحاضرة قبل ما تختار.</div>';
+      }
       if (picked != null) {
         var ok = picked === q.a;
         h += '<div class="fb show ' + (ok ? 'ok' : 'no') + '" aria-live="polite"><b>' + (ok ? 'صح ✓' : 'مش صح') + '</b> — ' + esc(q.x || '') + '</div>';
+        if (!ok) {
+          h += '<div class="small muted" style="margin-top:6px">ليه ده غلط: الإجابة الصح ' + String.fromCharCode(65 + q.a) + ') ' + esc(q.o[q.a]) + (cnc ? ' · الفكرة: «' + esc(cnc) + '»' : '');
+          h += ' · <a href="#/lecture/' + encodeURIComponent(item.unit) + '">ارجع للجزء ده في المحاضرة</a></div>';
+        }
         h += '<button class="btn primary" data-sess="next">' + (doneN + 1 >= list.length ? (s.step === 'quiz' ? 'سؤال فكّر' : 'شوف نتيجتك') : 'السؤال اللي بعده') + '</button>';
       }
       h += '</section>';
@@ -417,6 +434,13 @@
     on('[data-sess="watch"]', function () {
       var m = u(s.unit); m.st = m.st === 'mastered' ? 'mastered' : 'watched'; m.seen = today(); S.done[s.unit] = today();
       s.step = 'quiz'; ev('step_done', { step: 'lecture' }); P.save(); rerender();
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('[data-qhint]'), function (b) {
+      b.addEventListener('click', function () {
+        var d = document.getElementById('qHint');
+        if (d) d.style.display = 'block';
+        b.style.display = 'none';
+      });
     });
     Array.prototype.forEach.call(document.querySelectorAll('[data-rub]'), function (cb) {
       cb.addEventListener('change', function () {
