@@ -175,7 +175,10 @@
       var A = P.ASSESS[c.sub];
       var due = A ? A.items.filter(function (it) { return it.week === wn; }) : [];
       h += '<section class="card"><div class="kicker">' + esc(c.code) + '</div><h2 style="font-size:17px">' + esc(c.title.ar) + '</h2>';
+      var hw = hwFor(c), hs = hwStatus(hw);
       h += '<div class="meta"><span class="tag">الأسبوع ' + wn + ' من ' + c.weeks + '</span>' + (wk ? '<span class="tag">' + esc(wk.theme.ar) + '</span>' : '') + '</div>';
+      h += '<div class="row" style="justify-content:space-between;align-items:center;gap:8px;padding:6px 0"><div><b>واجب الأسبوع</b> <span class="small muted">' + esc(hwWhen(hw.due)) + '</span></div>' +
+        '<span class="tag" style="color:' + (hs.tone === 'bad' ? 'var(--bad)' : (hs.tone === 'soon' ? 'var(--gold)' : 'inherit')) + '">' + esc(hs.txt) + '</span></div>';
       if (wk) {
         h += '<div class="small" style="margin-top:6px">التسليم: ' + esc(wk.deliverable.ar) + '</div>';
         if (wk.units && wk.units.length) h += '<div class="meta">' + wk.units.map(function (u) { return '<a class="tag" href="#/lecture/' + esc(u) + '">' + esc(u) + '</a>'; }).join(' ') + '</div>';
@@ -192,6 +195,44 @@
     return h;
   };
 
+  /* ---------- weekly homework ----------
+     One assignment per course per week. Due Friday 23:59 local. It stays visible
+     when overdue and is marked late instead of disappearing. */
+  function friDue(c, wn) {
+    var ws = new Date(c.start + 'T00:00:00');
+    ws.setDate(ws.getDate() + (wn - 1) * 7);
+    var d = new Date(ws);
+    for (var i = 0; i < 7; i++) { if (d.getDay() === 5) break; d.setDate(d.getDate() + 1); }
+    d.setHours(23, 59, 0, 0);
+    return d;
+  }
+  function hwFor(c) {
+    var wn = weekNo(c), due = friDue(c, wn), A = P.ASSESS[c.sub];
+    var item = A ? A.items.filter(function (it) { return it.week === wn; })[0] : null;
+    var psn = item && item.kind === 'ps' ? String(item.id).replace('ps', '') : null;
+    var sb = subs(c.sub), done = psn ? sb[psn] : null;
+    var ms = due.getTime() - Date.now();
+    return { wn: wn, due: due, item: item, psn: psn, done: done, ms: ms, late: !done && ms < 0 };
+  }
+  function hwWhen(d) {
+    var days = ['الأحد', 'الاتنين', 'التلات', 'الأربع', 'الخميس', 'الجمعة', 'السبت'];
+    var mons = ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'];
+    return days[d.getDay()] + ' ' + d.getDate() + ' ' + mons[d.getMonth()] + ' · ٢٣:٥٩';
+  }
+  function hwStatus(h) {
+    if (h.done) return { txt: 'تم التسليم ✓', tone: 'ok' };
+    if (h.late) return { txt: 'متأخر بـ ' + Math.max(1, Math.ceil(-h.ms / 86400000)) + ' يوم', tone: 'bad' };
+    if (h.ms < 86400000) return { txt: 'آخر يوم · فاضل ' + Math.max(1, Math.floor(h.ms / 3600000)) + ' ساعة', tone: 'soon' };
+    return { txt: 'فاضل ' + Math.ceil(h.ms / 86400000) + ' يوم', tone: 'open' };
+  }
+  function hwLink(c, h) {
+    if (h.psn) return '#/ps/' + encodeURIComponent(c.sub) + '/' + h.psn;
+    return '#/week';
+  }
+  P.homework = function () {
+    return (P.courseList ? P.courseList() : []).map(function (c) { var h = hwFor(c); h.course = c; return h; });
+  };
+
   /* ---------- home card ---------- */
   function homeCard() {
     if (P.hourHome) return;
@@ -200,7 +241,15 @@
     var list = P.courseList ? P.courseList() : []; if (!list.length) return;
     var box = document.createElement('section');
     box.className = 'card'; box.id = 'courseCard';
-    var inner = '<div class="kicker">الفصل الأول · مقررين بالتوازي</div><div class="small muted" style="margin-bottom:6px">٨ أسابيع لكل مقرر، تسليم أسبوعي يوم الخميس ٢٢:٠٠.</div>';
+    var inner = '<div class="kicker">الفصل الأول · مقررين بالتوازي</div><div class="small muted" style="margin-bottom:6px">٨ أسابيع لكل مقرر، وواجب أسبوعي مستحق يوم الجمعة ٢٣:٥٩.</div>';
+    P.homework().forEach(function (h) {
+      var st = hwStatus(h);
+      var col = st.tone === 'bad' ? 'var(--bad)' : (st.tone === 'soon' ? 'var(--gold)' : (st.tone === 'ok' ? 'var(--ok)' : 'inherit'));
+      inner += '<div class="row" style="justify-content:space-between;align-items:center;gap:8px;padding:6px 0;border-top:1px solid rgba(255,255,255,.06)">' +
+        '<div style="flex:1;min-width:0"><div class="small"><b>واجب الأسبوع ' + h.wn + '</b> · ' + esc(h.course.title.ar) + '</div>' +
+        '<div class="tiny" style="color:' + col + '">' + esc(hwWhen(h.due)) + ' · ' + esc(st.txt) + '</div></div>' +
+        '<a class="btn ghost small" style="flex:none" href="' + hwLink(h.course, h) + '">' + (h.done ? 'راجع' : 'سلّم') + '</a></div>';
+    });
     list.forEach(function (c) {
       var w = weighted(c), wn = weekNo(c);
       inner += '<div class="row" style="justify-content:space-between;padding:6px 0;border-top:1px solid rgba(255,255,255,.06)">' +
@@ -237,7 +286,8 @@
     var h = '<a class="backlink" href="#/syllabus/' + esc(c.sub) + '">→ خطة المقرر</a>';
     h += '<section class="card hero"><div class="kicker">' + esc(c.code) + ' · Problem set ' + ps.n + '</div>';
     h += '<h1 class="title" style="font-size:19px">مسألة ' + ps.n + '<span class="ar">' + (done ? 'تم التسليم ' + esc(done.at) : 'لسه متسلّمتش') + '</span></h1>';
-    h += '<div class="meta"><span class="tag">الموعد: الخميس ٢٢:٠٠</span><span class="tag">' + ps.minutes + ' دقيقة</span><span class="tag">الوزن: ٢٫٥٪</span></div></section>';
+    var hwps = hwFor(c), hps = hwStatus(hwps);
+    h += '<div class="meta"><span class="tag">الموعد: ' + esc(hwWhen(hwps.due)) + '</span><span class="tag">' + esc(hps.txt) + '</span><span class="tag">' + ps.minutes + ' دقيقة</span><span class="tag">الوزن: ٢٫٥٪</span></div></section>';
 
     h += '<section class="card"><div class="sechead"><span class="bar"></span><div><h2>المطلوب</h2><div class="en">The task</div></div></div>';
     h += '<p class="small">' + esc(ps.task.ar) + '</p><p class="small muted ltr" style="text-align:left">' + esc(ps.task.en) + '</p></section>';
