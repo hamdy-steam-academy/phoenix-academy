@@ -476,6 +476,15 @@ html[data-theme="light"] .card.hero .tag{color:#3a4150 !important}
 .sesscard .title{font-size:22px;line-height:1.35}
 .celebrate .title{font-size:22px}
 @media (max-width:520px){.sesscard .title{font-size:19px}.srow{font-size:13px}}
+/* phones: a row with a button wraps instead of squeezing the text under it */
+@media (max-width:460px){
+  .row{flex-wrap:wrap}
+  .row>.grow{flex:1 1 100%;min-width:0}
+  .row>.btn{width:100%}
+  .meta{gap:6px}
+  .tag{font-size:11px}
+  .card{padding:14px}
+}
 
 /* bidi: each question and option takes its direction from its own first strong
    character, so an English question inside an RTL page keeps its question mark
