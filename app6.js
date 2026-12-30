@@ -77,6 +77,7 @@
     h+='<div class="setrow"><b>\u062d\u062c\u0645 \u0627\u0644\u062e\u0637</b><div class="segs" data-set="fs"><button class="seg'+(p.fs<=15?' on':'')+'" data-v="15">\u0635\u063a\u064a\u0631</button><button class="seg'+((p.fs>15&&p.fs<18)?' on':'')+'" data-v="16">\u0639\u0627\u062f\u064a</button><button class="seg'+(p.fs>=18?' on':'')+'" data-v="18">\u0643\u0628\u064a\u0631</button></div></div>';
     h+='<div class="setrow"><b>\u0627\u0644\u0635\u0648\u062a</b><div class="segs" data-set="sound"><button class="seg'+(p.sound?' on':'')+'" data-v="on">\u0645\u0641\u062a\u0648\u062d</button><button class="seg'+(p.sound?'':' on')+'" data-v="off">\u0645\u0642\u0641\u0648\u0644</button></div></div>';
     h+='<p class="small muted" style="margin-top:14px">\u0627\u0644\u0635\u0648\u062a \u062f\u0644\u0648\u0642\u062a\u064a \u0645\u0641\u064a\u0634 \u0623\u0635\u0648\u0627\u062a \u062a\u0634\u063a\u064a\u0644\u0647\u0627 \u0641\u064a \u0627\u0644\u0645\u0646\u0635\u0629\u060c \u0648\u0627\u0644\u0625\u0639\u062f\u0627\u062f \u0645\u062d\u0641\u0648\u0637 \u0644\u0645\u0627 \u062a\u062a\u0636\u0627\u0641.</p>';
+    h+='<div class="setrow" style="display:block"><b>روابط سريعة</b><div class="btnrow" style="margin-top:8px"><a class="btn ghost small" href="#/goals">وجهتي</a><a class="btn ghost small" href="#/map">الخريطة</a><a class="btn ghost small" href="#/podcasts">بودكاست</a><a class="btn ghost small" href="#/analytics">التحليلات</a></div></div>';
     h+='</section>';
     return h;
   };

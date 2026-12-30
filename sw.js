@@ -1,5 +1,5 @@
 /* Phoenix Academy service worker - build-scoped cache, network-first for HTML and data. */
-var BUILD = 'v191';
+var BUILD = 'v192';
 var CACHE = 'phoenix-' + BUILD;
 var SHELL = ['./','./index.html','./styles.css','./app.js','./app2.js','./app3.js','./app4.js',
   './manifest.webmanifest','./img/icon-192.png','./img/icon-512.png','./img/chem.webp','./img/flame.webp',
@@ -22,6 +22,9 @@ SHELL.push('./app-ielts.js');
 SHELL.push('./app-gclaude.js');
 SHELL.push('./app-fix.js');
 SHELL.push('./app-session.js');
+SHELL.push('./app5.js');
+SHELL.push('./app6.js');
+SHELL.push('./bank2.js');
 
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) {
@@ -49,7 +52,7 @@ self.addEventListener('fetch', function (e) {
   if (req.method !== 'GET' || u.origin !== location.origin) return;
   if (/\.pdf$/.test(u.pathname)) return;
   var isHTML = req.mode === 'navigate' || /\/$|\/index\.html$/.test(u.pathname);
-  var isData = /\/data-[a-z0-9-]+\.js$/.test(u.pathname) || /\/data\/.*\.js$/.test(u.pathname) || /\/app-[a-z0-9-]+\.js$/.test(u.pathname);
+  var isData = /\/data-[a-z0-9-]+\.js$/.test(u.pathname) || /\/data\/.*\.js$/.test(u.pathname) || /\/app-[a-z0-9-]+\.js$/.test(u.pathname) || /\/app\d+\.js$/.test(u.pathname) || /\/bank\d+\.js$/.test(u.pathname);
   if (isHTML || isData) {
     e.respondWith(caches.match(req).then(function (hit) { return netFirst(req, hit); }));
     return;
