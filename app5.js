@@ -37,9 +37,9 @@
     h+='<section class="card" id="masteryBox"></section>';
     list.forEach(function(q,i){
       h+='<section class="card qb" data-q="'+i+'"><div class="meta"><span class="tag">'+esc(TY[q.t]||q.t)+'</span><span class="tag">'+esc(LV[q.lv]||q.lv)+'</span><span class="tag">'+q.m+' \u062f\u0631\u062c\u0629</span>'+(q.cw?'<span class="tag">'+esc(q.cw)+'</span>':'')+'</div>';
-      h+='<div class="qt">'+(i+1)+'. '+esc(q.q)+'</div>';
+      h+='<div class="qt" dir="auto">'+(i+1)+'. '+esc(q.q)+'</div>';
       if(q.t==='mcq'){
-        q.o.forEach(function(o,j){ h+='<button class="opt" data-i="'+i+'" data-j="'+j+'">'+String.fromCharCode(65+j)+'. '+esc(o)+'</button>'; });
+        q.o.forEach(function(o,j){ h+='<button class="opt" dir="auto" data-i="'+i+'" data-j="'+j+'">'+String.fromCharCode(65+j)+'. '+esc(o)+'</button>'; });
       } else {
         h+='<div class="msbox"><div class="small muted">\u0642\u064a\u0651\u0645 \u0646\u0641\u0633\u0643 \u0645\u0642\u0627\u0628\u0644 \u0627\u0644\u0640mark scheme \u2014 \u0639\u0644\u0651\u0645 \u0643\u0644 \u0646\u0642\u0637\u0629 \u062d\u0642\u0642\u062a\u0647\u0627:</div>';
         q.ms.forEach(function(m,k){ h+='<label class="msline"><input type="checkbox" data-ms="'+i+'" data-k="'+k+'"> '+esc(m)+'</label>'; });

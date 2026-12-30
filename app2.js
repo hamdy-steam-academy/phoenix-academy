@@ -107,8 +107,8 @@
     /* practice */
     h+='<section class="card" id="practice"><div class="sechead"><span class="bar"></span><div><h2>Practice</h2><div class="en">\u062a\u062f\u0631\u064a\u0628\u0627\u062a \u0628\u062a\u0635\u062d\u064a\u062d \u0641\u0648\u0631\u064a</div></div></div>';
     L.pr.forEach(function(q,i){
-      h+='<div class="q" data-q="'+i+'"><div class="qt">'+(i+1)+'. '+esc(q.q)+'</div>';
-      q.o.forEach(function(o,j){ h+='<button class="opt" data-i="'+i+'" data-j="'+j+'">'+String.fromCharCode(65+j)+'. '+esc(o)+'</button>'; });
+      h+='<div class="q" data-q="'+i+'"><div class="qt" dir="auto">'+(i+1)+'. '+esc(q.q)+'</div>';
+      q.o.forEach(function(o,j){ h+='<button class="opt" dir="auto" data-i="'+i+'" data-j="'+j+'">'+String.fromCharCode(65+j)+'. '+esc(o)+'</button>'; });
       h+='<div class="qact"><button class="btn tiny" data-hint="'+i+'">\u062a\u0644\u0645\u064a\u062d</button><button class="btn tiny" data-sol="'+i+'">\u0627\u0639\u0631\u0636 \u0627\u0644\u062d\u0644</button></div>';
       h+='<div class="hint" id="hint'+i+'"></div><div class="fb" id="fb'+i+'"></div></div>';
     });
@@ -262,7 +262,7 @@
     h+='</section>';
     s.qs.forEach(function(q,i){
       var res=r? r.detail[i] : null;
-      h+='<section class="card q"><div class="qt">'+(i+1)+'. '+esc(q.q)+'</div>';
+      h+='<section class="card q"><div class="qt" dir="auto">'+(i+1)+'. '+esc(q.q)+'</div>';
       if(!r){
         h+='<input type="text" id="a'+i+'" placeholder="\u0625\u062c\u0627\u0628\u062a\u0643...">';
       } else {
