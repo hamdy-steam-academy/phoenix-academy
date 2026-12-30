@@ -147,6 +147,62 @@
     ]
   };
 
+  /* ---------------- MATH 101 (course 3) ---------------- */
+  C({
+    id: 'math',
+    sub: 'math',
+    code: 'MATH 101 · Foundations of Mathematics',
+    title: { en: 'Foundations of Mathematics — arithmetic, algebra and mathematical thinking', ar: 'أساسيات الرياضيات — الحساب والجبر والتفكير الرياضي' },
+    weeks: 8,
+    credits: 3,
+    start: '2026-12-29',
+    level: { en: 'Pre-university → first year', ar: 'ما قبل الجامعة → سنة أولى' },
+    outcomes: [
+      { n: 1, en: 'Evaluate arithmetic expressions exactly, applying the order of operations and the distributive property.', ar: 'تحسب تعبيرات حسابية بدقة بتطبيق ترتيب العمليات وخاصية التوزيع.' },
+      { n: 2, en: 'Move between fractions, decimals and percentages, and choose the form that makes the problem simplest.', ar: 'تنتقل بين الكسور والأعداد العشرية والنسب المئوية، وتختار الصورة الأسهل للمسألة.' },
+      { n: 3, en: 'Use divisibility rules, prime factorisation, LCM and GCF to simplify computations and justify the result.', ar: 'تستخدم قواعد القسمة والتحليل إلى عوامل أولية والمضاعف المشترك والعامل المشترك لتبسيط الحساب وتبرير الناتج.' },
+      { n: 4, en: 'Work confidently with negative numbers, exponents and large numbers using place-value reasoning.', ar: 'تشتغل بثقة مع الأعداد السالبة والأسس والأعداد الكبيرة باستخدام منطق القيمة المكانية.' },
+      { n: 5, en: 'Solve linear equations in one variable and justify each step with a named number property.', ar: 'تحل معادلات خطية في متغير واحد وتبرر كل خطوة بخاصية عددية معروفة.' },
+      { n: 6, en: 'Test the validity of an argument: conditionals, negation, De Morgan, and the common fallacies.', ar: 'تختبر صحة حجة: الشرط والنفي وقوانين دي مورجان والمغالطات الشائعة.' },
+      { n: 7, en: 'Read a data set, table or graph and name the misuse when a claim overstates what the data shows.', ar: 'تقرأ مجموعة بيانات أو جدول أو رسم وتحدد الاستخدام المضلل لما يكون الادعاء أكبر من البيانات.' },
+      { n: 8, en: 'Write a short mathematical argument: definitions, a claim, the steps, and a check that the answer is reasonable.', ar: 'تكتب حجة رياضية قصيرة: تعريفات، وادعاء، وخطوات، وفحص إن الناتج معقول.' }
+    ],
+    readings: [
+      { w: 1, title: 'OpenStax Prealgebra 2e — whole numbers and the language of algebra', src: 'OpenStax', url: 'https://openstax.org/details/books/prealgebra-2e' },
+      { w: 2, title: 'OpenStax Prealgebra 2e — decimals and percents', src: 'OpenStax', url: 'https://openstax.org/details/books/prealgebra-2e' },
+      { w: 3, title: 'OpenStax Prealgebra 2e — integers and the properties of real numbers', src: 'OpenStax', url: 'https://openstax.org/details/books/prealgebra-2e' },
+      { w: 4, title: 'OpenStax Prealgebra 2e — fractions, factors and multiples', src: 'OpenStax', url: 'https://openstax.org/details/books/prealgebra-2e' },
+      { w: 5, title: 'OpenStax Contemporary Mathematics — sets and logic', src: 'OpenStax', url: 'https://openstax.org/details/books/contemporary-mathematics' },
+      { w: 6, title: 'OpenStax Elementary Algebra 2e — variables and linear equations', src: 'OpenStax', url: 'https://openstax.org/details/books/elementary-algebra-2e' },
+      { w: 7, title: 'OpenStax Introductory Statistics 2e — describing data', src: 'OpenStax', url: 'https://openstax.org/details/books/introductory-statistics-2e' },
+      { w: 8, title: 'OpenStax Contemporary Mathematics — logic and reasoning, review', src: 'OpenStax', url: 'https://openstax.org/details/books/contemporary-mathematics' }
+    ],
+    weeksPlan: [
+      { w: 1, theme: { en: 'Numbers and the four operations', ar: 'الأعداد والعمليات الأربع' }, units: ['l01', 'l02', 'l03', 'l04'], deliverable: { en: 'Problem set 1', ar: 'مسألة ١' } },
+      { w: 2, theme: { en: 'Place value, decimals and percentages', ar: 'القيمة المكانية والعشريات والنسب' }, units: ['l05', 'l06', 'l07', 'l08'], deliverable: { en: 'Problem set 2', ar: 'مسألة ٢' } },
+      { w: 3, theme: { en: 'Large numbers, distribution and signed numbers', ar: 'الأعداد الكبيرة والتوزيع والأعداد السالبة' }, units: ['l09', 'l10', 'l11', 'l12', 'l13'], deliverable: { en: 'Problem set 3', ar: 'مسألة ٣' } },
+      { w: 4, theme: { en: 'Exponents, order of operations, factors; midterm', ar: 'الأسس وترتيب العمليات والعوامل؛ نصف الفصل' }, units: ['l14', 'l15', 'l16', 'l17'], deliverable: { en: 'Problem set 4 + midterm (weeks 1–4)', ar: 'مسألة ٤ + امتحان نصف الفصل (أسابيع ١–٤)' } },
+      { w: 5, theme: { en: 'Factors, fraction operations and validity of arguments', ar: 'العوامل وعمليات الكسور وصحة الحجج' }, units: ['l18', 'l19', 'l20', 'm01', 'm02'], deliverable: { en: 'Problem set 5', ar: 'مسألة ٥' } },
+      { w: 6, theme: { en: 'Data sets, algebra and statements', ar: 'مجموعات البيانات والجبر والعبارات' }, units: ['l21', 'l22', 'l23', 'm03', 'm04'], deliverable: { en: 'Problem set 6', ar: 'مسألة ٦' } },
+      { w: 7, theme: { en: 'Equations, statistics in the media, a public lecture', ar: 'المعادلات والإحصاء في الإعلام ومحاضرة عامة' }, units: ['l24', 'm05', 'm06', 'o01'], deliverable: { en: 'Problem set 7 + project', ar: 'مسألة ٧ + المشروع' } },
+      { w: 8, theme: { en: 'Two public lectures and the final', ar: 'محاضرتان عامتان والامتحان النهائي' }, units: ['o02', 'o03'], deliverable: { en: 'Problem set 8 + final exam', ar: 'مسألة ٨ + الامتحان النهائي' } }
+    ]
+  });
+
+  P.ASSESS = P.ASSESS || {};
+  P.ASSESS.math = scheme('math', RUBRIC_C);
+  P.PS = P.PS || {};
+  P.PS.math = [
+    { n: 1, minutes: 35, task: { en: 'Evaluate six expressions that mix brackets, multiplication and addition, then rewrite one of them using the distributive property and show the two results are equal.', ar: 'احسب ستة تعبيرات فيها أقواس وضرب وجمع، وبعدين أعد كتابة واحد منهم بخاصية التوزيع وأثبت إن الناتجين متساويين.' }, checklist: [{ ar: 'ترتيب العمليات مطبّق في الستة' }, { ar: 'خاصية التوزيع مكتوبة صريحة' }, { ar: 'إثبات التساوي بخطوات' }] },
+    { n: 2, minutes: 35, task: { en: 'Take one price rise of your choice and express it as a fraction, a decimal and a percentage; say which form you would use to explain it to a parent and why.', ar: 'خد زيادة سعر من اختيارك واكتبها كسرًا وعشريًا ونسبة مئوية، وقول أنهي صورة تستخدمها لشرحها لولي أمر وليه.' }, checklist: [{ ar: 'التلات صيغ صحيحة' }, { ar: 'تحويل مبرر' }, { ar: 'اختيار الصورة له سبب' }] },
+    { n: 3, minutes: 40, task: { en: 'Compute with two negative numbers and one large number in a single expression, then explain each sign in the result.', ar: 'احسب تعبير فيه عددين سالبين وعدد كبير، وبعدين اشرح إشارة كل ناتج.' }, checklist: [{ ar: 'الإشارات صحيحة' }, { ar: 'شرح لكل إشارة' }, { ar: 'فحص معقولية الناتج' }] },
+    { n: 4, minutes: 45, task: { en: 'Factor two numbers into primes, find their LCM and GCF, and use the GCF to simplify a fraction. This set is submitted with the midterm.', ar: 'حلّل عددين لعوامل أولية، وطلع المضاعف المشترك والعامل المشترك، واستخدم العامل المشترك لتبسيط كسر. المسألة دي بتتسلّم مع امتحان نصف الفصل.' }, checklist: [{ ar: 'التحليل لعوامل صحيح' }, { ar: 'LCM وGCF صح' }, { ar: 'التبسيط مبني على GCF' }] },
+    { n: 5, minutes: 45, task: { en: 'Take one short argument from a news item, write its premises and conclusion, and say whether it is valid and why (conditionals, negation or De Morgan).', ar: 'خد حجة قصيرة من خبر، واكتب مقدماتها ونتيجتها، وقول هل هي صحيحة وليه (شرط أو نفي أو دي مورجان).' }, checklist: [{ ar: 'المقدمات والنتيجة مفصولة' }, { ar: 'الحكم على الصحة مبرر' }, { ar: 'قاعدة منطقية مسمّاة' }] },
+    { n: 6, minutes: 45, task: { en: 'Solve three linear equations and next to each step write the property you used (commutative, associative, distributive, inverse).', ar: 'حل تلات معادلات خطية واكتب جنب كل خطوة الخاصية المستخدمة (إبدال، دمج، توزيع، معكوس).' }, checklist: [{ ar: 'الحل صحيح للتلاتة' }, { ar: 'خاصية مسمّاة لكل خطوة' }, { ar: 'التحقق بالتعويض' }] },
+    { n: 7, minutes: 60, task: { en: 'Project: take one media claim built on an average, recompute the mean and median from the numbers given, and write 150 words on whether the claim holds.', ar: 'مشروع: خد ادعاء إعلامي مبني على متوسط، وأعد حساب المتوسط والوسيط من الأرقام المعطاة، واكتب ١٥٠ كلمة عن مدى صحة الادعاء.' }, checklist: [{ ar: 'المتوسط والوسيط محسوبين' }, { ar: 'الفرق بينهم مفسّر' }, { ar: 'الحكم مبني على الأرقام' }] },
+    { n: 8, minutes: 40, task: { en: 'Write a full solution to one problem from the term: definitions, the claim, the steps, and a check. This set is submitted with the final.', ar: 'اكتب حل كامل لمسألة من الترم: تعريفات، الادعاء، الخطوات، وفحص. المسألة دي بتتسلّم مع الامتحان النهائي.' }, checklist: [{ ar: 'تعريفات قبل الحل' }, { ar: 'خطوات مرتبة' }, { ar: 'فحص في الآخر' }] }
+  ];
+
   P.courseList = function () { return Object.keys(P.COURSES).map(function (k) { return P.COURSES[k]; }); };
   P.courseOf = function (sub) { return P.COURSES[sub] || null; };
 })();

@@ -110,7 +110,7 @@
   /* ---------- course hub: the front door to syllabus, gradebook, week board ---------- */
   P.viewCourses = function () {
     var list = P.courseList ? P.courseList() : [];
-    var h = '<div class="kicker">Courses</div><h1 class="title">المقررات<span class="ar">Two courses, eight weeks each</span></h1>';
+    var h = '<div class="kicker">Courses</div><h1 class="title">المقررات<span class="ar">'+list.length+' مقررات، كل مقرر ٨ أسابيع</span></h1>';
     if (!list.length) return h + '<div class="card">لا يوجد مقرر بعد.</div>';
     h += '<p class="small muted">كل مقرر له خطة كاملة بمخرجات مرقّمة وجدول أسابيع وقراءات، ومسائل أسبوعية بمواعيد، وسجل درجات بيحسب التقدير.</p>';
     list.forEach(function (c) {
