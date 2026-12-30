@@ -76,6 +76,18 @@
     var sec = L && L.s && L.s.en && L.s.en[0];
     return sec ? sec.h : '';
   }
+  /* is the question's concept one of the lecture's summary sections? */
+  function conceptIsSection(it, c) {
+    var L = P.lectures && P.lectures[it.unit];
+    var secs = (L && L.s && L.s.en) || [];
+    var want = String(c || '').trim().toLowerCase();
+    return secs.some(function (x) { return String(x.h || '').trim().toLowerCase() === want; });
+  }
+  function unitSections(it) {
+    var L = P.lectures && P.lectures[it.unit];
+    var secs = (L && L.s && L.s.en) || [];
+    return secs.map(function (x) { return String(x.h || '').trim(); }).filter(Boolean);
+  }
   function sessionQs(id) {
     var list = pracQ(id).map(function (q, i) { return id + ':p' + i; });
     var b = bankQ(id).map(function (q, i) { return id + ':b' + i; });
@@ -300,14 +312,17 @@
       var cnc = conceptOf(item);
       if (picked == null && cnc) {
         h += '<div class="btnrow" style="margin-top:8px"><button class="btn ghost small" data-qhint="1">تلميح</button></div>';
-        h += '<div class="hint" id="qHint" style="display:none">السؤال ده على فكرة «' + esc(cnc) + '» — دوّر عليها في ملخص المحاضرة قبل ما تختار.</div>';
+        var isSec = conceptIsSection(item, cnc), secsTxt = unitSections(item).join(' · ');
+        h += '<div class="hint" id="qHint" style="display:none">السؤال ده على فكرة «' + esc(cnc) + '» — ' +
+          (isSec ? ('شوف قسم «' + esc(cnc) + '» في ملخص المحاضرة قبل ما تختار.')
+                 : ('ملخص المحاضرة فيه: ' + esc(secsTxt) + ' — راجع الجزء اللي بيغطي الفكرة دي قبل ما تختار.')) + '</div>';
       }
       if (picked != null) {
         var ok = picked === q.a;
         h += '<div class="fb show ' + (ok ? 'ok' : 'no') + '" aria-live="polite"><b>' + (ok ? 'صح ✓' : 'مش صح') + '</b> — ' + esc(q.x || '') + '</div>';
         if (!ok) {
           h += '<div class="small muted" style="margin-top:6px">ليه ده غلط: الإجابة الصح ' + String.fromCharCode(65 + q.a) + ') ' + esc(q.o[q.a]) + (cnc ? ' · الفكرة: «' + esc(cnc) + '»' : '');
-          h += ' · <a href="#/lecture/' + encodeURIComponent(item.unit) + '">ارجع للجزء ده في المحاضرة</a></div>';
+          h += ' · <a href="#/lecture/' + encodeURIComponent(item.unit) + '">' + (conceptIsSection(item, cnc) ? 'ارجع للجزء ده في المحاضرة' : 'ارجع لملخص المحاضرة') + '</a></div>';
         }
         h += '<button class="btn primary" data-sess="next">' + (doneN + 1 >= list.length ? (s.step === 'quiz' ? 'سؤال فكّر' : 'شوف نتيجتك') : 'السؤال اللي بعده') + '</button>';
       }
