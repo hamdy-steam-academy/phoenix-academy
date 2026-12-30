@@ -36,6 +36,19 @@
     ]
   };
 
+  /* Second show: read from its Spotify page (name, publisher, description, cover art).
+     Spotify ships an official embed for a show, so the player lives inside the page. */
+  var SPOTIFY={
+    title:'Speak Better English with Harry',
+    pub:'Harry',
+    desc:'Clear, practical English for intermediate and advanced learners. Speak Better English with Harry helps you use natural English with confidence in real situations, at work and in everyday conversations.',
+    art:'https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1ff9d07d9dc221500693c3bee3',
+    url:'https://open.spotify.com/show/4NHIIVB3DkjH70yhE3pbcd',
+    embed:'https://open.spotify.com/embed/show/4NHIIVB3DkjH70yhE3pbcd?utm_source=generator&theme=0',
+    meta:'How-to · Language · ٤٫٨ من ٦٫١ ألف تقييم',
+    level:'متوسط → متقدم'
+  };
+
   function fmtDur(s){ if(!s) return ''; var m=Math.round(s/60); return m+' \u062f\u0642\u064a\u0642\u0629'; }
   function fmtDate(d){ return d? d.split('-').reverse().join('/') : ''; }
 
@@ -57,6 +70,13 @@
        '<p class="small muted" style="margin:10px 0 0">\u0643\u0644 \u062d\u0644\u0642\u0629 \u0628\u0627\u0644\u0639\u0631\u0628\u064a \u0648\u0627\u0644\u0625\u0646\u062c\u0644\u064a\u0632\u064a: \u062a\u0633\u0645\u0639 \u0627\u0644\u062d\u0644\u0642\u0629 \u0645\u0646 \u0627\u0644\u0645\u0634\u063a\u0651\u0644 \u0627\u0644\u0631\u0633\u0645\u064a\u060c \u0627\u0644\u0646\u0635 \u0627\u0644\u0623\u0635\u0644\u064a \u0628\u064a\u0641\u062a\u062d \u0639\u0646\u062f\u0647\u0645\u060c \u0648\u0627\u0644\u0645\u0641\u0631\u062f\u0627\u062a \u0648\u0627\u0644\u0628\u0637\u0627\u0642\u0627\u062a \u0648\u0627\u0644\u0627\u062e\u062a\u0628\u0627\u0631 \u0645\u0646 \u0639\u0646\u062f\u0646\u0627.</p>'+
        '<div class="btnrow"><a class="btn primary" target="_blank" rel="noopener" href="'+esc(SHOW.site)+'">\u0635\u0641\u062d\u0629 \u0627\u0644\u0628\u0648\u062f\u0643\u0627\u0633\u062a</a>'+
        '<a class="btn ghost" target="_blank" rel="noopener" href="'+esc(SHOW.player)+'">\u0627\u0644\u0645\u0634\u063a\u0651\u0644 \u0627\u0644\u0631\u0633\u0645\u064a</a></div></section>';
+    /* the Spotify show: embedded player when Spotify allows the embed, with a link out */
+    h+='<section class="card podcard" id="spotifyShow"><div class="row"><img class="podart" src="'+esc(SPOTIFY.art)+'" width="96" height="96" alt="\u063a\u0644\u0627\u0641 \u0627\u0644\u0628\u0648\u062f\u0643\u0627\u0633\u062a">'+
+       '<div class="grow"><b class="ltr">'+esc(SPOTIFY.title)+'</b><div class="small muted">'+esc(SPOTIFY.pub)+' \u00b7 Spotify</div>'+
+       '<div class="tagrow"><span class="tag">'+esc(SPOTIFY.level)+'</span><span class="tag">'+esc(SPOTIFY.meta)+'</span></div></div></div>'+
+       '<p class="small muted" style="margin:10px 0 0">'+esc(SPOTIFY.desc)+'</p>'+
+       '<div class="podembed"><iframe src="'+esc(SPOTIFY.embed)+'" width="100%" height="352" frameborder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy" title="'+esc(SPOTIFY.title)+'"></iframe></div>'+
+       '<div class="btnrow"><a class="btn primary" target="_blank" rel="noopener" href="'+esc(SPOTIFY.url)+'">\u0627\u0641\u062a\u062d \u0639\u0644\u0649 Spotify</a></div></section>';
     h+='<section class="card"><div class="sechead"><span class="bar"></span><div><h2>\u0622\u062e\u0631 \u0627\u0644\u062d\u0644\u0642\u0627\u062a</h2><div class="en">from the RSS feed</div></div></div><div id="podlist"><p class="muted small">\u0628\u064a\u062a\u0645 \u0627\u0644\u062a\u062d\u0645\u064a\u0644\u2026</p></div></section>';
     return h;
   };
