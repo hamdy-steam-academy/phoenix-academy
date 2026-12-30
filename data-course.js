@@ -270,6 +270,114 @@
     { n: 8, minutes: 40, task: { en: 'Give one concrete example of natural selection acting now, with the variation, the pressure and the result. Submit it as the closing piece of the course.', ar: 'ادي مثال محدد للانتخاب الطبيعي بيحصل دلوقتي، مع التنوع والضغط والنتيجة. بتتسلّم كختام المقرر.' }, checklist: [{ ar: 'التنوع مذكور' }, { ar: 'الضغط محدد' }, { ar: 'النتيجة مرتبطة بالضغط' }] }
   ];
 
+  /* ---------------- PHYS 101 (course 5) ---------------- */
+  C({
+    id: 'phys',
+    sub: 'phys',
+    code: 'PHYS 101 · Physics and Nuclear Engineering',
+    title: { en: 'Physics — Feynman laws and the nuclear engineering course', ar: 'الفيزياء — قوانين فاينمان ومقرر الهندسة النووية' },
+    weeks: 8,
+    credits: 4,
+    start: '2026-12-29',
+    level: { en: 'First year university', ar: 'سنة أولى جامعة' },
+    outcomes: [
+      { n: 1, en: 'State Newton law of gravitation and use it to compare forces and orbits.', ar: 'تكتب قانون نيوتن للجذب وتستخدمه في مقارنة القوى والمدارات.' },
+      { n: 2, en: 'Explain how mathematics relates to physical law, and why conservation principles are stronger than any single model.', ar: 'تشرح علاقة الرياضيات بالقانون الفيزيائي، وليه مبادئ الحفظ أقوى من أي نموذج واحد.' },
+      { n: 3, en: 'Use symmetry to constrain a law, and explain the arrow of time and what probability means in physics.', ar: 'تستخدم التماثل لتقييد القانون، وتشرح اتجاه الزمن ومعنى الاحتمال في الفيزياء.' },
+      { n: 4, en: 'Read nuclear notation and place a nuclide on the chart of the nuclides by mass and stability.', ar: 'تقرأ الترميز النووي وتحدد مكان النويدة على خريطة النويدات بالكتلة والاستقرار.' },
+      { n: 5, en: 'Use binding energy and the semi-empirical mass formula to explain why fission and fusion release energy.', ar: 'تستخدم طاقة الترابط وصيغة الكتلة شبه التجريبية لتفسير إطلاق الطاقة في الانشطار والاندماج.' },
+      { n: 6, en: 'Apply the decay law to compute activity and half-life, and identify the decay modes of a given nuclide.', ar: 'تطبق قانون التحلل لحساب النشاط وعمر النصف، وتحدد أنماط تحلل نويدة معطاة.' },
+      { n: 7, en: 'Compare photon and ion interactions with matter and choose a shielding argument for a given source.', ar: 'تقارن تفاعل الفوتونات والأيونات مع المادة وتختار حجة تدريع لمصدر معطى.' },
+      { n: 8, en: 'Explain reactor criticality and the feedback loops that make a reactor stable or unstable, using Chernobyl as a case.', ar: 'تشرح الحرجية في المفاعل وحلقات التغذية الراجعة اللي تخليه مستقر أو غير مستقر، باستخدام تشيرنوبل كحالة.' }
+    ],
+    readings: [
+      { w: 1, title: 'OpenStax College Physics 2e — Newton law of gravitation', src: 'OpenStax', url: 'https://openstax.org/details/books/college-physics-2e' },
+      { w: 2, title: 'OpenStax College Physics 2e — conservation of energy and momentum; MIT 22.01 lecture 1 (radiation history)', src: 'OpenStax + MIT OCW', url: 'https://ocw.mit.edu/courses/22-01-introduction-to-nuclear-engineering-and-ionizing-radiation-fall-2016/' },
+      { w: 3, title: 'MIT OCW 22.01 — nuclear mass, stability and notation', src: 'MIT OCW', url: 'https://ocw.mit.edu/courses/22-01-introduction-to-nuclear-engineering-and-ionizing-radiation-fall-2016/' },
+      { w: 4, title: 'MIT OCW 22.01 — binding energy, the Q-equation and radioactive decay', src: 'MIT OCW', url: 'https://ocw.mit.edu/courses/22-01-introduction-to-nuclear-engineering-and-ionizing-radiation-fall-2016/' },
+      { w: 5, title: 'MIT OCW 22.01 — photon interactions with matter and shielding', src: 'MIT OCW', url: 'https://ocw.mit.edu/courses/22-01-introduction-to-nuclear-engineering-and-ionizing-radiation-fall-2016/' },
+      { w: 6, title: 'MIT OCW 22.01 — reactor construction, operation and neutron transport', src: 'MIT OCW', url: 'https://ocw.mit.edu/courses/22-01-introduction-to-nuclear-engineering-and-ionizing-radiation-fall-2016/' },
+      { w: 7, title: 'MIT OCW 22.01 — materials, damage and the Chernobyl case', src: 'MIT OCW', url: 'https://ocw.mit.edu/courses/22-01-introduction-to-nuclear-engineering-and-ionizing-radiation-fall-2016/' },
+      { w: 8, title: 'MIT OCW 22.01 — dose, biological effects and medical uses', src: 'MIT OCW', url: 'https://ocw.mit.edu/courses/22-01-introduction-to-nuclear-engineering-and-ionizing-radiation-fall-2016/' }
+    ],
+    weeksPlan: [
+      { w: 1, theme: { en: 'Feynman: gravitation, mathematics and conservation', ar: 'فاينمان: الجذب والرياضيات والحفظ' }, units: ['f01', 'f02', 'f03', 'f04', 'f05'], deliverable: { en: 'Problem set 1', ar: 'مسألة ١' } },
+      { w: 2, theme: { en: 'Probability, new laws, and the start of nuclear physics', ar: 'الاحتمال والقوانين الجديدة وبداية الفيزياء النووية' }, units: ['f06', 'f07', 'nu01', 'nu02', 'nu03'], deliverable: { en: 'Problem set 2', ar: 'مسألة ٢' } },
+      { w: 3, theme: { en: 'Nuclear mass, stability and the Q-equation', ar: 'الكتلة النووية والاستقرار ومعادلة Q' }, units: ['nu04', 'nu05', 'nu06', 'nu07', 'nu08'], deliverable: { en: 'Problem set 3', ar: 'مسألة ٣' } },
+      { w: 4, theme: { en: 'Decay, activity and counting experiments', ar: 'التحلل والنشاط وتجارب العد' }, units: ['nu10', 'nu11', 'nu12', 'nu13', 'nu14'], deliverable: { en: 'Problem set 4 + mid-course review', ar: 'مسألة ٤ + مراجعة منتصف المقرر' } },
+      { w: 5, theme: { en: 'Photons and ions in matter; shielding', ar: 'الفوتونات والأيونات في المادة والتدريع' }, units: ['nu15', 'nu16', 'nu17', 'nu18', 'nu19'], deliverable: { en: 'Problem set 5', ar: 'مسألة ٥' } },
+      { w: 6, theme: { en: 'Reactors and neutron transport', ar: 'المفاعلات ونقل النيوترونات' }, units: ['nu20', 'nu21', 'nu22', 'nu23', 'nu24'], deliverable: { en: 'Problem set 6', ar: 'مسألة ٦' } },
+      { w: 7, theme: { en: 'Materials, Chernobyl and the project', ar: 'المواد وتشيرنوبل والمشروع' }, units: ['nu25', 'nu26', 'nu27', 'nu28', 'nu29'], deliverable: { en: 'Problem set 7 + project', ar: 'مسألة ٧ + المشروع' } },
+      { w: 8, theme: { en: 'Dose, biological effects and medical uses', ar: 'الجرعة والآثار البيولوجية والاستخدامات الطبية' }, units: ['nu30', 'nu31', 'nu32', 'nu33', 'nu34', 'nu35'], deliverable: { en: 'Problem set 8', ar: 'مسألة ٨' } }
+    ]
+  });
+
+  P.ASSESS.phys = schemeNoExam('phys', RUBRIC_C);
+  P.PS.phys = [
+    { n: 1, minutes: 45, task: { en: 'Two masses at three different separations: compute the gravitational force each time and say what happens to the force when the distance doubles.', ar: 'كتلتين على تلات مسافات مختلفة: احسب قوة الجذب كل مرة وقول إيه اللي يحصل للقوة لما المسافة تتضاعف.' }, checklist: [{ ar: 'التلات حسابات صح' }, { ar: 'قانون التربيع العكسي مستخدم' }, { ar: 'استنتاج مكتوب' }] },
+    { n: 2, minutes: 40, task: { en: 'Give one conservation principle and one symmetry, and explain what each forbids.', ar: 'ادي مبدأ حفظ واحد وتماثل واحد، واشرح كل واحد بيمنع إيه.' }, checklist: [{ ar: 'المبدأ مسمّى' }, { ar: 'التماثل مسمّى' }, { ar: 'الممنوع واضح' }] },
+    { n: 3, minutes: 45, task: { en: 'Read three nuclides in standard notation, and for one of them state whether it is stable and why.', ar: 'اقرا تلات نويدات بالترميز القياسي، ولواحدة منهم قول هل هي مستقرة وليه.' }, checklist: [{ ar: 'الترميز مقروء صح' }, { ar: 'الاستقرار مبني على نسبة النيوترون/بروتون' }, { ar: 'سبب مكتوب' }] },
+    { n: 4, minutes: 50, task: { en: 'From the binding-energy curve, explain why fission of a heavy nucleus and fusion of light nuclei both release energy. One file, submitted with the week-4 review.', ar: 'من منحنى طاقة الترابط، اشرح ليه الانشطار لنواة ثقيلة والاندماج لأنوية خفيفة الاتنين بيطلقوا طاقة. ملف واحد، بيتسلّم مع مراجعة الأسبوع ٤.' }, checklist: [{ ar: 'المنحنى مستخدم' }, { ar: 'الفرق بين الحالتين' }, { ar: 'ربط بطاقة الترابط لكل نيوكليون' }] },
+    { n: 5, minutes: 50, task: { en: 'A source has a half-life of 8 days and an initial activity of 4000 Bq: compute the activity after 24 days, and say how much shielding you would add and why.', ar: 'مصدر عمر نصفه ٨ أيام ونشاطه الابتدائي ٤٠٠٠ بيكريل: احسب النشاط بعد ٢٤ يوم، وقول هتضيف قد إيه تدريع وليه.' }, checklist: [{ ar: 'الحساب صح' }, { ar: 'عدد أنصاف العمر مذكور' }, { ar: 'حجة التدريع مرتبطة بنوع الإشعاع' }] },
+    { n: 6, minutes: 50, task: { en: 'Explain what makes a reactor critical, and name the two feedback loops that can push it the wrong way.', ar: 'اشرح إيه اللي يخلي المفاعل حرج، وسمّي حلقتين تغذية راجعة ممكن يدفعوه للاتجاه الغلط.' }, checklist: [{ ar: 'تعريف الحرجية' }, { ar: 'حلقتين مسمّيين' }, { ar: 'اتجاه كل حلقة' }] },
+    { n: 7, minutes: 60, task: { en: 'Project: write 250 words on the Chernobyl accident as a chain of physics decisions, not as a story: which decision changed which quantity.', ar: 'مشروع: اكتب ٢٥٠ كلمة عن حادثة تشيرنوبل كسلسلة قرارات فيزيائية مش كحكاية: أنهي قرار غيّر أنهي كمية.' }, checklist: [{ ar: 'قرارات مسمّاة' }, { ar: 'الكمية الفيزيائية لكل قرار' }, { ar: 'تسلسل سببي' }] },
+    { n: 8, minutes: 45, task: { en: 'Compare two doses in different units, convert them, and state which one carries the higher risk and why.', ar: 'قارن جرعتين بوحدتين مختلفتين، وحوّلهم، وقول أنهي واحدة خطرها أعلى وليه.' }, checklist: [{ ar: 'التحويل صح' }, { ar: 'الوحدة المناسبة مستخدمة' }, { ar: 'سبب الخطر مكتوب' }] }
+  ];
+
+  /* ---------------- PHIL 101 (course 6) ---------------- */
+  C({
+    id: 'phil',
+    sub: 'phil',
+    code: 'PHIL 101 · Philosophy of Science',
+    title: { en: 'Philosophy of Science — how science works and what it can claim', ar: 'فلسفة العلم — إزاي العلم بيشتغل وإيه اللي يقدر يدّعيه' },
+    weeks: 8,
+    credits: 3,
+    start: '2026-12-29',
+    level: { en: 'First year university', ar: 'سنة أولى جامعة' },
+    outcomes: [
+      { n: 1, en: 'Identify cognitive bias and statistical error in a scientific claim and name the error precisely.', ar: 'تحدد التحيز المعرفي والخطأ الإحصائي في ادعاء علمي وتسمّي الخطأ بدقة.' },
+      { n: 2, en: 'Explain why the lone-genius story of discovery is a myth, using an actual historical case.', ar: 'تشرح ليه حكاية العبقري المنفرد أسطورة، باستخدام حالة تاريخية حقيقية.' },
+      { n: 3, en: 'Describe what peer review does and does not guarantee.', ar: 'توصف إيه اللي بتحققه المراجعة العلمية وإيه اللي مش بتحققه.' },
+      { n: 4, en: 'Explain how scientific consensus forms and how it differs from majority opinion.', ar: 'تشرح إزاي بيتكوّن الإجماع العلمي وإزاي يختلف عن رأي الأغلبية.' },
+      { n: 5, en: 'Evaluate a source: author, venue, evidence, and what would change your mind.', ar: 'تقيّم مصدر: المؤلف، والمكان، والدليل، وإيه اللي يغيّر رأيك.' },
+      { n: 6, en: 'Reconstruct a position from the philosophy of science literature and state its main objection.', ar: 'تعيد بناء موقف من أدبيات فلسفة العلم وتذكر الاعتراض الرئيسي عليه.' },
+      { n: 7, en: 'Distinguish realism, instrumentalism and perspectival realism on what a theory says about the world.', ar: 'تفرّق بين الواقعية والأداتية والواقعية المنظورية في ما تقوله النظرية عن العالم.' },
+      { n: 8, en: 'Write a philosophical argument with a clear thesis, a premise chain and one objection answered.', ar: 'تكتب حجة فلسفية بأطروحة واضحة وسلسلة مقدمات واعتراض واحد مردود عليه.' }
+    ],
+    readings: [
+      { w: 1, title: 'Stanford Encyclopedia of Philosophy — scientific method and bias', src: 'SEP', url: 'https://plato.stanford.edu/' },
+      { w: 2, title: 'SEP — scientific discovery and the social structure of science', src: 'SEP', url: 'https://plato.stanford.edu/' },
+      { w: 3, title: 'SEP — peer review and the ethics of science', src: 'SEP', url: 'https://plato.stanford.edu/' },
+      { w: 4, title: 'SEP — scientific realism', src: 'SEP', url: 'https://plato.stanford.edu/' },
+      { w: 5, title: 'SEP — structural realism and models', src: 'SEP', url: 'https://plato.stanford.edu/' },
+      { w: 6, title: 'SEP — laws of nature and scientism', src: 'SEP', url: 'https://plato.stanford.edu/' },
+      { w: 7, title: 'SEP — quantum mechanics and interpretation', src: 'SEP', url: 'https://plato.stanford.edu/' },
+      { w: 8, title: 'SEP — unity of science and what there is', src: 'SEP', url: 'https://plato.stanford.edu/' }
+    ],
+    weeksPlan: [
+      { w: 1, theme: { en: 'Scientific thinking, bias and statistics', ar: 'التفكير العلمي والتحيز والإحصاء' }, units: ['st01', 'st02', 'st03'], deliverable: { en: 'Problem set 1', ar: 'مسألة ١' } },
+      { w: 2, theme: { en: 'Discovery, peer review and consensus', ar: 'الاكتشاف والمراجعة والإجماع' }, units: ['st04', 'st05', 'st06'], deliverable: { en: 'Problem set 2', ar: 'مسألة ٢' } },
+      { w: 3, theme: { en: 'Sources, fact-checking and the first seminar', ar: 'المصادر والتحقق وأول محاضرة متخصصة' }, units: ['st07', 'st08', 'p01'], deliverable: { en: 'Problem set 3', ar: 'مسألة ٣' } },
+      { w: 4, theme: { en: 'Models and perspectival realism', ar: 'النماذج والواقعية المنظورية' }, units: ['p02', 'p03', 'p04'], deliverable: { en: 'Problem set 4 + mid-course review', ar: 'مسألة ٤ + مراجعة منتصف المقرر' } },
+      { w: 5, theme: { en: 'Structural realism and laws of nature', ar: 'الواقعية البنيوية وقوانين الطبيعة' }, units: ['p05', 'p06', 'p07'], deliverable: { en: 'Problem set 5', ar: 'مسألة ٥' } },
+      { w: 6, theme: { en: 'Scientism and pragmatism', ar: 'العلموية والذرائعية' }, units: ['p08', 'p09'], deliverable: { en: 'Problem set 6', ar: 'مسألة ٦' } },
+      { w: 7, theme: { en: 'Quantum interpretation and the project', ar: 'تفسير الكم والمشروع' }, units: ['p10', 'p11'], deliverable: { en: 'Problem set 7 + project', ar: 'مسألة ٧ + المشروع' } },
+      { w: 8, theme: { en: 'Unity, change and what there is', ar: 'الوحدة والتغيّر وما هو موجود' }, units: ['p12'], deliverable: { en: 'Problem set 8', ar: 'مسألة ٨' } }
+    ]
+  });
+
+  P.ASSESS.phil = schemeNoExam('phil', RUBRIC_C);
+  P.PS.phil = [
+    { n: 1, minutes: 40, task: { en: 'Take one headline claim and separate what the study measured from what the headline says it measured.', ar: 'خد ادعاء في عنوان خبر وافصل بين اللي الدراسة قاسته واللي العنوان بيقول إنها قاسته.' }, checklist: [{ ar: 'القياس الفعلي مذكور' }, { ar: 'الفرق محدد' }, { ar: 'نوع الخطأ مسمّى' }] },
+    { n: 2, minutes: 45, task: { en: 'Describe one discovery usually credited to a single person, and name at least two others whose work it depended on.', ar: 'اوصف اكتشاف عادةً بيتنسب لشخص واحد، وسمّي اتنين على الأقل كان شغلهم أساس فيه.' }, checklist: [{ ar: 'الحالة محددة' }, { ar: 'مساهمات الآخرين مسمّاة' }, { ar: 'استنتاج عن الأسطورة' }] },
+    { n: 3, minutes: 40, task: { en: 'State two things peer review does guarantee and two it does not.', ar: 'اذكر حاجتين المراجعة العلمية بتضمنهم واتنين لأ.' }, checklist: [{ ar: 'اتنين في كل جانب' }, { ar: 'كل نقطة مبررة' }, { ar: 'مفيش خلط بين المراجعة والتحقق من البيانات' }] },
+    { n: 4, minutes: 50, task: { en: 'Van Fraassen treats a theory as a family of models. Explain what that changes for the question "is the theory true?". One file with the week-4 review.', ar: 'فان فراسن بيعتبر النظرية عيلة من النماذج. اشرح ده بيغيّر إيه في سؤال «هل النظرية صحيحة؟». ملف واحد مع مراجعة الأسبوع ٤.' }, checklist: [{ ar: 'الموقف مشروح' }, { ar: 'السؤال أُعيد صياغته' }, { ar: 'اعتراض واحد مذكور' }] },
+    { n: 5, minutes: 50, task: { en: 'Compare structural realism and perspectival realism: what each keeps from a superseded theory and what each gives up.', ar: 'قارن الواقعية البنيوية والمنظورية: كل واحدة بتحتفظ بإيه من نظرية اتجاوزت وبتتنازل عن إيه.' }, checklist: [{ ar: 'الاتنين معرّفين' }, { ar: 'نقطة الاتفاق' }, { ar: 'نقطة الاختلاف' }] },
+    { n: 6, minutes: 45, task: { en: 'Haack lists six signs of scientism. Give three and say why each is a mistake rather than a preference.', ar: 'هاك بتذكر ست علامات للعلموية. ادي تلاتة وقول ليه كل واحدة غلطة مش مجرد تفضيل.' }, checklist: [{ ar: 'تلات علامات' }, { ar: 'سبب لكل واحدة' }, { ar: 'الفرق بين الغلطة والتفضيل' }] },
+    { n: 7, minutes: 60, task: { en: 'Project: 250 words defending one interpretation of quantum mechanics against its strongest objection, with a real citation.', ar: 'مشروع: ٢٥٠ كلمة تدافع عن تفسير واحد لميكانيكا الكم ضد أقوى اعتراض عليه، مع إحالة حقيقية.' }, checklist: [{ ar: 'التفسير محدد' }, { ar: 'الاعتراض الأقوى مذكور' }, { ar: 'الرد مبني على حجة' }] },
+    { n: 8, minutes: 45, task: { en: 'Write a thesis, three premises and one objection answered, on whether science converges on the truth.', ar: 'اكتب أطروحة وتلات مقدمات واعتراض واحد مردود عليه، عن هل العلم بيتقارب نحو الحقيقة.' }, checklist: [{ ar: 'الأطروحة واضحة' }, { ar: 'المقدمات مترابطة' }, { ar: 'الاعتراض والرد' }] }
+  ];
+
   P.courseList = function () { return Object.keys(P.COURSES).map(function (k) { return P.COURSES[k]; }); };
   P.courseOf = function (sub) { return P.COURSES[sub] || null; };
 })();
