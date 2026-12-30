@@ -193,11 +193,25 @@
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]; }); }
 
+  /* streak rescue: if the last session was 2 days ago the streak is one day from zero.
+     The card lives on the home page so the promised rescue is actually reachable. */
+  function bridgeCard() {
+    var st = S.streak || {};
+    if (!st.last) return '';
+    if (daysBetween(st.last, todayISO()) !== 2) return '';
+    if (st.bridge && st.bridge.usedOn === todayISO()) return '';
+    return '<section class="card hero" id="bridgeCard"><div class="kicker">' + 'السلسلة' + '</div>' +
+      '<h1 class="title" style="font-size:19px">' + 'نجّي السلسلة' +
+      '<span class="ar">' + 'فاضل يوم واحد وتنزل صفر · ٣ أسئلة بترجّعها' + '</span></h1>' +
+      '<div class="meta"><span class="tag">' + 'السلسلة ' + arNum(st.n || 0) + '</span></div>' +
+      '<div class="btnrow" style="margin-top:10px"><button class="btn primary" data-sess="bridge">' + 'نجّيها بـ٣ أسئلة' + '</button></div></section>';
+  }
+
   /* wrap the home so the plan card is the first thing on the page */
   var baseHome = P.sessionHome;
   P.sessionHome = function () {
     var rest = baseHome ? baseHome() : '';
-    return card() + rest;
+    return bridgeCard() + card() + rest;
   };
   var baseAfter = P.afterRender;
   P.afterRender = function (parts) {
