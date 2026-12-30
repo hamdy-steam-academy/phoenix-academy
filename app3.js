@@ -21,17 +21,20 @@
     return SUBMAP[lec]||null;
   }
   function isOwnLec(lec){ return OWN_SUBS.indexOf(subOf(lec))>=0; }
-  function halfLectures(){
+  /* midterm scope: the first 14 lectures of each subject (his plan: l01-l14),
+     plus the literal l01-l14 ids where they exist (math). */
+  function first14Lectures(){
     var m={}, out={};
     ((P.plan&&P.plan.units)||[]).forEach(function(u){ (m[u.sub]=m[u.sub]||[]).push(u.id); });
     Object.keys(m).forEach(function(sub){
-      m[sub].slice(0, Math.ceil(m[sub].length/2)).forEach(function(id){ out[id]=1; });
+      m[sub].slice(0, 14).forEach(function(id){ out[id]=1; });
     });
+    for(var i=1;i<=14;i++){ var id='l'+('0'+i).slice(-2); if(P.lectures&&P.lectures[id]) out[id]=1; }
     return out;
   }
   function pool(scope){
     var base=bankPool().filter(function(q){ return !!q.o && q.o.length>1 && isOwnLec(q.lec); });
-    if(scope==='midterm'){ var half=halfLectures(); return base.filter(function(q){ return !!half[q.lec]; }); }
+    if(scope==='midterm'){ var half=first14Lectures(); return base.filter(function(q){ return !!half[q.lec]; }); }
     return base;
   }
   function examPool(id){
@@ -52,9 +55,9 @@
 
   var EXAMS={
     midterm:{ id:'midterm', n:20, mins:20, title:{ar:'امتحان الفترة (نص الترم)',en:'Midterm exam'},
-      desc:{ar:'أسئلة من النص الأول من كل مادة (أول نصف محاضراتها). الأعداد تحت هي اللي بتتسحب فعلًا.',en:'Questions from the first half of every subject. The counts below are what the exam actually draws.'} },
+      desc:{ar:'أسئلة من أول ١٤ محاضرة في كل مادة (l01–l14). الأعداد تحت هي اللي بتتسحب فعلًا.',en:'Questions from the first 14 lectures of every subject (l01-l14). The counts below are what the exam actually draws.'} },
     final:{ id:'final', n:30, mins:40, title:{ar:'الامتحان النهائي (تجميعي)',en:'Final exam'},
-      desc:{ar:'أسئلة من كل المحاضرات — تجميعي، بيشمل نص الترم الأول كله. الأعداد تحت هي اللي بتتسحب فعلًا.',en:'Questions from every lecture, cumulative, including the first half. The counts below are what the exam actually draws.'} }
+      desc:{ar:'أسئلة من كل المحاضرات — تجميعي، بيشمل أول ١٤ محاضرة وكل اللي بعدها. الأعداد تحت هي اللي بتتسحب فعلًا.',en:'Questions from every lecture, cumulative, including the first half. The counts below are what the exam actually draws.'} }
   };
 
   P.viewExams=function(){
