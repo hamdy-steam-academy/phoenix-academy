@@ -13,6 +13,7 @@
   if (!S.sess) S.sess = {};
   if (!S.streak) S.streak = { last: '', n: 0 };
   if (!S.wk) S.wk = { last: '' };
+  if (!S.thinkRub) S.thinkRub = {};
   if (S.streak.best == null) S.streak.best = S.streak.n || 0;
   if (!S.streak.bridge) S.streak.bridge = { usedOn: null, day: null };
   if (S.v !== W) {
@@ -302,6 +303,12 @@
       if (th) { h += '<p class="ar">' + esc(th.ar) + '</p><p class="small muted ltr">' + esc(th.en) + '</p>'; }
       else { var alt = ((P.bank2 && P.bank2[id]) || []).filter(function (x) { return x.t === 'short'; })[0]; h += '<p>' + esc(alt ? alt.q : 'اكتب أهم حاجة فهمتها من المحاضرة.') + '</p>'; }
       h += '<textarea id="sessThink" rows="6" placeholder="اكتب إجابتك...">' + esc(s.think || S.think[id] || '') + '</textarea>';
+      var rub = S.thinkRub[id] || {};
+      h += '<div class="small" style="margin-top:12px"><b>قيّم إجابتك بنفسك بعد ما تكتبها</b></div>';
+      [['idea', 'فهمت الفكرة الأساسية؟'], ['ex', 'استخدمت مثال من عندي؟'], ['clean', 'قريتها تاني ومفيش تناقض؟']].forEach(function (r) {
+        h += '<label class="small" style="display:block;margin:5px 0"><input type="checkbox" data-rub="' + r[0] + '"' + (rub[r[0]] ? ' checked' : '') + '> ' + r[1] + '</label>';
+      });
+      h += '<div class="small muted" style="margin-top:6px">التقييم ده لنفسك، وبيتحفظ في ملف الإنجاز مع إجابتك.</div>';
       h += '<div class="btnrow" style="margin-top:8px"><button class="btn ghost small" data-sess="model">شوف نموذج الإجابة</button><button class="btn primary" data-sess="toreview">كمّل للمراجعة</button></div>';
       h += '<div id="modelBox"></div></section>';
       return h;
@@ -410,6 +417,14 @@
     on('[data-sess="watch"]', function () {
       var m = u(s.unit); m.st = m.st === 'mastered' ? 'mastered' : 'watched'; m.seen = today(); S.done[s.unit] = today();
       s.step = 'quiz'; ev('step_done', { step: 'lecture' }); P.save(); rerender();
+    });
+    Array.prototype.forEach.call(document.querySelectorAll('[data-rub]'), function (cb) {
+      cb.addEventListener('change', function () {
+        var rr = S.thinkRub[s.unit] || (S.thinkRub[s.unit] = {});
+        rr[cb.getAttribute('data-rub')] = !!cb.checked;
+        rr.at = new Date().toISOString();
+        P.save();
+      });
     });
     on('[data-sess="next"]', function () {
       var list = s.step === 'quiz' ? s.qs : s.rev;

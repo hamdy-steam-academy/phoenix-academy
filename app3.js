@@ -225,6 +225,17 @@
     h+='<div class="stat"><b>'+(S.exams.final?S.exams.final.score+'/'+S.exams.final.total:'\u2014')+'</b><span>\u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646 \u0627\u0644\u0646\u0647\u0627\u0626\u064a</span></div>';
     h+='</div>';
 
+    var ths=P.plan.units.filter(function(u){ return S.think && S.think[u.id]; });
+    h+='<section class="card"><div class="sechead"><span class="bar"></span><div><h2>أسئلة فكّر</h2><div class="en">'+ths.length+' answers</div></div></div>';
+    if(!ths.length) h+='<p class="small muted">لسه مفيش إجابات محفوظة لأسئلة فكّر. اكتب إجابة في جلسة اليوم وهتلاقيها هنا.</p>';
+    else ths.forEach(function(u){
+      var r=(S.thinkRub&&S.thinkRub[u.id])||{}, t=(P.lectures[u.id]&&P.lectures[u.id].t)||u.t||{ar:u.id,en:u.id};
+      h+='<div class="q"><div class="qt">'+esc(t.ar)+' <span class="small muted ltr">'+esc(t.en)+'</span></div>';
+      h+='<div class="small ltr" style="white-space:pre-wrap;text-align:left">'+esc(S.think[u.id])+'</div>';
+      h+='<div class="small muted" style="margin-top:6px">فهمت الفكرة '+(r.idea?'✓':'—')+' · مثال من عندي '+(r.ex?'✓':'—')+' · مفيش تناقض '+(r.clean?'✓':'—')+'</div></div>';
+    });
+    h+='</section>';
+
     h+='<section class="card"><div class="sechead"><span class="bar"></span><div><h2>\u0627\u0644\u0634\u0627\u0631\u0627\u062a</h2><div class="en">'+on+'/'+b.length+'</div></div></div><div class="grid2">';
     b.forEach(function(x){ h+='<div class="badge '+(x.on?'on':'')+'"><span class="ico">'+x.ico+'</span>'+esc(x.name)+'</div>'; });
     h+='</div></section>';
