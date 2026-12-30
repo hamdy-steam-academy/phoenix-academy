@@ -199,6 +199,92 @@
 
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]; }); }
 
+  /* ---------- مهمة اليوم: what is required today, in order, per subject ---------- */
+  function nextPS(sub) {
+    var A = P.ASSESS && P.ASSESS[sub]; if (!A) return null;
+    var items = A.items.filter(function (it) { return it.kind === 'ps'; });
+    var subs = (S.course && S.course.subs && S.course.subs[sub]) || {};
+    var scores = (S.course && S.course.scores && S.course.scores[sub]) || {};
+    for (var i = 0; i < items.length; i++) {
+      var n = Number(String(items[i].id).replace('ps', ''));
+      if (!subs[String(n)] && scores[items[i].id] == null) return { n: n, item: items[i] };
+    }
+    return null;
+  }
+  function psDone(sub, n) {
+    var subs = (S.course && S.course.subs && S.course.subs[sub]) || {};
+    var scores = (S.course && S.course.scores && S.course.scores[sub]) || {};
+    return !!(subs[String(n)] || scores['ps' + n] != null);
+  }
+  function missionPanel() {
+    var st = state();
+    var todays = st.todays || [];
+    var bySub = {}, order = [];
+    todays.forEach(function (u) { if (!bySub[u.sub]) { bySub[u.sub] = []; order.push(u.sub); } bySub[u.sub].push(u); });
+    var steps = [], totalMins = 0, doneMins = 0, doneSteps = 0;
+    order.forEach(function (sub) {
+      bySub[sub].forEach(function (u) {
+        var L = (P.lectures && P.lectures[u.id]) || {};
+        var outcome = (L.s && L.s[0] && L.s[0].h) || (u.t && u.t.en) || '';
+        var lectMins = L.mins || u.mins || 12;
+        var isDone = !!(S.done && S.done[u.id]);
+        steps.push({ sub: sub, kind: 'lecture', label: 'محاضرة', item: (u.t && u.t.en) || u.id, out: outcome, mins: lectMins, done: isDone, href: '#/lecture/' + u.id });
+        steps.push({ sub: sub, kind: 'summary', label: 'الملخص', item: (u.t && u.t.ar) || '', out: 'المصطلحات والمعادلات الأساسية في صفحة المحاضرة', mins: 5, done: isDone, href: '#/lecture/' + u.id });
+        if (P.try && P.try[u.id]) {
+          steps.push({ sub: sub, kind: 'try', label: 'جرّب بإيدك', item: (P.try[u.id].today && P.try[u.id].today.ar) || 'تمرين عملي', out: 'تشوف الفكرة شغالة بإيدك مش بالقراءة بس', mins: 10, done: !!(S.today && S.today[u.id]), href: '#/lecture/' + u.id });
+        }
+      });
+      var nx = nextPS(sub);
+      if (nx) {
+        var pm = (P.PS && P.PS[sub] && P.PS[sub][nx.n - 1] && P.PS[sub][nx.n - 1].minutes) || 40;
+        steps.push({ sub: sub, label: 'مسائل', item: 'مسألة ' + nx.n, out: 'تختبر فهمك بالحل، مش بالقراءة', mins: pm, done: psDone(sub, nx.n), href: '#/ps/' + sub + '/' + nx.n });
+      }
+    });
+    steps.forEach(function (x) { totalMins += x.mins; if (x.done) { doneSteps++; doneMins += x.mins; } });
+    /* the hour: take steps in order until the session budget is filled */
+    var BUDGET = 60, hourMins = 0, inHour = [];
+    steps.forEach(function (x) {
+      if (hourMins < BUDGET) { inHour.push(x); hourMins += x.mins; }
+    });
+    var laterMins = Math.max(0, totalMins - hourMins);
+    var hourSteps = inHour.filter(function (x) { return x.done; }).length;
+    var pc = inHour.length ? Math.round(100 * hourSteps / inHour.length) : 0;
+    var h = '<section class="card hero" id="missionCard"><div class="kicker">مهمة اليوم · ' + esc(fmtDate(st.today)) + '</div>';
+    h += '<h1 class="title" style="font-size:20px">مهمة الساعة · ' + arNum(hourMins) + ' دقيقة<span class="ar">' + arNum(hourSteps) + ' من ' + arNum(inHour.length) + ' خطوة خلصت · ' + arNum(pc) + '%</span></h1>';
+    h += '<div class="progbar" style="margin-top:8px"><i style="width:' + pc + '%"></i></div>';
+    h += '<div class="meta" style="margin-top:8px"><span class="tag">متبقي في الساعة ' + arNum(Math.max(0, hourMins - inHour.filter(function(x){return x.done;}).reduce(function(a,x){return a+x.mins;},0))) + ' دقيقة</span><span class="tag">' + arNum(order.length) + ' مواد فيها عمل</span>' + (laterMins ? '<span class="tag">بعد كده ' + arNum(laterMins) + ' دقيقة</span>' : '') + '</div>';
+    var shown = {};
+    order.forEach(function (sub) {
+      var ss = inHour.filter(function (x) { return x.sub === sub; });
+      if (!ss.length) return;
+      ss.forEach(function (x) { shown[x.sub + '|' + x.item + '|' + x.label] = 1; });
+      var d = ss.filter(function (x) { return x.done; }).length;
+      h += '<div class="mrow"><div class="mhead"><b>' + esc(subLabel(sub)) + '</b><span class="small muted">' + arNum(d) + '/' + arNum(ss.length) + '</span></div>';
+      ss.forEach(function (x) {
+        h += '<a class="mstep' + (x.done ? ' on' : '') + '" href="' + esc(x.href) + '">' +
+          '<span class="mck">' + (x.done ? '✓' : '○') + '</span>' +
+          '<span class="mgrow"><b>' + esc(x.label) + ' — ' + esc(x.item) + '</b><span class="small muted">هتفهم بعدها: ' + esc(x.out) + '</span></span>' +
+          '<span class="mmins">' + arNum(x.mins) + 'د</span></a>';
+      });
+      h += '</div>';
+    });
+    /* courses with nothing due today: say so instead of leaving them out silently */
+    var idle = (P.courseList ? P.courseList() : []).filter(function (c) { return !bySub[c.sub]; });
+    if (idle.length) {
+      h += '<div class="mrow"><div class="mhead"><b>مفيش عمل النهاردة</b></div>';
+      idle.forEach(function (c) { h += '<div class="mstep idle"><span class="mck">—</span><span class="mgrow"><b>' + esc(c.code) + '</b><span class="small muted">مفيش محاضرة أو مسألة مستحقة اليوم في المقرر ده</span></span></div>'; });
+      h += '</div>';
+    }
+    h += '</section>';
+    return h;
+  }
+  function subLabel(sub) {
+    var s2 = (P.subjects || []).filter(function (x) { return x.id === sub; })[0];
+    var c = P.courseOf ? P.courseOf(sub) : null;
+    if (c) return c.code;
+    return s2 ? s2.name.ar : sub;
+  }
+
   /* streak rescue: if the last session was 2 days ago the streak is one day from zero.
      The card lives on the home page so the promised rescue is actually reachable. */
   function bridgeCard() {
@@ -217,7 +303,7 @@
   var baseHome = P.sessionHome;
   P.sessionHome = function () {
     var rest = baseHome ? baseHome() : '';
-    return bridgeCard() + card() + rest;
+    return bridgeCard() + missionPanel() + card() + rest;
   };
   var baseAfter = P.afterRender;
   P.afterRender = function (parts) {

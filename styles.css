@@ -491,3 +491,14 @@ html[data-theme="light"] .card.hero .tag{color:#3a4150 !important}
    at the end and its number on the left. */
 .qt, .opt, .fb, .hint { unicode-bidi: plaintext; }
 .ratio{direction:ltr;unicode-bidi:isolate;white-space:nowrap;display:inline-block}
+
+/* مهمة اليوم: the home panel that lists today's work per subject */
+.mrow{margin-top:12px;border-top:1px solid var(--line-soft);padding-top:10px}
+.mhead{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:6px}
+.mstep{display:flex;gap:10px;align-items:flex-start;padding:8px 10px;border-radius:10px;background:rgba(255,255,255,.03);margin-bottom:6px;text-decoration:none;color:inherit}
+.mstep.on{background:rgba(63,191,127,.08)}
+.mck{flex:0 0 auto;width:16px;text-align:center;color:var(--gold2);font-weight:700}
+.mstep.on .mck{color:var(--ok)}
+.mgrow{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.mmins{flex:0 0 auto;font-size:11.5px;color:var(--muted)}
+.mstep.idle{opacity:.65}
