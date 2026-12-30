@@ -136,6 +136,17 @@
     }
 
 
+    /* reference text for the subject: every lecture has a real place to read the topic */
+    var RD=(P.reading&&P.reading[u.sub])||null;
+    if(RD && RD.length){
+      h+='<section class="card"><div class="sechead"><span class="bar"></span><div><h2>القراءة</h2><div class="en">reference text for this course</div></div></div>';
+      h+='<p class="small muted">اقرأ الموضوع في المصدر المرجعي للمادة. الفصول مرتّبة في الفهرس، وابحث عن عنوان المحاضرة.</p>';
+      RD.forEach(function(r){
+        h+='<a class="linkbox" target="_blank" rel="noopener" href="'+esc(r.u)+'"><b>'+esc(r.n)+' \u2197</b><span>'+(r.w==='free'?'مجاني ومفتوح':'')+'</span></a>';
+      });
+      h+='</section>';
+    }
+
     /* sources + availability */
     if(L.sources && L.sources.length){
       var AV={'free':'\u0645\u062c\u0627\u0646\u064a \u0644\u0644\u062c\u0645\u064a\u0639','paid':'\u062e\u0637\u0637 \u0645\u062f\u0641\u0648\u0639\u0629','us':'\u0623\u0645\u0631\u064a\u0643\u0627 \u0641\u0642\u0637'};
