@@ -12,6 +12,7 @@
   if (!S.think) S.think = {};
   if (!S.sess) S.sess = {};
   if (!S.streak) S.streak = { last: '', n: 0 };
+  if (!S.wk) S.wk = { last: '' };
   if (S.streak.best == null) S.streak.best = S.streak.n || 0;
   if (!S.streak.bridge) S.streak.bridge = { usedOn: null, day: null };
   if (S.v !== W) {
@@ -244,7 +245,9 @@
     var s = ensureSess(), id = s.unit, t = titleOf(id), L = P.lectures[id] || {};
     var h = '<section class="card hero"><div class="kicker">جلسة اليوم · خطوة ' + stepNo(s.step) + ' من ٤</div>';
     h += '<h1 class="title" style="font-size:20px">' + esc(t.ar) + '<span class="ar">' + esc(t.en) + '</span></h1>';
-    h += '<div class="progbar"><i style="width:' + (stepNo(s.step) * 25) + '%"></i></div></section>';
+    h += '<div class="progbar"><i style="width:' + (stepNo(s.step) * 25) + '%"></i></div>';
+    if (s.step === 'review' && s.wk) h += '<div class="small muted" style="margin-top:6px">مراجعة الأسبوع — ' + ((s.rev || []).length) + ' أسئلة من كل المواد اللي ذاكرتها</div>';
+    h += '</section>';
 
     if (s.step === 'lecture') {
       var vid = videoId(L.yt);
@@ -309,24 +312,41 @@
   function stepNo(s) { return ({ lecture: 1, quiz: 2, think: 3, review: 4, done: 4 })[s] || 1; }
   function videoId(url) { var m = String(url || '').match(/(?:v=|youtu\.be\/|embed\/)([A-Za-z0-9_-]{11})/); return m ? m[1] : null; }
 
+  /* Weekly comprehensive review: once every 7 days the review step pulls 10 questions
+     across every subject studied so far (max 3 per subject). Other days it stays the
+     usual 3-question spaced review. */
   function pickReview() {
     var s = S.sess, pool = [];
+    var weekly = !(S.wk && S.wk.last) || daysSince(S.wk.last) >= 7;
+    var want = weekly ? 10 : 3, perSub = weekly ? 3 : 99;
     (P.plan.units || []).forEach(function (x, ui) {
       if (x.id === s.unit) return;
       if (!isOwn(x.sub)) return;
       var m = S.unit[x.id];
       if (!m || m.st === 'new') return;
+      var st8 = eff(x.id);
       qList(x.id).forEach(function (it) {
         var st = S.q[it.key] || {};
         var d = st.last ? Math.round((new Date(today()) - new Date(st.last)) / 86400000) : 99;
-        var score = 3 * (st.bad || 0) + (st.last ? 0 : 2) + Math.min(d, 21) / 7 + ((m.st === 'mastered' && d >= 7) ? 1 : 0) - ((st.ok >= 1 && d <= 2) ? 4 : 0);
-        pool.push({ key: it.key, score: score, ui: ui });
+        var score = 3 * (st.bad || 0) + (st.last ? 0 : 2) + Math.min(d, 21) / 7
+          + ((st8 === 'mastered' && d >= 7) ? 1 : 0) + (st8 === 'stale' ? 2 : 0)
+          - ((st.ok >= 1 && d <= 2) ? 4 : 0);
+        pool.push({ key: it.key, score: score, ui: ui, sub: x.sub });
       });
     });
     pool.sort(function (a, b) { return b.score - a.score || a.ui - b.ui; });
-    var seen = {}, out = [];
-    pool.forEach(function (p) { if (out.length >= 3) return; var un = p.key.split(':')[0]; if (seen[un]) return; seen[un] = 1; out.push(p.key); });
-    s.rev = out; P.save();
+    var seen = {}, subCount = {}, out = [];
+    pool.forEach(function (p) {
+      if (out.length >= want) return;
+      var un = p.key.split(':')[0];
+      if (seen[un]) return;
+      var sc = subCount[p.sub] || 0;
+      if (sc >= perSub) return;
+      seen[un] = 1; subCount[p.sub] = sc + 1; out.push(p.key);
+    });
+    s.rev = out; s.wk = weekly && out.length > 0;
+    if (s.wk) S.wk = { last: today() };
+    P.save();
     return out;
   }
 
