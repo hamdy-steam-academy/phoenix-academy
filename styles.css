@@ -476,3 +476,8 @@ html[data-theme="light"] .card.hero .tag{color:#3a4150 !important}
 .sesscard .title{font-size:22px;line-height:1.35}
 .celebrate .title{font-size:22px}
 @media (max-width:520px){.sesscard .title{font-size:19px}.srow{font-size:13px}}
+
+/* bidi: each question and option takes its direction from its own first strong
+   character, so an English question inside an RTL page keeps its question mark
+   at the end and its number on the left. */
+.qt, .opt, .fb, .hint { unicode-bidi: plaintext; }
