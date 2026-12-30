@@ -391,34 +391,7 @@ PX.project = {
 };
 
 window.PX = window.PX || {};
-PX.bank = [
-  /* midterm pool \u2014 lectures 1\u20135 */
-  { id:'m01', lec:'l01', q:'Which of these is an equation?', o:['3 + 4 = 7','3 + 4 \u00d7 2','2x + 5','(8 \u2212 2) / 3'], a: 0, x:'An equation contains an equals sign between two expressions.' },
-  { id:'m02', lec:'l02', q:'68 + 27 = ?', o:['85','95','811','94'], a:1, x:'8+7=15, write 5 carry 1; 6+2+1=9, so 95.' },
-  { id:'m03', lec:'l02', q:'84 \u2212 57 = ?', o:['33','37','27','23'], a: 2, x:'Borrow: 14\u22127=7, 7\u22125=2, so 27. Check 27+57=84.' },
-  { id:'m04', lec:'l02', q:'3 \u2212 11 = ?', o:['8','\u221214','14','\u22128'], a: 3, x:'Moving 11 places left from 3 passes zero and lands on \u22128.' },
-  { id:'m05', lec:'l03', q:'45 \u00f7 6 gives:', o:['7 remainder 3','6 remainder 9','7 remainder 5','8 remainder 1'], a:0, x:'6 \u00d7 7 = 42 and 45 \u2212 42 = 3.' },
-  { id:'m06', lec:'l03', q:'Which is undefined?', o:['0 \u00f7 5','5 \u00f7 0','0 \u00f7 0.5','5 \u00f7 1'], a:1, x:'Division by zero has no value.' },
-  { id:'m07', lec:'l04', q:'Write 3 2/5 as an improper fraction.', o:['11/5','15/5','17/5','32/5'], a: 2, x:'(3 \u00d7 5 + 2)/5 = 17/5.' },
-  { id:'m08', lec:'l04', q:'Write 23/6 as a mixed number.', o:['4 1/6','3 1/6','6 3/4','3 5/6'], a: 3, x:'23 \u00f7 6 = 3 remainder 5.' },
-  { id:'m09', lec:'l05', q:'The digit 7 in 5,174,000 is worth:', o:['70,000','7,000','700,000','7'], a: 0, x:'It sits in the ten-thousands place.' },
-  { id:'m10', lec:'l05', q:'Round 8,647 to the nearest hundred.', o:['8,650','8,600','8,700','8,000'], a: 1, x:'The tens digit is 4, so round down.' },
-  { id:'m11', lec:'l04', q:'Which fraction equals 2/3?', o:['3/4','6/8','4/6','5/7'], a: 2, x:'Multiply top and bottom by 2: 4/6.' },
-
-  /* final pool \u2014 lectures 6\u201310 plus mixed */
-  { id:'f01', lec:'l06', q:'2.5 + 0.75 = ?', o:['3.00','2.80','3.5','3.25'], a: 3, x:'2.50 + 0.75 = 3.25.' },
-  { id:'f02', lec:'l06', q:'0.6 \u00d7 0.5 = ?', o:['0.3','3.0','0.03','0.11'], a:0, x:'6 \u00d7 5 = 30 with two decimal places: 0.30.' },
-  { id:'f03', lec:'l06', q:'7.2 \u00f7 10 = ?', o:['72','0.72','0.072','7.02'], a: 1, x:'The point moves one place left.' },
-  { id:'f04', lec:'l07', q:'What is 20% of 150?', o:['20','35','30','45'], a: 2, x:'0.20 \u00d7 150 = 30.' },
-  { id:'f05', lec:'l07', q:'A price falls from 80 to 60. The percentage decrease is:', o:['20%','33%','75%','25%'], a: 3, x:'20/80 = 0.25 = 25%.' },
-  { id:'f06', lec:'l07', q:'After a 20% discount an item costs 64. The original price was:', o:['80','84','76','78'], a:0, x:'64 \u00f7 0.80 = 80.' },
-  { id:'f07', lec:'l08', q:'5/8 as a decimal is:', o:['0.58','0.625','0.85','0.375'], a: 1, x:'5 \u00f7 8 = 0.625.' },
-  { id:'f08', lec:'l08', q:'12.5% as a fraction in simplest form is:', o:['1/4','5/8','1/8','12/5'], a: 2, x:'0.125 = 125/1000 = 1/8.' },
-  { id:'f09', lec:'l09', q:'5,000 \u2212 2,736 = ?', o:['2,364','3,264','2,164','2,264'], a: 3, x:'Borrow through the zeros: 2,264. Check 2,264 + 2,736 = 5,000.' },
-  { id:'f10', lec:'l10', q:'6 \u00d7 47 using the distributive property is:', o:['282','272','292','242'], a:0, x:'6 \u00d7 40 + 6 \u00d7 7 = 240 + 42 = 282.' },
-  { id:'f11', lec:'l10', q:'Factor 24 + 36 by the largest common factor.', o:['6(4 + 6)','12(2 + 3)','4(6 + 9)','2(12 + 18)'], a: 1, x:'The largest common factor is 12.' },
-  { id:'f12', lec:'l08', q:'Which is largest?', o:['2/3','65%','0.7','3/5'], a: 2, x:'0.7 = 70%, the biggest of the four.' }
-];
+/* old 23-question math bank retired (plan item 2): the live pool is PX.bank2 */
 
 window.PX = window.PX || {}; PX.lectures = PX.lectures || {};
 PX.lectures['b01'] = {

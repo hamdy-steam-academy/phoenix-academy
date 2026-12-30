@@ -21,43 +21,61 @@
     return SUBMAP[lec]||null;
   }
   function isOwnLec(lec){ return OWN_SUBS.indexOf(subOf(lec))>=0; }
+  function halfLectures(){
+    var m={}, out={};
+    ((P.plan&&P.plan.units)||[]).forEach(function(u){ (m[u.sub]=m[u.sub]||[]).push(u.id); });
+    Object.keys(m).forEach(function(sub){
+      m[sub].slice(0, Math.ceil(m[sub].length/2)).forEach(function(id){ out[id]=1; });
+    });
+    return out;
+  }
   function pool(scope){
-    var base=bankPool();
-    if(!base.length) base=(P.bank||[]);
-    return base.filter(function(q){ return !!q.o && q.o.length>1 && isOwnLec(q.lec); });
+    var base=bankPool().filter(function(q){ return !!q.o && q.o.length>1 && isOwnLec(q.lec); });
+    if(scope==='midterm'){ var half=halfLectures(); return base.filter(function(q){ return !!half[q.lec]; }); }
+    return base;
+  }
+  function examPool(id){
+    var p=pool(id), done=completed();
+    var avail=p.filter(function(q){ return done.indexOf(q.lec)>-1; });
+    return avail.length>=5 ? avail : p;
+  }
+  function examSize(id){ return Math.min(EXAMS[id].n, examPool(id).length); }
+  function gradeOf(pc){
+    if(pc>=90) return {k:'A', ar:'A · ممتاز', tone:'ok'};
+    if(pc>=80) return {k:'B', ar:'B · جيد جدًا', tone:'ok'};
+    if(pc>=70) return {k:'C', ar:'C · جيد', tone:'ok'};
+    return {k:'D', ar:'أقل من C · محتاج مراجعة', tone:'bad'};
   }
   function completed(){ return Object.keys(S.done||{}); }
   function shuf(a){ a=a.slice(); for(var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var t=a[i]; a[i]=a[j]; a[j]=t; } return a; }
   var retryMode=null;
 
   var EXAMS={
-    midterm:{ id:'midterm', n:20, mins:20, title:{ar:'\u0627\u0645\u062a\u062d\u0627\u0646 \u0627\u0644\u0641\u062a\u0631\u0629 (\u0646\u0635 \u0627\u0644\u062a\u0631\u0645)',en:'Midterm exam'},
-      desc:{ar:'\u0623\u0633\u0626\u0644\u0629 \u0627\u062e\u062a\u064a\u0627\u0631 \u0645\u0646 \u0645\u062a\u0639\u062f\u062f \u0645\u0646 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0627\u062a \u0627\u0644\u0644\u064a \u062e\u0644\u0635\u062a\u0647\u0627. \u0627\u0644\u0623\u0639\u062f\u0627\u062f \u0648\u0627\u0644\u0645\u062f\u0629 \u062a\u062d\u062a \u0628\u062a\u062a\u0628\u0639 \u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0645\u062a\u0627\u062d\u0629 \u0641\u0639\u0644\u064b\u0627.',en:'MCQs drawn from the lectures you completed. The counts below follow the questions actually available.'} },
-    final:{ id:'final', n:30, mins:40, title:{ar:'\u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646 \u0627\u0644\u0646\u0647\u0627\u0626\u064a',en:'Final exam'},
-      desc:{ar:'\u0623\u0633\u0626\u0644\u0629 \u0645\u0646 \u0643\u0644 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0627\u062a \u0627\u0644\u0644\u064a \u062e\u0644\u0635\u062a\u0647\u0627. \u0627\u0644\u0623\u0639\u062f\u0627\u062f \u0648\u0627\u0644\u0645\u062f\u0629 \u062a\u062d\u062a \u0628\u062a\u062a\u0628\u0639 \u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u0645\u062a\u0627\u062d\u0629 \u0641\u0639\u0644\u064b\u0627.',en:'Questions from every completed lecture. The counts below follow the questions actually available.'} }
+    midterm:{ id:'midterm', n:20, mins:20, title:{ar:'امتحان الفترة (نص الترم)',en:'Midterm exam'},
+      desc:{ar:'أسئلة من النص الأول من كل مادة (أول نصف محاضراتها). الأعداد تحت هي اللي بتتسحب فعلًا.',en:'Questions from the first half of every subject. The counts below are what the exam actually draws.'} },
+    final:{ id:'final', n:30, mins:40, title:{ar:'الامتحان النهائي (تجميعي)',en:'Final exam'},
+      desc:{ar:'أسئلة من كل المحاضرات — تجميعي، بيشمل نص الترم الأول كله. الأعداد تحت هي اللي بتتسحب فعلًا.',en:'Questions from every lecture, cumulative, including the first half. The counts below are what the exam actually draws.'} }
   };
 
   P.viewExams=function(){
-    var h='<div class="kicker">Exams</div><h1 class="title">\u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a<span class="ar">\u0623\u0633\u0626\u0644\u0629 \u0645\u0646 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0627\u062a \u0627\u0644\u0644\u064a \u062e\u0644\u0635\u062a\u0647\u0627 \u0628\u0633</span></h1>';
+    var h='<div class="kicker">Exams</div><h1 class="title">الامتحانات<span class="ar">أسئلة من المحاضرات اللي خلصتها، ولو لسه قليلة بتتسحب من نطاق الامتحان كله</span></h1>';
     var c=completed().length;
     h+='<div class="card tight"><div class="row"><div class="grow small muted">\u0645\u062d\u0627\u0636\u0631\u0627\u062a \u062e\u0644\u0651\u0635\u062a\u0647\u0627: <b>'+c+'</b> \u2014 \u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0628\u062a\u062a\u0633\u062d\u0628 \u0645\u0646\u0647\u0627.</div></div></div>';
     Object.keys(EXAMS).forEach(function(k){
       var e=EXAMS[k], r=S.exams[k];
       h+='<section class="card"><div class="kicker">'+esc(e.title.en)+'</div><h2 style="font-size:17px">'+esc(e.title.ar)+'</h2>';
-      var avail=pool(k).filter(function(q){ return completed().indexOf(q.lec)>-1; });
-      var useN=(avail.length>=5?avail:pool(k)).length, takeN=Math.min(e.n, useN);
+      var useN=examPool(k).length, takeN=Math.min(e.n, useN);
       h+='<p class="small muted">'+esc(e.desc.ar)+'</p>';
-      h+='<div class="meta"><span class="tag">\u0623\u0633\u0626\u0644\u0629 \u062c\u0627\u0647\u0632\u0629 \u0645\u0646 \u0645\u062d\u0627\u0636\u0631\u0627\u062a\u0643: '+useN+'</span><span class="tag">\u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646: '+takeN+' \u0633\u0624\u0627\u0644</span><span class="tag">'+e.mins+' \u062f\u0642\u064a\u0642\u0629</span></div>';
-      if(r) h+='<div class="meta"><span class="tag">\u0623\u0641\u0636\u0644 \u062f\u0631\u062c\u0629 '+r.score+'/'+r.total+'</span><span class="tag">'+Math.round(100*r.score/r.total)+'%</span><span class="tag">'+esc(P.fmtDate(r.at))+'</span></div>';
+      h+='<div class="meta"><span class="tag">أسئلة جاهزة في النطاق: '+useN+'</span><span class="tag">الامتحان: '+takeN+' سؤال</span><span class="tag">'+e.mins+' دقيقة</span></div>';
+      if(r){ var gr=gradeOf(Math.round(100*r.score/r.total)); var stale=(r.total!==takeN); h+='<div class="meta"><span class="tag">أفضل درجة '+r.score+'/'+r.total+'</span><span class="tag">'+gr.ar+'</span><span class="tag">'+esc(P.fmtDate(r.at))+'</span>'+(stale?'<span class="tag">محاولة سابقة بعدد أسئلة مختلف ('+r.total+')</span>':'')+'</div>'; }
       h+='<a class="btn '+(r?'ghost':'primary')+'" href="#/exam/'+k+'">'+(r?'\u0623\u0639\u062f \u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646':'\u0627\u0628\u062f\u0623 \u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646')+'</a></section>';
     });
     return h;
   };
 
   function pick(id, source){
-    var e=EXAMS[id], done=completed();
-    var avail=pool(id).filter(function(q){ return done.indexOf(q.lec)>-1; });
-    var use = source || (avail.length>=5 ? avail : pool(id));
+    var e=EXAMS[id];
+    var use = source || examPool(id);
     return shuf(use).slice(0, Math.min(e.n, use.length)).map(function(q){
       var perm=shuf(q.o.map(function(_,i){ return i; }));
       return { id:q.id, lec:q.lec, q:q.q, o:perm.map(function(k){ return q.o[k]; }), a:perm.indexOf(q.a), x:q.x };
@@ -146,10 +164,10 @@
 
   P.viewResult=function(id){
     var r=S.exams[id]; if(!r) return '<div class="card">\u0645\u0641\u064a\u0634 \u0646\u062a\u064a\u062c\u0629 \u0645\u062d\u0641\u0648\u0638\u0629. <a href="#/exams">\u0627\u0631\u062c\u0639 \u0644\u0644\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a</a></div>';
-    var score=r.score, total=r.total, pc=Math.round(100*score/total), passed=pc>=70;
+    var score=r.score, total=r.total, pc=Math.round(100*score/total), gr=gradeOf(pc);
     var h='<a class="backlink" href="#/exams">\u2192 \u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a</a>';
     h+='<section class="card hero"><div class="kicker">'+(EXAMS[id]?esc(EXAMS[id].title.ar):'\u0646\u062a\u064a\u062c\u0629')+'</div>';
-    h+='<h1 class="title">'+score+'/'+total+'<span class="ar">'+pc+'% '+(passed?'\u2014 \u0646\u0627\u062c\u062d \u2713':'\u2014 \u0645\u062d\u062a\u0627\u062c \u0645\u0631\u0627\u062c\u0639\u0629')+'</span></h1>';
+    h+='<h1 class="title">'+score+'/'+total+'<span class="ar">'+pc+'% — '+gr.ar+'</span></h1>';
     h+='<div class="meta"><span class="tag">'+esc(P.fmtDate(r.at))+'</span></div>';
     h+='<div class="btnrow">';
     var wrongN=((r.review||[]).filter(function(x){return !x.ok;})).length;
