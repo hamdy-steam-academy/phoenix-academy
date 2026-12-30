@@ -141,7 +141,7 @@
       var s = subj(id); if (!s) return;
       var v = c[id] || { total: 0, done: 0 };
       var p = v.total ? Math.round(v.done / v.total * 100) : 0;
-      h += '<div style="padding:4px 0"><div class="row small" style="justify-content:space-between"><span>' + esc(s.name.ar) + '</span><span class="muted">' + arNum(v.done) + ' / ' + arNum(v.total) + ' · ' + arNum(p) + '%</span></div>';
+      h += '<div style="padding:4px 0"><div class="row small" style="justify-content:space-between"><span>' + esc(s.name.ar) + '</span><span class="muted"><span class="num">' + arNum(v.done) + ' / ' + arNum(v.total) + '</span> · ' + arNum(p) + '%</span></div>';
       h += '<div class="progbar" style="margin-top:3px"><i style="width:' + p + '%"></i></div></div>';
     });
     h += '</section>';

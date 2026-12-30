@@ -163,7 +163,7 @@
           var el=document.getElementById('pracScore'); if(!el) return;
           var n=Object.keys(prac.ans).length;
           el.className='pracscore show';
-          el.innerHTML='<b>\u062f\u0631\u062c\u062a\u0643 \u0641\u064a \u0627\u0644\u062a\u062f\u0631\u064a\u0628: '+prac.c+' / '+prac.t+'</b>'+(n<prac.t?' <span class="muted">('+n+' \u0645\u0646 '+prac.t+')</span>':' <span class="ok">\u2014 \u062e\u0644\u0635\u062a \u2713</span>');
+          el.innerHTML='<b>\u062f\u0631\u062c\u062a\u0643 \u0641\u064a \u0627\u0644\u062a\u062f\u0631\u064a\u0628: <span class="num">'+prac.c+' / '+prac.t+'</span></b>'+(n<prac.t?' <span class="muted">('+n+' \u0645\u0646 '+prac.t+')</span>':' <span class="ok">\u2014 \u062e\u0644\u0635\u062a \u2713</span>');
         }
         function lockQ(i, chosen){
           var box=document.querySelector('.q[data-q="'+i+'"]'); if(!box) return;
