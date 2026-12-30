@@ -426,8 +426,9 @@
       DIAG_SUBS.forEach(function(sub){
         var r=res.perSub[sub]; if(!r) return;
         var nm=((P.subjects||[]).filter(function(z){return z.id===sub;})[0]||{name:{ar:sub}}).name.ar;
-        h+='<div class="row" style="align-items:center;margin-bottom:8px"><div class="grow"><b>'+esc(nm)+'</b><div class="small muted">'+r.ok+' من '+r.n+' صح'+(r.startUnit?(' · ابدأ من: '+esc(((P.lectures[r.startUnit]||{}).t||{}).ar||r.startUnit)):' · كل حاجة تمام')+'</div></div>';
-        if(r.startUnit) h+='<a class="btn tiny" href="#/lecture/'+encodeURIComponent(r.startUnit)+'">ابدأ</a>';
+        h+='<div class="row" dir="rtl" style="align-items:center;justify-content:flex-start;gap:8px;margin-bottom:10px">';
+        if(r.startUnit) h+='<a class="btn tiny" style="flex:none" href="#/lecture/'+encodeURIComponent(r.startUnit)+'">ابدأ</a>';
+        h+='<div style="flex:1;min-width:0;text-align:right"><b>'+esc(nm)+'</b><div class="small muted">'+r.ok+' من '+r.n+' صح'+(r.startUnit?(' · ابدأ من: '+esc(((P.lectures[r.startUnit]||{}).t||{}).ar||r.startUnit)):' · كل حاجة تمام')+'</div></div>';
         h+='</div>';
       });
       h+='</section>';
