@@ -55,11 +55,11 @@
     var box=document.getElementById('masteryBox'); if(!box) return;
     var M=mastery(id), m=M.m;
     var h='<div class="sechead"><span class="bar"></span><div><h2>\u0627\u0644\u0625\u062a\u0642\u0627\u0646</h2><div class="en">Mastery \u2014 by level</div></div></div>';
-    h+='<div class="row"><div class="grow"><b>'+M.label+'</b> <span class="muted">\u2014 '+M.pc+'% \u0625\u062c\u0645\u0627\u0644\u064a\u060c \u0648'+M.hardPc+'% \u0641\u064a \u0627\u0644\u062a\u0637\u0628\u064a\u0642/\u0627\u0644\u062a\u062d\u0644\u064a\u0644/\u0627\u0644\u062a\u0642\u064a\u064a\u0645</span></div><div class="pill"><span class="num">'+m.got+' / '+m.total+'</span></div></div>';
+    h+='<div class="row"><div class="grow"><b>'+M.label+'</b> <span class="muted">\u2014 '+M.pc+'% \u0625\u062c\u0645\u0627\u0644\u064a\u060c \u0648'+M.hardPc+'% \u0641\u064a \u0627\u0644\u062a\u0637\u0628\u064a\u0642/\u0627\u0644\u062a\u062d\u0644\u064a\u0644/\u0627\u0644\u062a\u0642\u064a\u064a\u0645</span></div><div class="pill"><span class="ratio">'+m.got+' / '+m.total+'</span></div></div>';
     h+='<div class="progbar"><i style="width:'+M.pc+'%"></i></div><div class="small muted" style="margin-top:8px">\u0644\u0644\u0648\u0635\u0648\u0644 \u0644\u0645\u0633\u062a\u0648\u0649 \u00ab\u062e\u0628\u064a\u0631\u00bb \u0644\u0627\u0632\u0645 85% \u0625\u062c\u0645\u0627\u0644\u064a \u064870% \u0639\u0644\u0649 \u0627\u0644\u0623\u0642\u0644 \u0641\u064a \u0623\u0633\u0626\u0644\u0629 \u0627\u0644\u062a\u0637\u0628\u064a\u0642 \u0648\u0627\u0644\u062a\u062d\u0644\u064a\u0644 \u0648\u0627\u0644\u062a\u0642\u064a\u064a\u0645.</div>';
     Object.keys(m.lv).forEach(function(k){
       var v=m.lv[k], p=v.max? Math.round(100*v.got/v.max):0;
-      h+='<div class="lvrow"><span class="tag">'+esc(LV[k]||k)+'</span><span class="small muted"><span class="num">'+v.got+' / '+v.max+'</span></span><div class="progbar"><i style="width:'+p+'%"></i></div></div>';
+      h+='<div class="lvrow"><span class="tag">'+esc(LV[k]||k)+'</span><span class="small muted"><span class="ratio">'+v.got+' / '+v.max+'</span></span><div class="progbar"><i style="width:'+p+'%"></i></div></div>';
     });
     box.innerHTML=h;
   }
@@ -107,7 +107,7 @@
         rec.c=arr; rec.g=Math.min(q.m, arr.length); rec.at=new Date().toISOString();
         st[i]=rec; save();
         var sc=document.getElementById('mscore'+i);
-        if(sc) sc.innerHTML='<b class="num">'+rec.g+' / '+q.m+'</b>';
+        if(sc) sc.innerHTML='<b class="ratio">'+rec.g+' / '+q.m+'</b>';
       });
     });
     Array.prototype.forEach.call(document.querySelectorAll('[data-sol]'), function(b){

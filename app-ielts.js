@@ -40,7 +40,7 @@
     h += '<div class="wp-bar"><div class="wp-clock" id="wpClock">' + pad2(w.mins * 60) + '</div>';
     h += '<button class="btn small primary" id="wpStart">ابدأ</button>';
     h += '<button class="btn small ghost" id="wpReset">تصفير</button>';
-    h += '<div class="wp-count" id="wpCount"><span class="num">0 / ' + official + '</span> كلمة</div><span class="small muted">الهدف ' + w.words + '</span></div>';
+    h += '<div class="wp-count" id="wpCount"><span class="ratio">0 / ' + official + '</span> كلمة</div><span class="small muted">الهدف ' + w.words + '</span></div>';
     h += '<textarea id="wpText" rows="12" dir="ltr" placeholder="Write here...">' + esc(saved ? saved.text : '') + '</textarea>';
     h += '<div class="btnrow"><button class="btn small" id="wpSave">حفظ</button><span class="small muted" id="wpSaved">' + (saved ? 'محفوظ · ' + (saved.words || 0) + ' كلمة' : 'لسه مش محفوظ') + '</span></div>';
     h += '<div class="wp-crit"><b>معايير التقييم</b><ul>';
@@ -109,7 +109,7 @@
     box.innerHTML =
       '<div class="kicker">IELTS · وحدة النهاردة</div>' +
       '<h1 class="title ltr" style="font-size:19px">' + esc(t.en) + '<span class="ar">' + esc(t.ar) + '</span></h1>' +
-      '<div class="meta"><span class="tag"><span class="num">' + dn + ' / ' + list.length + '</span> وحدة</span><span class="tag">' + u.mins + ' دقيقة</span><span class="tag">30 دقيقة/يوم</span></div>' +
+      '<div class="meta"><span class="tag"><span class="ratio">' + dn + ' / ' + list.length + '</span> وحدة</span><span class="tag">' + u.mins + ' دقيقة</span><span class="tag">30 دقيقة/يوم</span></div>' +
       '<div class="btnrow"><a class="btn primary" href="#/lecture/' + u.id + '">افتح وحدة النهاردة</a>' +
       '<a class="btn ghost" href="#/subject/ielts">كل وحدات الآيلتس</a></div>';
     var app = document.getElementById('app');

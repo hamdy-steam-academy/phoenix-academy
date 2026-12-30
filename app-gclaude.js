@@ -21,7 +21,7 @@
     box.innerHTML =
       '<div class="kicker">General Claude · وحدة النهاردة</div>' +
       '<h1 class="title ltr" style="font-size:19px">' + esc(t.en) + '<span class="ar">' + esc(t.ar) + '</span></h1>' +
-      '<div class="meta"><span class="tag"><span class="num">' + d + ' / ' + n + '</span> وحدة</span><span class="tag">' + u.mins + ' دقيقة</span><span class="tag">من Claude Academy</span></div>' +
+      '<div class="meta"><span class="tag"><span class="ratio">' + d + ' / ' + n + '</span> وحدة</span><span class="tag">' + u.mins + ' دقيقة</span><span class="tag">من Claude Academy</span></div>' +
       '<div class="btnrow"><a class="btn primary" href="#/lecture/' + u.id + '">افتح وحدة النهاردة</a>' +
       '<a class="btn ghost" href="#/subject/gclaude">كل وحدات كلود</a></div>';
     var app = document.getElementById('app');

@@ -123,7 +123,7 @@
     });
     h += '<div class="meta" style="margin-top:8px;flex-wrap:wrap">';
     Object.keys(bySub).forEach(function (k) {
-      h += '<span class="tag">' + esc(subName(k).ar) + ' <span class="num">' + arNum(bySub[k].d) + '/' + arNum(bySub[k].n) + '</span></span>';
+      h += '<span class="tag">' + esc(subName(k).ar) + ' <span class="ratio">' + arNum(bySub[k].d) + '/' + arNum(bySub[k].n) + '</span></span>';
     });
     h += '</div>';
 

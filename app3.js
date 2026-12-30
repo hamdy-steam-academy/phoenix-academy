@@ -365,7 +365,7 @@
     h+='<section class="card"><div class="sechead"><span class="bar"></span><div><h2>أضعف ٣ أفكار</h2><div class="en">Weakest ideas</div></div></div>';
     if(!weak.length) h+='<p class="small muted">محتاج تحل أسئلة أكتر (نفس السؤال مرتين على الأقل) عشان أعرف أضعف أفكارك.</p>';
     weak.forEach(function(w){
-      h+='<div class="row" style="align-items:center;margin-bottom:8px"><div class="grow"><b>'+esc(w.c)+'</b><div class="small muted">'+esc((P.lectures[w.unit]&&P.lectures[w.unit].t&&P.lectures[w.unit].t.ar)||w.unit)+' · صح <span class="num">'+w.ok+' / '+w.bad+'</span> غلط</div></div>';
+      h+='<div class="row" style="align-items:center;margin-bottom:8px"><div class="grow"><b>'+esc(w.c)+'</b><div class="small muted">'+esc((P.lectures[w.unit]&&P.lectures[w.unit].t&&P.lectures[w.unit].t.ar)||w.unit)+' · صح <span class="ratio">'+w.ok+' / '+w.bad+'</span> غلط</div></div>';
       h+='<span class="tag">'+w.pc+'%</span><a class="btn tiny" href="#/lecture/'+encodeURIComponent(w.unit)+'">راجعها</a></div>';
     });
     h+='</section>';

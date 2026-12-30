@@ -481,4 +481,4 @@ html[data-theme="light"] .card.hero .tag{color:#3a4150 !important}
    character, so an English question inside an RTL page keeps its question mark
    at the end and its number on the left. */
 .qt, .opt, .fb, .hint { unicode-bidi: plaintext; }
-.num{direction:ltr;unicode-bidi:isolate;white-space:nowrap}
+.ratio{direction:ltr;unicode-bidi:isolate;white-space:nowrap;display:inline-block}
