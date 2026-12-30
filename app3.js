@@ -64,7 +64,8 @@
     var h='<div class="kicker">Exams</div><h1 class="title">الامتحانات<span class="ar">أسئلة من المحاضرات اللي خلصتها، ولو لسه قليلة بتتسحب من نطاق الامتحان كله</span></h1>';
     var c=completed().length;
     h+='<div class="card tight"><div class="row"><div class="grow small muted">\u0645\u062d\u0627\u0636\u0631\u0627\u062a \u062e\u0644\u0651\u0635\u062a\u0647\u0627: <b>'+c+'</b> \u2014 \u0627\u0644\u0623\u0633\u0626\u0644\u0629 \u0628\u062a\u062a\u0633\u062d\u0628 \u0645\u0646\u0647\u0627.</div></div></div>';
-    Object.keys(EXAMS).forEach(function(k){
+
+    h+='<div class="btnrow" style="margin:8px 0 0"><a class="btn ghost small" href="#/diagnostic">اختبار تشخيصي — ابدأ من مكانك</a></div>';    Object.keys(EXAMS).forEach(function(k){
       var e=EXAMS[k], r=S.exams[k];
       h+='<section class="card"><div class="kicker">'+esc(e.title.en)+'</div><h2 style="font-size:17px">'+esc(e.title.ar)+'</h2>';
       var useN=examPool(k).length, takeN=Math.min(e.n, useN);
@@ -379,5 +380,88 @@
     h+='<div class="meta"><span class="tag">الأسبوع ده: '+(thisW==null?'—':thisW+'%')+'</span><span class="tag">اللي فات: '+(lastW==null?'—':lastW+'%')+'</span>'+(diff==null?'':'<span class="tag">'+(diff>=0?'+':'')+diff+' نقطة</span>')+'</div>';
     h+='<p class="small muted" style="margin-top:8px">محاضرات مكتملة: '+done+' من '+tot+' · آخر ٢٠ سؤال: '+(acc20==null?'—':acc20+'%')+'</p></section>';
     return h;
+  };
+
+  /* ---------- diagnostic test ---------- */
+  var DIAG_SUBS=['ielts','chem','phys','lab','ai','gclaude','teaching'];
+  var DIAG_N=3;
+  function diagSubOf(){
+    var m={}; ((P.plan&&P.plan.units)||[]).forEach(function(u){ m[u.id]=u.sub; }); return m;
+  }
+  function diagPool(){
+    var subOf=diagSubOf(), out={};
+    DIAG_SUBS.forEach(function(s){ out[s]=[]; });
+    Object.keys(P.bank2||{}).forEach(function(lec){
+      var s=subOf[lec]; if(DIAG_SUBS.indexOf(s)<0) return;
+      (P.bank2[lec]||[]).forEach(function(q,i){
+        if(q.t!=='mcq'||!q.o||q.o.length<2) return;
+        out[s].push({key:lec+':'+i, lec:lec, q:q.q, o:q.o, a:q.a, x:q.x});
+      });
+    });
+    return out;
+  }
+  /* three questions per subject, spread across the subject's lectures */
+  function diagItems(){
+    if(S.diagRun && S.diagRun.at && S.diagRun.items) return S.diagRun.items;
+    var pool=diagPool(), items=[];
+    DIAG_SUBS.forEach(function(sub){
+      var a=pool[sub]||[], seen={}, step=Math.max(1,Math.floor(a.length/DIAG_N)), got=0;
+      for(var k=0;k<a.length && got<DIAG_N;k+=step){
+        var q=a[k]; if(seen[q.lec]) continue; seen[q.lec]=1; got++;
+        items.push({sub:sub, key:q.key, lec:q.lec, q:q.q, o:q.o, a:q.a, x:q.x});
+      }
+      for(var j=0;j<a.length && got<DIAG_N;j++){ if(seen[a[j].lec]) continue; seen[a[j].lec]=1; got++; items.push({sub:sub,key:a[j].key,lec:a[j].lec,q:a[j].q,o:a[j].o,a:a[j].a,x:a[j].x}); }
+    });
+    S.diagRun={at:new Date().toISOString(), items:items, ans:{}}; P.save();
+    return items;
+  }
+  P.viewDiagnostic=function(){
+    var items=diagItems(), res=S.diag, h='';
+    h+='<section class="card hero"><div class="kicker">Diagnostic · اختبار تشخيصي</div>';
+    h+='<h1 class="title">ابدأ من مكانك الصح<span class="ar">'+(items.length)+' سؤال من كل المواد — بيقولك تبدأ من أنهي محاضرة</span></h1>';
+    h+='<p class="small muted">مش امتحان ودرجته مش بتتحسب في تقدمك. الهدف إنه يحدد أول محاضرة محتاجة شغل في كل مادة.</p>';
+    h+='<div class="btnrow"><button class="btn primary" id="diagStart">'+(res?'عيد الاختبار':'يلا نبدأ')+'</button><a class="btn ghost" href="#/exams">الامتحانات</a></div></section>';
+    if(res && res.perSub){
+      h+='<section class="card"><div class="sechead"><span class="bar"></span><div><h2>نتيجتك</h2><div class="en">'+esc(P.fmtDate(res.at))+'</div></div></div>';
+      DIAG_SUBS.forEach(function(sub){
+        var r=res.perSub[sub]; if(!r) return;
+        var nm=((P.subjects||[]).filter(function(z){return z.id===sub;})[0]||{name:{ar:sub}}).name.ar;
+        h+='<div class="row" style="align-items:center;margin-bottom:8px"><div class="grow"><b>'+esc(nm)+'</b><div class="small muted">'+r.ok+' من '+r.n+' صح'+(r.startUnit?(' · ابدأ من: '+esc(((P.lectures[r.startUnit]||{}).t||{}).ar||r.startUnit)):' · كل حاجة تمام')+'</div></div>';
+        if(r.startUnit) h+='<a class="btn tiny" href="#/lecture/'+encodeURIComponent(r.startUnit)+'">ابدأ</a>';
+        h+='</div>';
+      });
+      h+='</section>';
+    }
+    h+='<section class="card" id="diagForm"><div class="sechead"><span class="bar"></span><div><h2>الأسئلة</h2><div class="en">'+items.length+' questions</div></div></div>';
+    items.forEach(function(it,i){
+      var nm=((P.subjects||[]).filter(function(z){return z.id===it.sub;})[0]||{name:{ar:it.sub}}).name.ar;
+      h+='<div class="q" data-diag="'+i+'"><div class="small muted">'+esc(nm)+'</div><div class="qt" dir="auto">'+(i+1)+'. '+esc(it.q)+'</div>';
+      it.o.forEach(function(o,j){
+        h+='<label class="opt" style="display:block;cursor:pointer"><input type="radio" name="d'+i+'" value="'+j+'"> '+String.fromCharCode(65+j)+'. '+esc(o)+'</label>';
+      });
+      h+='</div>';
+    });
+    h+='<button class="btn primary" id="diagSubmit">صحّح الاختبار</button></section>';
+    return h;
+  };
+  P.bindDiagnostic=function(){
+    var st=document.getElementById('diagStart');
+    if(st) st.addEventListener('click', function(){ S.diagRun=null; P.save(); P.route(); });
+    var sb=document.getElementById('diagSubmit');
+    if(sb) sb.addEventListener('click', function(){
+      var items=diagItems(), perSub={};
+      items.forEach(function(it,i){
+        var sel=document.querySelector('input[name="d'+i+'"]:checked');
+        var j=sel?+sel.value:-1;
+        var r=perSub[it.sub]||(perSub[it.sub]={ok:0,n:0,firstMiss:null});
+        r.n++;
+        if(j===it.a) r.ok++;
+        else if(!r.firstMiss) r.firstMiss=it.lec;
+      });
+      Object.keys(perSub).forEach(function(sub){ perSub[sub].startUnit=perSub[sub].firstMiss||null; delete perSub[sub].firstMiss; });
+      S.diag={at:new Date().toISOString(), perSub:perSub}; S.diagRun=null; P.save();
+      if(P.toast) P.toast('خلص الاختبار التشخيصي');
+      P.route();
+    });
   };
 })();
