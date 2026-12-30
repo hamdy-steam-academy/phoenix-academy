@@ -362,7 +362,7 @@
     lines.push('التسليمات: ' + donePs + ' من ' + totalPs + ' مسألة اتسلّمت.');
     var weakest = null;
     list.forEach(function (c) { var w = weighted(c); if (!weakest || w.pct < weakest.pct) weakest = { c: c, pct: w.pct }; });
-    lines.push(weakest ? ('التوصية: الأسبوع الجاي ركّز على ' + weakest.c.title.ar + ' — سلّم مسألته الأولى قبل الخميس ٢٢:٠٠.') : 'التوصية: ابدأ أول مسألة قبل الخميس ٢٢:٠٠.');
+    lines.push(weakest ? ('التوصية: الأسبوع الجاي ركّز على ' + weakest.c.title.ar + ' — سلّم مسألته الأولى قبل الجمعة ٢٣:٥٩.') : 'التوصية: ابدأ أول مسألة قبل الجمعة ٢٣:٥٩.');
     var last = lines.slice(0, 10);
     var h = '<div class="kicker">Weekly report</div><h1 class="title">التقرير الأسبوعي</h1>';
     h += '<section class="card"><div class="small" style="line-height:2">' + last.map(function (l) { return esc(l); }).join('<br>') + '</div></section>';
@@ -491,7 +491,7 @@
 
   /* ---------- iCal ---------- */
   function pad2(n) { return ('0' + n).slice(-2); }
-  function icsDate(d) { return d.getFullYear() + pad2(d.getMonth() + 1) + pad2(d.getDate()) + 'T220000'; }
+  function icsDate(d) { return d.getFullYear() + pad2(d.getMonth() + 1) + pad2(d.getDate()) + 'T235900'; }
   function deadlines() {
     var out = [];
     (P.courseList ? P.courseList() : []).forEach(function (c) {
@@ -500,8 +500,8 @@
       A.items.forEach(function (it) {
         var d = new Date(start.getTime());
         d.setDate(d.getDate() + (it.week - 1) * 7);
-        /* Thursday of that week */
-        var add = (4 - d.getDay() + 7) % 7;
+        /* Friday of that week: the weekly homework deadline */
+        var add = (5 - d.getDay() + 7) % 7;
         d.setDate(d.getDate() + add);
         out.push({ course: c, item: it, date: d });
       });
@@ -512,7 +512,7 @@
   P.viewICal = function () {
     var list = deadlines();
     var h = '<div class="kicker">Calendar</div><h1 class="title">مواعيد التسليم<span class="ar">iCal export</span></h1>';
-    h += '<section class="card"><div class="btnrow"><button class="btn primary" id="icsDownload">نزّل ملف iCal</button></div><div class="tiny muted" style="margin-top:6px">كل المواعيد بتفتح في تقويم جوجل أو آبل بعد التنزيل. الخميس ٢٢:٠٠ لكل مسألة.</div></section>';
+    h += '<section class="card"><div class="btnrow"><button class="btn primary" id="icsDownload">نزّل ملف iCal</button></div><div class="tiny muted" style="margin-top:6px">كل المواعيد بتفتح في تقويم جوجل أو آبل بعد التنزيل. الجمعة ٢٣:٥٩ لكل مسألة.</div></section>';
     h += '<section class="card">';
     list.forEach(function (x) {
       h += '<div class="row small" style="justify-content:space-between;padding:5px 0;border-top:1px solid rgba(255,255,255,.06)"><span>' + esc(x.course.code) + ' · ' + esc(x.item.title.ar) + '</span><b class="ltr">' + x.date.getDate() + '/' + (x.date.getMonth() + 1) + '</b></div>';
