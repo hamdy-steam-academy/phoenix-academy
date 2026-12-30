@@ -108,7 +108,13 @@
     if (st.behind > 0) h += '<span class="tag">' + 'متأخر ' + arNum(st.behind) + ' وحدة' + '</span>';
     else if (st.ahead > 0) h += '<span class="tag">' + 'متقدم ' + arNum(st.ahead) + ' وحدة' + '</span>';
     else h += '<span class="tag">' + 'ماشي على الخطة' + '</span>';
-    h += '<span class="tag">' + (st.projISO ? ('بالسرعة دي تخلص ' + esc(fmtDate(st.projISO))) : 'لسه مفيش سرعة') + '</span></div>';
+    var paceTag = 'لسه مفيش سرعة';
+    if (st.projISO) {
+      var gap = daysBetween(st.projISO, p.endISO);
+      if (gap >= 0) paceTag = 'بالسرعة دي تخلص قبل نهاية الخطة بـ' + arNum(gap) + ' يوم';
+      else paceTag = 'بالسرعة دي هتتأخر عن نهاية الخطة ' + arNum(-gap) + ' يوم';
+    }
+    h += '<span class="tag">' + paceTag + '</span></div>';
     if (st.behind > 0) {
       h += '<div class="small" style="margin-top:8px;color:var(--gold)">' + 'عشان تلحق: النهاردة محتاج ' + arNum(st.quota + st.behind) + ' وحدة (الحصة ' + arNum(st.quota) + ' + ' + arNum(st.behind) + ' تعويض)' + '</div>';
     }

@@ -35,6 +35,10 @@
     h+='<div class="meta"><span class="tag">'+L.mins+' \u062f\u0642\u064a\u0642\u0629</span><span class="tag">'+(done?'\u062e\u0644\u0635\u062a\u0647\u0627 \u2713':'\u0644\u0633\u0647')+'</span></div>';
     var pdfp=(P.pdfmap&&P.pdfmap[id])||null;
     h+='<div class="btnrow">';
+    var yid=(function(u){ var m=String(u||'').match(/(?:v=|youtu\.be\/|embed\/)([A-Za-z0-9_-]{6,})/); return m?m[1]:''; })(L.yt);
+    if(yid){
+      h+='<div class="vidwrap" style="margin:10px 0"><iframe src="https://www.youtube-nocookie.com/embed/'+yid+'?rel=0" title="" allowfullscreen loading="lazy" style="width:100%;aspect-ratio:16/9;border:0;border-radius:12px"></iframe></div>';
+    }
     h+='<a class="btn primary" target="_blank" rel="noopener" href="'+esc(L.yt)+'">'+P.ico(L.kind==='read'?'book':'play')+' '+(L.kind==='read'?'\u0627\u0641\u062a\u062d \u0627\u0644\u062f\u0631\u0633':'\u0627\u062d\u0636\u0631 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0629')+'</a>';
     h+=(pdfp? '<a class="btn" href="pdf/'+esc(pdfp)+'" download>'+P.ico('dl')+' \u062d\u0645\u0651\u0644 PDF \u0627\u0644\u0645\u0644\u062e\u0635</a>' : '<button class="btn" onclick="window.print()">'+P.ico('dl')+' \u062d\u0641\u0638 \u0645\u0644\u062e\u0635 PDF</button>');
     if(P.bank2&&P.bank2[id]) h+='<a class="btn ghost" href="#/bank/'+id+'">\u0628\u0646\u0643 \u0627\u0644\u0623\u0633\u0626\u0644\u0629</a>';

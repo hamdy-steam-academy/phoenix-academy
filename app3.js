@@ -57,7 +57,7 @@
     midterm:{ id:'midterm', n:20, mins:20, title:{ar:'امتحان الفترة (نص الترم)',en:'Midterm exam'},
       desc:{ar:'أسئلة من أول ١٤ محاضرة في كل مادة (l01–l14). الأعداد تحت هي اللي بتتسحب فعلًا.',en:'Questions from the first 14 lectures of every subject (l01-l14). The counts below are what the exam actually draws.'} },
     final:{ id:'final', n:30, mins:40, title:{ar:'الامتحان النهائي (تجميعي)',en:'Final exam'},
-      desc:{ar:'أسئلة من كل المحاضرات — تجميعي، بيشمل أول ١٤ محاضرة وكل اللي بعدها. الأعداد تحت هي اللي بتتسحب فعلًا.',en:'Questions from every lecture, cumulative, including the first half. The counts below are what the exam actually draws.'} }
+      desc:{ar:'أسئلة من كل المحاضرات — تجميعي: نص الأسئلة من أول ١٤ محاضرة ونص من المادة اللي بعدها. الأعداد تحت هي اللي بتتسحب فعلًا.',en:'Questions from every lecture, cumulative, including the first half. The counts below are what the exam actually draws.'} }
   };
 
   P.viewExams=function(){
@@ -107,15 +107,53 @@
     return { n:n, bySub:bySub, alloc:alloc, order:order };
   }
 
+  /* stratified draw: every subject in the pool gets at least one question, the rest proportional */
+  function stratPick(pool, n){
+    if(!n || !pool.length) return [];
+    var bySub={}, order=[];
+    pool.forEach(function(q){ var k2=subOf(q.lec)||'?'; if(!bySub[k2]){bySub[k2]=[];order.push(k2);} bySub[k2].push(q); });
+    var alloc={}, total=0;
+    order.forEach(function(k2){ alloc[k2]=1; total+=1; });
+    if(total>n){
+      order.sort(function(a,b){ return bySub[b].length-bySub[a].length; });
+      alloc={}; order.slice(0,n).forEach(function(k2){ alloc[k2]=1; }); total=n;
+    }
+    var left=n-total;
+    if(left>0){
+      var denom=pool.length||1;
+      var frac=order.map(function(k2){ return { s:k2, f:bySub[k2].length/denom*left }; });
+      frac.forEach(function(o){ var add=Math.floor(o.f); alloc[o.s]+=add; left-=add; });
+      frac.sort(function(a,b){ return (b.f-Math.floor(b.f))-(a.f-Math.floor(a.f)); });
+      var i2=0; while(left>0 && frac.length){ alloc[frac[i2%frac.length].s]+=1; left--; i2++; }
+    }
+    order.forEach(function(k2){ if(alloc[k2]>bySub[k2].length) alloc[k2]=bySub[k2].length; });
+    var out=[];
+    order.forEach(function(k2){ out=out.concat(shuf(bySub[k2]).slice(0, alloc[k2]||0)); });
+    return shuf(out).slice(0,n);
+  }
+
   function pick(id, source){
     var e=EXAMS[id];
     var use = source || examPool(id);
     var bp = blueprint(id, source);
     if(!source && bp.n>0){
-      var chosen=[];
-      bp.order.forEach(function(k2){ chosen = chosen.concat(shuf(bp.bySub[k2]).slice(0, bp.alloc[k2]||0)); });
-      chosen = shuf(chosen).slice(0, bp.n);
-      return chosen.map(function(q){
+      var chosen;
+      if(id==='final'){
+        /* cumulative means half from the midterm range and half from the material after it */
+        var h14=first14Lectures();
+        var oldP=use.filter(function(q){ return !!h14[q.lec]; });
+        var newP=use.filter(function(q){ return !h14[q.lec]; });
+        var wantOld=Math.min(Math.ceil(bp.n/2), oldP.length);
+        var wantNew=Math.min(bp.n-wantOld, newP.length);
+        chosen=stratPick(oldP, wantOld).concat(stratPick(newP, wantNew));
+        if(chosen.length<bp.n){
+          var rest=use.filter(function(q){ return chosen.indexOf(q)<0; });
+          chosen=chosen.concat(stratPick(rest, bp.n-chosen.length));
+        }
+      } else {
+        chosen=stratPick(use, bp.n);
+      }
+      return shuf(chosen).slice(0,bp.n).map(function(q){
         var perm=shuf(q.o.map(function(_,i){ return i; }));
         return { id:q.id, lec:q.lec, q:q.q, o:perm.map(function(k){ return q.o[k]; }), a:perm.indexOf(q.a), x:q.x };
       });
@@ -125,6 +163,8 @@
       return { id:q.id, lec:q.lec, q:q.q, o:perm.map(function(k){ return q.o[k]; }), a:perm.indexOf(q.a), x:q.x };
     });
   }
+
+  P.__exam={ pick:pick, blueprint:blueprint, pool:examPool, first14:first14Lectures };
 
   P.viewExam=function(id){
     var e=EXAMS[id]; if(!e) return '<div class="card">\u0627\u0645\u062a\u062d\u0627\u0646 \u063a\u064a\u0631 \u0645\u0648\u062c\u0648\u062f</div>';

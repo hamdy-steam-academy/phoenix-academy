@@ -6,12 +6,14 @@
   var S = load();
   /* stored state can carry test rows from an old session: drop them on load */
   function sanitize(s){
+    var changed=false;
     try{
-      if(s.think) Object.keys(s.think).forEach(function(k){ var v=String(s.think[k]||''); if(/^\s*TEST_/i.test(v)||/TEST_THINK/i.test(v)){ delete s.think[k]; } });
-      if(s.thinkRub) Object.keys(s.thinkRub).forEach(function(k){ if(!s.think[k]) delete s.thinkRub[k]; });
-      if(s.proj) Object.keys(s.proj).forEach(function(k){ var r=s.proj[k]||{}; if(/example\.com/i.test(String(r.link||''))) r.link=''; });
+      if(s.think) Object.keys(s.think).forEach(function(k){ var v=String(s.think[k]||''); if(/^\s*TEST_/i.test(v)||/TEST_THINK/i.test(v)){ delete s.think[k]; changed=true; } });
+      if(s.thinkRub) Object.keys(s.thinkRub).forEach(function(k){ if(!s.think[k]){ delete s.thinkRub[k]; changed=true; } });
+      if(s.proj) Object.keys(s.proj).forEach(function(k){ var r=s.proj[k]||{}; if(/example\.com/i.test(String(r.link||''))){ r.link=''; changed=true; } });
       if(s.ps) Object.keys(s.ps).forEach(function(k){ var r=s.ps[k]||{}; if(/^\s*TEST_/i.test(String(r.note||''))) delete s.ps[k]; });
     }catch(e){}
+    try{ if(changed) localStorage.setItem(KEY, JSON.stringify(s)); }catch(e){}
     return s;
   }
   function load(){
@@ -261,6 +263,7 @@
     var h='<div class="kicker">Content map</div><h1 class="title">\u062e\u0631\u064a\u0637\u0629 \u0627\u0644\u0645\u062d\u062a\u0648\u0649<span class="ar">\u0643\u0644 \u0645\u0627\u062f\u0629 \u0648\u0645\u0633\u0627\u0631\u0647\u0627 \u0645\u0646 \u0623\u0648\u0644\u0647\u0627 \u0644\u0622\u062e\u0631\u0647\u0627</span></h1>';
     P.subjects.forEach(function(s){
       var us=subUnits(s.id), pc=pctOf(s.id);
+      if(!us.length) return; /* a subject with no lectures yet is not shown until it has content */
       h+='<section class="card"><div class="row"><div class="glyph">'+s.glyph+'</div><div class="grow"><b class="ltr">'+esc(s.name.en)+'</b><div class="small muted">'+esc(s.name.ar)+' \u00b7 '+us.length+' \u0645\u062d\u0627\u0636\u0631\u0629 \u00b7 '+pc+'%</div></div><a class="btn small ghost" href="#/subject/'+s.id+'">\u0641\u062a\u062d</a></div>';
       if(!us.length){ h+='<p class="small muted" style="margin-top:8px">\u0627\u0644\u0645\u062d\u062a\u0648\u0649 \u0628\u064a\u062a\u0636\u0627\u0641 \u0642\u0631\u064a\u0628\u064b\u0627.</p>'; }
       else{
