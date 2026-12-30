@@ -318,4 +318,66 @@
     h+='<button class="btn ghost" onclick="window.print()">'+P.ico('print')+' \u0627\u0637\u0628\u0639 / \u062d\u0641\u0638 PDF</button>';
     return h;
   };
+
+  /* ---------- analytics ---------- */
+  P.viewAnalytics=function(){
+    var evs=((S.events)||[]).filter(function(e){return e.t==='answer';});
+    var last20=evs.slice(-20);
+    var acc20=last20.length?Math.round(100*last20.filter(function(e){return e.ok;}).length/last20.length):null;
+    function accIn(fromD,toD){
+      var now=Date.now(), n=0, ok=0;
+      evs.forEach(function(e){ var d=(now-new Date(e.at).getTime())/86400000; if(d>=fromD&&d<toD){ n++; if(e.ok) ok++; } });
+      return n?Math.round(100*ok/n):null;
+    }
+    var thisW=accIn(0,7), lastW=accIn(7,14);
+    var agg={};
+    Object.keys(S.q||{}).forEach(function(k){
+      var parts=k.split(':'), unit=parts[0], rest=String(parts[1]||'');
+      var idx=parseInt(rest.slice(1),10), q=((P.bank2&&P.bank2[unit])||[])[idx];
+      if(!q) return;
+      var sec=((P.lectures[unit]||{}).s||{}).en||[];
+      var c=q.c||(sec[0]&&sec[0].h)||unit;
+      var st=S.q[k]||{}, ok=st.ok||0, bad=st.bad||0;
+      if(ok+bad<2) return;
+      var a=agg[c]||(agg[c]={c:c,unit:unit,ok:0,bad:0});
+      a.ok+=ok; a.bad+=bad;
+    });
+    var weak=Object.keys(agg).map(function(k){var a=agg[k];a.pc=Math.round(100*a.ok/(a.ok+a.bad));return a;})
+      .sort(function(x,y){return x.pc-y.pc||(y.bad-x.bad);}).slice(0,3);
+    function ymd(x){ return x.getFullYear()+'-'+('0'+(x.getMonth()+1)).slice(-2)+'-'+('0'+x.getDate()).slice(-2); }
+    var days={}, base=new Date(P.todayISO()+'T00:00:00'), i, d;
+    for(i=13;i>=0;i--){ d=new Date(base); d.setDate(d.getDate()-i); days[ymd(d)]=0; }
+    Object.keys(S.done||{}).forEach(function(id){ var dd=S.done[id]; if(days[dd]!=null) days[dd]++; });
+    var dk=Object.keys(days), maxd=1;
+    dk.forEach(function(k){ if(days[k]>maxd) maxd=days[k]; });
+    var done=Object.keys(S.done||{}).length, tot=P.unitTotal();
+    var mas=P.effMastered?P.plan.units.filter(function(u){return P.effMastered(u.id)==='mastered';}).length:0;
+    var stale=P.effMastered?P.plan.units.filter(function(u){return P.effMastered(u.id)==='stale';}).length:0;
+    var h='<section class="card hero"><div class="kicker">Analytics · التحليلات</div>';
+    h+='<h1 class="title">وضعك الحقيقي<span class="ar">مش أرقام تفرح، أرقام تقولك تعمل إيه</span></h1>';
+    h+='<button class="btn ghost" onclick="window.print()">'+P.ico('print')+' احفظ كرت التحليلات PDF</button></section>';
+    h+='<div class="grid3">';
+    h+='<div class="stat"><b>'+(acc20==null?'—':acc20+'%')+'</b><span>دقة آخر ٢٠ سؤال</span></div>';
+    h+='<div class="stat"><b>'+mas+'</b><span>متقن دلوقتي (من '+tot+')</span></div>';
+    h+='<div class="stat"><b>'+stale+'</b><span>إتقان محتاج مراجعة</span></div>';
+    h+='</div>';
+    h+='<section class="card"><div class="sechead"><span class="bar"></span><div><h2>أضعف ٣ أفكار</h2><div class="en">Weakest ideas</div></div></div>';
+    if(!weak.length) h+='<p class="small muted">محتاج تحل أسئلة أكتر (نفس السؤال مرتين على الأقل) عشان أعرف أضعف أفكارك.</p>';
+    weak.forEach(function(w){
+      h+='<div class="row" style="align-items:center;margin-bottom:8px"><div class="grow"><b>'+esc(w.c)+'</b><div class="small muted">'+esc((P.lectures[w.unit]&&P.lectures[w.unit].t&&P.lectures[w.unit].t.ar)||w.unit)+' · صح '+w.ok+' / '+w.bad+' غلط</div></div>';
+      h+='<span class="tag">'+w.pc+'%</span><a class="btn tiny" href="#/lecture/'+encodeURIComponent(w.unit)+'">راجعها</a></div>';
+    });
+    h+='</section>';
+    h+='<section class="card"><div class="sechead"><span class="bar"></span><div><h2>منحنى التقدم</h2><div class="en">آخر ١٤ يوم · وحدات خلصتها في اليوم</div></div></div>';
+    dk.forEach(function(k){
+      var n=days[k], w=Math.round(100*n/maxd);
+      h+='<div class="row" style="align-items:center;margin-bottom:4px"><div class="small muted" style="width:64px">'+k.slice(5)+'</div><div style="flex:1;background:rgba(255,255,255,.06);height:10px;border-radius:6px"><i style="display:block;height:10px;border-radius:6px;background:var(--gold);width:'+w+'%"></i></div><div class="small" style="width:24px;text-align:left">'+n+'</div></div>';
+    });
+    h+='</section>';
+    h+='<section class="card"><div class="sechead"><span class="bar"></span><div><h2>مقارنة بالأسبوع اللي فات</h2><div class="en">This week vs last week</div></div></div>';
+    var diff=(thisW!=null&&lastW!=null)?(thisW-lastW):null;
+    h+='<div class="meta"><span class="tag">الأسبوع ده: '+(thisW==null?'—':thisW+'%')+'</span><span class="tag">اللي فات: '+(lastW==null?'—':lastW+'%')+'</span>'+(diff==null?'':'<span class="tag">'+(diff>=0?'+':'')+diff+' نقطة</span>')+'</div>';
+    h+='<p class="small muted" style="margin-top:8px">محاضرات مكتملة: '+done+' من '+tot+' · آخر ٢٠ سؤال: '+(acc20==null?'—':acc20+'%')+'</p></section>';
+    return h;
+  };
 })();
