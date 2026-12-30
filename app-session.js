@@ -24,6 +24,22 @@
   function today() { return P.todayISO(); }
   function ar(n) { return String(n).replace(/[0-9]/g, function (d) { return '٠١٢٣٤٥٦٧٨٩'.charAt(+d); }); }
   function u(id) { if (!S.unit[id]) S.unit[id] = { st: 'new' }; return S.unit[id]; }
+  /* mastery regression: mastery earned once is not permanent. A mastered unit that has
+     not been reviewed for DECAY_DAYS drops to 'stale' (needs review) and leaves the
+     mastered count until it is earned again. */
+  var DECAY_DAYS = 14;
+  function daysSince(iso) {
+    if (!iso) return 9999;
+    var d = new Date(String(iso).slice(0, 10));
+    if (isNaN(d.getTime())) return 9999;
+    return Math.round((new Date(today()) - d) / 86400000);
+  }
+  function eff(id) {
+    var m = S.unit[id];
+    if (!m) return 'new';
+    if (m.st !== 'mastered') return m.st;
+    return daysSince(m.at || m.seen) > DECAY_DAYS ? 'stale' : 'mastered';
+  }
   function ev(type, extra) {
     var e = { t: type, at: new Date().toISOString() };
     if (extra) Object.keys(extra).forEach(function (k) { e[k] = extra[k]; });
@@ -38,8 +54,8 @@
     return s ? s.name.ar : '';
   }
   function subUnits(sub) { return (P.plan.units || []).filter(function (x) { return x.sub === sub; }); }
-  function masteredIn(sub) { return subUnits(sub).filter(function (x) { var m = S.unit[x.id]; return m && m.st === 'mastered'; }).length; }
-  function masteredAll() { return (P.plan.units || []).filter(function (x) { var m = S.unit[x.id]; return m && m.st === 'mastered'; }).length; }
+  function masteredIn(sub) { return subUnits(sub).filter(function (x) { return eff(x.id) === 'mastered'; }).length; }
+  function masteredAll() { return (P.plan.units || []).filter(function (x) { return eff(x.id) === 'mastered'; }).length; }
 
   /* ---------- questions ---------- */
   function bankQ(id) { return ((P.bank2 && P.bank2[id]) || []).filter(function (q) { return q && q.t === 'mcq'; }); }
@@ -93,8 +109,7 @@
       });
     }
     for (var i = 0; i < list.length; i++) {
-      var m = S.unit[list[i].id];
-      if (!m || m.st !== 'mastered') return list[i];
+      if (eff(list[i].id) !== 'mastered') return list[i];
     }
     return null;
   }
@@ -216,7 +231,7 @@
       h += '<section class="card"><div class="sechead"><span class="bar"></span><div><h2>' + esc(sj.name.ar) + '</h2><div class="en">' + esc(sj.name.en) + '</div></div></div>';
       list.forEach(function (x) {
         var m = S.unit[x.id] || {};
-        var tag = m.st === 'mastered' ? 'متقن ✓' : (m.st === 'practiced' ? 'اتدرّب' : (m.st === 'watched' ? 'اتفرّج' : 'جديد'));
+        var tag = eff(x.id) === 'mastered' ? 'متقن ✓' : (m.st === 'mastered' ? 'محتاج مراجعة' : (m.st === 'practiced' ? 'اتدرّب' : (m.st === 'watched' ? 'اتفرّج' : 'جديد')));
         h += '<button class="opt" dir="auto" data-pick="' + x.id + '"' + (x.id === cur ? ' disabled' : '') + '>' + esc(x.t.ar) + ' <span class="small muted">· ' + tag + '</span></button>';
       });
       h += '</section>';
@@ -324,7 +339,7 @@
     h += '<h1 class="title" style="color:var(--ok)">خلصت جلسة اليوم ✓<span class="ar">٢٠ دقيقة وخلاص. بكرة نكمل.</span></h1>';
     if (!nq) h += '<p class="small muted">المحاضرة دي مفيش أسئلة لها لسه — اتحسبت «مقروءة».</p>';
     else h += '<p>' + okQ + ' من ' + nq + ' صح' + ((s.rev || []).length ? ' · المراجعة ' + okR + ' من ' + (s.rev || []).length : '') + '</p>';
-    if (m.st === 'mastered') h += '<p class="ok">المحاضرة بقت متقنة ✓ · ' + esc(subName(id)) + ': ' + masteredIn(byId(id).sub) + ' متقن من ' + subUnits(byId(id).sub).length + '</p>';
+    if (eff(id) === 'mastered') h += '<p class="ok">المحاضرة بقت متقنة ✓ · ' + esc(subName(id)) + ': ' + masteredIn(byId(id).sub) + ' متقن من ' + subUnits(byId(id).sub).length + '</p>';
     else if (nq) h += '<p class="small muted">ناقصك ' + Math.max(0, need(nq) - okQ) + ' سؤال للإتقان — عيد الأسئلة؟</p>';
     h += '<p>' + (S.streak.n > 1 ? 'السلسلة بقت ' + S.streak.n + ' 🔥' : 'أول يوم في سلسلة جديدة 🔥') + ' · أطول سلسلة: ' + (S.streak.best || 0) + '</p>';
     h += '<div class="btnrow"><a class="btn primary" href="#/">تمام</a><button class="btn ghost" data-sess="retry">عيد الأسئلة</button><a class="btn ghost" href="#/lecture/' + id + '">شوف اللي كسبته</a></div></section>';
@@ -440,7 +455,7 @@
     var m = u(id);
     m.last = ok; m.n = n; m.tries = (m.tries || 0) + 1;
     m.best = Math.max(m.best || 0, ok);
-    if (m.best >= need(n)) m.st = 'mastered';
+    if (m.best >= need(n)) { m.st = 'mastered'; m.at = new Date().toISOString(); }
     else if (m.st !== 'mastered') m.st = 'practiced';
     if (!m.seen) m.seen = today();
     P.save();
@@ -477,5 +492,6 @@
   } catch (e) {}
 
   /* expose for tests */
-  P.session = { need: need, sessionQs: sessionQs, pickReview: pickReview, masteredAll: masteredAll, masteredIn: masteredIn };
+  P.effMastered = eff; P.decayDays = DECAY_DAYS;
+  P.session = { need: need, sessionQs: sessionQs, pickReview: pickReview, masteredAll: masteredAll, masteredIn: masteredIn, eff: eff };
 })();

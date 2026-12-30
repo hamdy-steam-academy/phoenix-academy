@@ -291,7 +291,7 @@
     var lines = [];
     var streak = (S.streak && S.streak.n) || 0;
     var mastered = 0, units = (P.plan && P.plan.units) || [];
-    units.forEach(function (u) { var m = S.unit && S.unit[u.id]; if (m && m.st === 'mastered') mastered++; });
+    units.forEach(function (u) { var st = P.effMastered ? P.effMastered(u.id) : ((S.unit && S.unit[u.id] || {}).st); if (st === 'mastered') mastered++; });
     lines.push('تقرير الأسبوع — ' + (P.fmtDate ? P.fmtDate(P.todayISO()) : P.todayISO()));
     lines.push('السلسلة: ' + streak + ' يوم · الوحدات المتقنة: ' + mastered + ' من ' + (P.unitTotal ? P.unitTotal() : units.length) + '.');
     list.forEach(function (c) {

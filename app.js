@@ -50,8 +50,9 @@
   function subj(id){ return P.subjects.filter(function(s){return s.id===id;})[0]||P.subjects[0]; }
   function subUnits(id){ return units().filter(function(u){ return u.sub===id; }); }
   function doneIn(id){ return subUnits(id).filter(function(u){ return S.done[u.id]; }).length; }
-  function masteredIn(id){ return subUnits(id).filter(function(u){ var m=S.unit&&S.unit[u.id]; return !!(m&&m.st==='mastered'); }).length; }
-  function isMastered(u){ var m=S.unit&&S.unit[u.id]; return !!(m&&m.st==='mastered'); }
+  function mState(id){ if(P.effMastered) return P.effMastered(id); var m=S.unit&&S.unit[id]; return (m&&m.st)||'new'; }
+  function masteredIn(id){ return subUnits(id).filter(function(u){ return mState(u.id)==='mastered'; }).length; }
+  function isMastered(u){ return mState(u.id)==='mastered'; }
   function pctOf(id){ var n=subUnits(id).length; return n? Math.round(100*masteredIn(id)/n):0; }
   function doneCount(){ return units().filter(function(u){ return S.done[u.id]; }).length; }
   function pct(){ var ms=units().filter(isMastered).length; return Math.round(100*ms/units().length); }
