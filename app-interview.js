@@ -82,7 +82,7 @@
       h += '<div><b>A</b> — ' + esc(q.star.a) + '</div>';
       h += '<div><b>R</b> — ' + esc(q.star.r) + '</div></div>';
       h += '<div class="tiny muted" style="margin-top:6px">مش سكريبت تحفظه — خد الهيكل والمعنى وقوله بكلماتك.</div></details>';
-      h += '<div class="tiny muted" style="margin-top:8px">سؤال متابعة محتمل: ' + esc(q.follow) + '</div>';
+      h += '<div class="tiny muted" style="margin-top:8px">سؤال متابعة محتمل: <span dir="ltr" style="display:inline-block;text-align:left">' + esc(q.follow) + '</span></div>';
       h += '<textarea class="ivans" data-d="' + p.d + '" data-i="' + i + '" placeholder="اكتب إجابتك هنا (هتتحفظ)…" style="width:100%;min-height:90px;margin-top:8px;background:rgba(255,255,255,.04);color:inherit;border:1px solid rgba(255,255,255,.12);border-radius:10px;padding:8px;font-size:14px">' + esc(ans[i] || '') + '</textarea>';
       h += '</section>';
     });
