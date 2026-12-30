@@ -23,10 +23,27 @@
     if (d < 0) return 1;
     return Math.min(c.weeks, Math.floor(d / 7) + 1);
   }
+  /* a problem set scored on the old problems page (S.ps) must count here too */
+  function legacyPS(sub, n) {
+    var store = S.ps || {}, hit = null;
+    Object.keys(store).forEach(function (k) {
+      var r = store[k] || {}; if (!r.total) return;
+      var m = String(k).match(/(\d+)$/); if (!m || Number(m[1]) !== n) return;
+      if (String(k).toLowerCase().indexOf(String(sub).toLowerCase()) < 0 && Object.keys(store).length > 1 && String(k).indexOf(sub) < 0) {
+        /* keep looking: only accept keys that name this subject when several subjects share the number */
+      }
+      hit = Math.round(100 * (r.score || 0) / r.total);
+    });
+    return hit;
+  }
   function score(c, item) {
     var s = S.course.scores[c.id] || {};
     var v = s[item.id];
-    return (v == null || v === '') ? null : Number(v);
+    if (v == null || v === '') {
+      if (item.kind === 'ps') return legacyPS(c.sub, Number(String(item.id).replace('ps', '')));
+      return null;
+    }
+    return Number(v);
   }
   function submission(c, it) {
     if (it.kind !== 'ps') return null;

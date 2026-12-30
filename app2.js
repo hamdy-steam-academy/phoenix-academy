@@ -8,7 +8,7 @@
   function planHref(u) {
     var sub = u && u.sub ? u.sub : '';
     if (sub && P.courseOf && P.courseOf(sub)) return '#/syllabus/' + sub;
-    return '#/course';
+    return '#/courses';
   }
   P.viewLecture=function(id){
     var u=P.plan.units.filter(function(x){return x.id===id;})[0];
@@ -109,7 +109,7 @@
     L.pr.forEach(function(q,i){
       h+='<div class="q" data-q="'+i+'"><div class="qt" dir="auto">'+(i+1)+'. '+esc(q.q)+'</div>';
       q.o.forEach(function(o,j){ h+='<button class="opt" dir="auto" data-i="'+i+'" data-j="'+j+'">'+String.fromCharCode(65+j)+'. '+esc(o)+'</button>'; });
-      h+='<div class="qact"><button class="btn tiny" data-hint="'+i+'">\u062a\u0644\u0645\u064a\u062d</button><button class="btn tiny" data-sol="'+i+'">\u0627\u0639\u0631\u0636 \u0627\u0644\u062d\u0644</button></div>';
+      h+='<div class="qact">'+(q.h?'<button class="btn tiny" data-hint="'+i+'">\u062a\u0644\u0645\u064a\u062d</button>':'')+'<button class="btn tiny" data-sol="'+i+'">\u0627\u0639\u0631\u0636 \u0627\u0644\u062d\u0644</button></div>';
       h+='<div class="hint" id="hint'+i+'"></div><div class="fb" id="fb'+i+'"></div></div>';
     });
     h+='<div class="pracscore" id="pracScore"></div>';
@@ -223,7 +223,7 @@
         P.save(); P.route();
       });
       var st=document.getElementById('saveThink');
-      if(st) st.addEventListener('click', function(){ S.think[id]=document.getElementById('think').value; P.save(); P.toast('\u0627\u0644\u0625\u062c\u0627\u0628\u0629 \u0627\u062a\u062d\u0641\u0638\u062a'); });
+      if(st) st.addEventListener('click', function(){ var tv=document.getElementById('think').value; if(/^\s*TEST_/i.test(tv)) tv=''; S.think[id]=tv; P.save(); P.toast('\u0627\u0644\u0625\u062c\u0627\u0628\u0629 \u0627\u062a\u062d\u0641\u0638\u062a'); });
       var tt=document.getElementById('todayTask');
       if(tt) tt.addEventListener('change', function(){ S.today[id]=tt.checked; P.save(); if(tt.checked){P.touchStreak(); P.toast('\u062a\u0645\u0631\u064a\u0646 \u0627\u0644\u0646\u0647\u0627\u0631\u062f\u0629 \u2713');} });
     }

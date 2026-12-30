@@ -71,15 +71,55 @@
       var useN=examPool(k).length, takeN=Math.min(e.n, useN);
       h+='<p class="small muted">'+esc(e.desc.ar)+'</p>';
       h+='<div class="meta"><span class="tag">أسئلة جاهزة في النطاق: '+useN+'</span><span class="tag">الامتحان: '+takeN+' سؤال</span><span class="tag">'+e.mins+' دقيقة</span></div>';
+      (function(){ var bp=blueprint(k, null); var parts=[]; bp.order.forEach(function(s2){ if(bp.alloc[s2]) parts.push(esc(subLabel(s2))+' '+bp.alloc[s2]); });
+        h+='<div class="small muted" style="margin-top:6px">بلوبرنت الامتحان (توزيع الأسئلة على المواد): '+parts.join(' · ')+'</div>'; })();
       if(r){ var gr=gradeOf(Math.round(100*r.score/r.total)); var stale=(r.total!==takeN); h+='<div class="meta"><span class="tag">أفضل درجة '+r.score+'/'+r.total+'</span><span class="tag">'+gr.ar+'</span><span class="tag">'+esc(P.fmtDate(r.at))+'</span>'+(stale?'<span class="tag">محاولة سابقة بعدد أسئلة مختلف ('+r.total+')</span>':'')+'</div>'; }
       h+='<a class="btn '+(r?'ghost':'primary')+'" href="#/exam/'+k+'">'+(r?'\u0623\u0639\u062f \u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646':'\u0627\u0628\u062f\u0623 \u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646')+'</a></section>';
     });
     return h;
   };
 
+  /* exam blueprint: the draw is stratified by subject, so no subject can vanish from an exam.
+     Every subject present in the pool gets at least one question; the rest is proportional. */
+  function subLabel(s2){
+    var hit=(P.subjects||[]).filter(function(x){ return x.id===s2; })[0];
+    return hit? hit.name.ar : s2;
+  }
+  function blueprint(id, source){
+    var e=EXAMS[id], use=source||examPool(id), n=Math.min(e.n, use.length);
+    var bySub={}, order=[];
+    use.forEach(function(q){ var k2=subOf(q.lec)||'?'; if(!bySub[k2]){bySub[k2]=[]; order.push(k2);} bySub[k2].push(q); });
+    var alloc={}, total=0;
+    order.forEach(function(k2){ alloc[k2]=1; total+=1; });
+    if(total>n){
+      order.sort(function(a,b){ return bySub[b].length-bySub[a].length; });
+      alloc={}; order.slice(0,n).forEach(function(k2){ alloc[k2]=1; }); total=n;
+    }
+    var left=n-total;
+    if(left>0){
+      var denom=use.length||1;
+      var frac=order.map(function(k2){ return { s:k2, f:bySub[k2].length/denom*left }; });
+      frac.forEach(function(o){ var add=Math.floor(o.f); alloc[o.s]+=add; left-=add; });
+      frac.sort(function(a,b){ return (b.f-Math.floor(b.f))-(a.f-Math.floor(a.f)); });
+      var i=0; while(left>0 && frac.length){ alloc[frac[i%frac.length].s]+=1; left--; i++; }
+    }
+    order.forEach(function(k2){ if(alloc[k2]>bySub[k2].length) alloc[k2]=bySub[k2].length; });
+    return { n:n, bySub:bySub, alloc:alloc, order:order };
+  }
+
   function pick(id, source){
     var e=EXAMS[id];
     var use = source || examPool(id);
+    var bp = blueprint(id, source);
+    if(!source && bp.n>0){
+      var chosen=[];
+      bp.order.forEach(function(k2){ chosen = chosen.concat(shuf(bp.bySub[k2]).slice(0, bp.alloc[k2]||0)); });
+      chosen = shuf(chosen).slice(0, bp.n);
+      return chosen.map(function(q){
+        var perm=shuf(q.o.map(function(_,i){ return i; }));
+        return { id:q.id, lec:q.lec, q:q.q, o:perm.map(function(k){ return q.o[k]; }), a:perm.indexOf(q.a), x:q.x };
+      });
+    }
     return shuf(use).slice(0, Math.min(e.n, use.length)).map(function(q){
       var perm=shuf(q.o.map(function(_,i){ return i; }));
       return { id:q.id, lec:q.lec, q:q.q, o:perm.map(function(k){ return q.o[k]; }), a:perm.indexOf(q.a), x:q.x };
@@ -175,7 +215,7 @@
     h+='<div class="meta"><span class="tag">'+esc(P.fmtDate(r.at))+'</span></div>';
     h+='<div class="btnrow">';
     var wrongN=((r.review||[]).filter(function(x){return !x.ok;})).length;
-    if(wrongN) h+='<button class="btn primary" id="retryWrong" data-id="'+id+'">\u0623\u0639\u062f \u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646 \u0639\u0644\u0649 \u0627\u0644\u063a\u0644\u0637 \u0628\u0633 ('+wrongN+')</button>';
+    if(wrongN && (((S.exams[id]||{}).lastWrong)||[]).length) h+='<button class="btn primary" id="retryWrong" data-id="'+id+'">\u0623\u0639\u062f \u0627\u0644\u0627\u0645\u062a\u062d\u0627\u0646 \u0639\u0644\u0649 \u0627\u0644\u063a\u0644\u0637 \u0628\u0633 ('+(((S.exams[id]||{}).lastWrong)||[]).length+')</button>';
     h+='<a class="btn ghost" href="#/exams">\u0631\u062c\u0648\u0639 \u0644\u0644\u0627\u0645\u062a\u062d\u0627\u0646\u0627\u062a</a></div></section>';
     h+='<section class="card"><div class="sechead"><span class="bar"></span><div><h2>\u0645\u0631\u0627\u062c\u0639\u0629 \u0627\u0644\u0623\u062e\u0637\u0627\u0621</h2><div class="en">Review</div></div></div>';
     var wrong=(r.review||[]).filter(function(x){return !x.ok;});

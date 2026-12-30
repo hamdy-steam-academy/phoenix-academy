@@ -4,10 +4,20 @@
   var P = window.PX, KEY = 'phoenix_v2';
   var DEFAULT = { v:2, start:P.plan.start, done:{}, think:{}, today:{}, ps:{}, exams:{}, proj:{}, prac:{}, watched:{}, streak:{ last:'', n:0 } };
   var S = load();
+  /* stored state can carry test rows from an old session: drop them on load */
+  function sanitize(s){
+    try{
+      if(s.think) Object.keys(s.think).forEach(function(k){ var v=String(s.think[k]||''); if(/^\s*TEST_/i.test(v)||/TEST_THINK/i.test(v)){ delete s.think[k]; } });
+      if(s.thinkRub) Object.keys(s.thinkRub).forEach(function(k){ if(!s.think[k]) delete s.thinkRub[k]; });
+      if(s.proj) Object.keys(s.proj).forEach(function(k){ var r=s.proj[k]||{}; if(/example\.com/i.test(String(r.link||''))) r.link=''; });
+      if(s.ps) Object.keys(s.ps).forEach(function(k){ var r=s.ps[k]||{}; if(/^\s*TEST_/i.test(String(r.note||''))) delete s.ps[k]; });
+    }catch(e){}
+    return s;
+  }
   function load(){
-    try{ var raw=localStorage.getItem(KEY); if(!raw) return JSON.parse(JSON.stringify(DEFAULT));
-      var s=JSON.parse(raw); Object.keys(DEFAULT).forEach(function(k){ if(s[k]===undefined) s[k]=JSON.parse(JSON.stringify(DEFAULT[k])); }); return s;
-    }catch(e){ return JSON.parse(JSON.stringify(DEFAULT)); }
+    try{ var raw=localStorage.getItem(KEY); if(!raw) return sanitize(JSON.parse(JSON.stringify(DEFAULT)));
+      var s=JSON.parse(raw); Object.keys(DEFAULT).forEach(function(k){ if(s[k]===undefined) s[k]=JSON.parse(JSON.stringify(DEFAULT[k])); }); return sanitize(s);
+    }catch(e){ return sanitize(JSON.parse(JSON.stringify(DEFAULT))); }
   }
   function save(){ try{ localStorage.setItem(KEY, JSON.stringify(S)); }catch(e){} }
   P.S=S; P.save=save;
@@ -307,6 +317,7 @@
         case 'subject': h=viewSubject(parts[1]); break;
         case 'map': h=viewMap(); break;
         case 'course': h=viewSubject('math'); break;
+        case 'plan': h=P.viewCourses? P.viewCourses() : ''; break;
         case 'syllabus': h=P.viewSyllabus? P.viewSyllabus(parts[1]||'ielts') : ''; break;
         case 'courses': h=P.viewCourses? P.viewCourses() : ''; break;
         case 'gradebook': h=P.viewGradebook? P.viewGradebook() : ''; break;
