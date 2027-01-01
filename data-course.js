@@ -6,6 +6,26 @@
   var P = window.PX; if (!P) return;
   P.COURSES = P.COURSES || {};
 
+  /* ---------------- one source of truth for the weekly deadline ----------------
+     His plan (29 Dec, 9:49): "Problem Set كل أسبوع بموعد ثابت — الخميس ١٠ مساءً".
+     Every surface (syllabus, courses, gradebook, week board, iCal, report, mission
+     panel) reads this object. Never write the day or the time anywhere else. */
+  P.DUE = { dow: 4, h: 22, m: 0 };          /* 4 = Thursday in JS getDay() */
+  var ARD = '٠١٢٣٤٥٦٧٨٩';
+  function arNum(n) { return String(n).replace(/[0-9]/g, function (d) { return ARD[+d]; }); }
+  P.arNum = arNum;
+  P.dueDayAr = function () { return ['الأحد', 'الاتنين', 'التلات', 'الأربع', 'الخميس', 'الجمعة', 'السبت'][P.DUE.dow]; };
+  P.dueTimeAr = function () { return arNum(P.DUE.h) + ':' + arNum(('0' + P.DUE.m).slice(-2)); };
+  P.dueLabel = function () { return P.dueDayAr() + ' ' + P.dueTimeAr(); };
+  /* the deadline date for week wn of a course that starts on startISO (local time) */
+  P.dueDate = function (startISO, wn) {
+    var d = new Date(String(startISO).slice(0, 10) + 'T00:00:00');
+    d.setDate(d.getDate() + (wn - 1) * 7);
+    d.setDate(d.getDate() + ((P.DUE.dow - d.getDay() + 7) % 7));
+    d.setHours(P.DUE.h, P.DUE.m, 0, 0);
+    return d;
+  };
+
   function C(o) { P.COURSES[o.id] = o; }
 
   /* ---------------- IELTS GT (pilot) ---------------- */
@@ -110,12 +130,12 @@
   function scheme(sub, rubric) {
     var items = [];
     for (var i = 1; i <= 8; i++) {
-      items.push({ id: 'ps' + i, kind: 'ps', week: i, weight: 2.5, due: 'الأسبوع ' + i + ' · الجمعة ٢٣:٥٩',
+      items.push({ id: 'ps' + i, kind: 'ps', week: i, weight: 2.5, due: 'الأسبوع ' + i + ' · ' + P.dueLabel(),
         title: { en: 'Problem set ' + i, ar: 'مسألة ' + i } });
     }
-    items.push({ id: 'midterm', kind: 'midterm', week: 4, weight: 20, due: 'آخر الأسبوع ٤', title: { en: 'Midterm', ar: 'امتحان نصف الفصل' } });
-    items.push({ id: 'project', kind: 'project', week: 7, weight: 20, due: 'آخر الأسبوع ٧', title: { en: 'Project + viva', ar: 'المشروع + مناقشة شفهية' } });
-    items.push({ id: 'final', kind: 'final', week: 8, weight: 40, due: 'آخر الأسبوع ٨', title: { en: 'Final exam', ar: 'الامتحان النهائي' } });
+    items.push({ id: 'midterm', kind: 'midterm', week: 4, weight: 20, due: 'آخر الأسبوع ٤ · ' + P.dueLabel(), title: { en: 'Midterm', ar: 'امتحان نصف الفصل' } });
+    items.push({ id: 'project', kind: 'project', week: 7, weight: 20, due: 'آخر الأسبوع ٧ · ' + P.dueLabel(), title: { en: 'Project + viva', ar: 'المشروع + مناقشة شفهية' } });
+    items.push({ id: 'final', kind: 'final', week: 8, weight: 40, due: 'آخر الأسبوع ٨ · ' + P.dueLabel(), title: { en: 'Final exam', ar: 'الامتحان النهائي' } });
     return { sub: sub, items: items, rubric: rubric, pass: 60, grades: [[90, 'A'], [80, 'B'], [70, 'C'], [60, 'D'], [0, 'F']] };
   }
 
@@ -194,10 +214,10 @@
   function schemeNoExam(sub, rubric) {
     var items = [];
     for (var i = 1; i <= 8; i++) {
-      items.push({ id: 'ps' + i, kind: 'ps', week: i, weight: 10, due: 'الأسبوع ' + i + ' · الجمعة ٢٣:٥٩',
+      items.push({ id: 'ps' + i, kind: 'ps', week: i, weight: 10, due: 'الأسبوع ' + i + ' · ' + P.dueLabel(),
         title: { en: 'Problem set ' + i, ar: 'مسألة ' + i } });
     }
-    items.push({ id: 'project', kind: 'project', week: 7, weight: 20, due: 'آخر الأسبوع ٧', title: { en: 'Project', ar: 'المشروع' } });
+    items.push({ id: 'project', kind: 'project', week: 7, weight: 20, due: 'آخر الأسبوع ٧ · ' + P.dueLabel(), title: { en: 'Project', ar: 'المشروع' } });
     return { sub: sub, items: items, rubric: rubric, pass: 60, grades: [[90, 'A'], [80, 'B'], [70, 'C'], [60, 'D'], [0, 'F']] };
   }
 

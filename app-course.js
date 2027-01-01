@@ -223,15 +223,11 @@
   };
 
   /* ---------- weekly homework ----------
-     One assignment per course per week. Due Friday 23:59 local. It stays visible
+     One assignment per course per week. Due on the day and time in P.DUE
+     (data-course.js: Thursday 22:00, his plan's deadline). It stays visible
      when overdue and is marked late instead of disappearing. */
   function friDue(c, wn) {
-    var ws = new Date(c.start + 'T00:00:00');
-    ws.setDate(ws.getDate() + (wn - 1) * 7);
-    var d = new Date(ws);
-    for (var i = 0; i < 7; i++) { if (d.getDay() === 5) break; d.setDate(d.getDate() + 1); }
-    d.setHours(23, 59, 0, 0);
-    return d;
+    return P.dueDate(S.course && S.course.start && S.course.start[c.id] || c.start, wn);
   }
   function hwFor(c) {
     var wn = weekNo(c), due = friDue(c, wn), A = P.ASSESS[c.sub];
@@ -244,7 +240,7 @@
   function hwWhen(d) {
     var days = ['الأحد', 'الاتنين', 'التلات', 'الأربع', 'الخميس', 'الجمعة', 'السبت'];
     var mons = ['يناير', 'فبراير', 'مارس', 'أبريل', 'مايو', 'يونيو', 'يوليو', 'أغسطس', 'سبتمبر', 'أكتوبر', 'نوفمبر', 'ديسمبر'];
-    return days[d.getDay()] + ' ' + d.getDate() + ' ' + mons[d.getMonth()] + ' · ٢٣:٥٩';
+    return days[d.getDay()] + ' ' + d.getDate() + ' ' + mons[d.getMonth()] + ' · ' + P.dueTimeAr();
   }
   function hwStatus(h) {
     if (h.done) return { txt: 'تم التسليم ✓', tone: 'ok' };
@@ -268,7 +264,7 @@
     var list = P.courseList ? P.courseList() : []; if (!list.length) return;
     var box = document.createElement('section');
     box.className = 'card'; box.id = 'courseCard';
-    var inner = '<div class="kicker">الفصل الأول · مقررين بالتوازي</div><div class="small muted" style="margin-bottom:6px">٨ أسابيع لكل مقرر، وواجب أسبوعي مستحق يوم الجمعة ٢٣:٥٩.</div>';
+    var inner = '<div class="kicker">الفصل الأول · مقررين بالتوازي</div><div class="small muted" style="margin-bottom:6px">٨ أسابيع لكل مقرر، وواجب أسبوعي مستحق ' + P.dueLabel() + '.</div>';
     P.homework().forEach(function (h) {
       var st = hwStatus(h);
       var col = st.tone === 'bad' ? 'var(--bad)' : (st.tone === 'soon' ? 'var(--gold)' : (st.tone === 'ok' ? 'var(--ok)' : 'inherit'));
@@ -416,7 +412,7 @@
     }).filter(Boolean);
     L.push('الأسبوع الجاي: ' + (nxt.length ? nxt.join(' · ') : 'مراجعة عامة') + '.');
     /* 10 · one recommendation */
-    L.push(worst ? ('التوصية: ابدأ الأسبوع بمسألة ' + worst.c.code.split(' · ')[0] + ' قبل الجمعة ٢٣:٥٩، وسجّل درجتها من سجل الدرجات.') : 'التوصية: ابدأ أول مسألة في أقرب مقرر قبل الجمعة ٢٣:٥٩.');
+    L.push(worst ? ('التوصية: ابدأ الأسبوع بمسألة ' + worst.c.code.split(' · ')[0] + ' قبل ' + P.dueLabel() + '، وسجّل درجتها من سجل الدرجات.') : 'التوصية: ابدأ أول مسألة في أقرب مقرر قبل ' + P.dueLabel() + '.');
     var ten = L.slice(0, 10);
     var h = '<div class="kicker">Weekly report</div><h1 class="title">التقرير الأسبوعي<span class="ar">عشرة سطور بالعربي، من نفس بيانات الدرجات والخطة</span></h1>';
     h += '<section class="card"><ol class="replines">' + ten.map(function (l) { return '<li>' + esc(l) + '</li>'; }).join('') + '</ol></section>';
@@ -550,7 +546,8 @@
 
   /* ---------- iCal ---------- */
   function pad2(n) { return ('0' + n).slice(-2); }
-  function icsDate(d) { return d.getFullYear() + pad2(d.getMonth() + 1) + pad2(d.getDate()) + 'T235900'; }
+  function icsStamp(d) { return d.getFullYear() + pad2(d.getMonth() + 1) + pad2(d.getDate()) + 'T' + pad2(d.getHours()) + pad2(d.getMinutes()) + '00'; }
+  function icsDue(d) { return d.getFullYear() + pad2(d.getMonth() + 1) + pad2(d.getDate()) + 'T' + pad2(P.DUE.h) + pad2(P.DUE.m) + '00'; }
   function localISO(d) {
     return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
   }
@@ -560,12 +557,8 @@
       var A = P.ASSESS[c.sub]; if (!A) return;
       var start = new Date((S.course.start[c.id] || c.start) + 'T00:00:00');
       A.items.forEach(function (it) {
-        var d = new Date(start.getTime());
-        d.setDate(d.getDate() + (it.week - 1) * 7);
-        /* Friday of that week: the weekly homework deadline */
-        var add = (5 - d.getDay() + 7) % 7;
-        d.setDate(d.getDate() + add);
-        out.push({ course: c, item: it, date: d });
+        /* the deadline day/time comes from P.DUE, one source for every item */
+        out.push({ course: c, item: it, date: P.dueDate(S.course.start[c.id] || c.start, it.week) });
       });
     });
     out.sort(function (a, b) { return a.date - b.date; });
@@ -591,7 +584,7 @@
       h += '</div>';
     }
     h += '</div></section>';
-    h += '<section class="card"><div class="btnrow"><button class="btn primary" id="icsDownload">نزّل ملف iCal</button></div><div class="tiny muted" style="margin-top:6px">كل المواعيد بتفتح في تقويم جوجل أو آبل بعد التنزيل. الجمعة ٢٣:٥٩ لكل مسألة.</div></section>';
+    h += '<section class="card"><div class="btnrow"><button class="btn primary" id="icsDownload">نزّل ملف iCal</button></div><div class="tiny muted" style="margin-top:6px">كل المواعيد بتفتح في تقويم جوجل أو آبل بعد التنزيل. ' + P.dueLabel() + ' لكل مسألة.</div></section>';
     h += '<section class="card">';
     list.forEach(function (x) {
       h += '<div class="row small" style="justify-content:space-between;padding:5px 0;border-top:1px solid rgba(255,255,255,.06)"><span>' + esc(x.course.code) + ' · ' + esc(x.item.title.ar) + '</span><b class="ltr">' + x.date.getDate() + '/' + (x.date.getMonth() + 1) + '</b></div>';
@@ -603,7 +596,7 @@
     var lines = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Phoenix Academy//Courses//AR', 'CALSCALE:GREGORIAN'];
     deadlines().forEach(function (x) {
       var uid = 'phoenix-' + x.course.sub + '-' + x.item.id + '@phoenix';
-      lines.push('BEGIN:VEVENT', 'UID:' + uid, 'DTSTAMP:' + icsDate(new Date()), 'DTSTART:' + icsDate(x.date));
+      lines.push('BEGIN:VEVENT', 'UID:' + uid, 'DTSTAMP:' + icsStamp(new Date()), 'DTSTART:' + icsDue(x.date));
       lines.push('SUMMARY:' + x.course.code + ' — ' + x.item.title.en);
       lines.push('DESCRIPTION:Weight ' + x.item.weight + '% · ' + x.item.due);
       lines.push('END:VEVENT');
