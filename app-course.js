@@ -551,6 +551,9 @@
   /* ---------- iCal ---------- */
   function pad2(n) { return ('0' + n).slice(-2); }
   function icsDate(d) { return d.getFullYear() + pad2(d.getMonth() + 1) + pad2(d.getDate()) + 'T235900'; }
+  function localISO(d) {
+    return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
+  }
   function deadlines() {
     var out = [];
     (P.courseList ? P.courseList() : []).forEach(function (c) {
@@ -580,7 +583,7 @@
     for (var i = 0; i < 7; i++) {
       var d = new Date(sunday.getTime()); d.setDate(sunday.getDate() + i);
       var iso = d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
-      var items = list.filter(function (x) { return x.date.toISOString().slice(0, 10) === iso; });
+      var items = list.filter(function (x) { return localISO(x.date) === iso; });
       var isToday = iso === (P.todayISO ? P.todayISO() : '');
       h += '<div class="wkday' + (isToday ? ' today' : '') + '"><b>' + DAYN[d.getDay()] + '</b><span class="tiny muted">' + (d.getDate()) + '/' + (d.getMonth() + 1) + '</span>';
       if (!items.length) h += '<span class="tiny muted">—</span>';
