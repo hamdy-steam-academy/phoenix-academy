@@ -365,41 +365,73 @@
   /* ---------- weekly report (10 lines, Arabic) ---------- */
   P.viewReport = function () {
     var list = P.courseList ? P.courseList() : [];
-    var lines = [];
+    var today = P.todayISO ? P.todayISO() : '';
     var streak = (S.streak && S.streak.n) || 0;
     var mastered = 0, units = (P.plan && P.plan.units) || [];
     units.forEach(function (u) { var st = P.effMastered ? P.effMastered(u.id) : ((S.unit && S.unit[u.id] || {}).st); if (st === 'mastered') mastered++; });
-    lines.push('تقرير الأسبوع — ' + (P.fmtDate ? P.fmtDate(P.todayISO()) : P.todayISO()));
-    lines.push('السلسلة: ' + streak + ' يوم · الوحدات المتقنة: ' + mastered + ' من ' + (P.unitTotal ? P.unitTotal() : units.length) + '.');
+    var L = [];
+    /* 1 · the week */
+    var wn = list.length ? weekNo(list[0]) : 1;
+    L.push('تقرير الأسبوع — ' + (P.fmtDate ? P.fmtDate(today) : today) + ' · الأسبوع ' + wn + ' من ' + (list.length ? list[0].weeks : 8) + '.');
+    /* 2 · streak and mastery */
+    L.push('السلسلة: ' + streak + ' يوم · الوحدات المتقنة: ' + mastered + ' من ' + (P.unitTotal ? P.unitTotal() : units.length) + '.');
+    /* 3 · submissions across every course */
+    var totalPs = 0, donePs = 0, late = 0, soon = null;
     list.forEach(function (c) {
-      var wn = weekNo(c), w = weighted(c), A = P.ASSESS[c.sub], sb = subs(c.sub);
-      var psDone = A ? A.items.filter(function (it) { return it.kind === 'ps' && sb[String(it.id.replace('ps', ''))]; }).length : 0;
-      var wk = (c.weeksPlan || []).filter(function (x) { return x.w === wn; })[0];
-      lines.push(c.title.ar + ' — الأسبوع ' + wn + ' من ' + c.weeks + (wk ? ' · ' + wk.theme.ar : '') + '.');
-      lines.push('  المسائل المسلّمة: ' + psDone + ' من ٨ · المجموع المرجّح: ' + w.pct + '% (' + grade(w.pct) + ').');
-      var next = A ? A.items.filter(function (it) { return it.week >= wn && score(c, it) == null; })[0] : null;
-      if (next) lines.push('  القادم: ' + next.title.ar + ' — ' + next.due + '.');
+      var A = P.ASSESS[c.sub], sb = subs(c.sub); if (!A) return;
+      A.items.forEach(function (it) {
+        if (it.kind !== 'ps') return;
+        totalPs++;
+        if (sb[String(it.id.replace('ps', ''))]) donePs++;
+      });
     });
-    var totalPs = 0, donePs = 0;
-    list.forEach(function (c) {
-      var A = P.ASSESS[c.sub], sb = subs(c.sub);
-      if (!A) return;
-      A.items.forEach(function (it) { if (it.kind === 'ps') { totalPs++; if (sb[String(it.id.replace('ps', ''))]) donePs++; } });
+    L.push('المسائل المسلّمة: ' + donePs + ' من ' + totalPs + ' في كل المقررات.');
+    /* 4 · weighted total per course */
+    var per = list.map(function (c) { var w = weighted(c); return c.code + ' ' + (w ? w.pct + '% (' + grade(w.pct) + ')' : '—'); });
+    L.push('المجموع المرجّح: ' + per.join(' · ') + '.');
+    /* 5 · strongest and weakest */
+    var best = null, worst = null;
+    list.forEach(function (c) { var w = weighted(c); if (!w) return; if (!best || w.pct > best.pct) best = { c: c, pct: w.pct }; if (!worst || w.pct < worst.pct) worst = { c: c, pct: w.pct }; });
+    if (!best) L.push('مفيش درجات مسجلة لسه.');
+    else if (best.pct === worst.pct) L.push('كل المقررات على نفس النسبة (' + best.pct + '%) — أول مسألة تتسجّل هي اللي هتفرّق.');
+    else L.push('الأقوى: ' + best.c.code + ' ' + best.pct + '% · الأضعف: ' + worst.c.code + ' ' + worst.pct + '%.');
+    /* 6 · the nearest deadline */
+    var dl = deadlines().filter(function (x) { return x.date >= new Date(today + 'T00:00:00'); })[0];
+    L.push(dl ? ('أقرب موعد: ' + dl.course.code + ' — ' + dl.item.title.ar + ' — ' + dl.item.due + '.') : 'مفيش مواعيد قادمة.');
+    /* 7 · overdue work */
+    var past = deadlines().filter(function (x) { return x.date < new Date(today + 'T00:00:00'); });
+    past.forEach(function (x) {
+      var sb = subs(x.course.sub);
+      if (x.item.kind === 'ps' && !sb[String(x.item.id.replace('ps', ''))]) late++;
     });
-    lines.push('التسليمات: ' + donePs + ' من ' + totalPs + ' مسألة اتسلّمت.');
-    var weakest = null;
-    list.forEach(function (c) { var w = weighted(c); if (!weakest || w.pct < weakest.pct) weakest = { c: c, pct: w.pct }; });
-    lines.push(weakest ? ('التوصية: الأسبوع الجاي ركّز على ' + weakest.c.title.ar + ' — سلّم مسألته الأولى قبل الجمعة ٢٣:٥٩.') : 'التوصية: ابدأ أول مسألة قبل الجمعة ٢٣:٥٩.');
-    var last = lines.slice(0, 10);
-    var h = '<div class="kicker">Weekly report</div><h1 class="title">التقرير الأسبوعي</h1>';
-    h += '<section class="card"><div class="small" style="line-height:2">' + last.map(function (l) { return esc(l); }).join('<br>') + '</div></section>';
-    h += '<section class="card"><div class="btnrow"><button class="btn ghost" id="copyReport">انسخ التقرير</button><a class="btn ghost" href="#/gradebook">سجل الدرجات</a></div></section>';
+    L.push('متأخرات: ' + late + ' مسألة عدّى موعدها ولسه متسلّمتش.');
+    /* 8 · this week in the plan */
+    var todays = (P.__plan && P.__plan.state) ? (P.__plan.state().todays || []).length : 0;
+    L.push('خطة اليوم: ' + todays + ' وحدات مستحقة، والوقت المقدّر ' + (P.__plan && P.__plan.state ? P.__plan.state().quota * 20 : 0) + ' دقيقة تقريبًا.');
+    /* 9 · next week per course */
+    var nxt = list.map(function (c) {
+      var w2 = Math.min(c.weeks, weekNo(c) + 1);
+      var wk = (c.weeksPlan || []).filter(function (x) { return x.w === w2; })[0];
+      return wk ? (c.code.split(' · ')[0] + ': ' + wk.theme.ar) : null;
+    }).filter(Boolean);
+    L.push('الأسبوع الجاي: ' + (nxt.length ? nxt.join(' · ') : 'مراجعة عامة') + '.');
+    /* 10 · one recommendation */
+    L.push(worst ? ('التوصية: ابدأ الأسبوع بمسألة ' + worst.c.code.split(' · ')[0] + ' قبل الجمعة ٢٣:٥٩، وسجّل درجتها من سجل الدرجات.') : 'التوصية: ابدأ أول مسألة في أقرب مقرر قبل الجمعة ٢٣:٥٩.');
+    var ten = L.slice(0, 10);
+    var h = '<div class="kicker">Weekly report</div><h1 class="title">التقرير الأسبوعي<span class="ar">عشرة سطور بالعربي، من نفس بيانات الدرجات والخطة</span></h1>';
+    h += '<section class="card"><ol class="replines">' + ten.map(function (l) { return '<li>' + esc(l) + '</li>'; }).join('') + '</ol></section>';
+    h += '<section class="card"><div class="btnrow"><button class="btn ghost" id="copyReport">انسخ التقرير</button><a class="btn ghost" href="#/gradebook">سجل الدرجات</a><a class="btn ghost" href="#/week">لوحة الأسبوع</a></div></section>';
     return h;
   };
+  P.reportText = function () {
+    var tmp = document.createElement('div'); tmp.innerHTML = P.viewReport();
+    return Array.prototype.map.call(tmp.querySelectorAll('ol.replines li'), function (li, i) { return (i + 1) + '. ' + li.textContent; }).join('\n');
+  };
+
   P.bindReport = function () {
     var b = document.getElementById('copyReport'); if (!b) return;
     b.addEventListener('click', function () {
-      var txt = document.querySelector('.card .small').innerText;
+      var txt = P.reportText ? P.reportText() : document.querySelector('.card').innerText;
       if (navigator.clipboard) navigator.clipboard.writeText(txt).then(function () { if (P.toast) P.toast('اتنسخ'); });
       else if (P.toast) P.toast('مش متاح النسخ هنا');
     });
@@ -539,6 +571,23 @@
   P.viewICal = function () {
     var list = deadlines();
     var h = '<div class="kicker">Calendar</div><h1 class="title">مواعيد التسليم<span class="ar">iCal export</span></h1>';
+    /* week view: the seven days around today, with what is due on each */
+    var base = new Date((P.todayISO ? P.todayISO() : '') + 'T00:00:00');
+    var wd = base.getDay();               /* 0 = Sunday */
+    var sunday = new Date(base.getTime()); sunday.setDate(base.getDate() - wd);
+    var DAYN = ['الأحد', 'الاتنين', 'التلات', 'الأربع', 'الخميس', 'الجمعة', 'السبت'];
+    h += '<section class="card"><div class="sechead"><span class="bar"></span><div><h2>أسبوع التسليم</h2><div class="en">this week</div></div></div><div class="wkgrid">';
+    for (var i = 0; i < 7; i++) {
+      var d = new Date(sunday.getTime()); d.setDate(sunday.getDate() + i);
+      var iso = d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
+      var items = list.filter(function (x) { return x.date.toISOString().slice(0, 10) === iso; });
+      var isToday = iso === (P.todayISO ? P.todayISO() : '');
+      h += '<div class="wkday' + (isToday ? ' today' : '') + '"><b>' + DAYN[d.getDay()] + '</b><span class="tiny muted">' + (d.getDate()) + '/' + (d.getMonth() + 1) + '</span>';
+      if (!items.length) h += '<span class="tiny muted">—</span>';
+      items.forEach(function (x) { h += '<span class="wkitem">' + esc(x.course.code.split(' · ')[0]) + ' · ' + esc(x.item.title.ar) + '</span>'; });
+      h += '</div>';
+    }
+    h += '</div></section>';
     h += '<section class="card"><div class="btnrow"><button class="btn primary" id="icsDownload">نزّل ملف iCal</button></div><div class="tiny muted" style="margin-top:6px">كل المواعيد بتفتح في تقويم جوجل أو آبل بعد التنزيل. الجمعة ٢٣:٥٩ لكل مسألة.</div></section>';
     h += '<section class="card">';
     list.forEach(function (x) {
