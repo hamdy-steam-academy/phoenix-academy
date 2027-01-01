@@ -11,6 +11,10 @@
      Every surface (syllabus, courses, gradebook, week board, iCal, report, mission
      panel) reads this object. Never write the day or the time anywhere else. */
   P.DUE = { dow: 4, h: 22, m: 0 };          /* 4 = Thursday in JS getDay() */
+  /* the term opens on Friday 1 Jan 2027, so week 1's deadline is Thu 7 Jan 2027
+     22:00 and nothing is overdue the moment the course opens. Week 1 is the seven
+     days from the term start; every later week and every exam follows from it. */
+  P.TERM_START = '2027-01-01';
   var ARD = '٠١٢٣٤٥٦٧٨٩';
   function arNum(n) { return String(n).replace(/[0-9]/g, function (d) { return ARD[+d]; }); }
   P.arNum = arNum;
@@ -36,7 +40,7 @@
     title: { en: 'IELTS General Training — Academic English for Teachers', ar: 'الآيلتس جنرال — إنجليزي أكاديمي للمعلمين' },
     weeks: 8,
     credits: 3,
-    start: '2026-12-29',
+    start: '2027-01-01',
     level: { en: 'B2 → C1', ar: 'من B2 إلى C1' },
     outcomes: [
       { n: 1, en: 'Write a General Training Task 1 letter of 150+ words that covers all three bullets with a clear purpose and register.', ar: 'تكتب خطاب Task 1 جنرال ١٥٠ كلمة وأكثر، يغطي التلات نقاط بغرض ولغة مناسبة.' },
@@ -79,7 +83,7 @@
     title: { en: 'Advanced Chemistry — MIT 5.111 track', ar: 'كيمياء متقدمة — مسار MIT 5.111' },
     weeks: 8,
     credits: 4,
-    start: '2026-12-29',
+    start: '2027-01-01',
     level: { en: 'first-year university', ar: 'سنة أولى جامعة' },
     outcomes: [
       { n: 1, en: 'Explain atomic structure and electron configuration using quantum numbers.', ar: 'تشرح تركيب الذرة وتوزيع الإلكترونات بأرقام الكم.' },
@@ -175,7 +179,7 @@
     title: { en: 'Foundations of Mathematics — arithmetic, algebra and mathematical thinking', ar: 'أساسيات الرياضيات — الحساب والجبر والتفكير الرياضي' },
     weeks: 8,
     credits: 3,
-    start: '2026-12-29',
+    start: '2027-01-01',
     level: { en: 'Pre-university → first year', ar: 'ما قبل الجامعة → سنة أولى' },
     outcomes: [
       { n: 1, en: 'Evaluate arithmetic expressions exactly, applying the order of operations and the distributive property.', ar: 'تحسب تعبيرات حسابية بدقة بتطبيق ترتيب العمليات وخاصية التوزيع.' },
@@ -244,7 +248,7 @@
     title: { en: 'Cell and Molecular Biology — from carbon to ecosystems', ar: 'الأحياء الجزيئية والخلوية — من الكربون إلى النظم البيئية' },
     weeks: 8,
     credits: 3,
-    start: '2026-12-29',
+    start: '2027-01-01',
     level: { en: 'First year university', ar: 'سنة أولى جامعة' },
     outcomes: [
       { n: 1, en: 'Explain how the bonding of carbon and the polarity of water set the chemistry of life.', ar: 'تشرح إزاي روابط الكربون وقطبية الماء بتحدد كيمياء الحياة.' },
@@ -298,7 +302,7 @@
     title: { en: 'Physics — Feynman laws and the nuclear engineering course', ar: 'الفيزياء — قوانين فاينمان ومقرر الهندسة النووية' },
     weeks: 8,
     credits: 4,
-    start: '2026-12-29',
+    start: '2027-01-01',
     level: { en: 'First year university', ar: 'سنة أولى جامعة' },
     outcomes: [
       { n: 1, en: 'State Newton law of gravitation and use it to compare forces and orbits.', ar: 'تكتب قانون نيوتن للجذب وتستخدمه في مقارنة القوى والمدارات.' },
@@ -352,7 +356,7 @@
     title: { en: 'Philosophy of Science — how science works and what it can claim', ar: 'فلسفة العلم — إزاي العلم بيشتغل وإيه اللي يقدر يدّعيه' },
     weeks: 8,
     credits: 3,
-    start: '2026-12-29',
+    start: '2027-01-01',
     level: { en: 'First year university', ar: 'سنة أولى جامعة' },
     outcomes: [
       { n: 1, en: 'Identify cognitive bias and statistical error in a scientific claim and name the error precisely.', ar: 'تحدد التحيز المعرفي والخطأ الإحصائي في ادعاء علمي وتسمّي الخطأ بدقة.' },

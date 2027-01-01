@@ -9,16 +9,23 @@
     if (!S.course.scores) S.course.scores = {};
     if (!S.course.start) S.course.start = {};
     (P.courseList ? P.courseList() : []).forEach(function (c) {
-      if (!S.course.start[c.id]) S.course.start[c.id] = c.start;
+      if (!S.course.start[c.id] || S.course.start[c.id] < P.TERM_START) S.course.start[c.id] = c.start;
       if (!S.course.scores[c.id]) S.course.scores[c.id] = {};
     });
   }
   init();
 
+  /* the course start the whole platform uses: never earlier than the term start,
+     so a start saved before the term moved cannot drag week 1 into the past */
+  function cstart(c) {
+    var s = (S.course.start && S.course.start[c.id]) || c.start;
+    if (P.TERM_START && s < P.TERM_START) s = P.TERM_START;
+    return s;
+  }
   function iso(d) { var p = function (n) { return ('0' + n).slice(-2); }; return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate()); }
   function dayDiff(a, b) { return Math.round((new Date(b + 'T00:00:00') - new Date(a + 'T00:00:00')) / 86400000); }
   function weekNo(c) {
-    var start = S.course.start[c.id] || c.start, t = P.todayISO();
+    var start = cstart(c), t = P.todayISO();
     var d = dayDiff(start, t);
     if (d < 0) return 1;
     return Math.min(c.weeks, Math.floor(d / 7) + 1);
@@ -227,7 +234,7 @@
      (data-course.js: Thursday 22:00, his plan's deadline). It stays visible
      when overdue and is marked late instead of disappearing. */
   function friDue(c, wn) {
-    return P.dueDate(S.course && S.course.start && S.course.start[c.id] || c.start, wn);
+    return P.dueDate(cstart(c), wn);
   }
   function hwFor(c) {
     var wn = weekNo(c), due = friDue(c, wn), A = P.ASSESS[c.sub];
@@ -555,10 +562,10 @@
     var out = [];
     (P.courseList ? P.courseList() : []).forEach(function (c) {
       var A = P.ASSESS[c.sub]; if (!A) return;
-      var start = new Date((S.course.start[c.id] || c.start) + 'T00:00:00');
+      var start = new Date(cstart(c) + 'T00:00:00');
       A.items.forEach(function (it) {
         /* the deadline day/time comes from P.DUE, one source for every item */
-        out.push({ course: c, item: it, date: P.dueDate(S.course.start[c.id] || c.start, it.week) });
+        out.push({ course: c, item: it, date: P.dueDate(cstart(c), it.week) });
       });
     });
     out.sort(function (a, b) { return a.date - b.date; });
@@ -569,8 +576,17 @@
     var h = '<div class="kicker">Calendar</div><h1 class="title">مواعيد التسليم<span class="ar">iCal export</span></h1>';
     /* week view: the seven days around today, with what is due on each */
     var base = new Date((P.todayISO ? P.todayISO() : '') + 'T00:00:00');
-    var wd = base.getDay();               /* 0 = Sunday */
-    var sunday = new Date(base.getTime()); sunday.setDate(base.getDate() - wd);
+    /* anchor on the course week (term start + (n-1) weeks), so the seven days shown
+       always contain today and this week's Thursday deadline */
+    var c0 = (P.courseList ? P.courseList() : [])[0];
+    var sunday;
+    if (c0) {
+      sunday = new Date(cstart(c0) + 'T00:00:00');
+      sunday.setDate(sunday.getDate() + (weekNo(c0) - 1) * 7);
+    } else {
+      var wd = base.getDay();             /* 0 = Sunday */
+      sunday = new Date(base.getTime()); sunday.setDate(base.getDate() - wd);
+    }
     var DAYN = ['الأحد', 'الاتنين', 'التلات', 'الأربع', 'الخميس', 'الجمعة', 'السبت'];
     h += '<section class="card"><div class="sechead"><span class="bar"></span><div><h2>أسبوع التسليم</h2><div class="en">this week</div></div></div><div class="wkgrid">';
     for (var i = 0; i < 7; i++) {
