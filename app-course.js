@@ -25,13 +25,13 @@
   }
   /* a problem set scored on the old problems page (S.ps) must count here too */
   function legacyPS(sub, n) {
-    var store = S.ps || {}, hit = null;
+    var store = S.ps || {}, hit = null, key2 = String(sub).toLowerCase();
     Object.keys(store).forEach(function (k) {
       var r = store[k] || {}; if (!r.total) return;
-      var m = String(k).match(/(\d+)$/); if (!m || Number(m[1]) !== n) return;
-      if (String(k).toLowerCase().indexOf(String(sub).toLowerCase()) < 0 && Object.keys(store).length > 1 && String(k).indexOf(sub) < 0) {
-        /* keep looking: only accept keys that name this subject when several subjects share the number */
-      }
+      var kl = String(k).toLowerCase();
+      /* only a key that names this subject counts: 'chem1' for chem, never another subject's set */
+      if (kl.indexOf(key2) !== 0) return;
+      var m = kl.match(/(\d+)$/); if (!m || Number(m[1]) !== n) return;
       hit = Math.round(100 * (r.score || 0) / r.total);
     });
     return hit;
