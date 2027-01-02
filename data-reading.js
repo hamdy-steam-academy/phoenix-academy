@@ -2,7 +2,11 @@
    One canonical source per course so every lecture has a real place to read the topic properly. */
 window.PX = window.PX || {};
 PX.reading = {
-  math:    [{ n:'OpenStax — Calculus Volume 1', u:'https://openstax.org/details/books/calculus-volume-1', w:'free' }],
+  math:    [
+    { n:'Professor Dave Explains — Mathematics (All Of It)', u:'https://www.youtube.com/playlist?list=PLybg94GvOJ9FoGQeUMFZ4SWZsr30jlUYK', w:'free' },
+    { n:'Stanford — Introduction to Mathematical Thinking', u:'https://www.coursera.org/learn/mathematical-thinking', w:'free to audit' },
+    { n:'Oxford Mathematics Public Lectures', u:'https://www.maths.ox.ac.uk/events/public-lectures-events/public-lectures', w:'free' }
+  ],
   bio:     [{ n:'OpenStax — Biology 2e', u:'https://openstax.org/details/books/biology-2e', w:'free' }],
   phys:    [{ n:'OpenStax — College Physics 2e', u:'https://openstax.org/details/books/college-physics-2e', w:'free' }],
   chem:    [{ n:'OpenStax — Chemistry 2e', u:'https://openstax.org/details/books/chemistry-2e', w:'free' }],

@@ -15,6 +15,7 @@
      22:00 and nothing is overdue the moment the course opens. Week 1 is the seven
      days from the term start; every later week and every exam follows from it. */
   P.TERM_START = '2027-01-01';
+
   var ARD = '٠١٢٣٤٥٦٧٨٩';
   function arNum(n) { return String(n).replace(/[0-9]/g, function (d) { return ARD[+d]; }); }
   P.arNum = arNum;
@@ -181,6 +182,23 @@
     credits: 3,
     start: '2027-01-01',
     level: { en: 'Pre-university → first year', ar: 'ما قبل الجامعة → سنة أولى' },
+    /* the three sources he named himself, in the order he set: the Professor Dave
+       spine easy → hard, the Stanford thinking strand alongside it, Oxford for the
+       public once a month and never in the solution path */
+    sources: [
+      { id: 'dave', name: { en: 'Professor Dave Explains — Mathematics (All Of It)', ar: 'بروفيسور ديف — الرياضيات كاملة' },
+        role: { en: 'Spine, easy to hard', ar: 'العمود الفقري، من السهل للصعب' },
+        covers: { en: '24 lectures, weeks 1-6: numbers and the four operations → fractions, decimals and percentages → integers, factors and exponents → algebra and linear equations → geometry and data → trigonometry and the basics of calculus.', ar: '٢٤ محاضرة، الأسابيع ١–٦: الأعداد والعمليات الأربع → الكسور والعشريات والنسب → الأعداد الصحيحة والعوامل والأسس → الجبر والمعادلات الخطية → الهندسة والبيانات → المثلثات وأساسات التفاضل.' },
+        url: 'https://www.youtube.com/playlist?list=PLybg94GvOJ9FoGQeUMFZ4SWZsr30jlUYK' },
+      { id: 'stanford', name: { en: 'Stanford — Introduction to Mathematical Thinking', ar: 'ستانفورد — مقدمة في التفكير الرياضي' },
+        role: { en: 'Alongside, every week', ar: 'بالتوازي، كل أسبوع' },
+        covers: { en: '6 sessions spread across weeks 1-7, not saved for the end: validity of arguments, conditionals and De Morgan, induction, quantifiers, the shape of a proof, and probability as a way of reasoning.', ar: '٦ حلقات موزعة على الأسابيع ١–٧، مش متجمعة في الآخر: صحة الحجج، الشرط وقوانين دي مورجان، الاستقراء، المكمّمات، شكل البرهان، والاحتمال كطريقة تفكير.' },
+        url: 'https://www.coursera.org/learn/mathematical-thinking' },
+      { id: 'oxford', name: { en: 'Oxford Mathematics Public Lectures', ar: 'محاضرات أكسفورد الرياضية للعامة' },
+        role: { en: 'One a month, off the solution path', ar: 'محاضرة كل شهر، برّه مسار الحل' },
+        covers: { en: '3 lectures in the term, at the end of the weeks that carry them: watching a working mathematician choose a question, not a method to memorise. Nothing in the problem sets depends on them.', ar: '٣ محاضرات في الترم، في آخر الأسبوع اللي فيه كل واحدة: تشوف رياضياتي شغّال وهو بيختار سؤال، مش طريقة تتحفظ. مفيش مسألة في المقرر بتعتمد عليهم.' },
+        url: 'https://www.maths.ox.ac.uk/events/public-lectures-events/public-lectures' }
+    ],
     outcomes: [
       { n: 1, en: 'Evaluate arithmetic expressions exactly, applying the order of operations and the distributive property.', ar: 'تحسب تعبيرات حسابية بدقة بتطبيق ترتيب العمليات وخاصية التوزيع.' },
       { n: 2, en: 'Move between fractions, decimals and percentages, and choose the form that makes the problem simplest.', ar: 'تنتقل بين الكسور والأعداد العشرية والنسب المئوية، وتختار الصورة الأسهل للمسألة.' },

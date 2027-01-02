@@ -294,7 +294,7 @@
     var b=P.badges(), on=b.filter(function(x){return x.on;}).length;
     var h='<section class="card hero"><div class="kicker">Portfolio \u00b7 \u0645\u0644\u0641 \u0627\u0644\u0625\u0646\u062c\u0627\u0632</div>';
     h+='<h1 class="title">\u0645\u062d\u0645\u062f \u062d\u0645\u062f\u064a<span class="ar">Phoenix Academy \u2014 \u0627\u0644\u062a\u0631\u0645 \u0627\u0644\u0623\u0648\u0644 \u00b7 \u0627\u0644\u0645\u0631\u062d\u0644\u0629 \u0660\u0661</span></h1>';
-    h+='<p class="small muted">MIT 18.01 Single Variable Calculus \u00b7 \u0628\u062f\u0627\u064a\u0629 '+esc(P.fmtDate(S.start))+'</p>';
+    h+='<p class="small muted">Professor Dave \u00b7 Stanford Mathematical Thinking \u00b7 Oxford \u00b7 \u0628\u062f\u0627\u064a\u0629 '+esc(P.fmtDate(S.start))+'</p>';
     h+='<button class="btn ghost" onclick="window.print()">'+P.ico('print')+' \u0627\u0637\u0628\u0639 \u0645\u0644\u0641 \u0627\u0644\u0625\u0646\u062c\u0627\u0632</button></section>';
     h+='<div class="grid3">';
     h+='<div class="stat"><b>'+pc+'%</b><span>\u0625\u0646\u062c\u0627\u0632 \u0627\u0644\u0645\u062d\u0627\u0636\u0631\u0627\u062a</span></div>';
@@ -343,7 +343,7 @@
     h+='<p class="small">'+esc(P.project.title.ar)+' \u2014 '+(st.done?'<b style="color:var(--ok)">\u062a\u0645 \u0627\u0644\u062a\u0633\u0644\u064a\u0645 \u2713</b>':'\u0642\u064a\u062f \u0627\u0644\u062a\u0646\u0641\u064a\u0630')+'</p>';
     if(st.link) h+='<p class="small ltr"><a href="'+esc(st.link)+'" target="_blank" rel="noopener">'+esc(st.link)+'</a></p>';
     h+='</section>';
-    h+='<div class="printfoot">Phoenix Academy \u00b7 MIT 18.01 \u00b7 \u0625\u0639\u062f\u0627\u062f \u062f. \u0645\u062d\u0645\u062f \u062d\u0645\u062f\u064a</div>';
+    h+='<div class="printfoot">Phoenix Academy \u00b7 MATH 101 \u00b7 \u0625\u0639\u062f\u0627\u062f \u062f. \u0645\u062d\u0645\u062f \u062d\u0645\u062f\u064a</div>';
     return h;
   };
 

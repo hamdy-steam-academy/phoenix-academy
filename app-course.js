@@ -15,6 +15,16 @@
   }
   init();
 
+  /* every math lecture already has its PDF in /pdf; map them all here, after every
+     data file has loaded, so the lecture page downloads the file instead of printing */
+  (function () {
+    P.pdfmap = P.pdfmap || {};
+    for (var i = 1; i <= 24; i++) { var n = ('0' + i).slice(-2); if (!P.pdfmap['l' + n]) P.pdfmap['l' + n] = 'math-' + n + '.pdf'; }
+    ['m01', 'm02', 'm03', 'm04', 'm05', 'm06', 'o01', 'o02', 'o03'].forEach(function (id) {
+      if (!P.pdfmap[id]) P.pdfmap[id] = 'math-' + id + '.pdf';
+    });
+  })();
+
   /* the course start the whole platform uses: never earlier than the term start,
      so a start saved before the term moved cannot drag week 1 into the past */
   function cstart(c) {
@@ -88,6 +98,18 @@
     h += '<h1 class="title">' + esc(c.title.ar) + '<span class="ar">' + esc(c.title.en) + '</span></h1>';
     h += '<div class="meta"><span class="tag">' + c.weeks + ' أسابيع</span><span class="tag">' + c.credits + ' ساعات معتمدة</span><span class="tag">' + esc(c.level.ar) + '</span><span class="tag">الأسبوع ' + wn + ' من ' + c.weeks + '</span></div></section>';
 
+    if (c.sources && c.sources.length) {
+      h += '<section class="card"><div class="sechead"><span class="bar"></span><div><h2>مصادر المقرر</h2><div class="en">Course sources</div></div></div>';
+      h += '<div class="small muted" style="margin-bottom:6px">الترتيب بالمصدر زي ما هو مطلوب: العمود الأساسي من السهل للصعب، وحلقة التفكير بالتوازي، وأوكسفورد برّه مسار الحل.</div>';
+      c.sources.forEach(function (s2) {
+        h += '<div class="q"><div class="qt">' + esc(s2.name.ar) + '</div>';
+        h += '<div class="meta" style="margin:4px 0"><span class="tag">' + esc(s2.role.ar) + '</span></div>';
+        h += '<div class="small">' + esc(s2.covers.ar) + '</div>';
+        h += '<div class="small muted ltr" style="text-align:left">' + esc(s2.covers.en) + '</div>';
+        h += '<div class="small"><a href="' + esc(s2.url) + '" target="_blank" rel="noopener">' + esc(s2.name.en) + '</a></div></div>';
+      });
+      h += '</section>';
+    }
     h += '<section class="card"><div class="sechead"><span class="bar"></span><div><h2>مخرجات التعلم</h2><div class="en">Learning outcomes</div></div></div>';
     c.outcomes.forEach(function (o) {
       h += '<div class="row" style="gap:8px;align-items:flex-start;padding:6px 0"><b style="color:var(--gold);min-width:22px">' + o.n + '.</b><div class="small">' + esc(o.ar) + '<div class="ltr muted" style="font-size:12px;opacity:.75">' + esc(o.en) + '</div></div></div>';
@@ -102,7 +124,11 @@
       h += '<div class="small">' + esc(w.theme.ar) + '</div>';
       h += '<div class="small muted ltr" style="text-align:left">' + esc(w.theme.en) + '</div>';
       if (w.units && w.units.length) {
-        h += '<div class="meta">' + w.units.map(function (u) { return '<a class="tag" href="#/lecture/' + esc(u) + '">' + esc(u) + '</a>'; }).join(' ') + '</div>';
+        var strand = '';
+        if (w.units.some(function (u) { return u.indexOf('o') === 0; })) strand = 'أوكسفورد';
+        else if (w.units.some(function (u) { return u.indexOf('m') === 0; })) strand = 'ستانفورد بالتوازي';
+        else if (w.units.some(function (u) { return u.indexOf('l') === 0; })) strand = 'بروفيسور ديف';
+        h += '<div class="meta">' + (strand ? '<span class="tag">' + strand + '</span>' : '') + w.units.map(function (u) { return '<a class="tag" href="#/lecture/' + esc(u) + '">' + esc(u) + '</a>'; }).join(' ') + '</div>';
       }
       rd.forEach(function (r) {
         h += '<div class="small"><a href="' + esc(r.url) + '" target="_blank" rel="noopener">' + esc(r.title) + '</a> <span class="muted">· ' + esc(r.src) + '</span></div>';
@@ -157,6 +183,9 @@
         '<div style="flex:1;min-width:0"><b class="small">واجب الأسبوع ' + hwc.wn + '</b>' +
         '<div class="tiny muted">' + esc(hwWhen(hwc.due)) + ' · <span style="color:' + (hsc.tone === 'bad' ? 'var(--bad)' : (hsc.tone === 'soon' ? 'var(--gold)' : (hsc.tone === 'ok' ? 'var(--ok)' : 'inherit'))) + '">' + esc(hsc.txt) + '</span></div></div>' +
         '<a class="btn small" style="flex:none" href="' + hwLink(c, hwc) + '">' + (hwc.done ? 'راجع' : 'سلّم') + '</a></div>';
+      if (c.sources && c.sources.length) {
+        h += '<div class="tiny muted" style="margin-top:6px">المصادر: ' + c.sources.map(function (s2) { return esc(s2.name.ar); }).join(' · ') + '</div>';
+      }
       h += '<div class="btnrow" style="margin-top:10px">' +
         '<a class="btn primary" href="#/syllabus/' + esc(c.sub) + '">الخطة الكاملة (Syllabus)</a>' +
         '<a class="btn ghost" href="#/gradebook">سجل الدرجات</a></div>';
